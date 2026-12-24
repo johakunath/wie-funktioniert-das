@@ -1,0 +1,191 @@
+{
+  "parts": {
+    "trommel": {
+      "name": "Trommel",
+      "kid": "In der Trommel liegt die Wäsche. Sie dreht sich, und das Wasser kommt durch die Löcher.",
+      "adult": "Sie ist hier 48 Zentimeter breit und aus Edelstahl, damit sie nicht rostet. Beim Waschen dreht sie sich etwa 50 Mal in der Minute, beim Schleudern bis zu 1400 Mal. Das sind über 20 Umdrehungen in jeder Sekunde. Hier siehst du das schnelle Drehen viel langsamer, sonst wäre alles verschwommen."
+    },
+    "loecher": {
+      "name": "Löcher",
+      "kid": "Durch die Löcher passt Wasser, aber keine Socke!",
+      "adult": "Beim Schleudern will alles geradeaus weiterfliegen. Die Trommel zwingt die Wäsche in die Runde, das Wasser findet ein Loch und fliegt hinaus. Es ist wie bei der Salatschleuder. In echt sind die Löcher kleiner und viel zahlreicher."
+    },
+    "mitnehmer": {
+      "name": "Mitnehmer",
+      "kid": "Diese Rippen heben die Wäsche hoch. Oben plumpst sie wieder runter.",
+      "adult": "Das Plumpsen ist das eigentliche Waschen: Es drückt das Wasser durch den Stoff, wie früher das Waschbrett. Dreht sich die Trommel schneller als etwa 60 Mal in der Minute, fällt nichts mehr herunter. Dann klebt die Wäsche an der Wand."
+    },
+    "waesche": {
+      "name": "Wäsche",
+      "kid": "Nasse Wäsche ist schwer. Nach dem Schleudern ist sie viel leichter.",
+      "adult": "Hier sind es 3 Kilogramm trockene Wäsche. Tropfnass hält sie ungefähr doppelt so viel Wasser, wie sie selbst wiegt. Nach dem Schleudern mit 1400 Umdrehungen ist es noch etwa halb so viel. Je schneller geschleudert wird, desto weniger bleibt für den Trockner oder die Leine."
+    },
+    "wasser": {
+      "name": "Wasser",
+      "kid": "Das Wasser macht den Schmutz los und nimmt ihn mit.",
+      "adult": "Der größte Teil steckt in der Wäsche, nur ein Rest steht unten im Bottich. Darum sieht man durch das Glas oft kaum Wasser. Hier laufen 18 Liter hinein, für das Waschen und Spülen zusammen braucht eine Maschine mehr."
+    },
+    "bottich": {
+      "name": "Bottich",
+      "kid": "Der Bottich hält das Wasser fest. Er dreht sich nicht mit.",
+      "adult": "Er liegt wie eine große Schale um die Trommel. Nur er muss dicht sein. Bottich, Trommel und Motor hängen zusammen an Federn und dürfen wackeln, das Gehäuse steht still."
+    },
+    "tuer": {
+      "name": "Tür",
+      "kid": "Durch das runde Fenster kannst du zuschauen. Beim Waschen ist die Tür fest zu.",
+      "adult": "Ein Schloss hält sie zu, solange Wasser drin ist oder die Trommel sich dreht. Das Glas ist nach innen gewölbt, damit die Wäsche zurück in die Trommel rutscht. Wichtig: Kinder dürfen nie in die Trommel klettern."
+    },
+    "manschette": {
+      "name": "Türdichtung",
+      "kid": "Der weiche Gummi macht die Tür dicht. Manchmal versteckt sich darin eine Socke.",
+      "adult": "Er verbindet das Gehäuse, das still steht, mit dem Bottich, der wackelt. Deshalb hat er Falten wie eine Ziehharmonika."
+    },
+    "gehaeuse": {
+      "name": "Gehäuse",
+      "kid": "Das ist die Kiste um alles herum.",
+      "adult": "Dünnes Blech, 60 Zentimeter breit und 85 Zentimeter hoch, damit die Maschine unter eine Arbeitsplatte passt. An der Klappe vorn unten kommt man an das Flusensieb."
+    },
+    "schublade": {
+      "name": "Waschmittelfach",
+      "kid": "Hier kommt das Pulver hinein. Das Wasser spült es zur Wäsche.",
+      "adult": "Das Wasser läuft zuerst durch dieses Fach und nimmt das Waschmittel mit. Meist gibt es drei Kammern: für Vorwäsche, Hauptwäsche und Weichspüler."
+    },
+    "ventil": {
+      "name": "Wasserventil",
+      "kid": "Klick, das Ventil geht auf, und Wasser läuft hinein.",
+      "adult": "Ein kleiner Elektromagnet öffnet es. Ohne Strom schließt eine Feder das Ventil. Ein Sensor misst, wie hoch das Wasser im Bottich steht, dann macht die Steuerung wieder zu."
+    },
+    "zulauf": {
+      "name": "Zulaufschlauch",
+      "kid": "Durch diesen Schlauch läuft das Wasser hinein.",
+      "adult": "Er führt vom Ventil durch das Waschmittelfach in den Bottich. Bei manchen Maschinen läuft das Wasser vorn an der Türdichtung hinein."
+    },
+    "heizstab": {
+      "name": "Heizstab",
+      "kid": "Er macht das Wasser warm, wie ein Wasserkocher.",
+      "adult": "Der Stab liegt im Spalt unter der Trommel im Wasser. Heizen braucht beim Waschen den meisten Strom, darum spart eine niedrige Temperatur viel. Kalk aus dem Wasser setzt sich gern an ihm ab."
+    },
+    "pumpe": {
+      "name": "Pumpe",
+      "kid": "Die Pumpe schiebt das schmutzige Wasser hinaus.",
+      "adult": "Ein kleines Flügelrad drückt das Wasser durch den Ablaufschlauch nach oben und in den Abfluss. Erst wird abgepumpt, dann schnell geschleudert. Mit Wasser im Bottich käme die Trommel nicht auf Tempo."
+    },
+    "sieb": {
+      "name": "Flusensieb",
+      "kid": "Das Sieb fängt Knöpfe, Münzen und Flusen.",
+      "adult": "Es schützt die Pumpe. Man kann es vorn herausdrehen und sollte es ab und zu sauber machen. Vorher eine flache Schale darunterstellen, denn es kommt Wasser mit."
+    },
+    "ablauf": {
+      "name": "Ablaufschlauch",
+      "kid": "Hier geht das schmutzige Wasser weg.",
+      "adult": "Der Schlauch macht hinten einen Bogen nach oben. So kann das Wasser nicht von allein auslaufen, während gewaschen wird."
+    },
+    "motor": {
+      "name": "Motor",
+      "kid": "Der Motor dreht über einen Riemen die Trommel.",
+      "adult": "Er hat nur ein winziges Rad, die Trommel ein großes. Darum dreht sich der Motor gut elfmal, bis die Trommel einmal herum ist. So wird aus wenig Kraft und viel Tempo eine kräftige Drehung. Manche Maschinen haben den Motor direkt an der Trommel und brauchen keinen Riemen."
+    },
+    "riemen": {
+      "name": "Riemen",
+      "kid": "Der Riemen verbindet das kleine und das große Rad.",
+      "adult": "Er ist aus Gummi mit feinen Rillen längs. Er dämpft Stöße und ist leise. Die gelben Striche sind hier, damit man ihn laufen sieht."
+    },
+    "riemenscheibe": {
+      "name": "Großes Rad",
+      "kid": "Dieses Rad sitzt hinten an der Trommel. Drehst du es, dreht sie sich mit.",
+      "adult": "Es ist mit der Trommel auf einer dicken Welle verschraubt. Die Welle läuft in Kugellagern hinten im Bottich."
+    },
+    "federn": {
+      "name": "Federn",
+      "kid": "An den Federn hängt der ganze Bottich.",
+      "adult": "Nasse Wäsche liegt nie ganz gleichmäßig. Dadurch zieht die schwere Seite den Bottich beim Drehen hin und her. Die Federn lassen ihn ein wenig schwingen, statt dass die ganze Maschine wandert."
+    },
+    "daempfer": {
+      "name": "Dämpfer",
+      "kid": "Die Dämpfer beruhigen das Wackeln.",
+      "adult": "Sie bremsen die Bewegung durch Reibung, ähnlich wie Stoßdämpfer im Auto. Am stärksten wackelt es kurz beim Hochdrehen und beim Auslaufen."
+    },
+    "gewicht": {
+      "name": "Gewicht",
+      "kid": "Ein Klotz aus Beton! Er sorgt dafür, dass die Maschine nicht hüpft.",
+      "adult": "Je schwerer der Bottich ist, desto weniger kann ihn die Wäsche herumreißen. Darum ist eine Waschmaschine so schwer zu tragen. Oft sitzt ein zweiter Klotz vorn."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Wasser marsch",
+      "text": "Wir sind ein Tropfen. Das Ventil geht auf, und los!",
+      "view": [
+        1.5,
+        0.5,
+        -1.6
+      ]
+    },
+    {
+      "at": 0.12,
+      "title": "Beim Waschpulver",
+      "text": "Hier nehmen wir das Pulver mit.",
+      "view": [
+        0.9,
+        0.25,
+        -2.0
+      ]
+    },
+    {
+      "at": 0.25,
+      "title": "Im Bottich",
+      "text": "Wir laufen an der Wand hinunter. Durch die Löcher geht es zur Wäsche.",
+      "view": [
+        0.4,
+        0.4,
+        -2.4
+      ]
+    },
+    {
+      "at": 0.43,
+      "title": "In der Wäsche",
+      "text": "Hoch und plumps! So geht der Schmutz heraus.",
+      "view": [
+        0.4,
+        0.3,
+        -3.2
+      ]
+    },
+    {
+      "at": 0.61,
+      "title": "Jetzt wird geschleudert",
+      "text": "Alles drückt nach außen. Die Wäsche klebt an der Wand.",
+      "view": [
+        0.4,
+        0.3,
+        -3.2
+      ]
+    },
+    {
+      "at": 0.71,
+      "title": "Durch das Loch",
+      "text": "Hui, wir fliegen durch ein Loch hinaus! Die Wäsche muss drinnen bleiben.",
+      "view": [
+        0.4,
+        0.3,
+        -2.2
+      ]
+    },
+    {
+      "at": 0.89,
+      "title": "In der Pumpe",
+      "text": "Die Pumpe schiebt uns nach oben und in den Abfluss.",
+      "view": [
+        -0.6,
+        0.6,
+        -2.0
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "die Trommel keine Löcher hat",
+    "kid": "Das Wasser kann nicht hinaus. Es klebt als Ring an der Wand, und die Wäsche bleibt nass.",
+    "adult": "Beim Drehen drückt alles nach außen, bei voller Fahrt mit dem Fünfhundertfachen des eigenen Gewichts. Ohne Löcher hält die Wand das Wasser genauso fest wie die Wäsche. Die Wäsche liegt mitten in diesem Ring und bleibt vollgesogen. Wird die Trommel langsam, fällt der Ring zusammen und schwappt nach unten. Schieb den Regler ganz nach links und schau zu. Ohne Löcher käme das Wasser auch gar nicht erst hinein, hier läuft es dann direkt in die Trommel."
+  }
+}
