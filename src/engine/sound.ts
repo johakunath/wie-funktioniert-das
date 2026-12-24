@@ -58,7 +58,8 @@ export class Speaker {
     }
     if (this.wind) this.set(this.wind.gain, quiet ? 0 : hiss * 0.5);
     for (const [list, steel] of [[strings, false], [tongues, true]] as const) list?.forEach(({ hz, count, power, level }, i) => {
-      const name = `${steel}${i}`;
+      // A piano only names the strings that were played, so there the place in the list changes. A comb has two tongues with the same pitch.
+      const name = steel ? `tongue ${i}` : `string ${hz}`;
       const string = this.struck.get(name) ?? { count: 0, level: null };
       this.struck.set(name, string);
       if (count !== string.count) {
