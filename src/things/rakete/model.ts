@@ -376,7 +376,8 @@ export function create(kit: Kit): ThingModel {
     wings.forEach((wing, i) => {
       const side = i ? 1 : -1;
       kit.put(wing, side * 0.98, 1.2, 0, side * mix(Math.PI / 2, 0, smooth(1.2, 3.4, flight.free)));
-      wing.rotation.x = 0;
+      // Then they turn towards the sun.
+      wing.rotation.x = -1.15 * smooth(2.8, 3.9, flight.free);
     });
     satellite.visible = !flight.heavy;
     block.visible = flight.heavy;
