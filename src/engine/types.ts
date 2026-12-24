@@ -78,9 +78,9 @@ export interface Sound {
   hiss: number;
   /** Something small and hard that is hit: heard once each time `count` changes. */
   knock?: { count: number; hz: number; power: number };
-  /** Strings: struck each time `count` goes up. `level` is what a damper leaves of the tone. */
+  /** Strings: struck each time `count` goes up. `level` is what a damper leaves of the tone. Known by their pitch, the list may change. */
   strings?: { hz: number; count: number; power: number; level: number }[];
-  /** Steel tongues of a music box, plucked in the same way. */
+  /** Steel tongues of a music box, plucked in the same way. Known by their place in the list, two may have the same pitch. */
   tongues?: { hz: number; count: number; power: number; level: number }[];
 }
 
