@@ -278,7 +278,7 @@
     </div>
     {#if running}
       <div class="dock"><div class="slow"><RoundButton icon="snail" label="Langsam" toggle on={slow} onclick={() => (slow = !slow)} /></div>
-      <div class="controls" class:wide={thing.controls.length > 2 && thing.controls.some((c) => c.kind === 'turn')}>
+      <div class={['controls', { wide: thing.controls.length > 2 && thing.controls.some((c) => c.kind === 'turn') }]}>
         {#each thing.controls as control (control.id)}
           {#if control.kind === 'lever'}
             <Lever label={control.label} icon={control.icon} oninput={(v) => model?.input(control.id, v)} />
