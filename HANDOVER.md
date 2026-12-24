@@ -4,9 +4,9 @@ For the owner and for the next AI session. Plain language, newest state only.
 
 ## Where we are (24 December 2026)
 
-Fifteen things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
+Sixteen things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
 Reißverschluss, Aufzug, Automotor, Waschmaschine, Rakete,
-Martinshorn, Staubsauger, Kühlschrank, Pendeluhr, Klavier**.
+Martinshorn, Staubsauger, Kühlschrank, Pendeluhr, Klavier, Dampflok**.
 The app runs in the browser, can be installed on the tablet and then works without internet.
 
 The look was chosen from three proposals: a museum model (A), which turns to glass in the middle of the slider (B).
@@ -48,6 +48,8 @@ The look was chosen from three proposals: a museum model (A), which turns to gla
     Move the disc: a short pendulum ticks faster. Cut it open and watch the yellow anchor with "Langsam". Without the anchor everything races.
 19. **Klavier**: tap the keys, or choose one with the slide and press it with the lever. Quick is loud, slow is soft, very slow is silent.
     Cut it open to see the hammers jump. The pedal lets everything ring. Without the let-off it only goes "plopp".
+20. **Dampflok**: give steam with the slide. Cut it open and watch the cylinder with "Langsam": yellow steam pushes, grey steam leaves, tsch!
+    "Vor und zurück" lifts the block in the link, and the engine brakes and turns round by itself. Without a fire the pressure falls.
 
 To install it: in Chrome open the menu, then "Zum Startbildschirm hinzufügen".
 
@@ -55,7 +57,7 @@ A playtest with the child comes later. The questions for it wait in section 5 of
 
 ## What is certain and what is not
 
-Checked: 259 tests for the mechanics and the rules, 19 tests in a real browser, and pictures of every state.
+Checked: 282 tests for the mechanics and the rules, 20 tests in a real browser, and pictures of every state.
 
 Not checked: **speed, touch, the voice and the horn's sound on the Tab S9**. They are open points for the later playtest.
 The machines are light enough on paper (Bagger: 212,000 triangles, about 300 draw calls).

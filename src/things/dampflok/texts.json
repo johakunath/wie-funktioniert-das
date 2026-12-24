@@ -1,0 +1,216 @@
+{
+  "parts": {
+    "kessel": {
+      "name": "Kessel",
+      "kid": "Der Kessel ist ein riesiger Kochtopf. Darin kocht das Wasser.",
+      "adult": "Er ist rundherum zu, darum kann der Dampf nicht weg und drückt immer stärker. Hier sind es zwölf Bar, das ist etwa fünfmal so viel wie in einem Autoreifen. Der Kessel ist aus dickem Stahl genietet oder geschweißt. Bei echten Loks prüfen Fachleute ihn regelmäßig, weil so viel Druck gefährlich ist."
+    },
+    "wasser": {
+      "name": "Wasser",
+      "kid": "Das Wasser kocht und wird zu Dampf. Dampf braucht viel mehr Platz als Wasser!",
+      "adult": "Aus einem Liter Wasser werden ohne Druck rund 1700 Liter Dampf. Im geschlossenen Kessel ist dafür kein Platz, darum entsteht Druck. Das Wasser muss immer über der Feuerbüchse stehen, sonst wird ihr Blech zu heiß. Eine echte Lok verbraucht so viel, dass sie unterwegs immer wieder tanken muss."
+    },
+    "feuerbuechse": {
+      "name": "Feuerbüchse",
+      "kid": "Hier drin brennt das Feuer. Rundherum ist Wasser.",
+      "adult": "Die Kiste aus Kupfer steht mitten im Kessel, damit möglichst viel Wärme ins Wasser geht. Unten liegt ein Rost, durch den Luft an die Kohlen kommt. Durch die kleine Tür hinten schaufelt der Heizer die Kohle hinein."
+    },
+    "feuer": {
+      "name": "Feuer",
+      "kid": "Das Feuer ist ganz heiß. Es macht das Wasser zu Dampf.",
+      "adult": "Hier brennt Kohle. Je schneller die Lok fährt, desto mehr Luft zieht durch das Feuer, und desto heißer brennt es. Die Lok bläst sich ihr Feuer also selbst an."
+    },
+    "heizrohre": {
+      "name": "Heizrohre",
+      "kid": "Durch diese Rohre saust die heiße Luft. So wird das Wasser überall warm.",
+      "adult": "Der heiße Rauch läuft durch viele dünne Rohre mitten durch das Wasser. So gibt er viel mehr Wärme ab, als wenn er nur unten vorbeistreichen würde. Echte Loks haben weit über hundert davon, hier sind es zur besseren Sicht nur wenige."
+    },
+    "rauchkammer": {
+      "name": "Rauchkammer",
+      "kid": "Hier kommt der Rauch aus den Rohren. Oben geht es zum Schornstein.",
+      "adult": "In der Rauchkammer treffen sich der Rauch vom Feuer und der Dampf aus den Zylindern. Vorne ist eine große runde Tür. Dort wird die Asche herausgeschaufelt."
+    },
+    "schornstein": {
+      "name": "Schornstein",
+      "kid": "Hier macht es tsch! Jedes Mal, wenn ein Zylinder leer pustet.",
+      "adult": "Bei jeder Umdrehung der Räder macht es viermal tsch: zwei Zylinder, und jeder pustet vorne und hinten. Die weiße Wolke ist Wasser in ganz feinen Tröpfchen. Echten Dampf kann man gar nicht sehen, erst wenn er abkühlt, wird er weiß."
+    },
+    "blasrohr": {
+      "name": "Blasrohr",
+      "kid": "Hier saust der alte Dampf nach oben. Er nimmt den Rauch gleich mit.",
+      "adult": "Der Dampf hat gearbeitet und wird nicht mehr gebraucht. Das Blasrohr schießt ihn genau in den Schornstein. Dabei reißt er den Rauch mit und saugt frische Luft durch das Feuer. Ohne diesen Trick würde das Feuer viel zu schwach brennen."
+    },
+    "dom": {
+      "name": "Dampfdom",
+      "kid": "Unter dieser Kuppel sammelt sich der Dampf, ganz oben im Kessel.",
+      "adult": "Der Dampf wird so weit oben abgeholt, damit kein Wasser mit in die Zylinder kommt. Wasser lässt sich nicht zusammendrücken und könnte dort etwas kaputt machen."
+    },
+    "regler": {
+      "name": "Regler",
+      "kid": "Der Regler ist wie ein Wasserhahn, nur für Dampf.",
+      "adult": "Ein Schieber gibt Schlitze im Rohr frei. Die lange Stange führt nach hinten zum Lokführer. Je weiter er den Regler öffnet, desto mehr Dampf strömt zu den Zylindern, und desto kräftiger zieht die Lok."
+    },
+    "dampfrohr": {
+      "name": "Dampfrohr",
+      "kid": "Durch dieses Rohr drückt der Dampf nach unten zu den Zylindern.",
+      "adult": "Es führt vom Regler durch den Kessel nach vorne und teilt sich dort, eines für jede Seite. Gelb zeigt hier frischen Dampf mit viel Druck, grau verbrauchten."
+    },
+    "zylinder": {
+      "name": "Zylinder",
+      "kid": "In diesem Rohr drückt der Dampf den Kolben hin und her.",
+      "adult": "Der Dampf kommt abwechselnd von vorne und von hinten. So schiebt der Kolben in beide Richtungen, anders als im Automotor. Jede Seite der Lok hat einen Zylinder. Die Räder sind so versetzt, dass immer mindestens einer schieben kann. Sonst könnte die Lok an manchen Stellen nicht anfahren."
+    },
+    "kolben": {
+      "name": "Kolben",
+      "kid": "Der Dampf schubst mich vor und zurück. Ich schiebe die Stange!",
+      "adult": "Der Kolben sitzt auf einer Stange, die vorne aus dem Zylinder kommt. Der Kreuzkopf am Ende gleitet auf einer Schiene, damit die Stange immer gerade bleibt. Am Kreuzkopf hängt die Treibstange."
+    },
+    "schieberkasten": {
+      "name": "Schieberkasten",
+      "kid": "In diesem Kasten wohnt der Schieber. Er schickt den Dampf nach vorne oder hinten.",
+      "adult": "In der Mitte wartet der frische Dampf. Zwei schräge Kanäle führen hinunter zum Zylinder, einer an jedes Ende. Außen geht der verbrauchte Dampf zum Blasrohr."
+    },
+    "schieber": {
+      "name": "Schieber",
+      "kid": "Ich mache die Türen für den Dampf auf und zu.",
+      "adult": "Der Schieber hat zwei Köpfe. Rutscht er nach vorne, strömt frischer Dampf vor den Kolben, und hinten darf der alte hinaus. Dann ist es umgekehrt. Er schließt schon, bevor der Kolben am Ende ist. Den Rest schiebt der Dampf, weil er sich ausdehnt. Das spart Kohle."
+    },
+    "steuerung": {
+      "name": "Steuerung",
+      "kid": "Diese Hebel sagen dem Schieber, wann er dran ist.",
+      "adult": "Sie heißt nach dem Erfinder Heusinger-Steuerung, im Englischen Walschaerts. Eine kleine Kurbel am Rad und der Kreuzkopf bewegen den Schieber gemeinsam. Alle Stangen hier haben ihre echte Länge und werden ausgerechnet, nichts ist vorgezeichnet."
+    },
+    "schwinge": {
+      "name": "Schwinge",
+      "kid": "Rutscht der Stein nach oben, fährt die Lok rückwärts!",
+      "adult": "Die Schwinge wippt hin und her. Unter der Mitte bewegt sich der Stein in die eine Richtung, darüber in die andere. So dreht der Lokführer die Reihenfolge am Schieber um, und die Lok fährt rückwärts. In der Mitte bekommt sie fast keinen Dampf."
+    },
+    "treibstange": {
+      "name": "Treibstange",
+      "kid": "Hin und her wird hier zu rundherum.",
+      "adult": "Sie verbindet den Kolben mit dem mittleren Rad. Sie sitzt nicht in der Radmitte, sondern ein Stück daneben, wie deine Füße auf dem Pedal vom Fahrrad."
+    },
+    "kuppelstange": {
+      "name": "Kuppelstange",
+      "kid": "Alle Räder fassen sich an und drehen sich zusammen.",
+      "adult": "Der Kolben treibt nur das mittlere Rad an. Die Kuppelstange nimmt die anderen mit. So drücken alle Räder auf die Schiene, und die Lok rutscht nicht so leicht."
+    },
+    "raeder": {
+      "name": "Räder",
+      "kid": "Die Räder sind aus Eisen. Am Rand haben sie eine Kante.",
+      "adult": "Die Kante innen heißt Spurkranz und hält das Rad auf der Schiene. Der dicke Teil gegenüber der Stange ist ein Gegengewicht, damit die Lok nicht wackelt. Die Räder der anderen Seite stehen eine Vierteldrehung versetzt."
+    },
+    "fuehrerhaus": {
+      "name": "Führerhaus",
+      "kid": "Hier stehen zwei: Einer fährt, und einer schaufelt Kohle.",
+      "adult": "Der Lokführer bedient Regler, Steuerung und Bremse. Der Heizer kümmert sich um Feuer und Wasser. Das ist schwere Arbeit und sehr heiß. In vielen Museen darf man in ein echtes Führerhaus steigen."
+    },
+    "fuehrerstand": {
+      "name": "Führerstand",
+      "kid": "Hebel, Tür und Uhr: Damit passt der Lokführer auf.",
+      "adult": "Die runde Uhr zeigt den Druck im Kessel. Der lange Hebel stellt vorwärts oder rückwärts ein. Hinter der kleinen Tür brennt das Feuer."
+    },
+    "kohle": {
+      "name": "Kohle",
+      "kid": "Kohle ist das Futter für das Feuer.",
+      "adult": "Kohle ist aus Pflanzen entstanden, die vor vielen Millionen Jahren gewachsen sind. Beim Verbrennen entstehen Rauch und Kohlendioxid. Auch deshalb fahren heute fast alle Züge mit Strom oder Diesel."
+    },
+    "pfeife": {
+      "name": "Pfeife",
+      "kid": "Tuuut! Achtung, hier kommt die Lok.",
+      "adult": "Auch die Pfeife läuft mit Dampf. Er strömt über eine scharfe Kante, genau wie die Luft in einer Blockflöte."
+    },
+    "rahmen": {
+      "name": "Rahmen",
+      "kid": "Der Rahmen trägt alles: Kessel, Räder und Zylinder.",
+      "adult": "Er besteht aus zwei dicken Stahlplatten. Vorne und hinten sitzen die Puffer. Sie federn, wenn ein Wagen anstößt."
+    },
+    "laterne": {
+      "name": "Laterne",
+      "kid": "Damit sieht man die Lok im Dunkeln.",
+      "adult": "Früher brannte darin eine Flamme, später eine elektrische Lampe."
+    },
+    "gleis": {
+      "name": "Gleis",
+      "kid": "Auf den Schienen rollt es ganz leicht.",
+      "adult": "Eisen auf Eisen rollt mit sehr wenig Reibung. Darum kann eine Lok viele schwere Wagen ziehen. Hier bleibt die Lok im Bild, und die Schwellen laufen unter ihr durch."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Im Kessel",
+      "text": "Ich bin ein Wassertropfen. Es wird heiß, es blubbert, ich koche!",
+      "view": [
+        0.5,
+        0.7,
+        -2.6
+      ]
+    },
+    {
+      "at": 0.17,
+      "title": "Ich werde Dampf",
+      "text": "Jetzt bin ich Dampf und steige ganz nach oben. Hier ist es eng!",
+      "view": [
+        0.6,
+        0.6,
+        -2.4
+      ]
+    },
+    {
+      "at": 0.29,
+      "title": "Durch den Regler",
+      "text": "Der Lokführer macht auf. Der Druck schiebt mich los!",
+      "view": [
+        0.7,
+        0.5,
+        -2
+      ]
+    },
+    {
+      "at": 0.55,
+      "title": "Am Schieber",
+      "text": "Der Schieber lässt mich nach vorne in den Zylinder.",
+      "view": [
+        0.5,
+        0.5,
+        -1.9
+      ]
+    },
+    {
+      "at": 0.67,
+      "title": "Ich schiebe!",
+      "text": "Ich drücke auf den Kolben. Die Stange dreht das Rad. Die Lok fährt!",
+      "view": [
+        0.4,
+        0.8,
+        -2.6
+      ]
+    },
+    {
+      "at": 0.85,
+      "title": "Wieder hinaus",
+      "text": "Fertig gearbeitet. Jetzt darf ich durch das graue Rohr nach oben.",
+      "view": [
+        1.3,
+        0.7,
+        -2.3
+      ]
+    },
+    {
+      "at": 0.98,
+      "title": "Tsch!",
+      "text": "Tsch! Ich fliege aus dem Schornstein. Jetzt bin ich eine Wolke.",
+      "view": [
+        1.6,
+        0.4,
+        -5.4
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "das Feuer ausgeht",
+    "kid": "Dann kocht das Wasser nicht mehr. Der Dampf wird schwächer, und die Lok bleibt stehen.",
+    "adult": "Der Kessel hat noch Dampf gespeichert, darum fährt die Lok zuerst weiter. Mit jedem tsch geht etwas davon verloren, und der Druck sinkt. In Wirklichkeit dauert das viel länger, weil viele Tonnen heißes Wasser im Kessel sind. Deshalb muss der Heizer schon Stunden vor der Fahrt anheizen."
+  }
+}
