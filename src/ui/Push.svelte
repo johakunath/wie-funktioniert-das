@@ -1,0 +1,39 @@
+<script lang="ts">
+  import Icon from './Icon.svelte';
+  let { label, icon, oninput }: { label: string; icon: string; oninput: (value: number) => void } = $props();
+</script>
+
+<button class="push" onclick={() => oninput(1)}>
+  <span class="cap"><Icon name={icon} size={64} /></span>
+  <span>{label}</span>
+</button>
+
+<style>
+  .push {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    font-size: 16px;
+  }
+  .cap {
+    display: grid;
+    place-items: center;
+    width: 128px;
+    height: 128px;
+    border-radius: 50%;
+    background: var(--on);
+    color: var(--on-ink);
+    box-shadow: 0 0 0 7px var(--face), 0 10px 22px rgba(0, 0, 0, 0.22);
+    transition: transform 0.1s;
+  }
+  .push:active .cap {
+    transform: scale(0.93);
+  }
+  @media (max-height: 640px), (max-width: 760px) {
+    .cap {
+      width: 100px;
+      height: 100px;
+    }
+  }
+</style>

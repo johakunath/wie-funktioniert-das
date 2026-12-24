@@ -1,0 +1,42 @@
+# Handover
+
+For the owner and for the next AI session. Plain language, newest state only.
+
+## Where we are (24 December 2026)
+
+Session 1 is done. Three things are finished with all five actions: **Bagger, Klospülung, Türschloss**.
+The app runs in the browser, can be installed on the tablet and then works without internet.
+
+The look was chosen from three proposals: a museum model (A), which turns to glass in the middle of the slider (B).
+
+## Try it on the tablet
+
+1. Open the app and tap the Bagger.
+2. Push the slider slowly to the right: closed, cut open, glass, apart. Push it back to about a third.
+3. **Anmachen**, then pull the three levers. Tap the snail for slow motion.
+4. **Verfolgen**: ride along with the drop. You can also drag the drop back and forth.
+5. **Was passiert, wenn?**: a hose bursts. Tap again to repair it.
+6. Tap any part: it says its name. "Mehr wissen" is for you.
+7. The same with the Klospülung and the Türschloss.
+
+To install it: in Chrome open the menu, then "Zum Startbildschirm hinzufügen".
+
+A playtest with the child comes later. The questions for it wait in section 5 of [BACKLOG.md](BACKLOG.md).
+
+## What is certain and what is not
+
+Checked: 41 tests for the mechanics and the rules, 6 tests in a real browser, and pictures of every state.
+
+Not checked: **speed, touch and the voice on the Tab S9**. They are open points for the later playtest.
+The machines are light enough on paper (Bagger: 212,000 triangles, about 300 draw calls).
+
+What is simplified, and which facts still need a source, is written down per thing in `src/things/<thing>/SOURCES.md`.
+
+## Start of the next session
+
+The current phase is **content first**: many good things now, playtest later.
+
+Say: *"Read CLAUDE.md and HANDOVER.md, then build the next thing from the backlog."* Or name one: *"Add the lift."*
+
+For several things in one go: *"Build the next three things from the backlog, one after another."* Each one is
+finished, looked at in pictures and committed on its own before the next one starts.

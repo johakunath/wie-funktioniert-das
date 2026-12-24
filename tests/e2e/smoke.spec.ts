@@ -1,0 +1,71 @@
+import { expect, test, type Page } from '@playwright/test';
+
+const THINGS = ['Bagger', 'Klospülung', 'Türschloss'];
+
+function listen(page: Page): string[] {
+  const errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
+  return errors;
+}
+async function open(page: Page, name: string): Promise<void> {
+  await page.goto('/');
+  await page.getByRole('button', { name }).click();
+  await expect(page.locator('[data-ready=true]')).toBeVisible({ timeout: 60_000 });
+}
+
+for (const name of THINGS) {
+  test(`${name}: opens, comes apart, runs, can be followed, and goes back to the shelf`, async ({ page }) => {
+    const errors = listen(page);
+    await open(page, name);
+
+    await page.getByRole('button', { name: 'Ganz auseinander' }).click();
+    await expect(page.getByRole('slider', { name: 'Aufmachen' })).toHaveAttribute('aria-valuenow', '100', { timeout: 20_000 });
+    await page.getByRole('button', { name: 'Zu', exact: true }).click();
+    await expect(page.getByRole('slider', { name: 'Aufmachen' })).toHaveAttribute('aria-valuenow', '0', { timeout: 20_000 });
+
+    await page.getByRole('button', { name: 'Anmachen' }).click();
+    await expect(page.getByRole('button', { name: 'Langsam' })).toBeVisible();
+
+    await page.getByRole('button', { name: /Was passiert, wenn/ }).click();
+    await expect(page.locator('.card')).toContainText('Was passiert, wenn');
+    await page.getByRole('button', { name: 'Mehr wissen' }).click();
+    await expect(page.locator('#adult')).toBeVisible();
+
+    await page.getByRole('button', { name: 'Verfolgen' }).click();
+    await expect(page.locator('.caption')).toBeVisible();
+    await page.getByRole('button', { name: 'Zurück zur Maschine' }).click();
+    await expect(page.getByRole('slider', { name: 'Aufmachen' })).toBeVisible();
+
+    await page.getByRole('button', { name: 'Regal' }).click();
+    await expect(page.getByRole('heading', { name: 'Wie funktioniert das?' })).toBeVisible();
+    expect(errors).toEqual([]);
+  });
+}
+
+test('a tap on the machine names a part', async ({ page }) => {
+  await open(page, 'Bagger');
+  await page.mouse.click(560, 330);
+  await expect(page.locator('.card h1')).not.toBeEmpty();
+});
+
+test('pushing the lever lifts the arm', async ({ page }) => {
+  await open(page, 'Bagger');
+  await page.getByRole('button', { name: 'Anmachen' }).click();
+  type Machine = { machine: { model: { keepInView(): number[][] } } };
+  const height = (): Promise<number> => page.evaluate(() => (window as unknown as Machine).machine.model.keepInView()[1][1]);
+  const before = await height();
+  const box = (await page.getByRole('slider', { name: 'Ausleger' }).boundingBox())!;
+  await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+  await page.mouse.down();
+  await page.mouse.move(box.x + box.width / 2, box.y + 12);
+  await page.waitForTimeout(2500);
+  await page.mouse.up();
+  expect(await height()).toBeGreaterThan(before + 0.05);
+});
+
+test('a link opens straight on a thing', async ({ page }) => {
+  await page.goto('/#klospuelung');
+  await expect(page.locator('[data-ready=true]')).toBeVisible({ timeout: 60_000 });
+  await expect(page.getByRole('button', { name: 'Anmachen' })).toBeVisible();
+});

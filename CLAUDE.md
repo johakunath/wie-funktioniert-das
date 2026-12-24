@@ -1,0 +1,104 @@
+# Guide for AI coding tools
+
+Read this first; it replaces exploring the repo. Status and what was tried: [HANDOVER.md](HANDOVER.md).
+What comes next: [BACKLOG.md](BACKLOG.md). Building a new thing: [ADD-A-THING.md](ADD-A-THING.md).
+Why things are the way they are: [docs/DECISIONS.md](docs/DECISIONS.md).
+
+"Wie funktioniert das?" is a tablet app in which a small child and a parent open up real things and see
+how they work. Static web app: Svelte 5, three.js, Vite, installable and offline. No backend, no secrets.
+Every model is built in code. There are no downloaded models.
+
+## Who it is for
+
+- The child is about four, cannot read, and is very curious. A parent sits next to them.
+- Main device: Galaxy Tab S9 in landscape (1280 x 800 CSS pixels), fingers and pen. Phones must work too.
+- The owner is not a programmer. Never ask for a terminal. Do all code and git work yourself, explain
+  results in plain language, and give steps only for websites (GitHub, not the command line).
+
+## The five actions (never add a sixth without asking)
+
+Every thing answers to the same five, so they are learned once:
+**Drehen** (orbit and zoom), **Aufmachen** (one slider: closed, cut open, glass, apart),
+**Anmachen** (work it by hand), **Verfolgen** (ride along with a drop), **Was passiert, wenn ...?** (one experiment).
+A tap on any part names it and speaks one sentence. "Mehr wissen" is the text for adults.
+
+## Rules
+
+- **The mechanism is true.** Motion is calculated in `motion.ts` from the real relation (lengths, volumes, levels,
+  teeth), never keyframed. If something is simplified, it goes into that thing's `SOURCES.md`, and into the adult
+  text if a parent would otherwise learn something wrong. Check facts against a source; mark what is unchecked.
+- **Red (`CUT_RED`) means "cut open" and nothing else.** Blue marks the tapped part. Both are taken.
+- Look: a cutaway model from a technology museum. Real materials, soft light, crisp small parts.
+  No cartoon look, no emoji, no gradients for decoration, no brand names or logos.
+- No quiz, points, stars, timers, streaks, "next" prompts. No sound that nobody tapped for.
+- German with real umlauts, short main clauses for the child, no em dashes. Texts live only in `texts.json`.
+- Public repository: no names, addresses, photos or other personal details in code, texts, docs or commits.
+- **Content first (since 24 Dec 2026).** Build new things one after another and improve existing ones. Do not wait for a
+  playtest and do not ask for one: testing with the child comes later, the owner will say when. The quality bar per
+  thing stays: every step of [ADD-A-THING.md](ADD-A-THING.md), every picture looked at, before the next thing starts.
+- New visual ideas (layout, new kind of control, new look): show the owner a picture first and let them choose.
+
+## Commands
+
+| Command | What it does | Cost |
+| --- | --- | --- |
+| `npm run check` | Types | light |
+| `npm test` | Mechanics and rules for every thing (`tests/*.test.ts`) | light |
+| `npm run build` | Build into `dist/` | light |
+| `npm run shots -- bagger` | Pictures of all states into `.shots/` (build first). Add state names to take only some: `closed cut glass apart run experiment behind phone ride ride-3` | heavy |
+| `npm run shots -- shelf` | The home screen, tablet and phone | medium |
+| `npm run shots -- --thumbs` | Shelf pictures `public/things/*.webp` from the real models. Build before and after | medium |
+| `npm run test:e2e` | Browser tests against the build | heavy |
+
+Run heavy jobs one at a time. **Look at the pictures after every visual change**: most mistakes here
+(inside-out surfaces, parts in the wrong place) pass every test. If Playwright's own browser is missing,
+point the environment variable `CHROMIUM` at an installed Chrome.
+
+CI (`.github/workflows/ci.yml`) runs all checks and deploys `main` to GitHub Pages. Test locally and push
+finished work, not every step, to save Actions minutes.
+
+## Where things are
+
+| To change | Open |
+| --- | --- |
+| What is on the shelf, and in which order | `src/things/index.ts` |
+| One thing: geometry / mechanics / texts / facts | `src/things/<id>/model.ts` / `motion.ts` / `texts.json` / `SOURCES.md` |
+| What a thing must provide | `src/engine/types.ts` (`Thing`, `ThingModel`) |
+| Camera, light, shadow, tap, highlight, ride camera | `src/engine/stage.ts` |
+| Building blocks: pieces, lids, plates, lofts, hoses, merging | `src/engine/kit.ts` |
+| Materials, glass effect, wedge cut, liquids | `src/engine/materials.ts` |
+| What the slider positions mean | `src/engine/opening.ts` |
+| The ride: pace, stops | `src/engine/ride.ts` |
+| Speech | `src/engine/speech.ts` |
+| Screen of one thing: state, layout, which control is shown | `src/ui/Machine.svelte` |
+| Home screen | `src/ui/Shelf.svelte` |
+| Controls: lever, push button, slide, turning knob | `src/ui/Lever.svelte`, `Push.svelte`, `Slide.svelte`, `Turn.svelte` |
+| Icons (own drawings) | `src/ui/Icon.svelte` |
+| Colours of the interface, light and night | `src/app.css` |
+| Name, icon, offline cache | `vite.config.ts`, `public/icons/icon.svg` (then `npm run icons`) |
+
+The engine must never import from `src/things/`, and things never import from each other.
+
+## How it works, in short
+
+- **Axes.** The viewer looks towards +z. So -z is near, +x is on the LEFT of the screen, +y is up.
+- **Pieces.** `kit.piece(part, apart)` is a rigid group. `part` is the key in `texts.json`, `apart` is where it
+  floats to. Place it with `kit.put(piece, x, y, z, turn)`, never by setting `position` yourself.
+- **Lids.** `kit.lid(piece, offset)`: the near half that moves off and fades when the thing is cut open.
+- **Shells and solids.** `palette.shell(...)` turns to glass in the middle of the slider, `palette.solid(...)` stays.
+  What does the work is solid, what hides it is a shell. `palette.early(...)` is glass from the first cut on.
+- **bake().** Merges meshes per rigid group and material. Call it once, after building. Set `userData.moves = true`
+  on every mesh whose own position, scale or geometry changes later, otherwise it is merged and stands still.
+- **Drawing on demand.** `step(dt)` returns true only while something moves. If it always returns true, the tablet
+  gets warm; a test catches that.
+- **Ride.** `ride(s)` puts the machine into the state that belongs to that point of the path. It must work
+  forwards and backwards, because the drop can be dragged.
+- `window.machine` exposes `stage`, `model`, `open(slider)`, `setRunning`, `setExperiment`, `startRide`, `select`
+  for scripts and tests.
+
+## Traps that already cost time
+
+- A surface wound inside out does not vanish, it turns grey: the clear coat swallows the colour. Flip the winding.
+- Transparent water needs `depthWrite = false` and a `renderOrder`, and its mesh must not be baked.
+- Time-lapse belongs only to waiting. Speeding up the refill during the flush put 12 litres through a 9 litre tank.
+- Headless pictures are drawn by the processor. Camera flights need a second or two before the screenshot.

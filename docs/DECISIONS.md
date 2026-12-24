@@ -1,0 +1,18 @@
+# Decisions
+
+Short, newest first. Add a line when something is decided that a later session might otherwise undo.
+
+| Date | Decision | Why |
+| --- | --- | --- |
+| 2026-12-24 | Content first: build many things now, playtest later | The owner's choice. Replaces the first rule "no second thing before the first is really good". The quality bar per thing stays |
+| 2026-12-24 | GitHub Pages from the start instead of a single-file artifact | The owner wants to test and continue there |
+| 2026-12-24 | Launch with Bagger, Klospülung, Türschloss | Three different ideas: pressure, water level, matching shapes |
+| 2026-12-24 | Look A (museum model), with look B (glass, dark hall) as the middle of the slider | A looks like the real thing, B shows the flow best. Look C (wall chart) was too close to a drawing |
+| 2026-12-24 | Red only for cut faces, blue only for the tapped part | One colour, one meaning, for someone who cannot read |
+| 2026-12-24 | Shelf instead of a house as home screen | Three things do not fill a house. Empty places show there is room for the next question |
+| 2026-12-24 | Shelf pictures are rendered from the models, not live 3D | Opens at once and never differs from the model |
+| 2026-12-24 | Things are built in code, no Blender, no downloaded models | Every part can move, be named and be cut, and there are no licences to track |
+| 2026-12-24 | Speech comes from the tablet | Free, offline, no recordings to redo when a text changes |
+| 2026-12-24 | Pins of the lock below the key | The usual way round in German doors, so it matches the real key |
+| 2026-12-24 | `CLAUDE.md` is the main guide, `AGENTS.md` only points to it | One file to maintain |
+| 2026-12-24 | Camera and tap handling taken over from Body Explorer | Own MIT code, proven on the same tablet |

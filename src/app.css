@@ -1,0 +1,92 @@
+/* One light and one dark set of colours. The dark one belongs to the glass stage, not to the system setting. */
+:root {
+  --ink: #22292c;
+  --ink-2: #566166;
+  --face: rgba(255, 255, 255, 0.88);
+  --line: rgba(20, 30, 34, 0.1);
+  --on: #22292c;
+  --on-ink: #ffffff;
+  --track: rgba(34, 41, 44, 0.17);
+  --knob: #ffffff;
+  --shadow: 0 1px 1px rgba(20, 30, 34, 0.1), 0 8px 22px rgba(20, 30, 34, 0.12);
+  --wall: #dce1e2;
+  --focus: #1f6fe5;
+  font-family: Barlow, system-ui, 'Segoe UI', Roboto, sans-serif;
+  font-weight: 500;
+  font-size: 17px;
+  line-height: 1.38;
+  color: var(--ink);
+  -webkit-text-size-adjust: 100%;
+}
+
+.night {
+  --ink: #e9f6f8;
+  --ink-2: #a9cbd2;
+  --face: rgba(28, 72, 84, 0.72);
+  --line: rgba(190, 235, 243, 0.26);
+  --on: #ffa62b;
+  --on-ink: #0c2831;
+  --track: rgba(190, 235, 243, 0.26);
+  --knob: #ffa62b;
+  --shadow: none;
+  --focus: #ffd28f;
+  color: var(--ink);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--wall);
+  overflow: hidden;
+  overscroll-behavior: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.surface {
+  background: var(--face);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

@@ -1,1 +1,59 @@
-# wie-funktioniert-das
+# Wie funktioniert das?
+
+Open up real things and see how they work. A tablet app for a curious small child and a parent: a digger, a toilet and a door lock that can be turned, cut open, turned to glass, pulled apart and worked by hand. It runs in the browser, installs like an app and works offline.
+
+**[Open the app](https://johakunath.github.io/wie-funktioniert-das/)** (in German)
+
+![The shelf with the digger, the toilet and the door lock](docs/screenshots/shelf.jpg)
+
+| Cut open | Made of glass | Pulled apart |
+| --- | --- | --- |
+| ![Digger with cut hydraulic cylinders and engine bay](docs/screenshots/bagger-cut.jpg) | ![Digger as glass, only oil, cylinders and engine stay solid](docs/screenshots/bagger-glass.jpg) | ![All parts of the digger floating apart](docs/screenshots/bagger-apart.jpg) |
+
+| Flush it | Follow the force | Try the wrong key |
+| --- | --- | --- |
+| ![Water runs through the trap of the toilet](docs/screenshots/klospuelung-flush.jpg) | ![All five pins end on one line](docs/screenshots/tuerschloss-ride.jpg) | ![With the wrong key the pins stand crooked](docs/screenshots/tuerschloss-wrong.jpg) |
+
+## Five actions, the same for every thing
+
+1. **Drehen**: turn and zoom it with the fingers.
+2. **Aufmachen**: one slider from closed to cut open to glass to pulled apart.
+3. **Anmachen**: work it by hand. Pull the lever, press the flush, turn the key. Slow motion is one tap.
+4. **Verfolgen**: ride along with a drop of oil or water, or with the force itself.
+5. **Was passiert, wenn ...?** One experiment each: a hose bursts, the float comes off, the wrong key goes in.
+
+Tapping a part speaks its name and one sentence. "Mehr wissen" opens a longer text for adults. There are no points, no quiz and no sound that nobody tapped for.
+
+## The mechanics are calculated
+
+- **Digger.** The length of the three hydraulic cylinders decides where the arm is. Oil volume and piston area decide how fast.
+- **Toilet.** Litres in, litres out: the float really closes the valve, and the trap keeps its 50 mm of water.
+- **Lock.** Five pins ride over the teeth of the key. The core is free only if every pair splits at its edge.
+
+What is simplified, and where the facts come from, is written next to each thing, for example in [src/things/bagger/SOURCES.md](src/things/bagger/SOURCES.md).
+
+## Technology
+
+[Svelte 5](https://svelte.dev/), [three.js](https://threejs.org/), [Vite](https://vite.dev/). All models are built in code, there are no downloaded 3D files. Frames are drawn only while something moves, which keeps a tablet cool. An engine (viewer, slider, ride, speech, materials) carries the things; each thing is one folder with its geometry, its mechanics, its texts and its sources.
+
+```
+src/engine/    viewer, building kit, materials, ride, speech
+src/things/    one folder per thing
+src/ui/        controls and the shelf
+tests/         mechanics, rules for every thing, browser tests
+CLAUDE.md      map and rules for AI coding tools
+ADD-A-THING.md recipe for the next thing
+BACKLOG.md     what comes next
+```
+
+## Run it locally
+
+Requires Node.js 22 or newer: `npm install`, then `npm run dev`. Checks: `npm run check`, `npm test`, `npm run build`, `npm run test:e2e`.
+
+## Built with AI
+
+Written with Claude: models, mechanics, texts and tests. Direction, choice of things and look, and testing with the child stay with a human.
+
+## Licence
+
+[MIT](LICENSE). Typeface: [Barlow](https://github.com/jpt/barlow) (SIL Open Font License).

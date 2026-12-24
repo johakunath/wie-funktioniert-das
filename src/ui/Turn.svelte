@@ -1,0 +1,125 @@
+<script lang="ts">
+  import Icon from './Icon.svelte';
+
+  interface Props {
+    label: string;
+    icon: string;
+    /** Turns, as the machine really stands. */
+    value: number;
+    oninput: (value: number) => void;
+  }
+  let { label, icon, value, oninput }: Props = $props();
+  let disc: HTMLDivElement;
+  let last = 0;
+  let wanted = 0;
+
+  const angle = (event: PointerEvent): number => {
+    const box = disc.getBoundingClientRect();
+    return Math.atan2(event.clientY - box.top - box.height / 2, event.clientX - box.left - box.width / 2) / (2 * Math.PI);
+  };
+  function down(event: PointerEvent): void {
+    disc.setPointerCapture(event.pointerId);
+    last = angle(event);
+    wanted = value;
+  }
+  function move(event: PointerEvent): void {
+    if (!disc.hasPointerCapture(event.pointerId)) return;
+    const now = angle(event);
+    let delta = now - last;
+    if (delta > 0.5) delta -= 1;
+    if (delta < -0.5) delta += 1;
+    last = now;
+    wanted += delta;
+    oninput(wanted);
+    // Do not wind up a long way behind a locked key.
+    wanted = Math.min(value + 0.12, Math.max(value - 0.12, wanted));
+  }
+  function up(): void {
+    oninput(Number.NaN);
+  }
+  function key(event: KeyboardEvent): void {
+    const step = { ArrowRight: 0.05, ArrowLeft: -0.05 }[event.key];
+    if (!step) return;
+    event.preventDefault();
+    oninput(value + step);
+  }
+</script>
+
+<div class="turn">
+  <div
+    class="disc surface"
+    bind:this={disc}
+    role="slider"
+    tabindex="0"
+    aria-label={label}
+    aria-valuemin="0"
+    aria-valuemax="100"
+    aria-valuenow={Math.round(value * 100)}
+    onpointerdown={down}
+    onpointermove={move}
+    onpointerup={up}
+    onpointercancel={up}
+    onkeydown={key}
+  >
+    <div class="hand" style:transform="rotate({value}turn)"><span class="knob"><span style:transform="rotate({-value}turn)"><Icon name={icon} size={34} /></span></span></div>
+  </div>
+  <span>{label}</span>
+</div>
+
+<style>
+  .turn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    font-size: 15px;
+  }
+  .disc {
+    position: relative;
+    width: 168px;
+    height: 168px;
+    border-radius: 50%;
+    touch-action: none;
+    cursor: grab;
+  }
+  .disc::after {
+    content: '';
+    position: absolute;
+    inset: 62px;
+    border-radius: 50%;
+    background: var(--track);
+  }
+  .hand {
+    position: absolute;
+    inset: 0;
+  }
+  .knob {
+    position: absolute;
+    left: 50%;
+    top: 6px;
+    display: grid;
+    place-items: center;
+    width: 58px;
+    height: 58px;
+    margin-left: -29px;
+    border-radius: 50%;
+    background: var(--on);
+    color: var(--on-ink);
+    box-shadow: 0 3px 9px rgba(0, 0, 0, 0.3);
+    pointer-events: none;
+  }
+  @media (max-height: 640px), (max-width: 760px) {
+    .disc {
+      width: 126px;
+      height: 126px;
+    }
+    .disc::after {
+      inset: 48px;
+    }
+    .knob {
+      width: 46px;
+      height: 46px;
+      margin-left: -23px;
+    }
+  }
+</style>

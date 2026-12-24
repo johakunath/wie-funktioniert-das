@@ -1,0 +1,50 @@
+<script lang="ts" module>
+  /** Own drawings, 42 x 42. `fill` marks solid shapes. */
+  const ICONS: Record<string, string> = {
+    shelf: '<path d="M4 20h34M4 37h34"/><path d="M8 20v-8h8v8M22 20a5.5 5.5 0 0 1 11 0M9 37l5-10 5 10M25 37v-7h8v7"/>',
+    run: '<circle class="fill" cx="28" cy="9" r="5.5"/><path stroke-width="3.2" d="M25.5 14 18 31"/><path d="M7 36h28M11 36a8 8 0 0 1 16 0"/>',
+    follow: '<path class="fill" d="M31 5c4 5.5 6 8.3 6 11a6 6 0 0 1-12 0c0-2.7 2-5.500 6-11z"/><path stroke-width="3" stroke-dasharray=".1 6" d="M24 22c-5 4-13-1-16 5s5 10 11 7 9-3 13 1"/>',
+    what: '<path d="M3 13h13l-3 4 4 3-3 5H3M39 13H25l3 4-4 3 3 5h12"/><path class="fill" d="M20.500 28c2.300 3.200 3.500 5 3.500 6.600a3.500 3.500 0 0 1-7 0c0-1.600 1.200-3.400 3.500-6.600z"/>',
+    snail: '<path d="M4 33h27c4 0 6-3 6-7v-7M37 19l-3-5M37 19l3-5"/><path d="M31 33a10.500 10.500 0 1 0-20-4c0 4 3 6 6 6"/><path d="M26 27a5 5 0 1 0-8 3"/>',
+    home: '<path d="M8 15V8h7M34 15V8h-7M8 27v7h7M34 27v7h-7"/><circle class="fill" cx="21" cy="21" r="4"/>',
+    say: '<path class="fill" d="M7 16v10h6.500l8.500 7.500v-25L13.500 16z"/><path d="M28 15a8 8 0 0 1 0 12M32.500 10.500a14 14 0 0 1 0 21"/>',
+    mute: '<path class="fill" d="M7 16v10h6.500l8.500 7.500v-25L13.500 16z"/><path d="M29 16l9 10M38 16l-9 10"/>',
+    close: '<path d="M11 11l20 20M31 11 11 31"/>',
+    play: '<path class="fill" d="M14 9v24l19-12z"/>',
+    pause: '<path class="fill" d="M12 9h6v24h-6zM24 9h6v24h-6z"/>',
+    info: '<circle cx="21" cy="21" r="15"/><path d="M21 19v10"/><circle class="fill" cx="21" cy="13" r="1.600"/>',
+    boom: '<path class="soft" d="M9 37h24M13 33h16v-9H13z"/><path stroke-width="4.500" d="M24 24 13 8"/><path class="soft" d="M13 8 5 14v8"/>',
+    arm: '<path class="soft" d="M9 37h24M13 33h16v-9H13zM24 24 15 8"/><path stroke-width="4.500" d="M15 8 6 21"/>',
+    bucket: '<path class="soft" d="M20 4 13 15"/><path class="fill" d="M9 16h15c0 11-4 17-13 17-3 0-5-1-7-3z"/><path d="M4 30 1.500 26"/>',
+    flush: '<path class="fill" d="M21 4c6 8.500 9.500 13 9.500 18a9.500 9.500 0 0 1-19 0C11.500 17 15 12.500 21 4z"/><path d="M6 37c3-3 6-3 9 0s7 3 10 0 7-3 11 0"/>',
+    key: '<circle cx="11" cy="21" r="7"/><path stroke-width="3" d="M18 21h21M31 21v6M37 21v5"/>',
+    turn: '<path stroke-width="3" d="M34 14a15 15 0 1 0 2 9"/><path stroke-width="3" d="M36 6v9h-9"/>',
+  };
+  export type IconName = keyof typeof ICONS;
+</script>
+
+<script lang="ts">
+  let { name, size = 42 }: { name: string; size?: number } = $props();
+</script>
+
+<svg width={size} height={size} viewBox="0 0 42 42" aria-hidden="true">
+  <!-- eslint-disable-next-line svelte/no-at-html-tags -- own constant strings -->
+  {@html ICONS[name] ?? ''}
+</svg>
+
+<style>
+  svg {
+    display: block;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  svg :global(.fill) {
+    fill: currentColor;
+  }
+  svg :global(.soft) {
+    opacity: 0.45;
+  }
+</style>

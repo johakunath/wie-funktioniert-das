@@ -1,0 +1,29 @@
+{
+  "parts": {
+    "schluessel": { "name": "Der richtige Schlüssel", "kid": "Seine Zacken passen genau zu diesem Schloss.", "adult": "Die Zacken unten drücken jeden Stift auf eine bestimmte Höhe. Bei fünf Stiften und mehreren möglichen Tiefen gibt es schon Tausende verschiedene Schlüssel. Bei vielen Türen in Deutschland zeigen die Zacken nach unten, weil die Stifte unten sitzen. Schaut mal an eurer Haustür nach." },
+    "falscherschluessel": { "name": "Ein falscher Schlüssel", "kid": "Er passt hinein, aber seine Zacken sind anders. Deshalb dreht er sich nicht.", "adult": "Das Profil passt in den Schlitz, die Tiefen der Einschnitte stimmen aber nicht. Ein einziger falsch stehender Stift genügt, um den Kern festzuhalten." },
+    "kern": { "name": "Zylinderkern", "kid": "Das runde Teil dreht sich mit dem Schlüssel. Aber nur, wenn alle Stifte richtig stehen.", "adult": "Der Kern sitzt drehbar im Gehäuse. Seine Unterkante ist die Trennlinie: Genau dort müssen alle Stiftpaare geteilt sein. Hier ist er aus Glas, damit man hineinsehen kann." },
+    "kernstift": { "name": "Kernstift", "kid": "Der kleine Kupferstift tastet mit seiner Spitze die Zacken ab.", "adult": "Die Kernstifte sind verschieden lang. Zu einem tiefen Einschnitt im Schlüssel gehört ein langer Stift, zu einem flachen ein kurzer. So enden mit dem richtigen Schlüssel alle auf gleicher Höhe." },
+    "gehaeusestift": { "name": "Gehäusestift", "kid": "Ragt dieser Stift nach oben, kann sich nichts drehen. Er ist der Riegel im Kleinen.", "adult": "Ohne Schlüssel drückt die Feder den Gehäusestift halb in den Kern. Er steckt dann in beiden Teilen und sperrt. Beim Drehen bleibt er unten im Gehäuse, der Kernstift wandert mit dem Kern im Kreis." },
+    "feder": { "name": "Feder", "kid": "Die Feder schubst die Stifte immer wieder nach oben.", "adult": "Darum klickt es beim Hineinschieben: Jede Zacke drückt die Stifte herunter, und die Federn lassen sie ins nächste Tal springen." },
+    "gehaeuse": { "name": "Gehäuse", "kid": "Das Gehäuse steckt fest in der Tür. Nur der Kern in der Mitte dreht sich.", "adult": "Diese Form heißt Profilzylinder und ist in Deutschland genormt. Darum lässt sich ein Schließzylinder tauschen, ohne das ganze Schloss zu wechseln. Meist kann man auf beiden Seiten aufschließen, hier ist nur eine Seite gezeigt." },
+    "schliessbart": { "name": "Schließbart", "kid": "Die Nase dreht sich mit und schiebt den Riegel aus der Tür.", "adult": "Der Schließbart greift oben in eine Kerbe des Riegels. Nur auf diesem Stück der Drehung bewegt sich der Riegel, davor und danach steht er still. In echten Schlössern hebt der Bart zuerst eine Zuhaltung an, die den Riegel festhält. Sie ist hier weggelassen." },
+    "riegel": { "name": "Riegel", "kid": "Der dicke Riegel schiebt sich in den Türrahmen. Dann ist zu!", "adult": "Eine Umdrehung schiebt den Riegel hier 20 Millimeter hinaus. Viele Schlösser machen das in zwei Umdrehungen. Der Rahmen mit dem Loch für den Riegel ist nicht gezeigt." },
+    "schlosskasten": { "name": "Schlosskasten", "kid": "In diesem Kasten in der Tür wohnt der Riegel.", "adult": "Der Kasten wird von der Kante her in eine Tasche in der Tür geschoben. Oben sitzt in echt noch die Falle mit der Klinke. Die gehört zum Zuziehen, nicht zum Abschließen." },
+    "stulp": { "name": "Stulpblech", "kid": "Diesen Metallstreifen siehst du, wenn die Tür offen ist.", "adult": "Am Stulp ist der Schlosskasten mit der Türkante verschraubt. Bei offener Tür kann man hier zusehen, wie der Riegel herauskommt." },
+    "stulpschraube": { "name": "Lange Schraube", "kid": "Diese lange Schraube hält das Schloss fest.", "adult": "Eine einzige Schraube von der Türkante hält den Zylinder. Wer ihn wechseln will, löst sie, steckt den Schlüssel hinein, dreht ihn ein kleines Stück und zieht den Zylinder heraus." },
+    "tuer": { "name": "Tür", "kid": "Das ist ein Stück von einer Tür. Wir schauen auf die schmale Kante.", "adult": "Der Abstand von der Kante bis zum Schlüsselloch ist hier kürzer als in echt, damit alles ins Bild passt." }
+  },
+  "stations": [
+    { "at": 0, "title": "Die Spitze", "text": "Wir reiten auf der Spitze vom Schlüssel. Hinein in das dunkle Loch!", "view": [2.4, 0.7, -3.2] },
+    { "at": 0.2, "title": "Die Stifte", "text": "Klick, klick, klick! Die Zacken schubsen die Stifte rauf und runter.", "view": [0.9, 0.2, -2.6] },
+    { "at": 0.42, "title": "Die Linie", "text": "Jetzt stehen alle Stifte genau richtig. Oben Kupfer, unten Silber, und dazwischen eine gerade Linie.", "view": [0.4, 0.1, -2.5] },
+    { "at": 0.6, "title": "Schließbart", "text": "Der Kern dreht sich und nimmt die Nase mit. Gleich packt sie den Riegel!", "view": [1.9, 0.9, -2.7] },
+    { "at": 0.86, "title": "Riegel", "text": "Rums! Der Riegel ist draußen. Die Tür ist zu.", "view": [2.2, 0.9, -2.6] }
+  ],
+  "experiment": {
+    "question": "der falsche Schlüssel kommt",
+    "kid": "Schieb den grünen Schlüssel hinein und dreh. Er wackelt nur! Schau auf die Stifte: Sie stehen krumm und schief.",
+    "adult": "Bei jedem falsch stehenden Paar steckt entweder der untere Stift noch im Kern oder der obere schon im Gehäuse. Beides sperrt. Der Kern hat nur ein wenig Spiel, das ist das Wackeln."
+  }
+}

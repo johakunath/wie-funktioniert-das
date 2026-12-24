@@ -1,0 +1,7 @@
+import type { Thing } from '../engine/types';
+import bagger from './bagger';
+import klospuelung from './klospuelung';
+import tuerschloss from './tuerschloss';
+
+/** The shelf, in order. A new thing is one folder plus one line here. */
+export const THINGS: Thing[] = [bagger, klospuelung, tuerschloss];
