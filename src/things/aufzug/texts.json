@@ -1,0 +1,146 @@
+{
+  "parts": {
+    "kabine": {
+      "name": "Kabine",
+      "kid": "Hier steigst du ein. Die Kabine ist leichter als das Gegengewicht.",
+      "adult": "Diese Kabine ist 1,10 Meter breit und 1,40 Meter tief. Darin dürfen 8 Leute oder 630 Kilogramm fahren. Leer wiegt sie hier 700 Kilogramm, das ist eine Annahme. Der Aufzug fährt einen Meter in der Sekunde, etwa so schnell wie ein gemütlicher Spaziergang."
+    },
+    "rahmen": {
+      "name": "Rahmen",
+      "kid": "Ein starker Rahmen aus Stahl trägt die Kabine.",
+      "adult": "Die Seile ziehen nicht an der Kabine selbst, sondern an diesem Rahmen. Oben hängen die Seile daran, unten sitzen die Klemmen. Mit gelben Schuhen gleitet er an den Schienen."
+    },
+    "tueren": {
+      "name": "Türen",
+      "kid": "Die Türen gehen erst auf, wenn der Aufzug genau richtig steht.",
+      "adult": "Es gibt immer zwei Paar Türen: eins an der Kabine und eins an jedem Stockwerk. Der Aufzug fährt nur los, wenn alle zu sind. In echt nimmt die Kabinentür die Tür im Stockwerk mit. Kommt etwas dazwischen, gehen sie wieder auf."
+    },
+    "leute": {
+      "name": "Leute",
+      "kid": "Alle zusammen sind ganz schön schwer. Das Gegengewicht hilft beim Hochziehen.",
+      "adult": "Gerechnet wird hier mit 75 Kilogramm für jeden, auch für die Kleinen. Vier Leute machen die Kabine fast genau so schwer wie das Gegengewicht. Dann hat der Motor am wenigsten zu tun."
+    },
+    "seile": {
+      "name": "Seile",
+      "kid": "Fünf Seile aus Stahl halten die Kabine. Eins allein könnte sie schon tragen!",
+      "adult": "Jedes Seil ist aus vielen dünnen Drähten gedreht. Mehrere Seile teilen sich die Last, und die Vorschriften verlangen viel mehr Kraft, als je gebraucht wird. Dass alle auf einmal reißen, kommt praktisch nur im Film vor. Die gelben Zeichen sind hier, damit man sieht, wie die Seile laufen."
+    },
+    "treibscheibe": {
+      "name": "Treibscheibe",
+      "kid": "Das große Rad dreht sich und nimmt die Seile mit.",
+      "adult": "Die Seile sind nirgends am Rad festgemacht. Sie liegen in Rillen und halten nur durch Reibung. Das klappt, weil auf beiden Seiten etwas Schweres zieht. Fehlt auf einer Seite das Gewicht, rutschen sie durch."
+    },
+    "umlenkrolle": {
+      "name": "Umlenkrolle",
+      "kid": "Die kleine Rolle schiebt die Seile zur Seite. Sonst stößt das Gewicht an die Kabine.",
+      "adult": "Kabine und Gegengewicht müssen mit etwas Abstand aneinander vorbei. Die Rolle lenkt die Seile nur um, sie hat keinen Antrieb."
+    },
+    "motor": {
+      "name": "Motor",
+      "kid": "Der Motor dreht das große Rad. Er muss nur ein bisschen helfen.",
+      "adult": "Mit voller Kabine muss er nur etwa 315 Kilogramm ausgleichen. Ohne Gegengewicht wären es 1330 Kilogramm, also gut viermal so viel. Ist die Kabine leer, zieht das Gegengewicht sie sogar von allein hoch. Dann bremst der Motor."
+    },
+    "bremse": {
+      "name": "Bremse",
+      "kid": "Steht der Aufzug, drücken zwei schwarze Backen auf das Rad. So bleibt er stehen.",
+      "adult": "Federn drücken die Bremse zu, und nur mit Strom geht sie auf. Fällt der Strom aus, bremst sie also ganz von allein. Achte beim Losfahren auf die schwarzen Backen: Erst gehen sie auseinander, dann dreht sich das Rad."
+    },
+    "anzeige": {
+      "name": "Anzeige",
+      "kid": "Der Zeiger sagt, wie sehr sich der Motor anstrengt. Probier es mit vielen Leuten!",
+      "adult": "Rechts heißt viel Kraft, links fast keine. Am wenigsten sind es mit vier Leuten, denn dann sind beide Seiten gleich schwer. Leer ist es wieder mehr, weil nun das Gegengewicht schwerer ist. So eine große Anzeige gibt es in echt nicht, sie ist zum Verstehen da."
+    },
+    "gegengewicht": {
+      "name": "Gegengewicht",
+      "kid": "Das Gewicht hängt am anderen Ende der Seile. Fährt die Kabine hoch, sinkt es runter.",
+      "adult": "Es ist wie eine Wippe: Beide Seiten sind fast gleich schwer, dann braucht es wenig Kraft. Üblich ist das Gewicht der Kabine plus etwa die Hälfte der erlaubten Last. Hier sind das 1015 Kilogramm. Es besteht aus einem Rahmen mit einem Stapel Platten."
+    },
+    "schienen": {
+      "name": "Schienen",
+      "kid": "An den Schienen fährt die Kabine gerade hoch und runter.",
+      "adult": "Ohne Schienen würde die Kabine schaukeln und sich drehen. Sie sind auch der Halt für die Klemmen im Notfall. Das Gegengewicht hat eigene Schienen."
+    },
+    "fangvorrichtung": {
+      "name": "Klemmen",
+      "kid": "Wird der Aufzug zu schnell, beißen die gelben Keile in die Schienen. Klack, er steht!",
+      "adult": "Fachleute sagen Fangvorrichtung. Die Keile werden nach oben gezogen, dort ist der Spalt enger. Je mehr die Kabine nach unten drückt, desto fester klemmen sie. Das geht ganz ohne Strom. Elisha Otis führte so etwas 1854 in New York vor und ließ dafür das Seil durchtrennen."
+    },
+    "begrenzer": {
+      "name": "Aufpasser",
+      "kid": "Dieses kleine Rad passt auf. Dreht es sich zu schnell, hält es sein Seil fest.",
+      "adult": "Fachleute sagen Geschwindigkeitsbegrenzer. Sein dünnes Seil läuft immer mit der Kabine mit. Bei zu viel Tempo fliegen die gelben Gewichte nach außen und das Rad bleibt stehen. Die Kabine sinkt weiter, das Seil aber nicht: So zieht es die Klemmen zu."
+    },
+    "puffer": {
+      "name": "Puffer",
+      "kid": "Ganz unten stehen dicke Federn. Sie fangen auf, was zu weit nach unten fährt.",
+      "adult": "In normalen Zeiten berührt sie niemand. Sie stehen in der Schachtgrube unter dem untersten Stockwerk. In schnellen Aufzügen sind es Ölpuffer, die wie Stoßdämpfer arbeiten."
+    },
+    "schacht": {
+      "name": "Schacht",
+      "kid": "Der Schacht ist ein hoher Turm. Darin fährt der Aufzug ganz allein.",
+      "adult": "Oben im Maschinenraum stehen Motor und Rad. Bei neuen Aufzügen sitzt der Motor oft direkt im Schacht und der Maschinenraum entfällt. In den Schacht darf nur, wer Aufzüge repariert."
+    },
+    "stockwerk": {
+      "name": "Stockwerk",
+      "kid": "Hier warten die Leute, bis die Tür aufgeht.",
+      "adult": "Gezeigt sind nur zwei Stockwerke, mit 2,40 Meter Abstand. In echt ist es meist etwas mehr. In hohen Häusern werden die Seile selbst so schwer, dass man auch sie ausgleichen muss."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "In der Kabine",
+      "text": "Vier Leute fahren nach oben. Wir reisen mit ihrem Gewicht. Los geht es zum Dach!",
+      "view": [
+        0.7,
+        0.5,
+        -3.0
+      ]
+    },
+    {
+      "at": 0.28,
+      "title": "Die Seile",
+      "text": "Hier hängt alles an fünf Seilen. Sie ziehen die Kabine hoch.",
+      "view": [
+        0.7,
+        0.5,
+        -2.2
+      ]
+    },
+    {
+      "at": 0.49,
+      "title": "Das große Rad",
+      "text": "Der Motor dreht das Rad. Die Seile liegen in Rillen und halten sich fest.",
+      "view": [
+        0.4,
+        0.2,
+        -2.2
+      ]
+    },
+    {
+      "at": 0.74,
+      "title": "Auf der anderen Seite",
+      "text": "Jetzt geht es runter! Auf dieser Seite sinken die Seile.",
+      "view": [
+        -0.5,
+        0.5,
+        -2.6
+      ]
+    },
+    {
+      "at": 0.95,
+      "title": "Das Gegengewicht",
+      "text": "Hier hängt das Gegengewicht. Es zieht nach unten und hilft den Leuten nach oben.",
+      "view": [
+        -0.5,
+        0.7,
+        -3.0
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "das Gegengewicht fehlt",
+    "kid": "Ohne das Gewicht rutschen die Seile über das Rad. Die Kabine fällt! Klack, die Klemmen halten sie fest.",
+    "adult": "Die Seile halten nur durch Reibung auf dem Rad, und dafür muss auf beiden Seiten etwas ziehen. Ohne Gegengewicht rutschen sie durch. Bei gut einem Meter pro Sekunde packt der Aufpasser sein Seil, und die Klemmen bremsen die Kabine auf weniger als 40 Zentimetern. Der Fall ist hier fünfmal langsamer als in echt. In echt geht außerdem sofort der Strom aus, und niemand nimmt ein Gegengewicht weg: Es ist genauso gut gesichert wie die Kabine."
+  }
+}
