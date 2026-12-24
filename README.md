@@ -1,6 +1,6 @@
 # Wie funktioniert das?
 
-Open up real things and see how they work. A tablet app for a curious small child and a parent: a digger, a toilet, a door lock, a torch, a bicycle drive, a zip, a lift, a car engine, a washing machine, a rocket, an emergency horn, a vacuum cleaner, a fridge, a pendulum clock, a piano, a steam engine, a concrete mixer, a dustcart, a fire engine, a submarine, an escalator and a music box that can be turned, cut open, turned to glass, pulled apart and worked by hand. It runs in the browser, installs like an app and works offline.
+Open up real things and see how they work. A tablet app for a curious small child and a parent: a digger, a toilet, a door lock, a torch, a bicycle drive, a zip, a lift, a car engine, a washing machine, a rocket, an emergency horn, a vacuum cleaner, a fridge, a pendulum clock, a piano, a steam engine, a concrete mixer, a dustcart, a fire engine, a submarine, an escalator, a music box and a canal lock that can be turned, cut open, turned to glass, pulled apart and worked by hand. It runs in the browser, installs like an app and works offline.
 
 **[Open the app](https://johakunath.github.io/wie-funktioniert-das/)** (in German)
 
@@ -28,6 +28,8 @@ Tapping a part speaks its name and one sentence. "Mehr wissen" opens a longer te
 
 - **Digger.** The length of the three hydraulic cylinders decides where the arm is. Oil volume and piston area decide how fast.
 - **Toilet.** Litres in, litres out: the float really closes the valve, and the trap keeps its 50 mm of water.
+- **Canal lock.** The water flows through the sluice as fast as the difference of the two levels makes it (Torricelli), so it slows down towards the end.
+  A gate only opens when the water stands equally high on both sides.
 - **Music box.** Every pin sits where its note belongs, 157 for three songs. The length of a tongue follows from its tone, the speed from the force of the spring and the drag of the wing.
 - **Escalator.** Every step hangs on a chain and runs on two rails. The angle of each step follows from the places of its two axles, on the
   slope as well as upside down round the wheels.

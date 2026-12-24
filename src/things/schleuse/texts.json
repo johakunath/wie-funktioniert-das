@@ -1,0 +1,141 @@
+{
+  "parts": {
+    "schiff": {
+      "name": "Schiff",
+      "kid": "Das Schiff schwimmt einfach mit nach oben. Es braucht dafür keinen Motor.",
+      "adult": "Das Schiff liegt immer gleich tief im Wasser. Steigt das Wasser, steigt es mit. Wie schwer es ist, macht für die Schleuse keinen Unterschied: Auch ein volles Schiff braucht nicht mehr Wasser."
+    },
+    "untertor": {
+      "name": "Unteres Tor",
+      "kid": "Dieses Tor hält das Wasser in der Kammer fest.",
+      "adult": "Es ist hoch, denn dahinter steht das Wasser bis ganz nach oben. Bei voller Kammer drücken hier rund 33 Tonnen dagegen. Der stumpfe Winkel zeigt zum hohen Wasser. So presst das Wasser die beiden Flügel selbst zusammen."
+    },
+    "obertor": {
+      "name": "Oberes Tor",
+      "kid": "Dahinter wartet das obere Wasser. Es drückt das Tor fest zu.",
+      "adult": "Es ist niedriger als das untere, weil der obere Kanal höher liegt. Aufgehen kann es erst, wenn die Kammer genauso voll ist. Dann drückt das Wasser auf beiden Seiten gleich, und ein Mensch allein kann es öffnen."
+    },
+    "balken": {
+      "name": "Torbalken",
+      "kid": "An diesem langen Balken schiebt man das Tor auf.",
+      "adult": "Je länger der Balken, desto leichter geht es. Außerdem hält er als Gegengewicht den schweren Flügel aufrecht. Bei großen Schleusen übernehmen das Motoren."
+    },
+    "schieber": {
+      "name": "Schieber",
+      "kid": "Geht der Schieber hoch, rauscht das Wasser durch den Tunnel.",
+      "adult": "Er heißt auch Schütz. Er ist viel kleiner als ein Tor und lässt sich deshalb auch gegen das Wasser öffnen. Der obere füllt die Kammer, der untere leert sie."
+    },
+    "winde": {
+      "name": "Handrad",
+      "kid": "Mit diesem Rad zieht man den Schieber hoch.",
+      "adult": "Ein kleines Zahnrad greift in die Zahnstange und hebt sie an. Heute drückt man meistens nur noch auf einen Knopf."
+    },
+    "tunnel": {
+      "name": "Tunnel",
+      "kid": "Durch diesen Tunnel kommt das Wasser von unten in die Kammer.",
+      "adult": "Er heißt Umlauf und führt um die Tore herum. Durch vier Löcher im Boden verteilt sich das Wasser. So schwappt es weniger, und das Schiff bleibt ruhig liegen."
+    },
+    "kammerwasser": {
+      "name": "Kammer",
+      "kid": "Hier steigt und sinkt das Wasser, und das Schiff steigt und sinkt mit.",
+      "adult": "Einmal füllen braucht hier rund 114 000 Liter, so viel wie 800 Badewannen. Das Wasser läuft von allein, weil es oben höher steht. Je kleiner der Unterschied wird, desto langsamer fließt es. In echt dauert das Füllen hier etwa eine Minute, das Modell zeigt es sechsmal so schnell."
+    },
+    "oberwasser": {
+      "name": "Oberer Kanal",
+      "kid": "Hier oben fährt das Schiff weiter.",
+      "adult": "Mit jeder Schleusung fließt eine Kammer voll Wasser nach unten. Bäche oder Seen müssen das ersetzen. Wo Wasser knapp ist, pumpt man es wieder hinauf oder hebt einen Teil in Becken daneben auf."
+    },
+    "unterwasser": {
+      "name": "Unterer Kanal",
+      "kid": "Hier unten kommt das Schiff an.",
+      "adult": "Hier steht das Wasser 2,70 Meter tiefer als oben. Ohne Schleuse wäre an dieser Stelle ein kleiner Wasserfall."
+    },
+    "mauer": {
+      "name": "Mauer",
+      "kid": "Die dicken Mauern halten die Erde und das Wasser fest.",
+      "adult": "Am grünlichen Streifen sieht man, wie weit das Wasser steigt und sinkt. Die Leiter ist für den Notfall da. An den kurzen Pfosten, den Pollern, macht man das Schiff mit Seilen fest."
+    },
+    "grund": {
+      "name": "Boden",
+      "kid": "Hier ist die Stufe, die das Schiff hinauf muss.",
+      "adult": "Der Boden des oberen Kanals liegt 2,70 Meter höher als der Boden der Kammer. Er ist aus Beton, damit das Wasser ihn nicht fortspült."
+    },
+    "land": {
+      "name": "Ufer",
+      "kid": "Hier geht der Berg hinauf.",
+      "adult": "Ein Kanal muss überall waagerecht sein, sonst würde er auslaufen. Darum baut man ihn wie eine Treppe: lange flache Stücke und dazwischen Schleusen."
+    },
+    "haus": {
+      "name": "Schleusenhaus",
+      "kid": "Hier wohnt der Mensch, der auf die Schleuse aufpasst.",
+      "adult": "Früher musste immer jemand da sein, um Tore und Schieber zu bedienen. Heute werden viele Schleusen aus der Ferne mit Kameras gesteuert."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Oben",
+      "text": "Ich bin ein Tropfen. Hier oben steht das Wasser hoch.",
+      "view": [
+        -0.6,
+        1.0,
+        -3.4
+      ]
+    },
+    {
+      "at": 0.14,
+      "title": "In den Tunnel",
+      "text": "Der Schieber geht hoch, und schon sause ich hinunter in den Tunnel.",
+      "view": [
+        -0.3,
+        0.5,
+        -2.8
+      ]
+    },
+    {
+      "at": 0.4,
+      "title": "In der Kammer",
+      "text": "Ich komme von unten und schiebe das Schiff nach oben.",
+      "view": [
+        0.5,
+        0.9,
+        -3.2
+      ]
+    },
+    {
+      "at": 0.61,
+      "title": "Alles gleich hoch",
+      "text": "Jetzt steht das Wasser überall gleich hoch. Das Tor geht ganz leicht auf.",
+      "view": [
+        -0.6,
+        1.1,
+        -3.6
+      ]
+    },
+    {
+      "at": 0.79,
+      "title": "Wieder hinunter",
+      "text": "Der andere Schieber geht auf. Ich sinke mit dem Wasser nach unten.",
+      "view": [
+        0.5,
+        0.7,
+        -3.2
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Unten",
+      "text": "Jetzt bin ich unten. Wasser läuft immer von allein nach unten, ganz ohne Motor.",
+      "view": [
+        0.5,
+        1.0,
+        -3.6
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "die Tore fehlen",
+    "kid": "Dann rauscht das Wasser den Berg hinunter, und das Schiff kommt nicht hinauf.",
+    "adult": "Ohne Tore ist die Schleuse nur noch eine Stufe. Das obere Wasser schießt mit ungefähr 12 Kilometern in der Stunde über die Kante, und jede Sekunde sind es rund 15 000 Liter. Dagegen kommt das Schiff nicht an. Der obere Kanal würde sich leeren, bis er fast trocken ist. Die Tore teilen den Berg also in zwei ruhige Hälften, und nie dürfen beide gleichzeitig offen sein."
+  }
+}
