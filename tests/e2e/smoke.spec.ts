@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 
-const THINGS = ['Bagger', 'Klospülung', 'Türschloss', 'Taschenlampe', 'Fahrradgang', 'Reißverschluss', 'Aufzug', 'Automotor', 'Waschmaschine', 'Rakete', 'Martinshorn', 'Staubsauger', 'Kühlschrank', 'Pendeluhr', 'Klavier', 'Dampflok', 'Betonmischer', 'Müllauto'];
+const THINGS = ['Bagger', 'Klospülung', 'Türschloss', 'Taschenlampe', 'Fahrradgang', 'Reißverschluss', 'Aufzug', 'Automotor', 'Waschmaschine', 'Rakete', 'Martinshorn', 'Staubsauger', 'Kühlschrank', 'Pendeluhr', 'Klavier', 'Dampflok', 'Betonmischer', 'Müllauto', 'Feuerwehrauto'];
 
 function listen(page: Page): string[] {
   const errors: string[] = [];

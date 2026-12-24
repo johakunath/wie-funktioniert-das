@@ -1,0 +1,191 @@
+{
+  "parts": {
+    "tank": {
+      "name": "Wassertank",
+      "kid": "Das Feuerwehrauto bringt sein Wasser selbst mit.",
+      "adult": "In diesen Tank gehen 3000 Liter, das sind etwa zwanzig Badewannen. Bei vollem Strahl ist er nach zweieinhalb Minuten leer. Deshalb sucht die Feuerwehr sofort einen Hydranten, sobald sie ankommt."
+    },
+    "schwallwand": {
+      "name": "Schwallwand",
+      "kid": "Diese Wand bremst das Wasser, damit es beim Fahren nicht so schwappt.",
+      "adult": "Drei Tonnen Wasser würden das Auto in der Kurve oder beim Bremsen umwerfen, wenn sie frei hin und her schwappen könnten. Die Wände mit Löchern teilen den Tank. Das Wasser kommt nur langsam von einer Kammer in die andere."
+    },
+    "wasser": {
+      "name": "Wasser",
+      "kid": "Das Löschwasser kühlt das Feuer.",
+      "adult": "Wasser löscht vor allem, weil es beim Verdampfen sehr viel Wärme aufnimmt. Das Holz wird dadurch zu kalt zum Brennen. Bei brennendem Fett in der Küche darf man es aber niemals benutzen, dort gehört ein Deckel darauf."
+    },
+    "pumpe": {
+      "name": "Pumpe",
+      "kid": "Die Pumpe drückt das Wasser ganz stark nach oben.",
+      "adult": "Das ist eine Kreiselpumpe, bei der Feuerwehr heißt sie Feuerlöschkreiselpumpe. Sie wird vom Motor des Autos angetrieben. Hier baut sie bei vollem Strahl gut 10 bar auf, also etwa viermal so viel Druck wie in einem Autoreifen. Wir haben sie größer gezeichnet, als sie wirklich ist."
+    },
+    "laufrad": {
+      "name": "Laufrad",
+      "kid": "Das Rad dreht sich und schleudert das Wasser nach außen.",
+      "adult": "Es wirkt wie ein sehr schnelles Karussell. Das Wasser kommt in der Mitte an und fliegt zwischen den gebogenen Schaufeln nach außen. In echt dreht sich das Rad einige tausend Mal in der Minute, hier siehst du es stark verlangsamt."
+    },
+    "leitrad": {
+      "name": "Leitrad",
+      "kid": "Diese kleinen Schaufeln stehen still und bremsen das Wasser.",
+      "adult": "Das Wasser verlässt das Laufrad sehr schnell. Zwischen den festen Schaufeln werden die Wege nach außen weiter, deshalb wird es dort langsamer. Aus der Geschwindigkeit wird Druck, und genau den braucht man für den Strahl."
+    },
+    "saugrohr": {
+      "name": "Saugrohr",
+      "kid": "Hier fließt das Wasser vom Tank zur Pumpe.",
+      "adult": "Aus dem Tank läuft das Wasser von allein zur Pumpe. Soll sie Wasser aus einem See holen, muss zuerst die Luft aus dem Schlauch. Das kann eine Kreiselpumpe nicht selbst, dafür gibt es eine kleine Entlüftungspumpe."
+    },
+    "druckrohr": {
+      "name": "Druckrohr",
+      "kid": "Durch dieses Rohr drückt die Pumpe das Wasser hinauf.",
+      "adult": "Im Rohr geht ein kleiner Teil des Drucks verloren, weil das Wasser an der Wand reibt. Je schneller es fließt, desto mehr. Deshalb sind Feuerwehrrohre und Schläuche so dick."
+    },
+    "welle": {
+      "name": "Antriebswelle",
+      "kid": "Diese Stange dreht sich mit und bringt die Kraft vom Motor zur Pumpe.",
+      "adult": "Die Pumpe hat keinen eigenen Motor. Steht das Auto am Einsatzort, schaltet der Maschinist einen Nebenantrieb am Getriebe ein. Dann treibt der Fahrmotor statt der Räder die Pumpe an."
+    },
+    "getriebe": {
+      "name": "Winkelgetriebe",
+      "kid": "Hier biegt die Drehung um die Ecke, bis zur Pumpe.",
+      "adult": "In diesem Kasten greifen Zahnräder ineinander und lenken die Drehung um. In echten Fahrzeugen zeigt die Welle der Pumpe meistens nach vorne zum Motor, dann braucht es diese Ecke nicht. Wir haben sie gedreht, damit man von der Seite in das Laufrad schauen kann."
+    },
+    "werfer": {
+      "name": "Wasserwerfer",
+      "kid": "Mit dem Werfer zielt die Feuerwehr vom Dach aus.",
+      "adult": "Er heißt auch Monitor. Ein Mensch könnte einen so kräftigen Strahl nicht in der Hand halten, denn das Wasser drückt beim Hinausfliegen nach hinten. Deshalb ist er fest mit dem Auto verbunden."
+    },
+    "duese": {
+      "name": "Düse",
+      "kid": "Vorne wird es eng. Darum schießt das Wasser ganz schnell heraus.",
+      "adult": "Durch das enge Loch muss dieselbe Menge Wasser in derselben Zeit wie durch das dicke Rohr. Das geht nur, wenn es schneller wird. Der Druck der Pumpe wird hier zu Geschwindigkeit, bei vollem Strahl sind es ungefähr 160 Kilometer in der Stunde."
+    },
+    "strahl": {
+      "name": "Wasserstrahl",
+      "kid": "Der Strahl fliegt im Bogen, weil ihn die Erde nach unten zieht.",
+      "adult": "Am weitesten fliegt er, wenn man schräg nach oben zielt. Ein echter Werfer wie dieser kommt etwa 50 Meter weit. So viel Platz ist hier nicht, deshalb ist der Bogen stark verkleinert. Die Luft bremst einen echten Strahl und zerreißt ihn in Tropfen."
+    },
+    "feuer": {
+      "name": "Feuer",
+      "kid": "Trifft das Wasser, zischt es, und das Feuer geht aus.",
+      "adult": "Das ist eine Feuerschale zum Üben. Auch wenn keine Flamme mehr da ist, steckt innen noch Glut. Hört man zu früh auf, brennt das Holz wieder. Darum löscht die Feuerwehr lange nach."
+    },
+    "hydrant": {
+      "name": "Hydrant",
+      "kid": "Hier holt die Feuerwehr neues Wasser aus der Straße.",
+      "adult": "Unter der Straße liegen Wasserleitungen. In Deutschland sitzen die meisten Hydranten unter einem Deckel im Boden. Die Feuerwehr setzt dort ein Standrohr auf, so wie hier, und schließt ihre Schläuche an."
+    },
+    "fuellrohr": {
+      "name": "Füllrohr",
+      "kid": "Durch dieses Rohr wird der Tank wieder voll.",
+      "adult": "Das Wasser vom Hydranten hat schon eigenen Druck. Es fließt ohne die Pumpe in den Tank. Hier dauert das neun Sekunden, in echt einige Minuten."
+    },
+    "schlaeuche": {
+      "name": "Schläuche",
+      "kid": "Die Schläuche sind aufgerollt, damit sie wenig Platz brauchen.",
+      "adult": "Feuerwehrschläuche sind innen aus Gummi und außen aus festem Gewebe. Leer sind sie ganz flach. Nach dem Einsatz werden sie gewaschen, getrocknet und neu aufgerollt."
+    },
+    "leiter": {
+      "name": "Leiter",
+      "kid": "Die Leiter liegt auf dem Dach und fährt immer mit.",
+      "adult": "Tragbare Leitern reichen bis in den zweiten oder dritten Stock. Für höhere Häuser kommt ein eigenes Auto mit einer langen Drehleiter."
+    },
+    "fahrerhaus": {
+      "name": "Fahrerhaus",
+      "kid": "Hier sitzen die Feuerwehrleute. Oben auf dem Dach blinkt das Blaulicht.",
+      "adult": "Dieses Fahrzeug ist ein kleines Tanklöschfahrzeug, darin sitzen meist drei Leute. Blaulicht und Martinshorn zusammen bedeuten, dass alle anderen Platz machen müssen."
+    },
+    "aufbau": {
+      "name": "Aufbau",
+      "kid": "Hinter den Rollläden liegt alles, was die Feuerwehr braucht.",
+      "adult": "Jedes Gerät hat seinen festen Platz, damit man es auch nachts sofort findet. Die Rollläden lassen sich auch dann öffnen, wenn das Auto eng an einer Wand steht."
+    },
+    "rahmen": {
+      "name": "Rahmen",
+      "kid": "Auf dem Rahmen steht das ganze Auto.",
+      "adult": "Der Rahmen besteht aus zwei langen Trägern aus Stahl. Darauf sitzen Fahrerhaus, Tank und Aufbau. Allein das Wasser wiegt drei Tonnen, so viel wie zwei Autos."
+    },
+    "raeder": {
+      "name": "Räder",
+      "kid": "Die Räder tragen das schwere Auto.",
+      "adult": "Viele Tanklöschfahrzeuge haben Antrieb an allen Rädern, damit sie auch über Wiesen und durch den Wald kommen."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Im Tank",
+      "text": "Ich bin ein Wassertropfen. Ich warte im Tank auf den Einsatz.",
+      "view": [
+        -0.7,
+        0.7,
+        -3.6
+      ]
+    },
+    {
+      "at": 0.14,
+      "title": "Zur Pumpe",
+      "text": "Es geht los! Ich fließe durch das Rohr zur Pumpe.",
+      "view": [
+        -0.5,
+        0.5,
+        -2.6
+      ]
+    },
+    {
+      "at": 0.28,
+      "title": "Im Karussell",
+      "text": "Hui, das Rad dreht sich! Es schleudert mich nach außen.",
+      "view": [
+        -0.2,
+        0.3,
+        -2.0
+      ]
+    },
+    {
+      "at": 0.43,
+      "title": "Hinauf",
+      "text": "Hinter mir drängeln ganz viele Tropfen. Sie drücken mich nach oben.",
+      "view": [
+        -0.5,
+        0.5,
+        -2.6
+      ]
+    },
+    {
+      "at": 0.655,
+      "title": "In der Düse",
+      "text": "Jetzt wird es eng. Da werde ich auf einmal ganz schnell!",
+      "view": [
+        -0.6,
+        0.4,
+        -2.0
+      ]
+    },
+    {
+      "at": 0.8,
+      "title": "In der Luft",
+      "text": "Ich fliege! In einem großen Bogen geht es zum Feuer.",
+      "view": [
+        0.9,
+        0.9,
+        -4.6
+      ]
+    },
+    {
+      "at": 0.95,
+      "title": "Im Feuer",
+      "text": "Zisch! Ich werde zu Dampf. Das kühlt das Feuer.",
+      "view": [
+        0.6,
+        1.0,
+        -3.4
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "vorne die Düse fehlt",
+    "kid": "Dann kommt mehr Wasser heraus, aber viel langsamer. Es fällt schon vor dem Feuer herunter.",
+    "adult": "Ohne das enge Mundstück fließt etwa doppelt so viel Wasser, der Tank ist also auch doppelt so schnell leer. Der Druck der Pumpe reicht dann aber nicht mehr, um so viel Wasser schnell zu machen. Dasselbe merkt man am Gartenschlauch: Hält man vorne den Daumen darauf, spritzt es weiter. Die Pumpe dreht dabei genauso schnell wie vorher."
+  }
+}

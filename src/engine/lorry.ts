@@ -1,4 +1,4 @@
-import { TorusGeometry, type Group, type MeshPhysicalMaterial } from 'three';
+import { ExtrudeGeometry, TorusGeometry, type Group, type MeshPhysicalMaterial, type Shape } from 'three';
 import { shape, type Corner, type Kit, type P2 } from './kit';
 
 /** Cab of a lorry, metres. It looks to the left (+x), its middle is at z = 0. */
@@ -16,9 +16,13 @@ export interface Cab {
   bumper: MeshPhysicalMaterial;
   /** Colour of the lights on the roof and of the indicators. */
   beacon: MeshPhysicalMaterial;
+  /** The lights on the roof, if they have a colour of their own. */
+  signal?: MeshPhysicalMaterial;
 }
 
-/** Building blocks for lorries: cab with seats and steering wheel, wheels with tyres. Call it once for each thing. */
+export const box = (x0: number, x1: number, y0: number, y1: number): Corner[] => [[x0, y0], [x1, y0], [x1, y1], [x0, y1]];
+
+/** Building blocks for lorries: bodies cut in half, cab with seats and steering wheel, wheels with tyres. Call it once for each thing. */
 export class Lorry {
   private readonly pane: MeshPhysicalMaterial;
   private readonly seat: MeshPhysicalMaterial;
@@ -35,7 +39,19 @@ export class Lorry {
     this.rim = palette.solid('#D7DBDC', 0.35, 0.5);
   }
 
-  cab(parent: Group, { back: B, front: F, low, floor, sill, roof, half, paint, bumper, beacon }: Cab): void {
+  /** A sheet or bar with the outline seen from the side, from z0 to z1. */
+  slab(side: Corner[] | Shape, z0: number, z1: number, material: MeshPhysicalMaterial, parent: Group): void {
+    const outline = Array.isArray(side) ? shape(side) : side;
+    this.kit.add(new ExtrudeGeometry(outline, { depth: z1 - z0, bevelEnabled: false, curveSegments: 10 }).translate(0, 0, z0), material, parent);
+  }
+  /** Something that goes from side to side: far half, near half, and the cut face between them. */
+  split(side: Corner[] | Shape, half: number, material: MeshPhysicalMaterial, far: Group, near: Group): void {
+    this.slab(side, 0, half, material, far);
+    this.slab(side, -half, 0, material, near);
+    this.kit.face(Array.isArray(side) ? shape(side) : side, this.kit.palette.cut, far, -0.001);
+  }
+
+  cab(parent: Group, { back: B, front: F, low, floor, sill, roof, half, paint, bumper, beacon, signal = beacon }: Cab): void {
     const { kit, pane, seat, lamp } = this;
     const { black } = kit.palette;
     const profile: Corner[] = [[B, floor - 0.17], [B + 0.33, floor - 0.17], [B + 0.33, floor, 0.1], [F - 0.35, floor, 0.1], [F - 0.35, low, 0.05], [F, low, 0.1], [F, sill - 0.1, 0.1], [F - 0.2, roof, 0.18], [B, roof, 0.12]];
@@ -71,7 +87,7 @@ export class Lorry {
     for (const s of [-1, 1]) {
       kit.box([0.03, 0.16, 0.34], lamp, parent, [F + 0.02, low + 0.32, s * (half - 0.29)], 0.01);
       kit.box([0.03, 0.08, 0.14], beacon, parent, [F + 0.02, low + 0.48, s * (half - 0.29)], 0.01);
-      kit.turned('y', [[0, 0.09], [0.14, 0.08], [0.17, 0.04], [0.17, 0]], beacon, parent, [F - 0.65, roof + 0.025, s * 0.51 * half], 24);
+      kit.turned('y', [[0, 0.09], [0.14, 0.08], [0.17, 0.04], [0.17, 0]], signal, parent, [F - 0.65, roof + 0.025, s * 0.51 * half], 24);
       kit.box([0.5, 0.16, 0.5], seat, parent, [B + 0.55, floor + 0.38, s * 0.51 * half], 0.06);
       kit.box([0.16, 0.75, 0.48], seat, parent, [B + 0.3, floor + 0.8, s * 0.51 * half], 0.06, [0, 0, 0.14]);
     }
