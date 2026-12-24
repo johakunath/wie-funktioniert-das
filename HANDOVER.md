@@ -37,7 +37,7 @@ A playtest with the child comes later. The questions for it wait in section 5 of
 
 ## What is certain and what is not
 
-Checked: 120 tests for the mechanics and the rules, 11 tests in a real browser, and pictures of every state.
+Checked: 121 tests for the mechanics and the rules, 11 tests in a real browser, and pictures of every state.
 
 Not checked: **speed, touch and the voice on the Tab S9**. They are open points for the later playtest.
 The machines are light enough on paper (Bagger: 212,000 triangles, about 300 draw calls).

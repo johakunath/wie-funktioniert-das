@@ -159,7 +159,7 @@ const HAND = { fastest: 720, catches: 330 };
 export function step(e: Engine, dt: number, gas: number, spark: boolean, hand: number | null): Engine {
   const throttle = e.throttle + clamp(gas - e.throttle, -dt * 4, dt * 4);
   // Turned by hand: slow, so it is shown as fast as it is.
-  if (hand !== null && e.rpm < 60) {
+  if (hand !== null && e.rpm < 60 && !e.starter) {
     const way = clamp(hand - e.handle, 0, HAND.fastest * dt);
     const angle = e.angle + way;
     const charges = burn(e.charges, e.angle, angle, 0.95, spark);

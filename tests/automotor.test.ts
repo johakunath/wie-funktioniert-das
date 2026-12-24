@@ -110,4 +110,13 @@ describe('Automotor', () => {
     for (let i = 0; i < 120 && !fast.rpm; i++) fast = M.step(fast, 1 / 60, 0, true, i * 8);
     expect(run(fast, 12).rpm).toBeGreaterThan(650);
   });
+  it('starts with the button even if the crank was never let go', () => {
+    // The arrow keys turn the crank, but do not send a release.
+    let e = M.parked();
+    for (let i = 0; i < 60; i++) e = M.step(e, 1 / 60, 0, true, 18);
+    expect(e.handle).toBeCloseTo(18, 6);
+    e = { ...e, on: true, starter: 5 };
+    for (let i = 0; i < 12 * 60; i++) e = M.step(e, 1 / 60, 0, true, 18);
+    expect(e.rpm).toBeGreaterThan(650);
+  });
 });
