@@ -1,0 +1,176 @@
+{
+  "parts": {
+    "gehaeuse": {
+      "name": "Dicke Wand",
+      "kid": "Die Wand ist dick und innen voll Schaum. So bleibt die Wärme draußen.",
+      "adult": "Der gelbe Schaum besteht fast nur aus winzigen Bläschen. Gas in kleinen Bläschen leitet Wärme sehr schlecht, darum hilft auch ein dicker Pulli. Ganz dicht ist aber keine Wand: Ein bisschen Wärme schleicht immer herein. Deshalb springt der Kühlschrank auch nachts ab und zu an."
+    },
+    "tuer": {
+      "name": "Tür",
+      "kid": "Tür auf: Warme Luft kommt rein. Tür zu: Es bleibt kalt.",
+      "adult": "Kalte Luft ist schwerer als warme. Macht man die Tür auf, fällt die kalte Luft unten heraus und oben strömt warme nach. Lange offen lassen kostet darum Strom. Der schwarze Gummi ringsum enthält einen Magneten, der die Tür festhält und dicht macht."
+    },
+    "fach": {
+      "name": "Glasboden",
+      "kid": "Auf den Glasböden steht das Essen. Hinten ist es am kältesten.",
+      "adult": "Kalte Luft sinkt nach unten. Darum ist es bei vielen Kühlschränken auf dem untersten Glasboden, über dem Gemüsefach, am kältesten. Dort liegen Fleisch und Fisch gut. In der Tür ist es am wärmsten, das reicht für Getränke und Marmelade."
+    },
+    "essen": {
+      "name": "Essen",
+      "kid": "Kaltes Essen bleibt länger frisch.",
+      "adult": "Bakterien und Schimmel gibt es überall. Bei Wärme vermehren sie sich schnell, bei Kälte nur langsam. Der Kühlschrank tötet sie nicht, er bremst sie nur. Darum wird auch im Kühlschrank irgendwann alles schlecht."
+    },
+    "gemuese": {
+      "name": "Gemüsefach",
+      "kid": "Hier wohnen die Karotten. Sie mögen es kühl und ein bisschen feucht.",
+      "adult": "In der Schublade bleibt die Luft feuchter, so wird das Gemüse nicht so schnell schrumpelig. Tomaten und Bananen gehören nicht hinein. Sie verlieren in der Kälte ihren Geschmack oder werden braun."
+    },
+    "lampe": {
+      "name": "Lampe",
+      "kid": "Die Lampe geht an, wenn die Tür aufgeht.",
+      "adult": "Und ist sie wirklich aus, wenn die Tür zu ist? Hier kann man durch die aufgeschnittene Wand nachsehen: Ja. Die Tür drückt beim Zumachen auf einen kleinen Schalter."
+    },
+    "schalter": {
+      "name": "Schalter",
+      "kid": "Die Tür drückt mich rein. Dann geht das Licht aus.",
+      "adult": "Ein ganz einfacher Taster, nur andersherum als an der Wand: Gedrückt heißt aus. Man kann ihn am echten Kühlschrank suchen und mit dem Finger drücken. Manche Geräte haben stattdessen einen Magnetschalter, den sieht man nicht."
+    },
+    "kompressor": {
+      "name": "Kompressor",
+      "kid": "Der schwarze Kessel brummt. Er drückt das Gas ganz fest zusammen.",
+      "adult": "Kompressor heißt Zusammendrücker. Er saugt das kalte Gas aus dem Kühlschrank an und presst es zusammen. Dabei wird es heiß, so wie eine Fahrradpumpe beim Pumpen warm wird. Der Kessel ist rundum zugeschweißt, damit nie Gas entweicht. Das Brummen in der Küche kommt von hier."
+    },
+    "motor": {
+      "name": "Motor",
+      "kid": "Der Motor dreht sich im Kreis und schiebt den Kolben.",
+      "adult": "Er sitzt mit im Kessel und braucht den Strom. In der Kupferwicklung entsteht ein Magnetfeld, das den Läufer in der Mitte mitnimmt. Oben auf der Welle sitzt ein Zapfen etwas neben der Mitte. Er macht aus dem Drehen ein Hin und Her, wie beim Automotor, nur umgekehrt."
+    },
+    "kolben": {
+      "name": "Kolben",
+      "kid": "Der Kolben geht hin und her und drückt das Gas zusammen.",
+      "adult": "Beim Zurückgehen saugt er Gas an, beim Vorgehen presst er es in das warme Rohr. In echt geht das ungefähr 50 Mal in der Sekunde. Hier ist es viel langsamer, damit man es sehen kann."
+    },
+    "verdampfer": {
+      "name": "Kaltes Rohr",
+      "kid": "Das Rohr ist eiskalt. Es schluckt die Wärme vom Essen.",
+      "adult": "Fachleute sagen Verdampfer. Innen läuft eine Flüssigkeit, die schon bei Kälte kocht. Zum Kochen braucht sie Wärme, und die holt sie sich aus der Luft im Kühlschrank. Das kennst du von nasser Haut: Wenn Wasser verdunstet, wird dir kalt. Kälte wird also nicht gemacht, es wird Wärme weggeholt."
+    },
+    "rohr": {
+      "name": "Rohr zum Kompressor",
+      "kid": "Hier läuft das Gas mit der Wärme aus dem Kühlschrank raus.",
+      "adult": "Aus der Flüssigkeit ist jetzt ganz Gas geworden. Es trägt die Wärme aus dem Essen mit sich, obwohl es sich noch kalt anfühlt. Die Wärme steckt darin, dass es Gas ist und keine Flüssigkeit mehr."
+    },
+    "verfluessiger": {
+      "name": "Warmes Gitter",
+      "kid": "Hinten ist es warm. Hier geht die Wärme raus in die Küche.",
+      "adult": "Fachleute sagen Verflüssiger. Das zusammengepresste Gas ist heißer als die Küche, also gibt es seine Wärme an die Luft ab und wird wieder flüssig. Die vielen Drähte helfen dabei. Fass doch mal seitlich oder hinten an euren Kühlschrank: Dort ist die Wärme vom Essen. Bei neuen Geräten steckt das Gitter oft in der Seitenwand."
+    },
+    "duennes-rohr": {
+      "name": "Dünnes Rohr",
+      "kid": "Hier muss ich mich durchquetschen. Danach ist wieder viel Platz.",
+      "adult": "Fachleute sagen Kapillarrohr. Es ist innen kaum weiter als eine Bleistiftmine und bremst die Flüssigkeit. Davor ist der Druck hoch, dahinter niedrig. Bei niedrigem Druck kocht die Flüssigkeit schon bei Kälte, und alles fängt von vorne an."
+    },
+    "regler": {
+      "name": "Regler",
+      "kid": "Der Regler passt auf: Zu warm? Dann geht der Kompressor an.",
+      "adult": "Fachleute sagen Thermostat. Hier springt der Kompressor über 7 Grad an und geht unter 4 Grad wieder aus. Dreht man am Rad, verschiebt man diese Grenzen. Stark drehen kühlt nicht schneller, sondern nur länger."
+    },
+    "thermometer": {
+      "name": "Thermometer",
+      "kid": "So warm ist es im Kühlschrank. Kurzer Strich heißt kalt.",
+      "adult": "Ein guter Wert für den Kühlschrank sind ungefähr 7 Grad oder etwas weniger. Hier vergehen in einer Sekunde zwei Minuten, darum sieht man den Strich wandern."
+    },
+    "kuechenthermometer": {
+      "name": "Küchenthermometer",
+      "kid": "So warm ist es in der Küche. Hier kommt die Wärme an.",
+      "adult": "Der Kühlschrank macht die Küche ein kleines bisschen wärmer. Er bringt die Wärme vom Essen heraus, und der Strom für den Motor wird auch zu Wärme. Diese Küche ist sehr klein gerechnet, damit man es am Strich sieht. In einer echten Küche merkt man es kaum."
+    },
+    "topf": {
+      "name": "Heiße Suppe",
+      "kid": "Die Suppe dampft. Ihre Wärme muss durch den Kühlschrank wieder raus.",
+      "adult": "Zwei Liter Suppe enthalten viel Wärme. Stellt man sie heiß hinein, wird auch das Essen daneben warm, und der Kompressor läuft lange. Besser: erst auf dem Herd oder im Wasserbad abkühlen lassen, dann hinein. Aber nicht über Nacht stehen lassen, sonst vermehren sich Bakterien."
+    },
+    "hocker": {
+      "name": "Hocker",
+      "kid": "Auf dem Hocker wartet der Topf.",
+      "adult": "Auf dem Hocker wird die Suppe hier wieder heiß gezaubert, damit ihr es noch einmal probieren könnt. In echt wäre dafür ein Herd nötig."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Im kalten Rohr",
+      "text": "Ich bin ein Tropfen im Kühlschrank. Hier drin ist es eiskalt und ganz eng.",
+      "view": [
+        -1.0,
+        0.4,
+        -2.6
+      ]
+    },
+    {
+      "at": 0.16,
+      "title": "Ich werde Gas",
+      "text": "Die Milch ist wärmer als ich. Ihre Wärme schlüpft in mich, und ich koche!",
+      "view": [
+        -1.2,
+        0.3,
+        -2.6
+      ]
+    },
+    {
+      "at": 0.36,
+      "title": "Nach draußen",
+      "text": "Jetzt bin ich Gas und trage die Wärme raus. Unten wartet der Kompressor.",
+      "view": [
+        -1.0,
+        0.5,
+        -2.6
+      ]
+    },
+    {
+      "at": 0.46,
+      "title": "Im Kompressor",
+      "text": "Der Kolben drückt mich zusammen. Uff, davon werde ich richtig heiß!",
+      "view": [
+        -0.5,
+        0.6,
+        -1.5
+      ]
+    },
+    {
+      "at": 0.6,
+      "title": "Am warmen Gitter",
+      "text": "Die Küche ist kühler als ich. Also gebe ich ihr meine Wärme.",
+      "view": [
+        0.9,
+        0.4,
+        -2.7
+      ]
+    },
+    {
+      "at": 0.78,
+      "title": "Wieder flüssig",
+      "text": "Meine Wärme ist weg. Jetzt bin ich wieder ein Tropfen.",
+      "view": [
+        0.9,
+        0.4,
+        -2.2
+      ]
+    },
+    {
+      "at": 0.9,
+      "title": "Durch das dünne Rohr",
+      "text": "Puh, ist das eng! Dahinter ist Platz, und ich werde wieder eiskalt.",
+      "view": [
+        0.8,
+        0.4,
+        -2.3
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "die Tür offen bleibt",
+    "kid": "Warme Luft kommt immer nach. Der Kompressor läuft und läuft, und die Küche wird wärmer!",
+    "adult": "Viele denken, ein offener Kühlschrank kühlt die Küche. Vorne kommt auch wirklich kalte Luft heraus. Aber hinten kommt genau diese Wärme wieder heraus, und dazu die Wärme vom Strom. Zusammen wird die Küche also wärmer. Eine Klimaanlage macht dasselbe wie ein Kühlschrank, nur steht ihr warmes Gitter draußen vor dem Fenster."
+  }
+}

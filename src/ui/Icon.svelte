@@ -38,6 +38,8 @@
     wind: '<path d="M4 14h20c5 0 6-7 1-7-2 0-4 1-4 3M4 21h30c5 0 6-8 0-8-2 0-4 1-4 3M4 28h18c5 0 5 7 0 7-2 0-3-1-3-3"/>',
     nozzle: '<path d="M22 24L32 5"/><path class="fill" d="M12 29l3-5h14l3 5z"/><path d="M10 35H3l3-3M3 35l3 3M34 35h7l-3-3M41 35l-3 3"/>',
     tipout: '<path d="M12 6l20 6-4 14-20-6z"/><path class="fill" d="M8 27h3v3H8zM15 31h3v3h-3zM7 35h3v3H7zM22 34h3v3h-3zM30 32h3v3h-3zM14 38h3v3h-3z"/>',
+    door: '<path d="M22 6h14v31H22zM22 18h14"/><path class="fill" d="M22 6L7 10v31l15-4z"/><path stroke="var(--on-dark, #fff)" d="M11 20v7"/>',
+    pot: '<path class="fill" d="M9 21h24v12a4 4 0 0 1-4 4H13a4 4 0 0 1-4-4z"/><path d="M5 24h4M33 24h4M15 16c-3-3 2-5 0-9M21 16c-3-3 2-5 0-9M27 16c-3-3 2-5 0-9"/>',
     stage: '<path d="M16 18v-6c0-4 2.500-7 5-9 2.500 2 5 5 5 9v6z"/><path class="fill" d="M16 25h10v9l2.500 4h-15l2.500-4z"/><path d="M33 23v10M30 30l3 3.500 3-3.500"/>',
     turn: '<path stroke-width="3" d="M34 14a15 15 0 1 0 2 9"/><path stroke-width="3" d="M36 6v9h-9"/>',
   };

@@ -9,7 +9,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Kühlschrank | Wo kommt die Kälte her? | It carries the heat outside | Ride along with the warmth, the back gets hot | High |
 | Pendeluhr | Warum tickt die? | The pendulum lets one tooth through at a time | Stop the pendulum, everything stops | Medium |
 | Klavier | Wie kommt der Ton aus der Taste? | A hammer hits a string and lets go at once | Play it yourself, see the string tremble | High |
 | Feuerwehrauto | Wie spritzt das so weit? | Pump plus narrow nozzle | Ride from the tank to the jet | Very high |
@@ -89,6 +88,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] Lift the nozzle off the rug: the wind gets weak
 - [ ] The kind with a bag next to it
 - [ ] A sound: the motor howls higher when the sock is stuck
+
+**Kühlschrank**
+- [ ] Turn the knob: colder or warmer
+- [ ] A real kitchen thermometer to compare the back of the fridge with the front
+- [ ] The hum of the compressor
 
 ## 3. The app
 
