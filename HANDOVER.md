@@ -4,9 +4,9 @@ For the owner and for the next AI session. Plain language, newest state only.
 
 ## Where we are (24 December 2026)
 
-Twelve things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
+Thirteen things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
 Reißverschluss, Aufzug, Automotor, Waschmaschine, Rakete,
-Martinshorn, Staubsauger**.
+Martinshorn, Staubsauger, Kühlschrank**.
 The app runs in the browser, can be installed on the tablet and then works without internet.
 
 The look was chosen from three proposals: a museum model (A), which turns to glass in the middle of the slider (B).
@@ -42,6 +42,8 @@ The look was chosen from three proposals: a museum model (A), which turns to gla
 16. **Staubsauger**: push "Saugen" only a little: the fluff goes, the crumbs stay. With full power the beads go, too. Move the
     nozzle over the rug and watch the dirt whirl in the bin. "Auskippen" puts it all back on the rug. With a sock in the
     tube nothing moves any more, although the fan turns faster.
+17. **Kühlschrank**: watch the blue beads turn into gas and the orange clouds move from the food to the back. "Heiße Suppe": the
+    thermometer inside climbs, and the heat takes a long time to get out again. With the door left open the kitchen gets warmer.
 
 To install it: in Chrome open the menu, then "Zum Startbildschirm hinzufügen".
 
@@ -49,7 +51,7 @@ A playtest with the child comes later. The questions for it wait in section 5 of
 
 ## What is certain and what is not
 
-Checked: 193 tests for the mechanics and the rules, 16 tests in a real browser, and pictures of every state.
+Checked: 212 tests for the mechanics and the rules, 17 tests in a real browser, and pictures of every state.
 
 Not checked: **speed, touch, the voice and the horn's sound on the Tab S9**. They are open points for the later playtest.
 The machines are light enough on paper (Bagger: 212,000 triangles, about 300 draw calls).
