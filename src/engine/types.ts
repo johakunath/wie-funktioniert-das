@@ -80,6 +80,8 @@ export interface Sound {
   knock?: { count: number; hz: number; power: number };
   /** Strings: struck each time `count` goes up. `level` is what a damper leaves of the tone. */
   strings?: { hz: number; count: number; power: number; level: number }[];
+  /** Steel tongues of a music box, plucked in the same way. */
+  tongues?: { hz: number; count: number; power: number; level: number }[];
 }
 
 /** The 3D machine behind one thing. The engine knows nothing else about it. */
@@ -106,6 +108,8 @@ export interface ThingModel {
   around?(): { rise: number; dark: number };
   /** Things that can be heard. Silent unless somebody tapped for it. */
   sound?(): Sound;
+  /** Its sound is what it is for (a music box): "Anmachen" alone already lets it be heard. */
+  musical?: boolean;
   /** Points that should not leave the picture while the machine moves. */
   keepInView?(): [number, number, number][];
   /** Tapping a part may also work it (the flush button). `index` is the place in a row of equal pieces. True: it was played, so do not name it. */

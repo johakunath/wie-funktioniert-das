@@ -8,7 +8,7 @@ export class Speaker {
   private readonly voices = new Map<number, { tone: OscillatorNode; level: GainNode }>();
   private wind: GainNode | null = null;
   private knocks: number | null = null;
-  private readonly struck = new Map<number, { count: number; level: GainNode | null }>();
+  private readonly struck = new Map<string, { count: number; level: GainNode | null }>();
   /** Many strings at once must not crackle. */
   private chord: DynamicsCompressorNode | null = null;
   private noise: AudioBuffer | null = null;
@@ -42,7 +42,7 @@ export class Speaker {
     void this.context.resume();
   }
 
-  play({ tones, hiss, knock, strings }: Sound): void {
+  play({ tones, hiss, knock, strings, tongues }: Sound): void {
     if (!this.context || !this.out) return;
     const quiet = isMuted();
     for (const { hz, power } of tones) {
@@ -57,15 +57,16 @@ export class Speaker {
       this.set(voice.level.gain, quiet ? 0 : power * power);
     }
     if (this.wind) this.set(this.wind.gain, quiet ? 0 : hiss * 0.5);
-    for (const { hz, count, power, level } of strings ?? []) {
-      const string = this.struck.get(hz) ?? { count: 0, level: null };
-      this.struck.set(hz, string);
+    for (const [list, steel] of [[strings, false], [tongues, true]] as const) list?.forEach(({ hz, count, power, level }, i) => {
+      const name = `${steel}${i}`;
+      const string = this.struck.get(name) ?? { count: 0, level: null };
+      this.struck.set(name, string);
       if (count !== string.count) {
         string.count = count;
-        string.level?.gain.setTargetAtTime(0, this.context.currentTime, 0.01);
-        string.level = quiet || level < 0.02 ? null : this.strike(hz, power);
+        string.level?.gain.setTargetAtTime(0, this.context!.currentTime, 0.01);
+        string.level = quiet || level < 0.02 ? null : steel ? this.pluck(hz, power) : this.strike(hz, power);
       } else if (string.level) this.set(string.level.gain, quiet ? 0 : level);
-    }
+    });
     if (knock) {
       if (this.knocks !== null && knock.count !== this.knocks && knock.power > 0 && !quiet) this.hit(knock.hz, knock.power);
       this.knocks = knock.count;
@@ -89,6 +90,26 @@ export class Speaker {
       tone.connect(gain).connect(level);
       tone.start(now);
       tone.stop(now + fades * 6);
+    }
+    return level;
+  }
+
+  /** A steel tongue that is let go: nearly a pure tone, its overtones do not fit it and die away at once. */
+  private pluck(hz: number, power: number): GainNode {
+    const context = this.context!;
+    const now = context.currentTime;
+    const level = new GainNode(context, { gain: 1 });
+    level.connect(this.chord!);
+    const long = 0.9 * Math.sqrt(523 / hz);
+    for (const [ratio, loud, fades] of [[1, 0.2, long], [2, 0.03, long * 0.5], [6.27, 0.035, 0.09], [17.5, 0.012, 0.03]]) {
+      if (hz * ratio > 14000) continue;
+      const tone = new OscillatorNode(context, { type: 'sine', frequency: hz * ratio });
+      const gain = new GainNode(context, { gain: 0 });
+      gain.gain.setTargetAtTime(loud * power, now, 0.001);
+      gain.gain.setTargetAtTime(0, now + 0.006, fades);
+      tone.connect(gain).connect(level);
+      tone.start(now);
+      tone.stop(now + fades * 6 + 0.05);
     }
     return level;
   }
