@@ -18,6 +18,8 @@
     bucket: '<path class="soft" d="M20 4 13 15"/><path class="fill" d="M9 16h15c0 11-4 17-13 17-3 0-5-1-7-3z"/><path d="M4 30 1.500 26"/>',
     flush: '<path class="fill" d="M21 4c6 8.500 9.500 13 9.500 18a9.500 9.500 0 0 1-19 0C11.500 17 15 12.500 21 4z"/><path d="M6 37c3-3 6-3 9 0s7 3 10 0 7-3 11 0"/>',
     key: '<circle cx="11" cy="21" r="7"/><path stroke-width="3" d="M18 21h21M31 21v6M37 21v5"/>',
+    switch: '<rect x="4" y="13" width="34" height="16" rx="8"/><circle class="fill" cx="29" cy="21" r="5"/><path d="M10 21h8"/>',
+    lid: '<path d="M8 15h26v18H8zM14 15v18M21 15v18M28 15v18"/><path d="M12 7c5-3 13-3 18 0M30 2.500V7h-4.500"/>',
     turn: '<path stroke-width="3" d="M34 14a15 15 0 1 0 2 9"/><path stroke-width="3" d="M36 6v9h-9"/>',
   };
   export type IconName = keyof typeof ICONS;

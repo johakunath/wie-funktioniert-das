@@ -65,7 +65,8 @@ finished work, not every step, to save Actions minutes.
 | One thing: geometry / mechanics / texts / facts | `src/things/<id>/model.ts` / `motion.ts` / `texts.json` / `SOURCES.md` |
 | What a thing must provide | `src/engine/types.ts` (`Thing`, `ThingModel`) |
 | Camera, light, shadow, tap, highlight, ride camera | `src/engine/stage.ts` |
-| Building blocks: pieces, lids, plates, lofts, hoses, merging | `src/engine/kit.ts` |
+| Building blocks: pieces, lids, plates, cut round parts (`halves`), lofts, hoses, merging | `src/engine/kit.ts` |
+| Things that shine: glow, beam of light | `src/engine/light.ts` |
 | Materials, glass effect, wedge cut, liquids | `src/engine/materials.ts` |
 | What the slider positions mean | `src/engine/opening.ts` |
 | The ride: pace, stops | `src/engine/ride.ts` |
@@ -99,6 +100,8 @@ The engine must never import from `src/things/`, and things never import from ea
 ## Traps that already cost time
 
 - A surface wound inside out does not vanish, it turns grey: the clear coat swallows the colour. Flip the winding.
+- `lid()` copies materials. To change one later (let it shine), collect the copies from the lid group.
+- A piece that moves and has a lid: call `kit.setPhases()` after `kit.put()`, or the lid loses its offset.
 - Transparent water needs `depthWrite = false` and a `renderOrder`, and its mesh must not be baked.
 - Time-lapse belongs only to waiting. Speeding up the refill during the flush put 12 litres through a 9 litre tank.
 - Headless pictures are drawn by the processor. Camera flights need a second or two before the screenshot.
