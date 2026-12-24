@@ -1,6 +1,6 @@
 # Wie funktioniert das?
 
-Open up real things and see how they work. A tablet app for a curious small child and a parent: a digger, a toilet, a door lock, a torch, a bicycle drive, a zip, a lift, a car engine, a washing machine, a rocket, an emergency horn, a vacuum cleaner, a fridge, a pendulum clock, a piano, a steam engine, a concrete mixer, a dustcart and a fire engine that can be turned, cut open, turned to glass, pulled apart and worked by hand. It runs in the browser, installs like an app and works offline.
+Open up real things and see how they work. A tablet app for a curious small child and a parent: a digger, a toilet, a door lock, a torch, a bicycle drive, a zip, a lift, a car engine, a washing machine, a rocket, an emergency horn, a vacuum cleaner, a fridge, a pendulum clock, a piano, a steam engine, a concrete mixer, a dustcart, a fire engine and a submarine that can be turned, cut open, turned to glass, pulled apart and worked by hand. It runs in the browser, installs like an app and works offline.
 
 **[Open the app](https://johakunath.github.io/wie-funktioniert-das/)** (in German)
 
@@ -28,6 +28,7 @@ Tapping a part speaks its name and one sentence. "Mehr wissen" opens a longer te
 
 - **Digger.** The length of the three hydraulic cylinders decides where the arm is. Oil volume and piston area decide how fast.
 - **Toilet.** Litres in, litres out: the float really closes the valve, and the trap keeps its 50 mm of water.
+- **Submarine.** It floats, sinks and bobs because of the volume of its hull under water and the weight of the water in its tanks. Deeper down the same air fills less room, so coming up needs more of it.
 - **Fire engine.** Pressure becomes speed: 10 bar at the nozzle give 160 km/h. Every bit of the jet flies its own parabola, and every litre that leaves the tank comes down somewhere.
 - **Dustcart.** The floor of the hopper is the curve that the edge of the press plate really describes. Loose rubbish takes five times the room, so a lorry without a press is full after eight containers.
 - **Concrete mixer.** The surface in the tilted drum follows from its real volume. The spirals are a screw: they move the load by one pitch for each turn, so the speed decides how much comes out.
