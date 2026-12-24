@@ -1,7 +1,7 @@
-import { BoxGeometry, CylinderGeometry, DodecahedronGeometry, Euler, ExtrudeGeometry, Color, Group, IcosahedronGeometry, InstancedMesh, Matrix4, Quaternion, Vector3, type BufferGeometry, type MeshPhysicalMaterial } from 'three';
+import { BoxGeometry, CylinderGeometry, DodecahedronGeometry, Euler, Color, Group, IcosahedronGeometry, InstancedMesh, Matrix4, Quaternion, Vector3, type BufferGeometry } from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
-import { shape, type Corner, type Kit, type P2, type P3 } from '../../engine/kit';
-import { Lorry } from '../../engine/lorry';
+import { type Corner, type Kit, type P2, type P3 } from '../../engine/kit';
+import { Lorry, box } from '../../engine/lorry';
 import { clamp, mix, smooth } from '../../engine/opening';
 import type { Phases, ThingModel } from '../../engine/types';
 import { BODY, EMPTIES, EMPTY, GAP, LIFT, LONG, MOST, PIVOT, PLATE, PUSH, RAIL, RAISED, ROOM, START, STROKES, SWING, TIP, TIPS, calm, edge, entered, filled, hinge, lane, order, out, parked, press, pushed, raised, step as advance, swingFoot, swingHead, thick, tipped, type Truck } from './motion';
@@ -14,7 +14,7 @@ const chance = (i: number): number => (((Math.sin(i * 127.1 + 11.7) * 43758.5453
 /** Small dustcart that is loaded at the back, metres. The cab is on the left (+x). */
 export function create(kit: Kit): ThingModel {
   const { palette, root } = kit;
-  const { steel, steelDark, cut, chrome } = palette;
+  const { steel, steelDark, chrome } = palette;
   root.scale.setScalar(SCALE);
   const orange = palette.shell('#E07A26', 0.34, 0, { side: 2, clearcoat: 0.7 });
   const white = palette.shell('#EDEAE1', 0.38, 0, { side: 2, clearcoat: 0.5 });
@@ -29,17 +29,8 @@ export function create(kit: Kit): ThingModel {
   const rubber = palette.solid('#2B3032', 0.85);
   const lorry = new Lorry(kit);
 
-  /** A sheet or bar with the outline seen from the side, from z0 to z1. */
-  const slab = (corners: Corner[], z0: number, z1: number, material: MeshPhysicalMaterial, parent: Group): void => {
-    kit.add(new ExtrudeGeometry(shape(corners), { depth: z1 - z0, bevelEnabled: false, curveSegments: 10 }).translate(0, 0, z0), material, parent);
-  };
-  /** Far half, near half and the red cut between them. */
-  const both = (corners: Corner[], half: number, material: MeshPhysicalMaterial, far: Group, near: Group): void => {
-    slab(corners, 0, half, material, far);
-    slab(corners, -half, 0, material, near);
-    kit.face(shape(corners), cut, far, -0.001);
-  };
-  const box = (x0: number, x1: number, y0: number, y1: number): Corner[] => [[x0, y0], [x1, y0], [x1, y1], [x0, y1]];
+  const slab = lorry.slab.bind(lorry);
+  const both = lorry.split.bind(lorry);
 
   // --- chassis and cab -------------------------------------------------------------------------------------------
   const frame = kit.piece('rahmen');

@@ -28,6 +28,7 @@ A tap on any part names it and speaks one sentence. "Mehr wissen" is the text fo
   teeth), never keyframed. If something is simplified, it goes into that thing's `SOURCES.md`, and into the adult
   text if a parent would otherwise learn something wrong. Check facts against a source; mark what is unchecked.
 - **Red (`CUT_RED`) means "cut open" and nothing else.** Blue marks the tapped part. Both are taken.
+  One exception: the red Feuerwehrauto has yellow cut edges (`palette.cut.color.set(...)` in its `model.ts`).
 - Look: a cutaway model from a technology museum. Real materials, soft light, crisp small parts.
   No cartoon look, no emoji, no gradients for decoration, no brand names or logos.
 - No quiz, points, stars, timers, streaks, "next" prompts. No sound that nobody tapped for.

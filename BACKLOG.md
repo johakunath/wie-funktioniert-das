@@ -9,10 +9,15 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Feuerwehrauto | Wie spritzt das so weit? | Pump plus narrow nozzle | Ride from the tank to the jet | Very high |
 | U-Boot | Wie kommt das wieder hoch? | Air instead of water makes it light | Dive and come up again | Medium |
+| Rolltreppe | Wo gehen die Stufen hin? | The steps go round in a circle and lie flat at the ends | Ride once round, upside down below | Medium |
+| Nähmaschine | Wie hält der Faden? | A hook leads the upper thread round the lower one | Watch one stitch in slow motion | High |
+| Toaster | Warum springt das Brot hoch? | A magnet holds, a spring waits | Toast jumps out | Low |
+| Windrad | Wie macht Wind Strom? | Wind turns magnets, magnets move the current | Turn the head into the wind, lamps light up | Medium |
+| Spieluhr | Woher weiß die das Lied? | Every pin on the drum is one note | Set your own pins and hear them | Medium |
+| Schleuse | Wie fährt ein Schiff den Berg hoch? | Water finds its level, without any motor | Go up with the boat | Medium |
 
-The order is the owner's: things from the house first, the submarine last.
+The submarine is the last one from the owner's list. Everything below it is a suggestion, in the order of building.
 
 Points from section 2 come in between only where it makes sense. New things have priority.
 
@@ -113,6 +118,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] Different bins: yellow, blue and brown, each with its own rubbish
 - [ ] Somebody rolls the containers to the lift
 - [ ] Sound: the press hums, glass clinks
+
+**Feuerwehrauto**
+- [ ] Spray instead of a jet: turn the nozzle, a wide fog of small drops cools better
+- [ ] A hose on the ground: flat when empty, round and stiff under pressure
+- [ ] Sound: the pump sings, the fire hisses
 
 ## 3. The app
 
