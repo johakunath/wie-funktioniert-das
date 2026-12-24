@@ -1,0 +1,121 @@
+{
+  "parts": {
+    "zaehnchen": {
+      "name": "Zähnchen",
+      "kid": "Jedes Zähnchen hat einen dicken Kopf und einen dünnen Hals. So halten sie sich fest.",
+      "adult": "Der Kopf eines Zähnchens steckt zwischen den Hälsen der beiden gegenüber. Zieht man gerade, passt er dort nicht hindurch. Alle Zähnchen sind gleich, die beiden Reihen sind nur um eine halbe Zahnbreite versetzt. Gelb und Weiß sind hier nur zum Unterscheiden da. An vielen Hosen und Kleidern sind es statt einzelner Zähnchen zwei Spiralen aus Kunststoff, das Prinzip ist dasselbe."
+    },
+    "schieber": {
+      "name": "Schieber",
+      "kid": "Im Schieber ist ein Weg, der aussieht wie ein Y. Da müssen alle Zähnchen durch.",
+      "adult": "Oben kommen zwei Reihen hinein, unten kommt eine geschlossene heraus. Der Schieber hat keine beweglichen Teile, nur schräge Wände und einen Keil. Geht der Reißverschluss hinter dem Schieber wieder auf, ist oft der Schieber ausgeleiert: Er drückt die Reihen nicht mehr fest genug zusammen."
+    },
+    "keil": {
+      "name": "Keil",
+      "kid": "Der Keil sitzt in der Mitte. Er schiebt die Zähnchen auseinander.",
+      "adult": "Beim Öffnen fährt die Spitze zwischen die beiden Reihen und biegt sie zur Seite. So löst sich ein Zähnchen nach dem anderen, und das braucht kaum Kraft. Der Keil verbindet auch die vordere und die hintere Platte des Schiebers. Rot ist er nur, weil er hier aufgeschnitten ist."
+    },
+    "wand": {
+      "name": "Wand",
+      "kid": "Die schrägen Wände drücken die Zähnchen zusammen.",
+      "adult": "Beim Schließen lenken die Wände beide Reihen aufeinander zu. In der Kurve stehen die Zähnchen wie ein Fächer, dadurch sind die Lücken weiter und der nächste Kopf passt hinein. Dahinter wird das Band wieder gerade, die Lücke wird enger, und der Kopf sitzt fest."
+    },
+    "griff": {
+      "name": "Griff",
+      "kid": "Hier fasst du an. Hoch heißt zu, runter heißt auf.",
+      "adult": "Der Griff hängt lose in einem Bügel, damit man in beide Richtungen ziehen kann. Ist er zu klein für Kinderfinger, hilft ein Band oder ein Schlüsselring im Loch."
+    },
+    "band": {
+      "name": "Band",
+      "kid": "An jedem Band sitzt eine Reihe Zähnchen. Das Band kann sich biegen.",
+      "adult": "Ohne das biegsame Band ginge es nicht. Nur weil es im Schieber eine Kurve macht, öffnen sich die Lücken zwischen den Zähnchen. Der Rand des Bandes ist verdickt, daran halten sich die Zähnchen fest."
+    },
+    "jacke": {
+      "name": "Jacke",
+      "kid": "Hier ist die Jacke angenäht. Drück auf Zerren: Die Zähnchen halten trotzdem!",
+      "adult": "Der Zug an der Jacke verteilt sich auf viele Zähnchen, jedes muss nur ein kleines Stück halten. Gezeigt ist nur ein Ausschnitt, stark vergrößert. In echt ist der geschlossene Reißverschluss etwa einen Zentimeter breit."
+    },
+    "kaestchen": {
+      "name": "Kästchen",
+      "kid": "Hier fängt es an. Beide Seiten müssen erst ganz unten in das Kästchen.",
+      "adult": "An Jacken lässt sich der Reißverschluss unten ganz trennen. Dafür steckt man einen Stift durch den Schieber in das Kästchen. Sitzt der Stift nicht ganz unten, stehen die Reihen schief und es klemmt. Hier ist das Kästchen vereinfacht und bleibt immer verbunden."
+    },
+    "endstueck": {
+      "name": "Endstück",
+      "kid": "Halt! Hier ist oben Schluss. Der Schieber kann nicht herausrutschen.",
+      "adult": "Das kleine Metallstück ist breiter als der Weg im Schieber. An jedem Band sitzt eins."
+    },
+    "sockel": {
+      "name": "Sockel",
+      "kid": "Der Sockel hält das Stück Jacke fest.",
+      "adult": "So stehen Schnittmodelle oft im Museum. Mit dem Reißverschluss hat der Sockel nichts zu tun."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Das Zähnchen",
+      "text": "Wir reisen mit einem gelben Zähnchen. Noch ist es ganz allein. Da kommt der Schieber!",
+      "view": [
+        -0.7,
+        0.5,
+        -2.6
+      ]
+    },
+    {
+      "at": 0.17,
+      "title": "Neben dem Keil",
+      "text": "Jetzt sind wir im Schieber. In der Mitte ist der Keil, wir müssen außen vorbei.",
+      "view": [
+        -0.5,
+        0.35,
+        -2.0
+      ]
+    },
+    {
+      "at": 0.33,
+      "title": "Die schräge Wand",
+      "text": "Die Wand schiebt uns zur Mitte. Von drüben kommen die weißen Zähnchen.",
+      "view": [
+        -0.45,
+        0.3,
+        -1.8
+      ]
+    },
+    {
+      "at": 0.45,
+      "title": "In die Lücke",
+      "text": "In der Kurve ist die Lücke groß. Schwupp, der Kopf passt hinein!",
+      "view": [
+        -0.35,
+        0.25,
+        -1.5
+      ]
+    },
+    {
+      "at": 0.66,
+      "title": "Fest",
+      "text": "Jetzt ist die Lücke eng. Der dicke Kopf kommt nicht mehr heraus.",
+      "view": [
+        -0.4,
+        0.3,
+        -1.6
+      ]
+    },
+    {
+      "at": 0.94,
+      "title": "Wieder auf",
+      "text": "Der Schieber fährt zurück. Nun schiebt der Keil die Zähnchen auseinander.",
+      "view": [
+        -0.5,
+        0.4,
+        -2.0
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "der Keil fehlt",
+    "kid": "Der Keil ist weg. Zieh den Schieber runter. Die Zähnchen bleiben einfach zu!",
+    "adult": "Zum Schließen reichen die schrägen Wände, zum Öffnen braucht es den Keil. Ohne ihn rutscht der Schieber über die geschlossenen Zähnchen, und nichts drückt sie auseinander. In echt würde der Schieber dabei in zwei Teile zerfallen, denn der Keil hält auch seine beiden Platten zusammen."
+  }
+}

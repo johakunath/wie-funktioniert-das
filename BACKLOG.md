@@ -9,7 +9,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Reißverschluss | Wie halten die Zähnchen? | A wedge joins and parts them | Ride inside the slider | Low |
 | Aufzug | Fällt der runter? | A counterweight helps lift | Take it away, the motor struggles | Medium |
 | Martinshorn | Woher kommt das Tatütata? | Trembling air is sound | See the tremble in slow motion | Medium, check first how the horn makes its sound |
 | Waschmaschine | Warum dreht die so schnell? | Water escapes through the holes | Look inside while it spins | Medium |
@@ -19,10 +18,9 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 Suggested order, so that each one brings a new idea and the engine grows step by step:
 
-1. **Reißverschluss**: small, quick, a surprise
-2. **Aufzug**: ropes and weights
-3. **Automotor**: the big one, crank and pistons
-4. **Waschmaschine**, **Rakete**, **Martinshorn**, then **Feuerwehrauto** as the showpiece
+1. **Aufzug**: ropes and weights
+2. **Automotor**: the big one, crank and pistons
+3. **Waschmaschine**, **Rakete**, **Martinshorn**, then **Feuerwehrauto** as the showpiece
 
 Between two new things, take one point from section 2.
 
@@ -58,6 +56,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] The chain comes off, and how to put it back on
 - [ ] Brake: rubber on the rim turns speed into warmth
 - [ ] The shifter on the handlebar, with the cable that really moves
+
+**Reißverschluss**
+- [ ] Put the pin into the box yourself before closing
+- [ ] A missing tooth: the zip pops open there
+- [ ] The coil zip of trousers next to it
 
 ## 3. The app
 
