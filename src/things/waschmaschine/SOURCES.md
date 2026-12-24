@@ -33,5 +33,6 @@ The ride looks up moments of one calculated wash.
 - The holes are bigger and fewer than real ones, or the way of the water could not be seen.
 - Drops are drawn bigger and slower than they are. Their number follows the water that leaves the laundry.
 - The slide replaces the programme. Heating, rinsing, foam and dirt are not shown.
+- Without holes the laundry keeps at most half of all the water in the drum. That share is a guess.
 - In the experiment the water is put straight into the drum, because without holes it could not get in.
 - The swinging of the tub is limited to 6 mm.

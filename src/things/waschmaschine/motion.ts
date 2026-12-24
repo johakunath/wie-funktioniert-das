@@ -158,7 +158,8 @@ export function step(s: Washer, dt: number, slide: number, holes: boolean): Wash
 
   // The laundry drinks what it can reach, and gives back what is flung out.
   const pool = holes ? tub : drum;
-  const keeps = LAUNDRY.dry * rest(rpm);
+  // Without holes the laundry lies in the ring of water: it stays soaked, half of the water at most.
+  const keeps = holes ? LAUNDRY.dry * rest(rpm) : Math.max(LAUNDRY.dry * rest(rpm), Math.min(total, (wet + drum) / 2));
   let out = 0;
   if (wet > keeps + 0.002) {
     const flung = (wet - keeps) * (1 - Math.exp(-dt / 2.5));
@@ -166,8 +167,8 @@ export function step(s: Washer, dt: number, slide: number, holes: boolean): Wash
     if (holes) tub += flung;
     else drum += flung;
     out = flung / dt;
-  } else if (pool > 0 && wet < total && keeps >= total) {
-    const drink = Math.min(pool, (total - wet) * (1 - Math.exp(-dt / 1.2)), 2.5 * dt);
+  } else if (pool > 0 && wet < Math.min(total, keeps) - 1e-5 && (keeps >= total || !holes)) {
+    const drink = Math.min(pool, (Math.min(total, keeps) - wet) * (1 - Math.exp(-dt / 1.2)), 2.5 * dt);
     if (drink > 1e-5) {
       wet += drink;
       if (holes) tub -= drink;
