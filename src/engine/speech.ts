@@ -34,6 +34,8 @@ export function hush(): void {
 
 export const isSpeaking = (): boolean => speaking;
 
+export const isMuted = (): boolean => muted;
+
 export function setMuted(on: boolean): void {
   muted = on;
   if (on) hush();

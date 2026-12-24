@@ -23,7 +23,7 @@
 <main class="shelf">
   <header>
     <h1>Wie funktioniert das?</h1>
-    <button class="tool" aria-pressed={muted} aria-label={muted ? 'Vorlesen einschalten' : 'Vorlesen ausschalten'} onclick={() => onmute(!muted)}><Icon name={muted ? 'mute' : 'say'} size={34} /></button>
+    <button class="tool" aria-pressed={muted} aria-label={muted ? 'Ton einschalten' : 'Ton ausschalten'} onclick={() => onmute(!muted)}><Icon name={muted ? 'mute' : 'say'} size={34} /></button>
     <button class="tool" aria-label="Für Erwachsene" aria-expanded={about} onclick={() => (about = !about)}><Icon name="info" size={34} /></button>
   </header>
 

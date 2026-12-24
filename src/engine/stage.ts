@@ -277,6 +277,8 @@ export class Stage {
     const free = { w: Math.max(120, w - m.left - m.right), h: Math.max(120, h - m.top - m.bottom) };
     const half = Math.tan((FOV * Math.PI) / 360);
     const distance = Math.max((home.size[1] * h) / free.h / 2 / half, (home.size[0] * h) / free.w / 2 / half) * (1 + home.apartZoom * this.phases.apart);
+    // On a narrow phone a wide thing needs more room than usual, pulled apart even more.
+    this.controls.maxDistance = Math.min(80, Math.max(30, distance * (1 + home.apartZoom)));
     const direction = new Vector3(...home.direction).normalize();
     const target = new Vector3(home.target[0], home.target[1] + this.rise, home.target[2]).addScaledVector(new Vector3(...home.apartShift), this.phases.apart);
     const position = target.clone().addScaledVector(direction, distance);
