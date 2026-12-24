@@ -10,6 +10,7 @@ import {
   PerspectiveCamera,
   PlaneGeometry,
   PMREMGenerator,
+  InstancedMesh,
   Raycaster,
   Scene,
   ShaderMaterial,
@@ -54,13 +55,22 @@ export interface Margins {
   left: number;
 }
 
+/** A second skin over a whole row of equal pieces, which goes along with them. */
+function row(mesh: InstancedMesh, material: MeshPhysicalMaterial): InstancedMesh {
+  const veil = new InstancedMesh(mesh.geometry, material, 0);
+  veil.instanceMatrix = mesh.instanceMatrix;
+  veil.count = mesh.count;
+  veil.frustumCulled = false;
+  return veil;
+}
+
 /**
  * The hall the machines stand in: camera, light, shadow, touch, highlight and the
  * drop of the "Verfolgen" ride. It draws a frame only when something has changed.
  * Camera handling and tap detection come from Body Explorer's viewer.
  */
 export class Stage {
-  onPick: (part: string | null) => void = () => {};
+  onPick: (part: string | null, object?: Object3D, index?: number) => void = () => {};
   /** Called before every frame with the seconds since the last one. Return true to keep drawing. */
   onTick: (dt: number) => boolean = () => false;
   /** Called after every drawn frame, so that lines on top can follow. */
@@ -343,10 +353,11 @@ export class Stage {
     if (part && this.model) {
       const targets: Mesh[] = [];
       this.model.root.traverse((o) => {
-        if (o instanceof Mesh && !('isInstancedMesh' in o) && partOf(o) === part) targets.push(o);
+        if (o instanceof Mesh && partOf(o) === part) targets.push(o);
       });
       for (const mesh of targets) {
-        const veil = new Mesh(mesh.geometry, highlightMaterial((mesh.material as MeshPhysicalMaterial).userData.wedge as Wedge | undefined));
+        const material = highlightMaterial((mesh.material as MeshPhysicalMaterial).userData.wedge as Wedge | undefined);
+        const veil = mesh instanceof InstancedMesh ? row(mesh, material) : new Mesh(mesh.geometry, material);
         veil.raycast = () => {};
         veil.renderOrder = 3;
         mesh.add(veil);
@@ -385,7 +396,7 @@ export class Stage {
     const isShell = (o: Object3D): boolean => Boolean(((o as Mesh).material as MeshPhysicalMaterial).userData?.shell);
     const hit = (this.phases.glass > 0.5 && hits.find((h) => !isShell(h.object))) || hits[0];
     this.anchor = hit ? { mesh: hit.object, point: hit.object.worldToLocal(hit.point.clone()) } : null;
-    this.onPick(hit ? partOf(hit.object) : null);
+    this.onPick(hit ? partOf(hit.object) : null, hit?.object, hit?.instanceId);
   }
 
   // --- drawing --------------------------------------------------------------
