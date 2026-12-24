@@ -137,6 +137,28 @@ describe('model', () => {
     model.setRunning(false);
     expect(wait(16)).toBe(false);
   });
+  it('keeps the experiment when it is switched off and on again', () => {
+    const { model, wait } = setup();
+    model.setRunning(true);
+    model.setExperiment(true);
+    wait(1);
+    model.setRunning(false);
+    wait(1);
+    model.setRunning(true);
+    wait(0.5);
+    // Nobody turns the drum while the concrete sets.
+    const turns = (): number[] => {
+      const all: number[] = [];
+      model.root.traverse((o) => all.push(o.rotation.x, o.rotation.z));
+      return all;
+    };
+    const before = turns();
+    wait(0.5);
+    expect(turns()).toEqual(before);
+    model.setExperiment(false);
+    wait(3);
+    expect(turns()).not.toEqual(before);
+  });
   it('starts afresh after a ride, and draws only real places on the way', () => {
     const { model, wait } = setup();
     for (let i = 0; i <= 40; i++) {

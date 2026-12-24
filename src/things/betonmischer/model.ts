@@ -617,11 +617,7 @@ export function create(kit: Kit): ThingModel {
     },
     setRunning(now) {
       on = now;
-      if (now) slide = 0.2;
-      else {
-        slide = 0.5;
-        forgotten = false;
-      }
+      slide = now ? 0.2 : 0.5;
     },
     input(control, value) {
       if (control === 'trommel') slide = clamp(value);
