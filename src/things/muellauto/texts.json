@@ -1,0 +1,151 @@
+{
+  "parts": {
+    "tonne": {
+      "name": "Mülltonne",
+      "kid": "Hier kommt der Müll hinein. Das Müllauto hebt sie hoch und kippt sie um.",
+      "adult": "Das ist ein Behälter auf vier Rollen, wie er vor großen Häusern steht. Etwa 770 Liter gehen hinein. Beim Kippen klappt der Deckel von allein auf, weil er lose hängt."
+    },
+    "muell": {
+      "name": "Müll",
+      "kid": "Müll ist fluffig, weil viel Luft drin ist. Die Presse drückt sie heraus.",
+      "adult": "Kartons, Becher und Tüten sind vor allem hohl. Beim Pressen verschwindet kein Müll, sondern nur die Luft darin. Hier rechnen wir damit, dass aus fünf Kubikmetern ungefähr einer wird. Wer Kartons flach faltet, macht genau dasselbe von Hand."
+    },
+    "wanne": {
+      "name": "Ladewanne",
+      "kid": "In diese Wanne fällt der Müll aus der Tonne.",
+      "adult": "Der Boden ist rund, weil die Kante der Pressplatte einen Kreisbogen beschreibt. So bleibt überall nur ein schmaler Spalt, und es bleibt kaum etwas liegen. Hinter dem Bogen geht der Boden schräg hinauf in den Laderaum."
+    },
+    "pressplatte": {
+      "name": "Pressplatte",
+      "kid": "Die Platte schiebt den Müll wie eine große Schaufel nach vorne.",
+      "adult": "Sie hängt mit einem Scharnier unten an der Tragplatte. Erst klappt sie nach hinten auf, dann fährt sie über den Müll hinunter und klappt wieder zu. Dabei nimmt sie alles mit, was in der Wanne liegt. Deshalb darf niemand in die Wanne greifen, solange sie sich bewegt."
+    },
+    "tragplatte": {
+      "name": "Tragplatte",
+      "kid": "Sie fährt schräg hinauf und hinunter und nimmt die Pressplatte mit.",
+      "adult": "Die Tragplatte läuft auf Rollen in zwei Schienen. Ist die Pressplatte zugeklappt, zieht die Tragplatte sie samt Müll die Schräge hinauf. Am Ende drückt sie den Müll fest gegen das, was schon im Laderaum liegt."
+    },
+    "zylinder": {
+      "name": "Zylinder",
+      "kid": "Öl drückt die blanke Stange heraus. Das ist sehr stark.",
+      "adult": "Hydraulikzylinder bewegen beide Platten. Eine Pumpe am Motor drückt Öl hinein, und das Öl schiebt die Stange heraus. Beim Pressen schiebt der lange Zylinder mit seiner ganzen Kolbenfläche, dann ist er am stärksten."
+    },
+    "schuettung": {
+      "name": "Schüttung",
+      "kid": "Diese Arme packen die Tonne und kippen sie um.",
+      "adult": "Ein Kamm greift unter den Rand der Tonne. Dann dreht sich alles um eine feste Achse nach oben, bis der Müll herausfällt. Am echten Fahrzeug gibt es verschiedene Aufnahmen für kleine und große Tonnen."
+    },
+    "heck": {
+      "name": "Heckteil",
+      "kid": "Hier hinten sitzt die Presse. Zum Leeren klappt alles hoch.",
+      "adult": "Wanne, Platten und Schüttung hängen zusammen an einem Scharnier oben am Laderaum. Beim Sammeln ist das Heck fest verriegelt, denn von innen drückt der gepresste Müll dagegen. Erst auf der Müllanlage hebt der Fahrer es an."
+    },
+    "aufbau": {
+      "name": "Laderaum",
+      "kid": "Hier drin liegt der gepresste Müll.",
+      "adult": "Der Laderaum muss starke Wände haben, weil der Müll von innen drückt. Das kleine Fahrzeug hier hat gut sechs Kubikmeter. Große Müllautos fassen über zwanzig."
+    },
+    "schild": {
+      "name": "Schiebewand",
+      "kid": "Diese Wand macht Platz für den Müll. Zum Leeren schiebt sie alles hinaus.",
+      "adult": "Am Anfang steht die Wand ganz hinten. Kommt Müll dazu, gibt sie langsam nach und fährt nach vorne. So wird auch die erste Ladung schon gegen etwas gepresst. Zum Leeren fährt sie zurück und schiebt den ganzen Müll hinaus."
+    },
+    "teleskop": {
+      "name": "Teleskopzylinder",
+      "kid": "Der wird ganz lang, wie ein Fernrohr.",
+      "adult": "Er besteht aus Rohren, die ineinander stecken. Zusammengeschoben ist er kurz und braucht wenig Platz. Ausgefahren reicht er bis ans Ende des Laderaums."
+    },
+    "fahrerhaus": {
+      "name": "Fahrerhaus",
+      "kid": "Hier sitzen die Leute von der Müllabfuhr.",
+      "adult": "Zum Team gehören meist ein Fahrer und ein oder zwei Leute, die die Tonnen holen. Bei großen Müllautos stehen sie auf kurzen Strecken hinten auf Trittbrettern."
+    },
+    "rahmen": {
+      "name": "Rahmen",
+      "kid": "Der Rahmen trägt das ganze Auto.",
+      "adult": "Auf zwei Stahlträgern sitzen Fahrerhaus und Laderaum. Darunter liegen Tank, Batterie und die Pumpe für das Öl."
+    },
+    "raeder": {
+      "name": "Räder",
+      "kid": "Hinten sind vier Räder, weil der Müll schwer ist.",
+      "adult": "Gepresster Müll ist viel schwerer als loser, denn in jedem Kubikmeter steckt dann mehr davon. Darum sitzen hinten auf jeder Seite zwei Reifen."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "In der Tonne",
+      "text": "Ich bin ein alter Karton. Hier in der Tonne ist es dunkel.",
+      "view": [
+        -2.4,
+        1.3,
+        -3.4
+      ]
+    },
+    {
+      "at": 0.19,
+      "title": "Kopfüber",
+      "text": "Hui, die Tonne kippt um! Gleich falle ich hinaus.",
+      "view": [
+        -1.4,
+        1.0,
+        -3.6
+      ]
+    },
+    {
+      "at": 0.36,
+      "title": "In der Wanne",
+      "text": "Jetzt liege ich in der Wanne. Über mir geht eine Platte auf.",
+      "view": [
+        -0.6,
+        0.9,
+        -3.0
+      ]
+    },
+    {
+      "at": 0.55,
+      "title": "Die Platte schiebt",
+      "text": "Die große Platte schiebt mich vor sich her, die Schräge hinauf.",
+      "view": [
+        -0.5,
+        0.8,
+        -2.9
+      ]
+    },
+    {
+      "at": 0.7,
+      "title": "Fest gepresst",
+      "text": "Uff! Alle Luft ist raus. Jetzt bin ich ganz platt.",
+      "view": [
+        0.6,
+        0.7,
+        -3.0
+      ]
+    },
+    {
+      "at": 0.82,
+      "title": "Klappe auf",
+      "text": "Auf der Müllanlage geht hinten alles hoch. Die Wand schiebt uns hinaus.",
+      "view": [
+        -1.2,
+        1.1,
+        -4.4
+      ]
+    },
+    {
+      "at": 0.97,
+      "title": "Auf dem Haufen",
+      "text": "Plumps! Jetzt liege ich auf dem großen Haufen in der Müllanlage.",
+      "view": [
+        -1.6,
+        1.4,
+        -3.6
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "der Müll nicht gepresst wird",
+    "kid": "Dann ist überall Luft drin. Nach acht Tonnen ist das Auto schon voll.",
+    "adult": "Ungepresst nimmt derselbe Müll etwa fünfmal so viel Platz ein. Die acht Tonnen, die eben noch ein kleines Paket waren, füllen dann den ganzen Laderaum. Die Presse findet nichts mehr, das nachgibt, und dreht um. Gepresst passen hier rund vierzig Tonnen hinein, das Auto muss also viel seltener zur Müllanlage fahren."
+  }
+}

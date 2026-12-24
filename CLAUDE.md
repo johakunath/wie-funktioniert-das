@@ -66,6 +66,7 @@ finished work, not every step, to save Actions minutes.
 | What a thing must provide | `src/engine/types.ts` (`Thing`, `ThingModel`) |
 | Camera, light, shadow, tap, highlight, ride camera | `src/engine/stage.ts` |
 | Building blocks: pieces, lids, plates, cut round parts (`halves`), rods between two points (`rod`), lofts, hoses, merging | `src/engine/kit.ts` |
+| A lorry's cab and wheels, for all lorries | `src/engine/lorry.ts` |
 | Things that shine or float: glow, beam of light, flame (`plume`), smoke, clouds and stars (`Specks`) | `src/engine/light.ts` |
 | Materials, glass effect, wedge cut, liquids | `src/engine/materials.ts` |
 | What the slider positions mean | `src/engine/opening.ts` |

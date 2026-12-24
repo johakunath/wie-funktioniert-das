@@ -10,7 +10,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
 | Feuerwehrauto | Wie spritzt das so weit? | Pump plus narrow nozzle | Ride from the tank to the jet | Very high |
-| Müllauto | Wie frisst das den Müll? | A press makes big things small | The whole street in one lorry | High |
 | U-Boot | Wie kommt das wieder hoch? | Air instead of water makes it light | Dive and come up again | Medium |
 
 The order is the owner's: things from the house first, the submarine last.
@@ -109,6 +108,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] Wash the drum out with water from the tank
 - [ ] Swing the chute to the side, a second mould
 - [ ] Sound: the drum rumbles, the stones rattle
+
+**Müllauto**
+- [ ] Different bins: yellow, blue and brown, each with its own rubbish
+- [ ] Somebody rolls the containers to the lift
+- [ ] Sound: the press hums, glass clinks
 
 ## 3. The app
 
