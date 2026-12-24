@@ -201,7 +201,8 @@ export function create(kit: Kit): ThingModel {
     const s = mix(from, to, i / n);
     const [a, b] = [f(s - 0.004), f(s + 0.004)];
     const long = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1;
-    return { at: f(s), normal: [(-away * (a[1] - b[1])) / long, (-away * (b[0] - a[0])) / long * -1].map((v) => v * -1) as P2 };
+    // To the left of the way when `away` is 1, to the right when it is -1.
+    return { at: f(s), normal: [(-away * (b[1] - a[1])) / long, (away * (b[0] - a[0])) / long] };
   });
   const axle = (s: number): P2 => [chain(s).u, chain(s).y];
   const back = (s: number): P2 => rear(s);
@@ -385,8 +386,6 @@ export function create(kit: Kit): ThingModel {
   let riding: number | null = null;
   let laid = NaN;
   let colour = 0;
-  /** Which suitcase belongs to which case of the calculation. */
-  let bagOf: number[] = [];
   const m = new Matrix4();
   const set = (mesh: InstancedMesh, i: number, u: number, y: number, angle: number): void => {
     mesh.setMatrixAt(i, m.makeRotationZ(-angle).setPosition(X(u), y, 0));
@@ -432,7 +431,7 @@ export function create(kit: Kit): ThingModel {
     }
     for (const mesh of belt) mesh.instanceMatrix.needsUpdate = true;
     luggage.forEach((g, i) => {
-      const c = now.cases[bagOf.indexOf(i)];
+      const c = now.cases.find(({ bag }) => bag === i);
       g.visible = Boolean(c);
       if (!c) return;
       const p = stand(now, c);
@@ -445,27 +444,16 @@ export function create(kit: Kit): ThingModel {
   const step = (dt: number): boolean => {
     if (riding !== null) return false;
     if (calm(now, goal, wrongGoal)) return false;
-    const before = now.cases;
     now = advance(now, dt, goal, wrongGoal);
-    // Cases keep their order along the stairs, so the one that is gone can be found by its place.
-    if (now.cases.length < before.length) {
-      const left = before.map((c, i) => ({ c, bag: bagOf[i] })).filter(({ c }) => now.cases.some((n) => Math.abs(n.s - c.s) < 0.1 && n.on === c.on));
-      bagOf = left.map(({ bag }) => bag);
-    }
     arrange();
     return true;
   };
   const load = (): void => {
-    const free = bags.map((_, i) => (colour + i) % bags.length).find((i) => !bagOf.includes(i));
+    const free = bags.map((_, i) => (colour + i) % bags.length).find((i) => !now.cases.some(({ bag }) => bag === i));
     if (free === undefined) return;
-    const next = add(now, goal);
-    if (next === now) return;
-    const fresh = next.cases[next.cases.length - 1];
-    const cases = [...next.cases].sort((a, b) => a.s - b.s);
-    const at = cases.indexOf(fresh);
-    bagOf = [...bagOf.slice(0, at), free, ...bagOf.slice(at)];
-    colour = (free + 1) % bags.length;
-    now = { ...next, cases };
+    const next = add(now, goal, free);
+    if (next !== now) colour = (free + 1) % bags.length;
+    now = next;
   };
 
   /** The ride follows one step once round. It begins under the lower comb. */
@@ -509,7 +497,6 @@ export function create(kit: Kit): ThingModel {
         if (riding === null) return;
         riding = null;
         now = parked();
-        bagOf = [];
         goal = on ? 1 : 0;
         arrange();
         return;
@@ -517,7 +504,6 @@ export function create(kit: Kit): ThingModel {
       riding = t;
       wrongGoal = 0;
       now = { ...parked(), way: wayOf(t) };
-      bagOf = [];
       arrange();
     },
   };

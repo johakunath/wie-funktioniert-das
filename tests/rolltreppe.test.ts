@@ -1,4 +1,4 @@
-import { InstancedMesh, Matrix4, Vector3 } from 'three';
+import { InstancedMesh, Matrix4, Mesh, Vector3 } from 'three';
 import { describe, expect, it } from 'vitest';
 import { Kit } from '../src/engine/kit';
 import { create } from '../src/things/rolltreppe/model';
@@ -163,6 +163,27 @@ describe('the suitcase', () => {
     s = run(s, 3, 1);
     expect(M.add(s, 1).cases).toHaveLength(2);
   });
+  it('keeps its identity when many arrive at the same landing', () => {
+    let s = run(M.parked(), 1.5, 1);
+    let next = 0;
+    const seen = new Map<number, number>();
+    for (let i = 0; i < 40 * 60; i++) {
+      if (i % 60 === 0) {
+        const free = [0, 1, 2, 3].find((b) => !s.cases.some((c) => c.bag === b));
+        if (free !== undefined) [s, next] = [M.add(s, 1, free), next + 1];
+      }
+      s = M.step(s, 1 / 60, 1, 0);
+      expect(new Set(s.cases.map((c) => c.bag)).size).toBe(s.cases.length);
+      for (const c of s.cases) {
+        // No suitcase ever changes places with another one.
+        const before = seen.get(c.bag);
+        if (before !== undefined && c.s > 1) expect(Math.abs(c.s - before)).toBeLessThan(0.05);
+        seen.set(c.bag, c.s);
+      }
+      for (const b of [...seen.keys()]) if (!s.cases.some((c) => c.bag === b)) seen.delete(b);
+    }
+    expect(next).toBeGreaterThan(8);
+  });
   it('gives nearly the same result at ten and at sixty pictures a second', () => {
     const [a, b] = [60, 10].map((rate) => run(loaded(1), 6, 1, 0, () => {}, rate));
     expect(a.cases[0].s).toBeCloseTo(b.cases[0].s, 2);
@@ -192,6 +213,23 @@ describe('model', () => {
     model.setRunning(true);
     for (let i = 0; i < 120; i++) model.step(1 / 60);
     at().forEach((p, i) => expect(p.distanceTo(before[i])).toBeGreaterThan(0.2));
+  });
+  it('has its rails right beside the rollers, never inside them', () => {
+    const { kit } = make();
+    let looked = 0;
+    for (const [part, axle] of [['schiene', (s: number): [number, number] => [M.chain(s).u, M.chain(s).y]], ['stuetzschiene', (s: number): [number, number] => M.rear(s)]] as const) {
+      const way = Array.from({ length: 3000 }, (_, i) => axle((i / 3000) * M.LOOP));
+      kit.root.traverse((o) => {
+        if (!(o instanceof Mesh) || o.parent?.userData.part !== part) return;
+        const at = o.geometry.getAttribute('position');
+        for (let i = 0; i < at.count; i += 5) {
+          const [u, y] = [2.85 - at.getX(i), at.getY(i)];
+          expect(Math.min(...way.map(([a, b]) => Math.hypot(a - u, b - y)))).toBeGreaterThan(M.ROLLER - 0.002);
+          looked++;
+        }
+      });
+    }
+    expect(looked).toBeGreaterThan(200);
   });
   it('can go up, stop and go down', () => {
     const { model } = make();

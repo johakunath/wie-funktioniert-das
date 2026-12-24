@@ -170,6 +170,8 @@ export interface Case {
   on: 'steps' | 'floor' | 'gone';
   /** Seconds on the floor. */
   since: number;
+  /** Which of the suitcases it is. */
+  bag: number;
 }
 export interface Stairs {
   way: number;
@@ -187,12 +189,12 @@ export function seat(way: number, s: number): number {
   const k = Math.round((s - middle - way) / STEP);
   return way + k * STEP + middle;
 }
-/** The next free tread at the end where the steps come out. */
-export function add(s: Stairs, goal: number): Stairs {
+/** Puts a suitcase on the next free tread at the end where the steps come out. */
+export function add(s: Stairs, goal: number, bag = 0): Stairs {
   const up = goal >= 0;
   const from = seat(s.way, up ? FROM + 0.32 : TO - 0.32);
   if (s.cases.some((c) => c.on === 'steps' && Math.abs(c.s - from) < 0.36)) return s;
-  return { ...s, cases: [...s.cases, { s: from, v: s.speed, on: 'steps', since: 0 }] };
+  return { ...s, cases: [...s.cases, { s: from, v: s.speed, on: 'steps', since: 0, bag }] };
 }
 const LINGER = 2.2;
 export const LEAVE = 0.6;
@@ -211,6 +213,7 @@ function tick(s: Stairs, dt: number, goal: number, wrongGoal: number): Stairs {
   const cases: Case[] = [];
   for (const c of s.cases) {
     let { s: at, v, on, since } = c;
+    const { bag } = c;
     if (on === 'steps') {
       const slope = tilt(at, smooth(0, 1, wrong));
       const pull = -G * Math.sin(slope);
@@ -231,7 +234,7 @@ function tick(s: Stairs, dt: number, goal: number, wrongGoal: number): Stairs {
       at += v * dt;
       if (since > LINGER + LEAVE) on = 'gone';
     }
-    if (on !== 'gone') cases.push({ s: at, v, on, since });
+    if (on !== 'gone') cases.push({ s: at, v, on, since, bag });
   }
   // Two cases do not fit into each other.
   cases.sort((a, b) => a.s - b.s);
