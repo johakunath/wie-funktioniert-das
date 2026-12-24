@@ -90,6 +90,8 @@ export interface ThingModel {
   pathAt(s: number, out: Vector3): Vector3;
   /** Bring the machine into the state that belongs to this place on the path; null ends the ride. */
   ride(s: number | null): void;
+  /** Things that fly: how far they have left the floor, in scene units (the camera comes along), and how dark the sky is, 0 to 1. */
+  around?(): { rise: number; dark: number };
   /** Points that should not leave the picture while the machine moves. */
   keepInView?(): [number, number, number][];
   /** Tapping a part may also work it (the flush button). */

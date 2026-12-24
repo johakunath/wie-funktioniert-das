@@ -66,7 +66,7 @@ finished work, not every step, to save Actions minutes.
 | What a thing must provide | `src/engine/types.ts` (`Thing`, `ThingModel`) |
 | Camera, light, shadow, tap, highlight, ride camera | `src/engine/stage.ts` |
 | Building blocks: pieces, lids, plates, cut round parts (`halves`), rods between two points (`rod`), lofts, hoses, merging | `src/engine/kit.ts` |
-| Things that shine: glow, beam of light | `src/engine/light.ts` |
+| Things that shine or float: glow, beam of light, flame (`plume`), smoke, clouds and stars (`Specks`) | `src/engine/light.ts` |
 | Materials, glass effect, wedge cut, liquids | `src/engine/materials.ts` |
 | What the slider positions mean | `src/engine/opening.ts` |
 | The ride: pace, stops | `src/engine/ride.ts` |
@@ -94,6 +94,8 @@ The engine must never import from `src/things/`, and things never import from ea
   gets warm; a test catches that.
 - **Ride.** `ride(s)` puts the machine into the state that belongs to that point of the path. It must work
   forwards and backwards, because the drop can be dragged.
+- **Leaving the floor.** A thing that flies returns `around()`: how far it has risen (camera and light come along) and how dark
+  the sky is. The Rakete is the only one so far.
 - `window.machine` exposes `stage`, `model`, `open(slider)`, `setRunning`, `setExperiment`, `startRide`, `select`
   for scripts and tests.
 

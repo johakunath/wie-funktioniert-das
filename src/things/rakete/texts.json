@@ -1,0 +1,161 @@
+{
+  "parts": {
+    "flamme": {
+      "name": "Heißes Gas",
+      "kid": "Das Gas saust nach unten und schiebt die Rakete nach oben.",
+      "adult": "Das ist der ganze Trick: Was nach unten geschleudert wird, drückt nach oben zurück. Es ist wie bei einem Luftballon, den man loslässt. Hier sind es über zweieinhalb Tonnen Gas in jeder Sekunde, mit etwa zweieinhalb Kilometern pro Sekunde. Die Rakete stößt sich dabei nicht von der Luft ab. Im Weltall, ganz ohne Luft, schiebt sie sogar etwas stärker."
+    },
+    "duese": {
+      "name": "Düse",
+      "kid": "Die Düse macht das Gas richtig schnell.",
+      "adult": "Zuerst wird es eng, dann weit wie eine Glocke. An der engsten Stelle erreicht das Gas Schallgeschwindigkeit, dahinter dehnt es sich aus und wird noch viel schneller. Bei echten Triebwerken fließt oft kalter Treibstoff durch feine Röhrchen in der Wand, damit sie nicht schmilzt. Das ist hier nicht gezeigt."
+    },
+    "brennkammer": {
+      "name": "Brennkammer",
+      "kid": "Hier brennt es, heißer als in jedem Ofen.",
+      "adult": "Über 3000 Grad heiß wird das Gas, und es steht unter einem Druck wie tief unten im Meer. Kerosin und Sauerstoff verbrennen in wenigen Tausendstelsekunden. Heraus kann das Gas nur nach unten, durch die enge Stelle."
+    },
+    "einspritz": {
+      "name": "Einspritzplatte",
+      "kid": "Wie eine Dusche: Hier spritzen Treibstoff und Sauerstoff durch kleine Löcher.",
+      "adult": "Je feiner die Tropfen sind, desto schneller und gleichmäßiger brennen sie. Eine echte Platte hat Hunderte oder Tausende Löcher. Die Form dieser Platte zu finden, war bei großen Triebwerken eine der schwersten Aufgaben."
+    },
+    "pumpe": {
+      "name": "Pumpe",
+      "kid": "Die Pumpe ist riesig stark. Sie drückt den Treibstoff in die Brennkammer.",
+      "adult": "Drei Räder sitzen auf einer Welle. Das untere wird von heißem Gas gedreht, die beiden oberen pumpen Sauerstoff und Kerosin. In echt dreht sie sich mehrere Tausend Mal in der Minute. Ein solcher Motor leistet so viel wie viele Lokomotiven zusammen."
+    },
+    "leitung": {
+      "name": "Leitungen",
+      "kid": "Blau ist der Sauerstoff, gelb ist das Kerosin.",
+      "adult": "Der Sauerstoff kommt aus dem oberen Tank. Seine Leitung führt mitten durch den Kerosintank. Die Farben sind nur zum Unterscheiden da."
+    },
+    "ventil": {
+      "name": "Ventile",
+      "kid": "Die Ventile sind wie Wasserhähne. Auf heißt: los!",
+      "adult": "Sie öffnen beim Start in einer genau festgelegten Reihenfolge und schließen, wenn der Tank leer ist. Mit dem Regler machst du sie weiter auf oder zu. Viele echte Triebwerke lassen sich nicht so fein regeln."
+    },
+    "kerosin": {
+      "name": "Kerosintank",
+      "kid": "Hier ist der Treibstoff drin. Er ist so ähnlich wie bei einem Flugzeug.",
+      "adult": "Kerosin allein brennt nicht, es braucht Sauerstoff dazu. In der ersten Stufe sind hier über 110 Tonnen davon. Fast die ganze Rakete ist Tank: Von 500 Tonnen beim Start sind 460 Tonnen Treibstoff und Sauerstoff."
+    },
+    "sauerstoff": {
+      "name": "Sauerstofftank",
+      "kid": "Feuer braucht Luft. Im Weltall gibt es keine, darum nimmt die Rakete Sauerstoff mit.",
+      "adult": "Der Sauerstoff ist flüssig, denn als Gas würde er nie in den Tank passen. Dafür muss er sehr kalt sein, unter minus 183 Grad. Deshalb dampfen und bereifen echte Raketen vor dem Start."
+    },
+    "huelle": {
+      "name": "Hülle",
+      "kid": "Die Hülle ist dünn wie ein Brett, damit die Rakete leicht bleibt.",
+      "adult": "Bei den Tanks ist die Tankwand selbst die Außenwand. Jedes gesparte Kilogramm darf stattdessen als Nutzlast mitfliegen. Der Druck im Tank hilft, die dünne Wand steif zu halten."
+    },
+    "trennstelle": {
+      "name": "Trennstelle",
+      "kid": "Klack! Hier geht die Rakete auseinander, wenn der untere Teil leer ist.",
+      "adult": "Klammern halten beide Teile zusammen. Zum Trennen gehen sie auf, und Federn oder Druckzylinder schieben die leere Stufe weg. Im dunklen Ring darüber versteckt sich das zweite Triebwerk. Der Knopf zum Abwerfen geht erst, wenn die Rakete fliegt."
+    },
+    "computer": {
+      "name": "Bordcomputer",
+      "kid": "Der Computer lenkt die Rakete. Niemand sitzt am Steuer.",
+      "adult": "Er misst viele Male in der Sekunde Lage und Geschwindigkeit und schwenkt dafür das Triebwerk ein wenig. Ohne diese Lenkung würde die Rakete umkippen, wie ein Besenstiel, den man auf der Hand balanciert."
+    },
+    "spitze": {
+      "name": "Spitze",
+      "kid": "Die Spitze schützt den Satelliten vor dem Wind. Oben klappt sie auf.",
+      "adult": "In der Luft ist der Fahrtwind gewaltig. Über 100 Kilometern Höhe gibt es fast keine Luft mehr, dann ist die Schale nur noch Gewicht und wird abgeworfen."
+    },
+    "satellit": {
+      "name": "Satellit",
+      "kid": "Das ist das Paket! Der Satellit bleibt oben und faltet seine Flügel aus.",
+      "adult": "Die blauen Flügel machen Strom aus Sonnenlicht. Oben bleibt er nur, weil er sehr schnell seitwärts fliegt, fast 8 Kilometer in jeder Sekunde: Er fällt ständig um die Erde herum. Eine echte Rakete neigt sich darum bald nach dem Start zur Seite. Hier fliegt sie nur geradeaus nach oben, damit du alles siehst."
+    },
+    "blei": {
+      "name": "Klotz aus Blei",
+      "kid": "So ein schwerer Klotz! Er wiegt so viel wie 40 Elefanten.",
+      "adult": "Der Würfel ist etwa 2,7 Meter hoch und wiegt 230 Tonnen. Echte Raketen dieser Größe tragen nur einen kleinen Teil davon in den Weltraum."
+    },
+    "hoehe": {
+      "name": "Höhenmesser",
+      "kid": "Der gelbe Zeiger klettert: Haus, Wolke, Flugzeug, Weltall!",
+      "adult": "Von Strich zu Strich wird es zehnmal so hoch. Das Haus steht knapp über dem Boden, Wolken bei etwa 2 Kilometern, Flugzeuge bei 11. Bei 100 Kilometern beginnt nach üblicher Zählung der Weltraum, eine Raumstation fliegt bei etwa 400."
+    },
+    "rampe": {
+      "name": "Startrampe",
+      "kid": "Hier steht die Rakete. Durch das Loch kann das Feuer nach unten weg.",
+      "adult": "Unter dem Loch steht ein Keil, der das heiße Gas zur Seite lenkt. Sonst würde es zurückprallen und die Rakete beschädigen. In echt spritzt dabei viel Wasser, darum sieht man beim Start so viel weißen Dampf."
+    },
+    "turm": {
+      "name": "Startturm",
+      "kid": "Der Turm hält die Rakete fest und füllt die Tanks. Dann klappt er die Arme weg.",
+      "adult": "Über die Arme laufen Schläuche und Kabel. Der kalte Sauerstoff wird bis kurz vor dem Start nachgefüllt, weil ständig etwas verdampft."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Im Tank",
+      "text": "Wir sind ein Tropfen Treibstoff. Gleich geht es los!",
+      "view": [
+        0.3,
+        0.25,
+        -1.9
+      ]
+    },
+    {
+      "at": 0.27,
+      "title": "In der Pumpe",
+      "text": "Hui, die Pumpe wirbelt uns herum und drückt uns weiter.",
+      "view": [
+        -0.15,
+        0.12,
+        -0.85
+      ]
+    },
+    {
+      "at": 0.45,
+      "title": "Durch die Dusche",
+      "text": "Wir spritzen durch ein kleines Loch. Hier wartet schon der Sauerstoff.",
+      "view": [
+        0.1,
+        0.12,
+        -0.75
+      ]
+    },
+    {
+      "at": 0.57,
+      "title": "Es brennt",
+      "text": "Jetzt sind wir heißes Gas und brauchen ganz viel Platz.",
+      "view": [
+        0.15,
+        0.1,
+        -0.9
+      ]
+    },
+    {
+      "at": 0.67,
+      "title": "Durch die Engstelle",
+      "text": "Hier ist es eng. Danach sausen wir los, schneller als ein Flugzeug!",
+      "view": [
+        0.15,
+        0.05,
+        -1.1
+      ]
+    },
+    {
+      "at": 0.87,
+      "title": "Wir runter, Rakete rauf",
+      "text": "Wir fliegen nach unten, und die Rakete fliegt nach oben!",
+      "view": [
+        0.6,
+        1.0,
+        -4.6
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "die Rakete viel zu schwer ist",
+    "kid": "Oben liegt ein Klotz aus Blei. Es brennt, aber die Rakete steht. Warte mal ab!",
+    "adult": "Mit dem Klotz wiegt die Rakete 730 Tonnen, das Triebwerk hebt beim Start aber nur etwa 690. Also bleibt sie stehen und verbrennt Treibstoff, fast drei Tonnen in jeder Sekunde. Nach ungefähr 15 Sekunden, hier im Zeitraffer, ist sie leicht genug und hebt doch noch ab, aber sehr langsam. Weit kommt sie so nicht."
+  }
+}
