@@ -4,9 +4,9 @@ For the owner and for the next AI session. Plain language, newest state only.
 
 ## Where we are (24 December 2026)
 
-Sixteen things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
+Seventeen things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
 Reißverschluss, Aufzug, Automotor, Waschmaschine, Rakete,
-Martinshorn, Staubsauger, Kühlschrank, Pendeluhr, Klavier, Dampflok**.
+Martinshorn, Staubsauger, Kühlschrank, Pendeluhr, Klavier, Dampflok, Betonmischer**.
 The app runs in the browser, can be installed on the tablet and then works without internet.
 
 The look was chosen from three proposals: a museum model (A), which turns to glass in the middle of the slider (B).
@@ -50,6 +50,8 @@ The look was chosen from three proposals: a museum model (A), which turns to gla
     Cut it open to see the hammers jump. The pedal lets everything ring. Without the let-off it only goes "plopp".
 20. **Dampflok**: give steam with the slide. Cut it open and watch the cylinder with "Langsam": yellow steam pushes, grey steam leaves, tsch!
     "Vor und zurück" lifts the block in the link, and the engine brakes and turns round by itself. Without a fire the pressure falls.
+21. **Betonmischer**: cut the drum open and move "Rein oder raus". To the left the spiral pulls the concrete in, to the right it pushes it
+    uphill and out into the mould. "Beton holen" fills it up again. When the drum stands still, the concrete becomes one hard lump.
 
 To install it: in Chrome open the menu, then "Zum Startbildschirm hinzufügen".
 

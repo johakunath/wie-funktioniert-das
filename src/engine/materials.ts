@@ -36,6 +36,13 @@ interface Shell {
 /** Angle in radians that is cut out of a round part, towards the viewer (-z). The part's axis is x. */
 export interface Wedge {
   angle: IUniform<number>;
+  /** How far the part itself is turned about x: the gap keeps facing the viewer. */
+  turn?: IUniform<number>;
+}
+/** Is this place of the part, in its own frame, inside the gap? */
+export function inWedge({ angle, turn }: Wedge, y: number, z: number): boolean {
+  const [c, s] = [Math.cos(turn?.value ?? 0), Math.sin(turn?.value ?? 0)];
+  return Math.abs(Math.atan2(y * c - z * s, -(y * s + z * c))) < angle.value / 2;
 }
 
 /**
@@ -156,9 +163,10 @@ export class Palette {
 export function withWedge(material: MeshPhysicalMaterial, wedge: Wedge): MeshPhysicalMaterial {
   return patched(material, 'wedge', (shader) => {
     shader.uniforms.uWedge = wedge.angle;
+    shader.uniforms.uTurn = wedge.turn ?? { value: 0 };
     shader.vertexShader = shader.vertexShader
-      .replace('#include <common>', '#include <common>\nvarying vec2 vAround;')
-      .replace('#include <begin_vertex>', '#include <begin_vertex>\nvAround = position.yz;');
+      .replace('#include <common>', '#include <common>\nuniform float uTurn;\nvarying vec2 vAround;')
+      .replace('#include <begin_vertex>', '#include <begin_vertex>\nvAround = vec2(position.y * cos(uTurn) - position.z * sin(uTurn), position.y * sin(uTurn) + position.z * cos(uTurn));');
     shader.fragmentShader = shader.fragmentShader
       .replace('#include <common>', '#include <common>\nuniform float uWedge;\nvarying vec2 vAround;')
       .replace('void main() {', 'void main() {\nif (abs(atan(vAround.x, -vAround.y)) < uWedge * 0.5) discard;');

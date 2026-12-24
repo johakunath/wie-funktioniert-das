@@ -1,0 +1,151 @@
+{
+  "parts": {
+    "trommel": {
+      "name": "Trommel",
+      "kid": "In der großen Trommel liegt der Beton. Sie dreht sich fast immer.",
+      "adult": "Die Trommel liegt schräg, hinten höher als vorne. Der Beton sammelt sich deshalb vorne unten, und die Öffnung hinten bleibt frei. Solange sie sich dreht, bleibt der Beton weich und gut gemischt. Hier liegen am Anfang drei Kubikmeter darin, das sind rund sieben Tonnen. Mehr als doppelt so viel hätte Platz."
+    },
+    "spirale": {
+      "name": "Spirale",
+      "kid": "Die Spirale schiebt den Beton. Andersherum gedreht schiebt sie ihn hinaus.",
+      "adult": "An der Wand der Trommel sitzen zwei Bleche, die sich wie eine Schraube nach hinten winden. Dreht sich die Trommel, wandern die Bleche unten scheinbar nach vorne und nehmen den Beton mit. Dreht sie sich andersherum, wandern sie nach hinten und schieben ihn bergauf zur Öffnung. Das Prinzip heißt archimedische Schraube."
+    },
+    "beton": {
+      "name": "Beton",
+      "kid": "Beton ist grauer Matsch. Später wird er hart wie Stein.",
+      "adult": "Beton besteht aus Sand, Kies, Zement und Wasser. Er trocknet nicht einfach, sondern der Zement verbindet sich chemisch mit dem Wasser und wird dabei fest. Deshalb wird Beton sogar unter Wasser hart. Nach dem Mischen bleibt nur begrenzt Zeit, üblich sind etwa anderthalb Stunden."
+    },
+    "antrieb": {
+      "name": "Antrieb",
+      "kid": "Dieser starke Motor dreht die schwere Trommel.",
+      "adult": "Der Motor des Lastwagens treibt eine Pumpe an, die Öl durch Schläuche drückt. Das Öl dreht hier den Hydraulikmotor. Ein Getriebe macht daraus eine langsame, sehr kräftige Drehung. So kann sich die Trommel auch drehen, wenn der Lastwagen steht."
+    },
+    "rollen": {
+      "name": "Rollen",
+      "kid": "Auf diesen Rollen liegt die Trommel und dreht sich leicht.",
+      "adult": "Vorne hält das Getriebe die Trommel fest, hinten liegt sie mit einem glatten Ring auf zwei Rollen. So trägt der Rahmen das ganze Gewicht, und trotzdem lässt sich die Trommel drehen. Die Rollen sind klein und drehen sich deshalb viel schneller als die Trommel."
+    },
+    "trichter": {
+      "name": "Trichter",
+      "kid": "Hier oben kommt der Beton hinein.",
+      "adult": "Im Betonwerk fährt der Lastwagen unter ein Rohr, und der Beton fällt in den Trichter. Der Trichter lenkt ihn in die Öffnung der Trommel. Dabei muss sich die Trommel schnell in Mischrichtung drehen, sonst staut sich der Beton an der Öffnung."
+    },
+    "rutsche": {
+      "name": "Rutsche",
+      "kid": "Über die Rutsche läuft der Beton dorthin, wo man ihn braucht.",
+      "adult": "Der Beton fällt über den Rand der Trommel in die Rutsche und läuft von allein bergab. Die Rutsche lässt sich schwenken und verlängern. Ist die Baustelle weiter weg oder höher, hilft eine Betonpumpe."
+    },
+    "schalung": {
+      "name": "Schalung",
+      "kid": "Das ist die Form für den Beton. Hier wird er hart.",
+      "adult": "Eine Schalung ist eine Form aus Brettern oder Platten. Der weiche Beton füllt sie aus, wird fest und behält die Form, wenn die Bretter wieder weg sind. Meist liegen Stäbe aus Stahl darin, weil Beton Druck gut aushält, Zug aber schlecht."
+    },
+    "silo": {
+      "name": "Rohr vom Betonwerk",
+      "kid": "Aus diesem Rohr fällt frischer Beton.",
+      "adult": "Im Betonwerk werden Sand, Kies, Zement und Wasser genau abgewogen. Dann fallen sie von oben in den Trichter des Lastwagens. In manchen Werken mischt eine Maschine vor, in anderen mischt erst die Trommel des Lastwagens."
+    },
+    "fahrerhaus": {
+      "name": "Fahrerhaus",
+      "kid": "Hier sitzt der Fahrer und lenkt.",
+      "adult": "Im Fahrerhaus sitzt der Fahrer, darunter liegt der Motor des Lastwagens. Hinten am Wagen gibt es noch einmal Hebel für die Trommel. So kann der Fahrer beim Ausladen neben der Rutsche stehen und zusehen."
+    },
+    "rahmen": {
+      "name": "Rahmen",
+      "kid": "Der Rahmen trägt alles.",
+      "adult": "Zwei lange Stahlträger tragen Fahrerhaus, Trommel und Tank. Der volle Lastwagen wiegt mehr als sein Beton allein, bei großen sind zusammen etwa zweiunddreißig Tonnen erlaubt. Darum hat er vier Achsen."
+    },
+    "raeder": {
+      "name": "Räder",
+      "kid": "Viele Räder teilen sich das schwere Gewicht.",
+      "adult": "Je mehr Räder ein Lastwagen hat, desto weniger drückt jedes einzelne auf die Straße. Hinten sitzen auf jeder Seite zwei Reifen nebeneinander. Die beiden vorderen Achsen lenken."
+    },
+    "wassertank": {
+      "name": "Wassertank",
+      "kid": "Mit diesem Wasser wird die Trommel sauber gespült.",
+      "adult": "Was in der Trommel bleibt, würde hart werden und festkleben. Darum spült der Fahrer sie nach dem Ausladen mit Wasser aus. Dafür hat der Lastwagen einen eigenen Tank."
+    },
+    "leiter": {
+      "name": "Leiter",
+      "kid": "Auf der Leiter klettert man hoch und schaut in die Trommel.",
+      "adult": "Von der Leiter aus sieht der Fahrer durch den Trichter in die Trommel. So prüft er, ob der Beton gut gemischt ist, und kann den Trichter abspülen. Hinaufsteigen darf er nur, wenn der Lastwagen steht."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Von oben hinein",
+      "text": "Ich bin ein Kieselstein. Plumps, ich falle in den Trichter!",
+      "view": [
+        -2.6,
+        1.0,
+        -4.6
+      ]
+    },
+    {
+      "at": 0.14,
+      "title": "Hinter den Rand",
+      "text": "Jetzt bin ich in der Trommel. Die Spirale fängt mich.",
+      "view": [
+        -1.2,
+        0.7,
+        -3.0
+      ]
+    },
+    {
+      "at": 0.28,
+      "title": "Hinein geschoben",
+      "text": "Die Spirale schiebt mich nach unten. Zurück kann ich nicht.",
+      "view": [
+        -0.5,
+        0.6,
+        -3.0
+      ]
+    },
+    {
+      "at": 0.44,
+      "title": "Gut gemischt",
+      "text": "Oben fließt der Beton zurück. Wir fahren immer im Kreis.",
+      "view": [
+        0.7,
+        0.8,
+        -3.0
+      ]
+    },
+    {
+      "at": 0.6,
+      "title": "Andersherum",
+      "text": "Halt! Die Trommel dreht sich andersherum. Jetzt schiebt sie mich hoch.",
+      "view": [
+        0.5,
+        0.6,
+        -3.1
+      ]
+    },
+    {
+      "at": 0.82,
+      "title": "Über den Rand",
+      "text": "Ich bin oben und falle über den Rand hinaus.",
+      "view": [
+        -1.2,
+        0.7,
+        -3.2
+      ]
+    },
+    {
+      "at": 0.97,
+      "title": "In die Form",
+      "text": "Hier bleibe ich liegen. Bald ist alles hart wie Stein.",
+      "view": [
+        -1.3,
+        1.7,
+        -3.6
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "die Trommel stehen bleibt",
+    "kid": "Dann wird der Beton in der Trommel hart. Er kommt nicht mehr heraus.",
+    "adult": "Frischer Beton wird nach einigen Stunden fest, bei Hitze schneller. Solange die Trommel dreht, bleibt er gleichmäßig gemischt und lässt sich noch ausladen. Bleibt sie zu lange stehen, wird aus der Ladung ein einziger Klotz, der sich nur noch mitdreht. Dann muss jemand hineinklettern und ihn mit einem Presslufthammer herausbrechen. Hier vergehen die Stunden in wenigen Sekunden."
+  }
+}

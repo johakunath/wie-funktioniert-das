@@ -48,6 +48,8 @@
     finger: '<path d="M16 22V8a3.500 3.500 0 0 1 7 0v10l7 2c2.500.700 4 2.500 4 5v4c0 5-3 9-9 9s-8-3-10-7l-4-7c-1.500-3 2-5 4-3z"/>',
     steam: '<path d="M8 34h26M12 34V22h18v12"/><path d="M15 16c-3-3 3-5 0-9M21 16c-3-3 3-5 0-9M27 16c-3-3 3-5 0-9"/>',
     turnback: '<path d="M6 14h26M25 7l7 7-7 7"/><path d="M36 28H10M17 21l-7 7 7 7"/>',
+    spiral: '<path d="M5 13h32M5 29h32"/><path d="M9 29l7-16M18 29l7-16M27 29l7-16"/><path d="M12 6H5m3-3L5 6l3 3M30 36h7m-3-3l3 3-3 3"/>',
+    silo: '<path d="M12 4h18v9l-6 7h-6l-6-7z"/><path class="fill" d="M18 24h6v4h-6zM15 31h12v3H15zM11 37h20v3H11z"/>',
     whistle: '<path class="fill" d="M16 14h10v22H16zM14 38h14v3H14z"/><path d="M18 9h6M30 16l6-4M30 21h7M12 16l-6-4M12 21H5"/>',
     stage: '<path d="M16 18v-6c0-4 2.500-7 5-9 2.500 2 5 5 5 9v6z"/><path class="fill" d="M16 25h10v9l2.500 4h-15l2.500-4z"/><path d="M33 23v10M30 30l3 3.500 3-3.500"/>',
     turn: '<path stroke-width="3" d="M34 14a15 15 0 1 0 2 9"/><path stroke-width="3" d="M36 6v9h-9"/>',
