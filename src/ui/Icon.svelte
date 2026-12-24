@@ -24,6 +24,8 @@
     pedal: '<circle cx="14" cy="27" r="8"/><circle class="fill" cx="14" cy="27" r="2.500"/><path stroke-width="4" d="M14 27 30 13"/><path stroke-width="4.500" d="M23 9.500h14"/>',
     zip: '<path d="M12 4c0 8 6 9 6 16v18M30 4c0 8-6 9-6 16v18"/><path stroke-width="3" d="M18 26h3M21 30h3M18 34h3"/><path class="fill" d="M21 9l5 9h-10z"/>',
     tug: '<path stroke-width="3" d="M15 21H4M9 15l-6 6 6 6M27 21h11M33 15l6 6-6 6"/><path d="M21 8v26" stroke-dasharray="4 4"/>',
+    lift: '<path d="M10 5h22v32H10zM21 5v32"/><path class="fill" d="M15.500 14l3 5h-6zM26.500 28l3-5h-6z"/>',
+    people: '<circle class="fill" cx="15" cy="11" r="4.500"/><path class="fill" d="M8 35c0-11 2-17 7-17s7 6 7 17z"/><circle cx="29" cy="15" r="3.500"/><path d="M26 35h9c0-9-2-13-6-13-1.500 0-2.700.600-3.600 1.800"/>',
     turn: '<path stroke-width="3" d="M34 14a15 15 0 1 0 2 9"/><path stroke-width="3" d="M36 6v9h-9"/>',
   };
   export type IconName = keyof typeof ICONS;

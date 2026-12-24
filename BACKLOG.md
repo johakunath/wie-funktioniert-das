@@ -9,7 +9,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Aufzug | Fällt der runter? | A counterweight helps lift | Take it away, the motor struggles | Medium |
 | Martinshorn | Woher kommt das Tatütata? | Trembling air is sound | See the tremble in slow motion | Medium, check first how the horn makes its sound |
 | Waschmaschine | Warum dreht die so schnell? | Water escapes through the holes | Look inside while it spins | Medium |
 | Rakete | Warum fliegt die hoch? | Gas down pushes the rocket up | Drop the empty stage | Medium |
@@ -18,11 +17,10 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 Suggested order, so that each one brings a new idea and the engine grows step by step:
 
-1. **Aufzug**: ropes and weights
-2. **Automotor**: the big one, crank and pistons
-3. **Waschmaschine**, **Rakete**, **Martinshorn**, then **Feuerwehrauto** as the showpiece
+1. **Automotor**: the big one, crank and pistons
+2. **Waschmaschine**, **Rakete**, **Martinshorn**, then **Feuerwehrauto** as the showpiece
 
-Between two new things, take one point from section 2.
+Points from section 2 come in between only where it makes sense. New things have priority.
 
 Parked: Wärmepumpe (too abstract for now, later together with the fridge), Flugzeug (lift is hard to show truthfully).
 Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Fossil, Vulkan (nothing to work by hand).
@@ -61,6 +59,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] Put the pin into the box yourself before closing
 - [ ] A missing tooth: the zip pops open there
 - [ ] The coil zip of trousers next to it
+
+**Aufzug**
+- [ ] Buttons for the floors in the car, and a floor display
+- [ ] Something in the doorway: the doors open again
+- [ ] Power cut: the brake closes by itself
 
 ## 3. The app
 

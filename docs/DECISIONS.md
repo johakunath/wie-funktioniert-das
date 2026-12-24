@@ -4,6 +4,7 @@ Short, newest first. Add a line when something is decided that a later session m
 
 | Date | Decision | Why |
 | --- | --- | --- |
+| 2026-12-24 | Lift: without the counterweight the ropes slip and the clamps catch the car | The backlog said "the motor struggles". That would be wrong: the ropes only hold by friction. It also answers "Fällt der runter?" |
 | 2026-12-24 | Content first: build many things now, playtest later | The owner's choice. Replaces the first rule "no second thing before the first is really good". The quality bar per thing stays |
 | 2026-12-24 | GitHub Pages from the start instead of a single-file artifact | The owner wants to test and continue there |
 | 2026-12-24 | Launch with Bagger, Klospülung, Türschloss | Three different ideas: pressure, water level, matching shapes |
