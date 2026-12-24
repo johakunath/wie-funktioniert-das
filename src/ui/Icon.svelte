@@ -40,6 +40,9 @@
     tipout: '<path d="M12 6l20 6-4 14-20-6z"/><path class="fill" d="M8 27h3v3H8zM15 31h3v3h-3zM7 35h3v3H7zM22 34h3v3h-3zM30 32h3v3h-3zM14 38h3v3h-3z"/>',
     door: '<path d="M22 6h14v31H22zM22 18h14"/><path class="fill" d="M22 6L7 10v31l15-4z"/><path stroke="var(--on-dark, #fff)" d="M11 20v7"/>',
     pot: '<path class="fill" d="M9 21h24v12a4 4 0 0 1-4 4H13a4 4 0 0 1-4-4z"/><path d="M5 24h4M33 24h4M15 16c-3-3 2-5 0-9M21 16c-3-3 2-5 0-9M27 16c-3-3 2-5 0-9"/>',
+    pendulum: '<path d="M12 5h18M21 5l8 24"/><circle class="fill" cx="30" cy="32" r="6"/><path d="M21 5l-8 24" stroke-dasharray="3 4"/><path d="M8 33l-3 3M8 39l-3-3"/>',
+    bob: '<path d="M21 4v34"/><circle class="fill" cx="21" cy="21" r="6.500"/><path d="M33 14V6l-3.500 3.500M33 6l3.500 3.500M33 28v8l-3.500-3.500M33 36l3.500-3.500"/>',
+    chain: '<rect x="14" y="3" width="8" height="13" rx="4"/><rect x="14" y="13" width="8" height="13" rx="4"/><circle cx="18" cy="31" r="5.500"/><path stroke-width="3" d="M32 12v18M26.500 25l5.500 6 5.500-6"/>',
     stage: '<path d="M16 18v-6c0-4 2.500-7 5-9 2.500 2 5 5 5 9v6z"/><path class="fill" d="M16 25h10v9l2.500 4h-15l2.500-4z"/><path d="M33 23v10M30 30l3 3.500 3-3.500"/>',
     turn: '<path stroke-width="3" d="M34 14a15 15 0 1 0 2 9"/><path stroke-width="3" d="M36 6v9h-9"/>',
   };

@@ -98,7 +98,7 @@ The engine must never import from `src/things/`, and things never import from ea
 - **Leaving the floor.** A thing that flies returns `around()`: how far it has risen (camera and light come along) and how dark
   the sky is. The Rakete is the only one so far.
 - **Sound.** A thing that can be heard returns `sound()`: tones with their pitch and strength. It must be silent until somebody
-  taps a control, stop by itself, and stay silent on the ride. The mute button on the shelf covers it. So far: Martinshorn.
+  taps a control, stop by itself, and stay silent on the ride. The mute button on the shelf covers it. So far: Martinshorn, Pendeluhr (`knock`: something hard that is hit).
 - **During the ride** the drop waits while its sentence is read. `step(dt)` goes on being called: return false to stand still,
   or keep the thing alive around the drop (Martinshorn).
 - `window.machine` exposes `stage`, `model`, `open(slider)`, `setRunning`, `setExperiment`, `startRide`, `select`
