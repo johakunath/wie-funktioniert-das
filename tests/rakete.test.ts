@@ -115,6 +115,17 @@ describe('flight', () => {
     // The block fits under the nose.
     expect(Math.cbrt(M.LOAD.lead / M.DENSE.lead)).toBeLessThan(3);
   });
+  it('with the lead: burns the same fuel and lifts at the same moment on a slow tablet', () => {
+    const lift = (rate: number): number => {
+      let s = M.parked(true);
+      let i = 0;
+      for (; i < 20 * rate && s.h <= 0; i++) s = M.step(s, 1 / rate, 1);
+      return i / rate;
+    };
+    const quick = lift(60);
+    expect(quick).toBeGreaterThan(2);
+    for (const rate of [30, 20]) expect(Math.abs(lift(rate) - quick), `${rate} pictures`).toBeLessThan(0.15);
+  });
   it('is the same with few or many pictures a second', () => {
     const a = run(M.parked(), 10, 1);
     let b = M.parked();

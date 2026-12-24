@@ -137,7 +137,7 @@ export function step(now: Flight, dt: number, slide: number, split = false): Fli
     // On its feet the table carries what the engine does not.
     if (s.h <= 0 && a <= 0) {
       s.v = 0;
-      break;
+      continue;
     }
     s.v += a * t;
     // It comes down as gently as with a parachute.
@@ -147,7 +147,6 @@ export function step(now: Flight, dt: number, slide: number, split = false): Fli
       if (s.stage === 2) return { ...parked(s.heavy), throttle: s.throttle };
       s.h = 0;
       s.v = 0;
-      break;
     }
   }
   if (s.stage === 2 && s.open < 0 && s.h > NOSE_OFF && s.since > 3.5) s.open = 0;
