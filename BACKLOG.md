@@ -9,7 +9,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Rolltreppe | Wo gehen die Stufen hin? | The steps go round in a circle and lie flat at the ends | Ride once round, upside down below | Medium |
 | Nähmaschine | Wie hält der Faden? | A hook leads the upper thread round the lower one | Watch one stitch in slow motion | High |
 | Toaster | Warum springt das Brot hoch? | A magnet holds, a spring waits | Toast jumps out | Low |
 | Windrad | Wie macht Wind Strom? | Wind turns magnets, magnets move the current | Turn the head into the wind, lamps light up | Medium |
@@ -128,6 +127,12 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] Hydroplanes that work while driving, and hovering with the regulating tank
 - [ ] Somebody sits inside and looks out of the window. A wreck or a chest on the ground
 - [ ] Sound: hiss of the flaps, bubbling
+
+**Rolltreppe**
+- [ ] Somebody stands on it, and a pram that belongs into the lift
+- [ ] Second experiment: the comb is missing, a scarf gets pulled in
+- [ ] The emergency stop button, with the brake that grips
+- [ ] The drive of the handrail
 
 ## 3. The app
 

@@ -14,6 +14,7 @@ import feuerwehrauto from './feuerwehrauto';
 import pendeluhr from './pendeluhr';
 import rakete from './rakete';
 import reissverschluss from './reissverschluss';
+import rolltreppe from './rolltreppe';
 import staubsauger from './staubsauger';
 import taschenlampe from './taschenlampe';
 import tuerschloss from './tuerschloss';
@@ -21,4 +22,4 @@ import uboot from './uboot';
 import waschmaschine from './waschmaschine';
 
 /** The shelf, in order. A new thing is one folder plus one line here. */
-export const THINGS: Thing[] = [bagger, klospuelung, tuerschloss, taschenlampe, fahrradgang, reissverschluss, aufzug, automotor, waschmaschine, rakete, martinshorn, staubsauger, kuehlschrank, pendeluhr, klavier, dampflok, betonmischer, muellauto, feuerwehrauto, uboot];
+export const THINGS: Thing[] = [bagger, klospuelung, tuerschloss, taschenlampe, fahrradgang, reissverschluss, aufzug, automotor, waschmaschine, rakete, martinshorn, staubsauger, kuehlschrank, pendeluhr, klavier, dampflok, betonmischer, muellauto, feuerwehrauto, uboot, rolltreppe];

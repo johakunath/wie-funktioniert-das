@@ -53,6 +53,8 @@
     bin: '<path class="fill" d="M10 14h20l-2 22H12z"/><path d="M8 9l24-3"/><path d="M16 5l6-1"/><path d="M35 14c3 5 3 11 0 16m-3-3l3 3 3-3"/>',
     press: '<path class="fill" d="M9 6h7v30H9z"/><path d="M20 21h12m-5-5l5 5-5 5"/><path d="M36 8v26"/>',
     dump: '<path class="fill" d="M5 20h17v12H5z"/><path d="M22 18L34 7M26 26h12m-4-4l4 4-4 4"/>',
+    stairs: '<path d="M5 34h7v-6h7v-6h7v-6h7v-6h5"/><path class="soft" d="M5 22L25 5"/>',
+    suitcase: '<rect class="fill" x="8" y="14" width="26" height="22" rx="3"/><path d="M16 14V7h10v7"/><path d="M8 21h26M8 29h26" stroke="none"/>',
     dive: '<path class="fill" d="M7 22c0-4 5-6 13-6s15 2 15 6-7 6-15 6S7 26 7 22z"/><path d="M18 16v-5h6v5M4 18v8"/><path d="M21 8V3M18.500 5.500L21 3l2.500 2.500M21 32v6M18.500 35.500L21 38l2.500-2.500"/>',
     screw: '<circle class="fill" cx="21" cy="21" r="3.500"/><path d="M21 17.500c-5-3-5-11 0-13 5 2 5 10 0 13zM24 22.800c5-2.800 12 1 11.300 6.300-4.300 3.200-11.300-1-11.300-6.300zM18 22.800c0 5.300-7 9.500-11.300 6.300C6 23.800 13 20 18 22.800z"/>',
     impeller: '<circle cx="21" cy="21" r="15.500"/><circle class="fill" cx="21" cy="21" r="3.500"/><path d="M21 17c-1-4 2-8 6-8M24.500 21c4-1 8 2 8 6M21 25c1 4-2 8-6 8M17.500 21c-4 1-8-2-8-6"/>',

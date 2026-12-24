@@ -116,6 +116,7 @@ The engine must never import from `src/things/`, and things never import from ea
 - `lid()` copies materials. To change one later (let it shine), collect the copies from the lid group.
 - A piece that moves and has a lid: call `kit.setPhases()` after `kit.put()`, or the lid loses its offset.
 - `bake()` forgets `castShadow = false` and `receiveShadow = false`. Set `userData.moves = true` on such a mesh to keep it out.
+- A window (opacity below 1) stays see-through in a lid. Other lid materials are opaque until the thing is cut open.
 - Transparent water needs `depthWrite = false` and a `renderOrder`, and its mesh must not be baked.
 - Time-lapse belongs only to waiting. Speeding up the refill during the flush put 12 litres through a 9 litre tank.
 - Headless pictures are drawn by the processor. Camera flights need a second or two before the screenshot.

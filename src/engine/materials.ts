@@ -145,13 +145,14 @@ export class Palette {
     this.cut.visible = phases.cut > 0.03;
     for (const [material, { fade, glass, early }] of this.shells) {
       glass.value = early ? Math.max(phases.glass, phases.cut * (1 - Math.min(1, phases.apart * 3))) : phases.glass;
-      const transparent = glass.value > 0.002 || fade.value < 0.998;
+      const clear = material.opacity < 1; // a window stays a window, also in a lid
+      const transparent = clear || glass.value > 0.002 || fade.value < 0.998;
       if (material.transparent !== transparent) {
         material.transparent = transparent;
         material.needsUpdate = true;
       }
       // Glass must not hide the glass behind it, solid paint must.
-      material.depthWrite = !transparent || (glass.value < 0.5 && fade.value > 0.5);
+      material.depthWrite = !transparent || (!clear && glass.value < 0.5 && fade.value > 0.5);
     }
   }
 
