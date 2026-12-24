@@ -150,6 +150,17 @@ describe('model', () => {
     expect(run(1)).toBe(false);
     expect(heard(model)).toEqual(['523:1']);
   });
+  it('forgets a key that was still held down when the ride began', () => {
+    const { model, run } = setup();
+    model.setExperiment(true);
+    run(0.2);
+    model.setExperiment(false);
+    model.ride(0);
+    run(0.2);
+    model.ride(null);
+    expect(run(2)).toBe(false);
+    expect(heard(model)).toEqual(['523:1']);
+  });
   it('is silent on the ride, and can still be heard after it', () => {
     const { model, run } = setup();
     model.setRunning(true);

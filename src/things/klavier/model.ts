@@ -400,7 +400,10 @@ export function create(kit: Kit): ThingModel {
         riding = null;
         piano = rest();
       } else {
-        if (riding === null) piano = rest();
+        if (riding === null) {
+          piano = rest();
+          tapped.fill(0);
+        }
         riding = t;
         sticks = false;
         const ring = t < 0.5 ? 0 : 1 - 0.45 * smooth(0.5, 1, t);
