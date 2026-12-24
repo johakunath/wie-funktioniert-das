@@ -1,5 +1,6 @@
-import { BoxGeometry, BufferAttribute, BufferGeometry, Color, DodecahedronGeometry, ExtrudeGeometry, InstancedMesh, Matrix4, Mesh, Quaternion, TorusGeometry, Vector3, type Group } from 'three';
+import { BoxGeometry, BufferAttribute, BufferGeometry, Color, DodecahedronGeometry, ExtrudeGeometry, InstancedMesh, Matrix4, Mesh, Quaternion, Vector3, type Group } from 'three';
 import { Track, line, shape, type Corner, type Kit, type P2, type P3 } from '../../engine/kit';
+import { Lorry } from '../../engine/lorry';
 import { clamp, mix, smooth } from '../../engine/opening';
 import type { Phases, ThingModel } from '../../engine/types';
 import { DRUM, LIP, LOAD, LONG, PITCH, START, TILT, calm, level, parked, pushed, radius, refill, step as advance, wander, type Portion } from './motion';
@@ -42,17 +43,15 @@ export function create(kit: Kit): ThingModel {
   const stoneLight = palette.solid('#D6D2C6', 0.8, 0, { flatShading: true });
   const teal = palette.shell('#2F7F79', 0.32, 0.05, { side: 2, clearcoat: 0.8 });
   const paleTeal = palette.shell('#DDE6E2', 0.4, 0, { side: 2 });
-  const pane = palette.solid('#CFE3E8', 0.05, 0, { transparent: true, opacity: 0.35, depthWrite: false, clearcoat: 1, side: 2 });
   const iron = palette.solid('#5C666A', 0.5, 0.35);
   const funnelSteel = palette.shell('#C9CFD0', 0.4, 0.45, { side: 2 });
   const chuteSteel = palette.solid('#BFC6C8', 0.38, 0.6, { side: 2 });
   const rubber = palette.solid('#2B3032', 0.85);
-  const rim = palette.solid('#D7DBDC', 0.35, 0.5);
   const wood = palette.shell('#C79A62', 0.8, 0, { side: 2 });
   const woodFar = palette.solid('#C79A62', 0.8, 0, { side: 2 });
-  const lamp = palette.solid('#F6F1DC', 0.2, 0, { clearcoat: 1 });
   const orange = palette.solid('#E08A2E', 0.4, 0, { clearcoat: 0.5 });
-  const seat = palette.solid('#4B5558', 0.8);
+
+  const lorry = new Lorry(kit);
 
   // --- chassis -----------------------------------------------------------------------------------------------
   const frame = kit.piece('rahmen');
@@ -81,15 +80,9 @@ export function create(kit: Kit): ThingModel {
   for (const x of [-1.5, -2.82]) for (const z of [-0.93, 0.93]) guard(x, 0.6, frame, z);
 
   const wheels = kit.piece('raeder', [0, -0.75, 0]);
-  const wheel = (x: number, z: number, wide: number, side: number): void => {
-    kit.turned('z', [[-wide / 2, 0.3], [-wide / 2, 0.44], [-wide / 2 + 0.04, 0.5], [wide / 2 - 0.04, 0.5], [wide / 2, 0.44], [wide / 2, 0.3]], rubber, wheels, [x, 0.5, z], 40);
-    kit.turned('z', [[-side * wide * 0.5, 0.31], [-side * wide * 0.42, 0.27], [side * wide * 0.1, 0.22], [side * wide * 0.1, 0]].map(([a, r]): P2 => [-a, r]).reverse(), rim, wheels, [x, 0.5, z], 32);
-    kit.bar('z', 0.11, 0.08, steelDark, wheels, [x, 0.5, z + side * wide * 0.16], 24);
-    for (let i = 0; i < 8; i++) kit.bar('z', 0.018, 0.05, steelDark, wheels, [x + 0.165 * Math.cos(i * 0.785), 0.5 + 0.165 * Math.sin(i * 0.785), z + side * wide * 0.13], 6);
-  };
   for (const side of [-1, 1]) {
-    for (const x of [3.65, 2.35]) wheel(x, side * 1.05, 0.3, side);
-    for (const x of [-1.5, -2.82]) for (const z of [0.74, 1.08]) wheel(x, side * z, 0.28, side);
+    for (const x of [3.65, 2.35]) lorry.wheel(wheels, x, side * 1.05, side);
+    for (const x of [-1.5, -2.82]) for (const z of [0.74, 1.08]) lorry.wheel(wheels, x, side * z, side, 0.5, 0.28);
   }
   for (const x of [3.65, 2.35, -1.5, -2.82]) kit.bar('z', 0.07, 1.9, steelDark, wheels, [x, 0.5, 0], 20);
 
@@ -100,45 +93,7 @@ export function create(kit: Kit): ThingModel {
 
   // --- cab ---------------------------------------------------------------------------------------------------------
   const cab = kit.piece('fahrerhaus', [1.15, 0.7, 0]);
-  const [B, F] = [2.72, 4.55];
-  const profile: Corner[] = [[B, 0.95], [3.05, 0.95], [3.05, 1.12, 0.1], [4.2, 1.12, 0.1], [4.2, 0.5, 0.05], [F, 0.5, 0.1], [F, 1.75, 0.1], [F - 0.2, 2.95, 0.18], [B, 2.95, 0.12]];
-  const side: Corner[] = [[3.25, 1.86, 0.06], [4.33, 1.86, 0.08], [4.2, 2.62, 0.1], [3.25, 2.62, 0.06]];
-  for (const z of [-1.17, 1.17]) {
-    kit.plate(shape(profile, side), 0.05, teal, cab, z, 0.012);
-    kit.face(shape(side), pane, cab, z).userData.moves = true;
-    // Door: a fine joint and a handle, and the mirror.
-    const s = Math.sign(z);
-    kit.box([0.012, 1.5, 0.004], black, cab, [3.17, 1.9, z + s * 0.03], 0);
-    kit.box([0.16, 0.03, 0.03], black, cab, [3.32, 1.74, z + s * 0.04], 0.01);
-    kit.box([0.06, 0.42, 0.2], black, cab, [4.5, 2.3, z + s * 0.2], 0.03);
-    kit.rod([4.42, 2.55, z], [4.5, 2.5, z + s * 0.2], 0.014, black, cab, 8);
-  }
-  const across = (x0: number, y0: number, x1: number, y1: number, thick: number, material: typeof teal): void => {
-    const [dx, dy] = [x1 - x0, y1 - y0];
-    kit.box([thick, Math.hypot(dx, dy), 2.3], material, cab, [(x0 + x1) / 2, (y0 + y1) / 2, 0], 0, [0, 0, Math.atan2(-dx, dy)]);
-  };
-  across(F - 0.02, 0.55, F - 0.02, 1.76, 0.05, teal);
-  across(F - 0.19, 2.72, F - 0.21, 2.9, 0.05, teal);
-  across(B + 0.02, 0.97, B + 0.02, 2.9, 0.05, teal);
-  kit.box([F - B - 0.42, 0.05, 2.3], teal, cab, [(F + B) / 2 - 0.1, 2.95, 0], 0.01);
-  kit.box([F - B - 0.1, 0.05, 2.28], seat, cab, [(F + B) / 2 - 0.05, 1.14, 0], 0);
-  const screen = kit.box([0.012, 1, 2.2], pane, cab, [F - 0.105, 2.24, 0], 0, [0, 0, 0.166]);
-  screen.userData.moves = true;
-  screen.castShadow = false;
-  // Grille, lamps, bumper.
-  for (let i = 0; i < 4; i++) kit.box([0.02, 0.05, 1.5], black, cab, [F + 0.012, 1.2 + i * 0.12, 0], 0);
-  kit.box([0.1, 0.26, 2.36], paleTeal, cab, [F + 0.02, 0.56, 0], 0.03);
-  for (const z of [-0.88, 0.88]) {
-    kit.box([0.03, 0.16, 0.34], lamp, cab, [F + 0.02, 0.86, z], 0.01);
-    kit.box([0.03, 0.08, 0.14], orange, cab, [F + 0.02, 1.04, z], 0.01);
-  }
-  for (const z of [-0.6, 0.6]) kit.turned('y', [[0, 0.09], [0.14, 0.08], [0.17, 0.04], [0.17, 0]], orange, cab, [3.9, 2.975, z], 24);
-  for (const z of [-0.6, 0.6]) {
-    kit.box([0.5, 0.16, 0.5], seat, cab, [3.3, 1.5, z], 0.06);
-    kit.box([0.16, 0.75, 0.48], seat, cab, [3.05, 1.92, z], 0.06, [0, 0, 0.14]);
-  }
-  kit.add(new TorusGeometry(0.2, 0.016, 10, 40).rotateY(Math.PI / 2).rotateZ(-0.6), black, cab, [4.02, 1.82, 0.6]);
-  kit.rod([4.02, 1.82, 0.6], [4.35, 1.4, 0.6], 0.025, black, cab, 12);
+  lorry.cab(cab, { back: 2.72, front: 4.55, low: 0.5, floor: 1.12, sill: 1.86, roof: 2.95, half: 1.17, paint: teal, bumper: paleTeal, beacon: orange });
 
   // --- the drum. Its own x points from the opening to the cab, and it is turned about it. --------------------------------------
   const HIGH: P3 = [1.6, 2.5, 0];

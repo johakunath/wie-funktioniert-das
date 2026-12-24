@@ -4,9 +4,9 @@ For the owner and for the next AI session. Plain language, newest state only.
 
 ## Where we are (24 December 2026)
 
-Seventeen things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
+Eighteen things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
 Reißverschluss, Aufzug, Automotor, Waschmaschine, Rakete,
-Martinshorn, Staubsauger, Kühlschrank, Pendeluhr, Klavier, Dampflok, Betonmischer**.
+Martinshorn, Staubsauger, Kühlschrank, Pendeluhr, Klavier, Dampflok, Betonmischer, Müllauto**.
 The app runs in the browser, can be installed on the tablet and then works without internet.
 
 The look was chosen from three proposals: a museum model (A), which turns to glass in the middle of the slider (B).
@@ -52,6 +52,8 @@ The look was chosen from three proposals: a museum model (A), which turns to gla
     "Vor und zurück" lifts the block in the link, and the engine brakes and turns round by itself. Without a fire the pressure falls.
 21. **Betonmischer**: cut the drum open and move "Rein oder raus". To the left the spiral pulls the concrete in, to the right it pushes it
     uphill and out into the mould. "Beton holen" fills it up again. When the drum stands still, the concrete becomes one hard lump.
+22. **Müllauto**: cut it open and tap "Tonne leeren", then "Pressen". The plate swings up, goes down over the rubbish and pushes it into the body.
+    Open the last question: without the press the same rubbish fills the whole lorry.
 
 To install it: in Chrome open the menu, then "Zum Startbildschirm hinzufügen".
 
@@ -59,7 +61,7 @@ A playtest with the child comes later. The questions for it wait in section 5 of
 
 ## What is certain and what is not
 
-Checked: 304 tests for the mechanics and the rules, 21 tests in a real browser, and pictures of every state.
+Checked: 331 tests for the mechanics and the rules, 22 tests in a real browser, and pictures of every state.
 
 Not checked: **speed, touch, the voice and the horn's sound on the Tab S9**. They are open points for the later playtest.
 The machines are light enough on paper (Bagger: 212,000 triangles, about 300 draw calls).
