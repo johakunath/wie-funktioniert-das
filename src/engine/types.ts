@@ -70,6 +70,14 @@ export interface HomeView {
   apartShift: [number, number, number];
 }
 
+/** What a thing can be heard doing right now. Strengths run from 0 to 1. */
+export interface Sound {
+  /** Tones like a horn, each with its real pitch. */
+  tones: { hz: number; power: number }[];
+  /** Air that rushes out. */
+  hiss: number;
+}
+
 /** The 3D machine behind one thing. The engine knows nothing else about it. */
 export interface ThingModel {
   root: Object3D;
@@ -92,6 +100,8 @@ export interface ThingModel {
   ride(s: number | null): void;
   /** Things that fly: how far they have left the floor, in scene units (the camera comes along), and how dark the sky is, 0 to 1. */
   around?(): { rise: number; dark: number };
+  /** Things that can be heard. Silent unless somebody tapped for it. */
+  sound?(): Sound;
   /** Points that should not leave the picture while the machine moves. */
   keepInView?(): [number, number, number][];
   /** Tapping a part may also work it (the flush button). */

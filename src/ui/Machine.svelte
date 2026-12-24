@@ -4,6 +4,7 @@
   import { Kit } from '../engine/kit';
   import { MARKS, phasesAt } from '../engine/opening';
   import { Ride } from '../engine/ride';
+  import { Speaker } from '../engine/sound';
   import { hush, speak } from '../engine/speech';
   import { Stage } from '../engine/stage';
   import type { Thing, ThingModel } from '../engine/types';
@@ -39,6 +40,7 @@
   let stage: Stage | undefined;
   let model: ThingModel | undefined;
   let ride: Ride | null = null;
+  const speaker = new Speaker();
   let glide = 0;
   let sliderBefore = 0;
   let runningBefore = false;
@@ -162,6 +164,11 @@
     standing = next;
   }
 
+  function work(control: string, value: number): void {
+    if (model?.sound) speaker.wake();
+    model?.input(control, value);
+  }
+
   function drawPointer(): void {
     const card = document.querySelector('.card-place .card');
     const spot = part ? stage?.anchorOnScreen() : null;
@@ -201,9 +208,11 @@
           if (ride) {
             if (ride.step(slow ? dt * 0.4 : dt)) showRide();
             else if (ridePlaying !== ride.playing) ridePlaying = ride.playing;
-            return false;
+            // The drop waits while its sentence is read; the thing around it may go on.
+            return model!.step(slow ? dt * 0.4 : dt);
           }
           const moved = model!.step(slow ? dt * 0.2 : dt);
+          if (model!.sound) speaker.play(model!.sound());
           if (moved) {
             keep();
             dark = (model!.around?.().dark ?? 0) > 0.5;
@@ -214,7 +223,7 @@
         keep();
         ready = true;
         // For tests and screenshots.
-        Object.assign(window, { machine: { stage, model, open, setRunning, setExperiment, startRide, stopRide, select, ride: () => ride, showRide } });
+        Object.assign(window, { machine: { stage, model, open, setRunning, setExperiment, startRide, stopRide, select, ride: () => ride, showRide, speaker } });
       } catch (error) {
         console.error(error);
         failed = true;
@@ -225,6 +234,7 @@
       cancelAnimationFrame(glide);
       observer.disconnect();
       hush();
+      speaker.close();
       stage?.dispose();
     };
   });
@@ -287,13 +297,13 @@
       <div class={['controls', { wide: thing.controls.length > 2 && thing.controls.some((c) => c.kind === 'turn') }]}>
         {#each thing.controls as control (control.id)}
           {#if control.kind === 'lever'}
-            <Lever label={control.label} icon={control.icon} oninput={(v) => model?.input(control.id, v)} />
+            <Lever label={control.label} icon={control.icon} oninput={(v) => work(control.id, v)} />
           {:else if control.kind === 'push'}
-            <Push label={control.label} icon={control.icon} oninput={(v) => model?.input(control.id, v)} />
+            <Push label={control.label} icon={control.icon} oninput={(v) => work(control.id, v)} />
           {:else if control.kind === 'slide'}
-            <Slide label={control.label} icon={control.icon} value={standing[control.id] ?? 0} oninput={(v) => model?.input(control.id, v)} />
+            <Slide label={control.label} icon={control.icon} value={standing[control.id] ?? 0} oninput={(v) => work(control.id, v)} />
           {:else}
-            <Turn label={control.label} icon={control.icon} value={standing[control.id] ?? 0} oninput={(v) => model?.input(control.id, v)} />
+            <Turn label={control.label} icon={control.icon} value={standing[control.id] ?? 0} oninput={(v) => work(control.id, v)} />
           {/if}
         {/each}
       </div></div>

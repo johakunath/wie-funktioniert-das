@@ -1,0 +1,171 @@
+{
+  "parts": {
+    "trompete-lang": {
+      "name": "Lange Trompete",
+      "kid": "Die lange Trompete macht den tiefen Ton: Ta!",
+      "adult": "Der Ton hängt davon ab, wie lange das Zittern bis zur Öffnung braucht. Je länger der Weg, desto seltener schwingt die Luft und desto tiefer klingt es. Diese Trompete macht 440 Schwingungen in der Sekunde, das ist der Kammerton a, nach dem Orchester stimmen. Die weite Öffnung gibt das Zittern gut an die Luft weiter, darum ist es so laut."
+    },
+    "trompete-kurz": {
+      "name": "Kurze Trompete",
+      "kid": "Die kurze Trompete macht den hohen Ton: Tü!",
+      "adult": "Sie ist etwa zehn Zentimeter kürzer als die lange. Die Luft darin schwingt 587 Mal in der Sekunde. Auf drei Schwingungen der langen Trompete kommen also genau vier der kurzen, das nennt man eine Quarte. Dieser Abstand ist für Einsatzfahrzeuge in Deutschland vorgeschrieben. Mit Flaschen geht es auch: Bläst man über zwei verschieden volle Flaschen, klingt die vollere höher."
+    },
+    "scheibe": {
+      "name": "Dünne Scheibe",
+      "kid": "Diese Scheibe zittert, wenn Luft kommt. Und Zittern kann man hören!",
+      "adult": "Die Druckluft schiebt die Scheibe vom Rohr weg und entwischt durch den Spalt. Dann fällt der Druck, die Scheibe federt zurück und macht wieder zu. Das geht 440 Mal in der Sekunde. Hier siehst du es hundertmal langsamer, und die Scheibe biegt sich viel weiter als in echt. Leg beim Summen einen Finger an den Hals: Dort zittern deine Stimmbänder genauso."
+    },
+    "dose": {
+      "name": "Luftkammer",
+      "kid": "Hier drückt die Luft von allen Seiten auf die Scheibe.",
+      "adult": "Die Kammer liegt wie ein Ring um das Ende der Trompete. Die Luft kommt von unten herein und kann nur auf einem Weg hinaus: zwischen Scheibe und Rohr hindurch. Darum muss sie die Scheibe anheben. Das ist der ganze Trick."
+    },
+    "deckel": {
+      "name": "Deckel",
+      "kid": "Der Deckel hält die Scheibe am Rand fest. In der Mitte kann sie wackeln.",
+      "adult": "Eingespannt wie das Fell einer Trommel federt die Scheibe von selbst zurück. Das Loch in der Mitte lässt die Luft hinter der Scheibe hinaus und herein. Sonst würde sie wie ein Kissen bremsen."
+    },
+    "zylinder": {
+      "name": "Luftpumpe",
+      "kid": "Hier wird Luft zusammengedrückt, wie in der Fahrradpumpe.",
+      "adult": "In echt sitzt der Kompressor oft versteckt im Auto, und nur die Trompeten sind auf dem Dach. Die Rippen außen geben Wärme ab, denn Luft wird beim Zusammendrücken heiß. Das merkt man auch an der Fahrradpumpe. Viele Einsatzwagen haben heute gar keine Trompeten mehr, sondern Lautsprecher, die den Ton elektrisch machen."
+    },
+    "kolben": {
+      "name": "Kolben",
+      "kid": "Der Kolben geht hoch und runter und schiebt die Luft hinaus.",
+      "adult": "Geht er hinunter, saugt er Luft an. Geht er hinauf, wird es eng, und die Luft muss durch die obere Klappe. Er läuft hier langsamer als in echt, damit man ihn sehen kann."
+    },
+    "klappen": {
+      "name": "Klappen",
+      "kid": "Zwei Klappen: Durch die eine kommt Luft rein, durch die andere raus.",
+      "adult": "Die Klappen sind dünne Bleche und brauchen keinen Motor. Die Luft drückt sie selbst auf und zu, wie eine Tür, die nur in eine Richtung schwingt. So kann die Luft nie zurück. Dein Herz hat genau solche Klappen für das Blut."
+    },
+    "kurbel": {
+      "name": "Kurbel",
+      "kid": "Die Kurbel macht aus Drehen ein Auf und Ab.",
+      "adult": "Der gelbe Stab ist unten außerhalb der Mitte befestigt. Dreht sich die Scheibe, nimmt sie ihn mit, einmal hinauf und einmal hinunter. Im Automotor geht es genau andersherum: Dort drückt der Kolben, und die Kurbel dreht sich."
+    },
+    "motor": {
+      "name": "Elektromotor",
+      "kid": "Der Motor dreht die Pumpe. Er bekommt Strom aus der Batterie.",
+      "adult": "Er läuft nur, solange ein Ton erklingt. Man hört ihn in echt kurz anlaufen, dann übertönt ihn das Horn."
+    },
+    "ventil": {
+      "name": "Ventil",
+      "kid": "Das Ventil lässt die Luft zur langen oder zur kurzen Trompete.",
+      "adult": "Es gibt zwei gleiche Ventile, für jede Tonhöhe eins. Eine Feder und die Luft selbst halten sie zu. Zieht der Magnet den Stab nach unten, wird der Weg frei. Für das Tatütata gehen die beiden immer abwechselnd auf."
+    },
+    "spule": {
+      "name": "Magnet",
+      "kid": "Der Magnet zieht das Ventil auf, wenn Strom kommt.",
+      "adult": "Um den Eisenstab ist viele Male Kupferdraht gewickelt. Fließt Strom hindurch, wird das Ganze zum Magneten und zieht den Stab hinein. Ohne Strom ist es keiner mehr, und die Feder schiebt das Ventil wieder zu. So ein Magnet öffnet auch die Haustür, wenn es summt."
+    },
+    "schlauch": {
+      "name": "Luftschlauch",
+      "kid": "Durch die Schläuche läuft die Luft zu den Trompeten.",
+      "adult": "Jeder Schlauch versorgt zwei Trompeten, die hintereinander stehen. Die beiden sind ein kleines bisschen verschieden gestimmt. Zusammen klingt das lauter und rauer als eine allein, und man hört es besser aus dem Lärm heraus."
+    },
+    "trommel": {
+      "name": "Trommel",
+      "kid": "Die Trommel macht selbst keinen Krach. Sie zeigt dir das Zittern.",
+      "adult": "Sie gehört nicht zum Martinshorn. Zu Hause geht der Versuch mit einer Schüssel, Frischhaltefolie und ein paar Reiskörnern. Halte die Musikbox dicht daneben und dreh sie auf."
+    },
+    "fell": {
+      "name": "Trommelfell",
+      "kid": "Die Haut der Trommel zittert mit, wenn der Ton ankommt.",
+      "adult": "In deinem Ohr sitzt auch so eine Haut, etwa so groß wie ein kleiner Fingernagel. Sie heißt sogar Trommelfell. Sie zittert im gleichen Takt wie die Scheibe im Horn, und so hörst du den Ton. Ganz nah am Martinshorn ist es viel zu laut für das Ohr. Darum halten sich alle die Ohren zu."
+    },
+    "reis": {
+      "name": "Reiskörner",
+      "kid": "Bei Tatütata hüpfen die Reiskörner! Niemand hat sie berührt.",
+      "adult": "Die Körner werden vom zitternden Fell hochgeworfen. So sieht man, dass bei der Trommel wirklich etwas ankommt, obwohl nur Luft dazwischen ist. Hier hüpfen sie höher, als sie es in echt tun würden."
+    },
+    "halter": {
+      "name": "Halter",
+      "kid": "Die Stangen halten die Trompeten fest.",
+      "adult": "Auf dem Autodach liegen die Trompeten flach nebeneinander, meistens hinter einer Verkleidung. Hier stehen sie übereinander, damit man alles sehen kann."
+    },
+    "klemme": {
+      "name": "Klemme",
+      "kid": "Die Klemme hält die Scheibe fest. Jetzt kann sie nicht zittern.",
+      "adult": "Die gibt es nur für den Versuch. Sie hält die Scheibe ein Stück offen fest, damit die Luft weiter hindurchkann."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "In die Pumpe",
+      "text": "Wir sind ein bisschen Luft. Die Pumpe saugt uns ein.",
+      "view": [
+        -0.7,
+        0.5,
+        -2.6
+      ]
+    },
+    {
+      "at": 0.14,
+      "title": "Zusammengedrückt",
+      "text": "Der Kolben schiebt. Es wird eng, und wir wollen hinaus.",
+      "view": [
+        0.2,
+        0.4,
+        -2.4
+      ]
+    },
+    {
+      "at": 0.39,
+      "title": "Am Ventil",
+      "text": "Der Magnet zieht das Ventil auf. Der Weg nach oben ist frei!",
+      "view": [
+        0.5,
+        0.5,
+        -2.6
+      ]
+    },
+    {
+      "at": 0.6,
+      "title": "In der Kammer",
+      "text": "Wir drücken gegen die dünne Scheibe. Sie geht auf und zu, auf und zu.",
+      "view": [
+        -0.5,
+        0.25,
+        -2.0
+      ]
+    },
+    {
+      "at": 0.68,
+      "title": "Nur noch Zittern",
+      "text": "Das Zittern läuft durch die Trompete. Die Luft schaukelt nur hin und her.",
+      "view": [
+        -0.6,
+        0.5,
+        -3.0
+      ]
+    },
+    {
+      "at": 0.86,
+      "title": "Hinaus",
+      "text": "Das Zittern läuft durch die Luft, immer weiter weg vom Horn.",
+      "view": [
+        -0.4,
+        0.6,
+        -4.2
+      ]
+    },
+    {
+      "at": 0.985,
+      "title": "Angekommen",
+      "text": "Die Haut der Trommel zittert mit, und der Reis hüpft. So hört auch dein Ohr!",
+      "view": [
+        -0.5,
+        1.0,
+        -2.8
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "die Scheiben nicht zittern können",
+    "kid": "Die Klemmen halten alle Scheiben fest. Drück auf Ta: Es zischt nur!",
+    "adult": "Die Luft strömt noch genauso durch die Trompete wie vorher, aber gleichmäßig. Ein gleichmäßiger Wind ist kein Ton, nur ein leises Rauschen. Erst wenn die Scheibe den Strom hunderte Male in der Sekunde zerhackt, wird daraus ein Ton. Die Trompete allein macht also keinen Krach, sie braucht etwas, das zittert. Bei einer echten Trompete sind das die Lippen."
+  }
+}

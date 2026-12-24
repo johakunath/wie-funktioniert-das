@@ -71,6 +71,7 @@ finished work, not every step, to save Actions minutes.
 | What the slider positions mean | `src/engine/opening.ts` |
 | The ride: pace, stops | `src/engine/ride.ts` |
 | Speech | `src/engine/speech.ts` |
+| Sound of a thing (tones, hiss), made from real pitches | `src/engine/sound.ts` |
 | Screen of one thing: state, layout, which control is shown | `src/ui/Machine.svelte` |
 | Home screen | `src/ui/Shelf.svelte` |
 | Controls: lever, push button, slide, turning knob | `src/ui/Lever.svelte`, `Push.svelte`, `Slide.svelte`, `Turn.svelte` |
@@ -96,6 +97,10 @@ The engine must never import from `src/things/`, and things never import from ea
   forwards and backwards, because the drop can be dragged.
 - **Leaving the floor.** A thing that flies returns `around()`: how far it has risen (camera and light come along) and how dark
   the sky is. The Rakete is the only one so far.
+- **Sound.** A thing that can be heard returns `sound()`: tones with their pitch and strength. It must be silent until somebody
+  taps a control, stop by itself, and stay silent on the ride. The mute button on the shelf covers it. So far: Martinshorn.
+- **During the ride** the drop waits while its sentence is read. `step(dt)` goes on being called: return false to stand still,
+  or keep the thing alive around the drop (Martinshorn).
 - `window.machine` exposes `stage`, `model`, `open(slider)`, `setRunning`, `setExperiment`, `startRide`, `select`
   for scripts and tests.
 

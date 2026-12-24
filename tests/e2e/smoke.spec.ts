@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 
-const THINGS = ['Bagger', 'Klospülung', 'Türschloss', 'Taschenlampe', 'Fahrradgang', 'Reißverschluss', 'Aufzug', 'Automotor', 'Waschmaschine', 'Rakete'];
+const THINGS = ['Bagger', 'Klospülung', 'Türschloss', 'Taschenlampe', 'Fahrradgang', 'Reißverschluss', 'Aufzug', 'Automotor', 'Waschmaschine', 'Rakete', 'Martinshorn'];
 
 function listen(page: Page): string[] {
   const errors: string[] = [];
@@ -68,4 +68,16 @@ test('a link opens straight on a thing', async ({ page }) => {
   await page.goto('/#klospuelung');
   await expect(page.locator('[data-ready=true]')).toBeVisible({ timeout: 60_000 });
   await expect(page.getByRole('button', { name: 'Anmachen' })).toBeVisible();
+});
+
+test('the Martinshorn is silent until somebody taps, and falls silent again', async ({ page }) => {
+  await open(page, 'Martinshorn');
+  type Horn = { machine: { speaker: { ear: AnalyserNode | null }; model: { sound(): { tones: { power: number }[] } } } };
+  const awake = (): Promise<boolean> => page.evaluate(() => (window as unknown as Horn).machine.speaker.ear !== null);
+  const power = (): Promise<number> => page.evaluate(() => Math.max(...(window as unknown as Horn).machine.model.sound().tones.map((t) => t.power)));
+  await page.getByRole('button', { name: 'Anmachen' }).click();
+  expect(await awake()).toBe(false);
+  await page.getByRole('button', { name: 'Ta', exact: true }).click();
+  expect(await awake()).toBe(true);
+  await expect.poll(power, { timeout: 20_000 }).toBe(0);
 });

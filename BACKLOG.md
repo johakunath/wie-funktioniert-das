@@ -9,16 +9,21 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Martinshorn | Woher kommt das Tatütata? | Trembling air is sound | See the tremble in slow motion | Medium, check first how the horn makes its sound |
+| Staubsauger | Warum saugt der? | A fan makes wind, a whirl drops the dust | Dirt flies round in the whirl and falls down | High |
+| Kühlschrank | Wo kommt die Kälte her? | It carries the heat outside | Ride along with the warmth, the back gets hot | High |
+| Pendeluhr | Warum tickt die? | The pendulum lets one tooth through at a time | Stop the pendulum, everything stops | Medium |
+| Klavier | Wie kommt der Ton aus der Taste? | A hammer hits a string and lets go at once | Play it yourself, see the string tremble | High |
 | Feuerwehrauto | Wie spritzt das so weit? | Pump plus narrow nozzle | Ride from the tank to the jet | Very high |
+| Dampflok | Warum macht die tsch-tsch? | Steam pushes the wheels | The puff comes with every push | Very high |
+| Betonmischer | Warum fällt der Beton nicht raus? | A spiral pulls in one way and pushes out the other | Turn it the other way round | Medium |
+| Müllauto | Wie frisst das den Müll? | A press makes big things small | The whole street in one lorry | High |
+| U-Boot | Wie kommt das wieder hoch? | Air instead of water makes it light | Dive and come up again | Medium |
 
-Suggested order, so that each one brings a new idea and the engine grows step by step:
-
-1. **Martinshorn**, then **Feuerwehrauto** as the showpiece
+The order is the owner's: things from the house first, the submarine last.
 
 Points from section 2 come in between only where it makes sense. New things have priority.
 
-Parked: Wärmepumpe (too abstract for now, later together with the fridge), Flugzeug (lift is hard to show truthfully).
+Parked: Wärmepumpe (too abstract for now, it is the fridge the other way round), Flugzeug (lift is hard to show truthfully).
 Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Fossil, Vulkan (nothing to work by hand).
 
 ## 2. Make the finished things better
@@ -75,6 +80,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] Tilt to the side after take-off and circle the earth
 - [ ] Bring the first stage back and land it on its feet
 - [ ] A balloon next to it: let go, and it flies the same way
+
+**Martinshorn**
+- [ ] Take a trumpet off and put a longer one on: the tone gets lower
+- [ ] The loudspeaker kind next to it
+- [ ] The car drives past: the tone falls
 
 ## 3. The app
 

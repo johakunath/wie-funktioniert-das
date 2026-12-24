@@ -4,8 +4,9 @@ For the owner and for the next AI session. Plain language, newest state only.
 
 ## Where we are (24 December 2026)
 
-Ten things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
-Reißverschluss, Aufzug, Automotor, Waschmaschine, Rakete**.
+Eleven things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
+Reißverschluss, Aufzug, Automotor, Waschmaschine, Rakete,
+Martinshorn**.
 The app runs in the browser, can be installed on the tablet and then works without internet.
 
 The look was chosen from three proposals: a museum model (A), which turns to glass in the middle of the slider (B).
@@ -35,6 +36,9 @@ The look was chosen from three proposals: a museum model (A), which turns to gla
 14. **Rakete**: push the gas slide. Below three quarters it only stands and burns, above it lifts off. When the lower tank is
     empty, press "Abwerfen". With gas on, the second engine goes on into the dark, the nose opens, the satellite unfolds.
     Pull the slide back for the next rocket. With a block of lead on top it has to burn fuel first before it can rise.
+15. **Martinshorn**: the first thing with a sound. "Ta" and "Tü" play one tone each, "Tatütata" the whole signal. Cut it open
+    and look at the green discs: they tremble, and the rice on the drum hops. With the clamps on it only hisses. The snail
+    helps to see it. The loudspeaker button on the shelf also switches this sound off.
 
 To install it: in Chrome open the menu, then "Zum Startbildschirm hinzufügen".
 
@@ -42,9 +46,9 @@ A playtest with the child comes later. The questions for it wait in section 5 of
 
 ## What is certain and what is not
 
-Checked: 156 tests for the mechanics and the rules, 13 tests in a real browser, and pictures of every state.
+Checked: 176 tests for the mechanics and the rules, 15 tests in a real browser, and pictures of every state.
 
-Not checked: **speed, touch and the voice on the Tab S9**. They are open points for the later playtest.
+Not checked: **speed, touch, the voice and the horn's sound on the Tab S9**. They are open points for the later playtest.
 The machines are light enough on paper (Bagger: 212,000 triangles, about 300 draw calls).
 
 What is simplified, and which facts still need a source, is written down per thing in `src/things/<thing>/SOURCES.md`.
