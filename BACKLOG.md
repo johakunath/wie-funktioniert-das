@@ -10,7 +10,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
 | Feuerwehrauto | Wie spritzt das so weit? | Pump plus narrow nozzle | Ride from the tank to the jet | Very high |
-| Dampflok | Warum macht die tsch-tsch? | Steam pushes the wheels | The puff comes with every push | Very high |
 | Betonmischer | Warum fällt der Beton nicht raus? | A spiral pulls in one way and pushes out the other | Turn it the other way round | Medium |
 | Müllauto | Wie frisst das den Müll? | A press makes big things small | The whole street in one lorry | High |
 | U-Boot | Wie kommt das wieder hoch? | Air instead of water makes it light | Dive and come up again | Medium |
@@ -101,6 +100,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] A glockenspiel or a guitar next to it: the same tone from a bar or a plucked string
 - [ ] Second experiment: a coin on the string, or the string a little too loose, it sounds out of tune
 - [ ] Two or more fingers at once on the keys
+
+**Dampflok**
+- [ ] Shovel coal: a shovel to pull, the fire gets brighter
+- [ ] Steam gauge as a control: how much pressure is there, and the safety valve blows
+- [ ] A wagon to couple on, or a hill
 
 ## 3. The app
 
