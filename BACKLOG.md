@@ -10,13 +10,12 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
 | Martinshorn | Woher kommt das Tatütata? | Trembling air is sound | See the tremble in slow motion | Medium, check first how the horn makes its sound |
-| Waschmaschine | Warum dreht die so schnell? | Water escapes through the holes | Look inside while it spins | Medium |
 | Rakete | Warum fliegt die hoch? | Gas down pushes the rocket up | Drop the empty stage | Medium |
 | Feuerwehrauto | Wie spritzt das so weit? | Pump plus narrow nozzle | Ride from the tank to the jet | Very high |
 
 Suggested order, so that each one brings a new idea and the engine grows step by step:
 
-1. **Waschmaschine**, **Rakete**, **Martinshorn**, then **Feuerwehrauto** as the showpiece
+1. **Rakete**, **Martinshorn**, then **Feuerwehrauto** as the showpiece
 
 Points from section 2 come in between only where it makes sense. New things have priority.
 
@@ -67,6 +66,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] The oil pump and the way of the oil through the bearings
 - [ ] Injection nozzles, and the water on its way to the radiator
 - [ ] A sound of the four bangs, only when somebody taps for it
+
+**Waschmaschine**
+- [ ] Heating the water, with a thermometer
+- [ ] Dirt that comes off while the laundry tumbles, and foam
+- [ ] A small programme that washes, rinses and spins by itself
 
 ## 3. The app
 
