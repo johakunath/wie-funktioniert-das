@@ -4,8 +4,8 @@ For the owner and for the next AI session. Plain language, newest state only.
 
 ## Where we are (24 December 2026)
 
-Seven things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
-Reißverschluss, Aufzug**.
+Eight things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
+Reißverschluss, Aufzug, Automotor**.
 The app runs in the browser, can be installed on the tablet and then works without internet.
 
 The look was chosen from three proposals: a museum model (A), which turns to glass in the middle of the slider (B).
@@ -28,6 +28,8 @@ The look was chosen from three proposals: a museum model (A), which turns to gla
     slider goes down and the zip stays shut.
 11. **Aufzug**: push the lever once, it drives to the other floor. Fill the car and watch the gauge: four people are easiest.
     Without the counterweight the ropes slip and the clamps catch the car.
+12. **Automotor**: turn the crank slowly and watch the four strokes, turn it fast and the engine starts. The button starts
+    and stops it, too. Without a spark it runs down. It runs 15 times slower than a real one.
 
 To install it: in Chrome open the menu, then "Zum Startbildschirm hinzufügen".
 
@@ -35,7 +37,7 @@ A playtest with the child comes later. The questions for it wait in section 5 of
 
 ## What is certain and what is not
 
-Checked: 103 tests for the mechanics and the rules, 10 tests in a real browser, and pictures of every state.
+Checked: 120 tests for the mechanics and the rules, 11 tests in a real browser, and pictures of every state.
 
 Not checked: **speed, touch and the voice on the Tab S9**. They are open points for the later playtest.
 The machines are light enough on paper (Bagger: 212,000 triangles, about 300 draw calls).

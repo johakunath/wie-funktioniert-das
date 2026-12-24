@@ -278,7 +278,7 @@
     </div>
     {#if running}
       <div class="dock"><div class="slow"><RoundButton icon="snail" label="Langsam" toggle on={slow} onclick={() => (slow = !slow)} /></div>
-      <div class="controls">
+      <div class="controls" class:wide={thing.controls.length > 2 && thing.controls.some((c) => c.kind === 'turn')}>
         {#each thing.controls as control (control.id)}
           {#if control.kind === 'lever'}
             <Lever label={control.label} icon={control.icon} oninput={(v) => model?.input(control.id, v)} />
@@ -369,6 +369,10 @@
     align-items: flex-end;
     gap: 12px;
     max-width: 268px;
+  }
+  /* Knob and button side by side, or the column would reach into the text card. */
+  .controls.wide {
+    max-width: 340px;
   }
   .card-place {
     right: max(18px, env(safe-area-inset-right));

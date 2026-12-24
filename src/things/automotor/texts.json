@@ -1,0 +1,211 @@
+{
+  "parts": {
+    "kolben": {
+      "name": "Kolben",
+      "kid": "Der Kolben saust im Rohr hoch und runter. Die kleine Explosion drückt ihn nach unten.",
+      "adult": "Vier Kolben mit 72 Millimeter Durchmesser bewegen sich 84 Millimeter auf und ab. Das ergibt zusammen knapp 1,4 Liter Hubraum. Die dunklen Ringe dichten ab, damit das Gas nicht vorbei kann. Innen ist der Kolben hohl, damit er leicht ist."
+    },
+    "pleuel": {
+      "name": "Pleuel",
+      "kid": "Diese Stange verbindet den Kolben mit der Kurbel. So wird aus Hoch und Runter ein Drehen.",
+      "adult": "Oben hängt das Pleuel an einem Bolzen im Kolben, unten umfasst es die Kurbelwelle. Es ist wie dein Unterschenkel beim Fahrradfahren: Der geht hoch und runter, und das Pedal dreht sich."
+    },
+    "kurbelwelle": {
+      "name": "Kurbelwelle",
+      "kid": "Die Kolben drücken auf die Kurbeln. So dreht sich diese Welle, und sie treibt das Auto an.",
+      "adult": "Eine Welle mit vier Kurbeln, je zwei stehen oben und zwei unten. Die dicken Backen gegenüber sind Gegengewichte, sonst würde der Motor stark wackeln. Fünf Lager halten sie, geschmiert von einem dünnen Ölfilm. Über Kupplung und Getriebe geht die Drehung an die Räder."
+    },
+    "schwungrad": {
+      "name": "Schwungrad",
+      "kid": "Das schwere Rad dreht sich weiter, auch wenn gerade kein Kolben drückt.",
+      "adult": "Jeder Kolben drückt nur in einem von vier Takten. Das Schwungrad speichert den Stoß und macht das Drehen gleichmäßig. Außen hat es einen Zahnkranz für den Anlasser. An ihm sitzt im Auto die Kupplung."
+    },
+    "anlasser": {
+      "name": "Anlasser",
+      "kid": "Dieser kleine Elektromotor schubst den großen Motor an.",
+      "adult": "Ein Verbrennungsmotor kann nicht von allein losgehen, er muss erst Luft holen und zusammendrücken. Dafür schiebt der Anlasser ein kleines Zahnrad in den Zahnkranz und dreht. Den Strom liefert die Batterie. Springt der Motor an, zieht sich das Zahnrad zurück."
+    },
+    "handkurbel": {
+      "name": "Handkurbel",
+      "kid": "Damit haben die Leute früher ihr Auto angemacht. Dreh ganz schnell, dann springt er an!",
+      "adult": "Autos bis etwa zur Mitte des letzten Jahrhunderts hatten oft so eine Kurbel. Sie nimmt den Motor nur in eine Richtung mit. Läuft er los, bleibt die Kurbel stehen. Heutige Motoren haben keine mehr, hier ist sie zum Ausprobieren da."
+    },
+    "zylinderkopf": {
+      "name": "Zylinderkopf",
+      "kid": "Er ist der Deckel über den Kolben. Durch ihn gehen Luft und Rauch ein und aus.",
+      "adult": "Im Zylinderkopf sitzen Ventile, Zündkerzen und die Kanäle für Luft und Abgas. Eine dünne Dichtung liegt zwischen Kopf und Block. Sie muss großen Druck und Hitze aushalten."
+    },
+    "block": {
+      "name": "Motorblock",
+      "kid": "In diesem dicken Block stecken vier Rohre. In jedem fährt ein Kolben.",
+      "adult": "Der Block aus Gusseisen oder Aluminium hält alles zusammen. Die Rohre heißen Zylinder, daher der Name Vierzylinder. Wände und Kanäle sind hier vereinfacht. Die Ständer gehören nicht zum Motor."
+    },
+    "wasser": {
+      "name": "Kühlwasser",
+      "kid": "Um die Rohre fließt Wasser. Sonst würde der Motor viel zu heiß.",
+      "adult": "Eine Pumpe schickt das Wasser durch den Motor und dann durch den Kühler vorn im Auto. Dort nimmt der Fahrtwind die Wärme mit. Auch die Heizung im Auto nutzt dieses warme Wasser. Pumpe und Kühler sind hier nicht gezeigt."
+    },
+    "oelwanne": {
+      "name": "Ölwanne",
+      "kid": "Hier unten sammelt sich das Öl.",
+      "adult": "Das Öl tropft von allen Teilen zurück in die Wanne. Von dort holt es eine Pumpe wieder nach oben. Beim Ölwechsel öffnet man unten eine Schraube und lässt es heraus."
+    },
+    "oel": {
+      "name": "Öl",
+      "kid": "Öl macht alles rutschig. So reibt das Metall nicht aneinander.",
+      "adult": "In so einem Motor sind ungefähr 3 bis 4 Liter Öl. Es schmiert, kühlt und nimmt Schmutz mit. Wie es durch die Lager gepumpt wird, ist hier nicht gezeigt."
+    },
+    "oelfilter": {
+      "name": "Ölfilter",
+      "kid": "Der Filter fischt den Schmutz aus dem Öl.",
+      "adult": "Innen steckt gefaltetes Papier. Es hält Ruß und winzige Metallspäne zurück. Beim Ölwechsel wird der Filter mit ausgetauscht."
+    },
+    "einlassventil": {
+      "name": "Einlassventil",
+      "kid": "Die silberne Klappe geht auf, und Luft mit Benzin strömt hinein.",
+      "adult": "Ein Ventil ist ein Teller an einem Stiel. Der Nocken drückt es 8 Millimeter auf, eine Feder zieht es wieder zu. Der Teller für den Einlass ist größer, denn die Luft kommt schwerer hinein als der Rauch hinaus. Viele heutige Motoren haben zwei davon für jeden Kolben."
+    },
+    "auslassventil": {
+      "name": "Auslassventil",
+      "kid": "Durch die goldene Klappe muss der Rauch hinaus.",
+      "adult": "Es öffnet sich kurz bevor der Kolben ganz unten ist und schließt, wenn er wieder oben war. Dabei wird es sehr heiß. Die goldene Farbe dient hier nur zum Unterscheiden."
+    },
+    "ventilfeder": {
+      "name": "Ventilfeder",
+      "kid": "Die Feder drückt die Klappe wieder zu.",
+      "adult": "Mit viel Gas öffnet und schließt jedes Ventil fast 30 Mal in der Sekunde. Die Feder muss so stark sein, dass das Ventil dem Nocken immer folgt. Sonst könnte es den Kolben berühren."
+    },
+    "nockenwelle": {
+      "name": "Nockenwelle",
+      "kid": "Die Eier auf dieser Stange drücken die Klappen auf. Eins nach dem anderen!",
+      "adult": "Jeder Nocken gehört zu einem Ventil. Die Welle dreht sich genau halb so schnell wie die Kurbelwelle, weil jedes Ventil nur bei jeder zweiten Umdrehung dran ist. Die Form der Nocken ist hier aus dem Weg der Ventile berechnet."
+    },
+    "zahnriemen": {
+      "name": "Zahnriemen",
+      "kid": "Der Riemen verbindet unten und oben. Das große Rad hat doppelt so viele Zähne.",
+      "adult": "22 Zähne unten und 44 oben: So dreht sich die Nockenwelle halb so schnell. Der Riemen darf nie rutschen, sonst öffnen die Ventile zur falschen Zeit. Darum hat er Zähne und wird rechtzeitig gewechselt. Manche Motoren haben stattdessen eine Kette."
+    },
+    "zuendkerze": {
+      "name": "Zündkerze",
+      "kid": "Hier springt ein winziger Blitz über. Bumm, das Benzin brennt!",
+      "adult": "Zwischen zwei Metallspitzen springt ein Funke über, etwa einen Millimeter weit. Er kommt kurz bevor der Kolben ganz oben ist, denn die Flamme braucht einen Moment. Die weiße Keramik hält die hohe Spannung fern."
+    },
+    "zuendspule": {
+      "name": "Zündspule",
+      "kid": "Sie macht aus wenig Strom einen kleinen Blitz.",
+      "adult": "Die Batterie liefert nur 12 Volt, der Funke braucht etwa 15.000 Volt und mehr. Die Spule macht das mit zwei Wicklungen aus Draht. Bei vielen neuen Motoren sitzt auf jeder Kerze eine eigene kleine Spule."
+    },
+    "gas": {
+      "name": "Luft und Benzin",
+      "kid": "Grün ist frische Luft mit Benzin. Orange brennt es, und grau ist der Rauch.",
+      "adult": "Der Motor atmet fast nur Luft: Auf ein Kilogramm Benzin kommen etwa 15 Kilogramm Luft. Der Kolben drückt das Gemisch auf ein Zehntel zusammen, dann zündet der Funke. Die Hitze lässt das Gas stark drücken. Die Farben sind erfunden, in echt ist das Gemisch unsichtbar."
+    },
+    "ansaugrohr": {
+      "name": "Ansaugrohr",
+      "kid": "Durch diese Rohre holt der Motor Luft.",
+      "adult": "Vom dicken Rohr geht ein Arm zu jedem Kolben. Das Benzin wird bei vielen Motoren kurz vor dem Einlassventil in den Arm gespritzt, bei anderen direkt in den Zylinder. Die Einspritzdüsen sind hier nicht gezeigt."
+    },
+    "drosselklappe": {
+      "name": "Drosselklappe",
+      "kid": "Gibst du Gas, geht diese Klappe auf. Dann bekommt der Motor mehr Luft.",
+      "adult": "Das Gaspedal gibt eigentlich Luft, nicht Gas. Mehr Luft heißt auch mehr Benzin, und jeder Stoß wird kräftiger. Ohne Gas kommt nur ein wenig Luft vorbei, gerade genug für den Leerlauf."
+    },
+    "luftfilter": {
+      "name": "Luftfilter",
+      "kid": "Er hält Staub und Blätter draußen.",
+      "adult": "Feiner Staub würde die Zylinder zerkratzen. Das gefaltete Papier hat viel Fläche auf wenig Platz. Bei Vollgas atmet dieser Motor rund 40 Liter Luft in der Sekunde."
+    },
+    "auspuff": {
+      "name": "Auspuff",
+      "kid": "Hier geht der heiße Rauch hinaus.",
+      "adult": "Vier Rohre führen in eins zusammen. Danach kommen im Auto noch der Katalysator, der giftige Gase umwandelt, und der Schalldämpfer. Ohne ihn wäre der Motor so laut wie ein Rennwagen. Atme Abgase nie ein, sie sind giftig."
+    },
+    "deckel": {
+      "name": "Ventildeckel",
+      "kid": "Unter diesem Deckel drehen sich die Nocken im Öl.",
+      "adult": "Er hält das Öl drinnen und den Schmutz draußen. Durch den schwarzen Verschluss füllt man Öl nach."
+    },
+    "drehzahlmesser": {
+      "name": "Drehzahlmesser",
+      "kid": "Der Zeiger sagt, wie schnell sich der Motor dreht. Gib mal Gas!",
+      "adult": "Im Leerlauf dreht sich ein Motor etwa 800 Mal in der Minute, das sind 13 Mal in jeder Sekunde. Der Zeiger zeigt die echte Zahl, die Skala geht bis 5000. Der Motor selbst läuft hier 15 Mal langsamer, sonst würde man nur Geflimmer sehen."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Luft holen",
+      "text": "Wir sind ein bisschen Luft. Der Motor saugt uns durch das gefaltete Papier!",
+      "view": [
+        1.0,
+        0.5,
+        -2.4
+      ]
+    },
+    {
+      "at": 0.2,
+      "title": "Vor den Klappen",
+      "text": "Hier warten wir, bis unsere Klappe aufgeht.",
+      "view": [
+        0.6,
+        1.0,
+        -2.6
+      ]
+    },
+    {
+      "at": 0.41,
+      "title": "Hinein",
+      "text": "Der Kolben fährt runter und saugt uns hinein. Benzin ist auch dabei.",
+      "view": [
+        0.35,
+        0.25,
+        -2.2
+      ]
+    },
+    {
+      "at": 0.56,
+      "title": "Zusammendrücken",
+      "text": "Der Kolben kommt hoch. Es wird ganz eng!",
+      "view": [
+        0.35,
+        0.25,
+        -2.2
+      ]
+    },
+    {
+      "at": 0.64,
+      "title": "Bumm!",
+      "text": "Ein Funke! Das Benzin brennt und drückt den Kolben kräftig nach unten.",
+      "view": [
+        0.35,
+        0.25,
+        -2.2
+      ]
+    },
+    {
+      "at": 0.78,
+      "title": "Hinaus",
+      "text": "Nun ist die andere Klappe offen. Der Kolben schiebt uns als Rauch hinaus.",
+      "view": [
+        0.35,
+        0.25,
+        -2.2
+      ]
+    },
+    {
+      "at": 0.9,
+      "title": "Im Auspuff",
+      "text": "Geschafft! Der Motor holt schon wieder neue Luft.",
+      "view": [
+        1.2,
+        0.5,
+        2.2
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "der Funke fehlt",
+    "kid": "Luft und Benzin kommen noch hinein, aber nichts brennt. Der Motor läuft aus und bleibt stehen.",
+    "adult": "Nur der brennende Takt gibt Kraft, die anderen drei brauchen welche. Ohne Funke dreht das Schwungrad den Motor noch kurz weiter, dann haben Reibung und Zusammendrücken alles aufgezehrt. Mit dem Anlasser kannst du ihn drehen, aber er springt nicht an. So ist es auch bei nassen oder kaputten Zündkerzen. In echt dauert das Auslaufen kaum eine Sekunde, hier ist es 15 Mal langsamer."
+  }
+}
