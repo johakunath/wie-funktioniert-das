@@ -1,0 +1,171 @@
+{
+  "parts": {
+    "duese": {
+      "name": "Düse",
+      "kid": "Hier kommt die Luft rein und reißt den Dreck mit.",
+      "adult": "Die Düse liegt ganz dicht auf dem Teppich. Die Luft muss sich durch den schmalen Spalt quetschen und wird dabei schnell, hier etwa 17 Meter in der Sekunde. So ein Wind heißt draußen Sturm. Nur schneller Wind nimmt schwere Krümel mit. Hebt man die Düse hoch, strömt die Luft gemütlich von allen Seiten herein und lässt den Dreck liegen."
+    },
+    "rohr": {
+      "name": "Rohr",
+      "kid": "Im Rohr saust der Dreck mit der Luft nach oben.",
+      "adult": "Bei voller Kraft strömen rund 35 Liter Luft in der Sekunde hindurch. Das ist mehr als eine Badewanne voll in fünf Sekunden. In dem engen Rohr sind das gut 35 Meter in der Sekunde. Im Bild ist alles 25 Mal langsamer."
+    },
+    "griff": {
+      "name": "Griff",
+      "kid": "Hier hält man fest und schiebt die Düse hin und her.",
+      "adult": "Bei vielen Geräten ist am Griff ein kleiner Schieber. Macht man ihn auf, kommt dort Luft herein und die Düse saugt schwächer. Das hilft, wenn sich ein Vorhang oder ein leichter Teppich festsaugt."
+    },
+    "schlauch": {
+      "name": "Schlauch",
+      "kid": "Der Schlauch ist biegsam. So kommt man in jede Ecke.",
+      "adult": "Er hat innen eine Spirale aus Draht oder Plastik. Ohne sie würde ihn die Luft von außen platt drücken, denn innen ist der Druck kleiner. Hältst du die Düse zu, zieht er sich zusammen."
+    },
+    "behaelter": {
+      "name": "Behälter",
+      "kid": "Hier fliegt der Dreck im Kreis, und dann fällt er runter.",
+      "adult": "Die Luft kommt am Rand herein und muss im Kreis laufen. Die Krümel sind schwerer und wollen geradeaus, also drückt es sie an die Wand. Dort bremst es sie, und sie sinken nach unten. Das nennt man einen Zyklon, wie den Wirbelsturm. Es gibt auch Staubsauger mit Beutel: Der hält den Dreck fest wie ein Kaffeefilter."
+    },
+    "sieb": {
+      "name": "Sieb",
+      "kid": "Nur die Luft kommt durch die kleinen Löcher.",
+      "adult": "In der Mitte des Wirbels ist die Luft fast sauber. Dort steigt sie nach oben. Das Sieb hält leichte Fusseln zurück, die der Wirbel nicht an die Wand gedrückt hat. Der Kragen darunter verhindert, dass der Dreck wieder hochgezogen wird."
+    },
+    "deckel": {
+      "name": "Deckel",
+      "kid": "Im Deckel ist der Weg für die saubere Luft.",
+      "adult": "Er muss gut dicht sein. Durch jeden Spalt würde Luft von außen hereinkommen, und an der Düse bliebe weniger Wind übrig."
+    },
+    "filter": {
+      "name": "Filter",
+      "kid": "Das gefaltete Papier fängt den feinen Staub.",
+      "adult": "Ganz feiner Staub ist so leicht, dass ihn der Wirbel nicht erwischt. Das Papier ist gefaltet, damit viel davon in den kleinen Kasten passt. Je mehr Fläche, desto leichter kommt die Luft hindurch. Ist der Filter voll, saugt das Gerät schwächer, deshalb muss man ihn ab und zu ausklopfen oder waschen."
+    },
+    "geblaeserad": {
+      "name": "Gebläserad",
+      "kid": "Dieses Rad ist der Trick. Es schleudert die Luft nach außen weg.",
+      "adult": "Dann fehlt in der Mitte Luft, und neue rückt nach, durch Filter, Schlauch und Düse. Eigentlich saugt also gar nichts: Die Luft im Zimmer drückt sich selbst hinein. In echt dreht sich das Rad ungefähr 30.000 Mal in der Minute. Hier siehst du es viel langsamer. Von vorn hat es hier keine Abdeckung, damit man die Schaufeln sieht."
+    },
+    "motor": {
+      "name": "Motor",
+      "kid": "Der Motor dreht das Rad, ganz ganz schnell. Darum ist es so laut.",
+      "adult": "Die Luft strömt am Motor vorbei und kühlt ihn. Darum kommt sie hinten warm heraus. Ist lange etwas verstopft, fehlt die Kühlung, und viele Geräte schalten sich dann selbst ab."
+    },
+    "gehaeuse": {
+      "name": "Gehäuse",
+      "kid": "Hinten kommt die Luft wieder raus. Halt mal die Hand hin!",
+      "adult": "Alles, was vorn hineingeht, muss hinten hinaus. Probier es zu Hause: Aus den Schlitzen weht warmer Wind. Innen führen Wände die Luft durch den Filter und in die Mitte des Rades."
+    },
+    "raeder": {
+      "name": "Räder",
+      "kid": "Auf den Rädern rollt der Staubsauger hinter dir her.",
+      "adult": "Die großen Räder hinten kommen gut über Türschwellen und Teppichkanten. Das kleine vorn dreht sich in jede Richtung."
+    },
+    "kabel": {
+      "name": "Kabel",
+      "kid": "Durch das Kabel kommt der Strom für den Motor.",
+      "adult": "In echt rollt es sich im Gehäuse auf, eine Feder zieht es hinein. Neue Staubsauger dürfen in der EU höchstens 900 Watt brauchen. Sie saugen trotzdem gut, weil Rad und Düse besser geworden sind."
+    },
+    "teppich": {
+      "name": "Teppich",
+      "kid": "Zwischen den Haaren vom Teppich versteckt sich der Dreck.",
+      "adult": "In echt sitzt der Staub tief zwischen den Fasern und muss herausgebürstet werden. Darum haben manche Düsen eine Bürste, die sich dreht. Hier liegt der Dreck einfach obenauf."
+    },
+    "fussel": {
+      "name": "Fusseln",
+      "kid": "Fusseln sind federleicht. Schon ein bisschen Wind nimmt sie mit.",
+      "adult": "Hausstaub besteht vor allem aus Fasern von Kleidung und Teppich, dazu Sand, Haare und Hautschüppchen. Schieb den Regler nur ein kleines Stück: Die Fusseln fliegen schon, die Krümel noch nicht."
+    },
+    "kruemel": {
+      "name": "Krümel",
+      "kid": "Krümel brauchen mehr Wind als Fusseln.",
+      "adult": "Ein Krümel wird angehoben, wenn der Wind stärker an ihm zieht als sein Gewicht. Hier ist das bei ungefähr sechs Metern in der Sekunde so. Das ist ein kräftiger Wind, der draußen Zweige bewegt."
+    },
+    "perlen": {
+      "name": "Perlen",
+      "kid": "Perlen sind schwer. Die gehen nur mit viel Kraft weg.",
+      "adult": "Sie brauchen hier etwa 13 Meter in der Sekunde. Wenn eine Perle oder ein Ohrring verschluckt wurde, ist nichts verloren: Bei Geräten ohne Beutel findet man alles im Behälter wieder."
+    },
+    "socke": {
+      "name": "Socke",
+      "kid": "Oh, eine Socke steckt im Rohr! Da kommt keine Luft mehr durch.",
+      "adult": "Die gibt es nur für den Versuch. In echt bleibt sie meistens schon an der Düse hängen oder steckt an einer Biegung fest."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Unter der Düse",
+      "text": "Wir sind Luft im Zimmer. Gleich reißt es uns mit, und den Dreck auch.",
+      "view": [
+        -0.5,
+        0.6,
+        -2.4
+      ]
+    },
+    {
+      "at": 0.14,
+      "title": "Im Rohr",
+      "text": "Hui, durch das enge Rohr! Die Krümel fliegen mit uns hoch.",
+      "view": [
+        -0.7,
+        0.4,
+        -2.6
+      ]
+    },
+    {
+      "at": 0.4,
+      "title": "Im Wirbel",
+      "text": "Jetzt geht es rundherum. Die Krümel drückt es an die Wand, und sie sinken.",
+      "view": [
+        -0.7,
+        0.9,
+        -2.3
+      ]
+    },
+    {
+      "at": 0.62,
+      "title": "In der Mitte hinauf",
+      "text": "Wir sind leicht. Wir dürfen durch das Sieb und nach oben.",
+      "view": [
+        -0.3,
+        0.5,
+        -2.0
+      ]
+    },
+    {
+      "at": 0.75,
+      "title": "Durch den Filter",
+      "text": "Das Papier fängt den feinen Staub. Jetzt sind wir sauber.",
+      "view": [
+        -0.3,
+        0.4,
+        -1.7
+      ]
+    },
+    {
+      "at": 0.83,
+      "title": "Am Gebläserad",
+      "text": "Das Rad schleudert uns nach außen. Darum rückt von vorn neue Luft nach.",
+      "view": [
+        -0.2,
+        0.3,
+        -1.9
+      ]
+    },
+    {
+      "at": 0.96,
+      "title": "Wieder draußen",
+      "text": "Hinten kommen wir warm heraus. Der Dreck ist dringeblieben.",
+      "view": [
+        0.5,
+        0.6,
+        -2.6
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "eine Socke im Rohr steckt",
+    "kid": "Dann kommt keine Luft durch. Der Dreck bleibt liegen, obwohl sich das Rad schnell dreht!",
+    "adult": "Saugen heißt: Luft strömt. Ohne Strömung wird nichts mitgenommen, auch wenn vor dem Rad der stärkste Unterdruck herrscht. Das Rad dreht sich sogar schneller als vorher, denn es muss keine Luft mehr wegschleudern und hat weniger zu tun. Darum heult ein verstopfter Staubsauger höher. Hörst du das zu Hause, zieh den Stecker und such die Socke. Der Motor bekommt sonst keine Kühlung."
+  }
+}

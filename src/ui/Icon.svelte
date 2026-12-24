@@ -35,6 +35,9 @@
     hornlong: '<path d="M5 17v10M5 22h16c8 0 13-3 18-8v16c-5-5-10-8-18-8"/>',
     hornshort: '<path d="M14 17v10M14 22h5c7 0 11-3 15-8v16c-4-5-8-8-15-8"/>',
     signal: '<path d="M4 15v8M4 19h9c5 0 8-2 11-6v12c-3-4-6-6-11-6M4 32h7c4 0 7-2 9-5v10c-2-3-5-5-9-5"/><path d="M30 14c2 3 2 7 0 10M36 10c4 6 4 13 0 19"/>',
+    wind: '<path d="M4 14h20c5 0 6-7 1-7-2 0-4 1-4 3M4 21h30c5 0 6-8 0-8-2 0-4 1-4 3M4 28h18c5 0 5 7 0 7-2 0-3-1-3-3"/>',
+    nozzle: '<path d="M22 24L32 5"/><path class="fill" d="M12 29l3-5h14l3 5z"/><path d="M10 35H3l3-3M3 35l3 3M34 35h7l-3-3M41 35l-3 3"/>',
+    tipout: '<path d="M12 6l20 6-4 14-20-6z"/><path class="fill" d="M8 27h3v3H8zM15 31h3v3h-3zM7 35h3v3H7zM22 34h3v3h-3zM30 32h3v3h-3zM14 38h3v3h-3z"/>',
     stage: '<path d="M16 18v-6c0-4 2.500-7 5-9 2.500 2 5 5 5 9v6z"/><path class="fill" d="M16 25h10v9l2.500 4h-15l2.500-4z"/><path d="M33 23v10M30 30l3 3.500 3-3.500"/>',
     turn: '<path stroke-width="3" d="M34 14a15 15 0 1 0 2 9"/><path stroke-width="3" d="M36 6v9h-9"/>',
   };

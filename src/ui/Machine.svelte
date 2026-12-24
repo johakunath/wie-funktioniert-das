@@ -188,7 +188,8 @@
     if (!stage || !canvas) return;
     const narrow = canvas.clientWidth <= 760;
     const flat = canvas.clientHeight <= 640;
-    stage.setMargins(narrow ? { top: 90, right: 14, bottom: 330, left: 14 } : flat ? { top: 14, right: 100, bottom: 84, left: 96 } : { top: 30, right: 190, bottom: 118, left: 128 });
+    // Three controls stand higher than two on a phone.
+    stage.setMargins(narrow ? { top: 90, right: 14, bottom: thing.controls.length > 2 ? 470 : 330, left: 14 } : flat ? { top: 14, right: 100, bottom: 84, left: 96 } : { top: 30, right: 190, bottom: 118, left: 128 });
   }
 
   onMount(() => {

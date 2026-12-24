@@ -1,5 +1,5 @@
 import { BufferAttribute, BufferGeometry, CatmullRomCurve3, Color, Group, InstancedMesh, Matrix4, Quaternion, SphereGeometry, TubeGeometry, Vector3, type ShaderMaterial } from 'three';
-import { Hose, Track, line, shape, type Corner, type Kit, type P2, type P3 } from '../../engine/kit';
+import { Hose, Track, inset, line, shape, type Corner, type Kit, type P2, type P3 } from '../../engine/kit';
 import { Specks } from '../../engine/light';
 import { mix, smooth } from '../../engine/opening';
 import type { Phases, ThingModel } from '../../engine/types';
@@ -545,19 +545,6 @@ function shifted(parent: Group, x: number): Group {
   group.position.x = x;
   parent.add(group);
   return group;
-}
-
-/** The same outline, a bit smaller on all sides. */
-function inset(corners: Corner[], by: number): Corner[] {
-  const n = corners.length;
-  const area = corners.reduce((sum, [x, y], i) => sum + x * corners[(i + 1) % n][1] - y * corners[(i + 1) % n][0], 0);
-  const side = Math.sign(area) * by;
-  return corners.map(([x, y], i) => {
-    const [a, b] = [corners[(i + n - 1) % n], corners[(i + 1) % n]];
-    const [u, w] = [new Vector3(x - a[0], y - a[1], 0).normalize(), new Vector3(b[0] - x, b[1] - y, 0).normalize()];
-    const k = side / (1 + u.dot(w));
-    return [x - (u.y + w.y) * k, y + (u.x + w.x) * k];
-  });
 }
 
 /** The same chance every time, so that pictures and tests agree. */

@@ -64,6 +64,19 @@ export const shape = (corners: Corner[], ...holes: Corner[][]): Shape => {
   return s;
 };
 
+/** The same outline, a bit smaller on all sides: for the filling inside a red cut edge. */
+export function inset(corners: Corner[], by: number): Corner[] {
+  const n = corners.length;
+  const area = corners.reduce((sum, [x, y], i) => sum + x * corners[(i + 1) % n][1] - y * corners[(i + 1) % n][0], 0);
+  const side = Math.sign(area) * by;
+  return corners.map(([x, y], i) => {
+    const [a, b] = [corners[(i + n - 1) % n], corners[(i + 1) % n]];
+    const [u, w] = [new Vector3(x - a[0], y - a[1], 0).normalize(), new Vector3(b[0] - x, b[1] - y, 0).normalize()];
+    const k = side / (1 + u.dot(w));
+    return [x - (u.y + w.y) * k, y + (u.x + w.x) * k];
+  });
+}
+
 /** Gives every vertex the same `along` value, for liquids that do not stream. */
 export function still(geometry: BufferGeometry): BufferGeometry {
   geometry.setAttribute('along', new BufferAttribute(new Float32Array(geometry.getAttribute('position').count), 1));
