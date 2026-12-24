@@ -86,6 +86,8 @@ export class Stage {
   private anchor: { mesh: Object3D; point: Vector3 } | null = null;
   private flight: Flight | null = null;
   private following: { offset: Vector3; fresh: boolean } | null = null;
+  /** What the camera and the light have already followed of a thing that flies. */
+  private rise = 0;
   private margins: Margins = { top: 0, right: 0, bottom: 0, left: 0 };
   private dirty = true;
   private frame = 0;
@@ -186,6 +188,7 @@ export class Stage {
     this.renderer.compile(this.scene, this.camera);
     model.setPhases(this.phases);
     this.renderer.compile(this.scene, this.camera);
+    this.travel();
     this.goHome(false);
     this.touchModel();
   }
@@ -195,10 +198,13 @@ export class Stage {
     this.stopFollowing();
     if (this.model) this.scene.remove(this.model.root);
     this.model = null;
+    this.travel();
   }
 
   /** The machine has moved: draw, and refresh its shadow. */
   touchModel(): void {
+    this.travel();
+    this.sky();
     this.renderer.shadowMap.needsUpdate = true;
     this.dirty = true;
   }
@@ -217,14 +223,32 @@ export class Stage {
     }
     this.phases = phases;
     this.model?.setPhases(phases);
-    const d = phases.glass;
+    this.touchModel();
+  }
+
+  /** The hall, or the dark around glass and up in space. */
+  private sky(): void {
+    const { phases } = this;
+    const { rise, dark } = this.model?.around?.() ?? { rise: 0, dark: 0 };
+    const d = Math.max(phases.glass, dark);
     this.backdrop.uniforms.top.value.lerpColors(HALL.top, NIGHT.top, d);
     this.backdrop.uniforms.bottom.value.lerpColors(HALL.bottom, NIGHT.bottom, d);
     this.scene.environmentIntensity = mix(0.75, 0.72, d);
     this.key.intensity = mix(2.6, 2.1, d);
     (this.floor.material as ShadowMaterial).opacity = mix(0.34, 0.26, d) * (1 - 0.55 * phases.apart);
-    this.contact.material.opacity = 0.3 * (1 - 0.8 * phases.apart) * (1 - 0.4 * d);
-    this.touchModel();
+    this.contact.material.opacity = (0.3 * (1 - 0.8 * phases.apart) * (1 - 0.4 * d)) / (1 + 4 * rise);
+  }
+
+  /** Go along with a thing that leaves the floor. */
+  private travel(): void {
+    const rise = this.model?.around?.().rise ?? 0;
+    const by = rise - this.rise;
+    this.rise = rise;
+    if (!by) return;
+    this.key.position.y += by;
+    this.key.target.position.y += by;
+    if (this.following) return;
+    for (const v of [this.camera.position, this.controls.target, this.flight?.from, this.flight?.to, this.flight?.fromTarget, this.flight?.toTarget]) if (v) v.y += by;
   }
 
   setMargins(margins: Margins): void {
@@ -254,7 +278,7 @@ export class Stage {
     const half = Math.tan((FOV * Math.PI) / 360);
     const distance = Math.max((home.size[1] * h) / free.h / 2 / half, (home.size[0] * h) / free.w / 2 / half) * (1 + home.apartZoom * this.phases.apart);
     const direction = new Vector3(...home.direction).normalize();
-    const target = new Vector3(...home.target).addScaledVector(new Vector3(...home.apartShift), this.phases.apart);
+    const target = new Vector3(home.target[0], home.target[1] + this.rise, home.target[2]).addScaledVector(new Vector3(...home.apartShift), this.phases.apart);
     const position = target.clone().addScaledVector(direction, distance);
     // Shift the picture so the machine sits in the middle of the free part.
     const perPixel = (2 * half * distance) / h;

@@ -225,11 +225,11 @@ export class Kit {
   }
 
   /**
-   * Hollow round part along x, split at z = 0 like a museum model: `far` keeps its cut faces, `near` can become a lid.
+   * Hollow round part along x (or y), split at z = 0 like a museum model: `far` keeps its cut faces, `near` can become a lid.
    * `profile` is the closed outline of the wall as [position on the axis, radius]. Pass `face` null to draw the cut
    * faces yourself, for example around a slot.
    */
-  halves(profile: P2[], material: MeshPhysicalMaterial, far: Object3D, near: Object3D | null, face: MeshPhysicalMaterial | null = this.palette.cut, segments = 30): void {
+  halves(profile: P2[], material: MeshPhysicalMaterial, far: Object3D, near: Object3D | null, face: MeshPhysicalMaterial | null = this.palette.cut, segments = 30, axis: 'x' | 'y' = 'x'): void {
     const area = profile.reduce((sum, [a, r], i) => {
       const [b, q] = profile[(i + 1) % profile.length];
       return sum + a * q - b * r;
@@ -244,9 +244,9 @@ export class Kit {
       points.push(p);
     });
     points.push(round[0]);
-    this.turned('x', points, material, far, [0, 0, 0], segments, -Math.PI / 2, Math.PI);
-    if (near) this.turned('x', points, material, near, [0, 0, 0], segments, Math.PI / 2, Math.PI);
-    if (face) for (const side of [-1, 1]) this.face(new Shape(profile.map(([a, r]) => new Vector2(a, side * r))), face, far);
+    this.turned(axis, points, material, far, [0, 0, 0], segments, -Math.PI / 2, Math.PI);
+    if (near) this.turned(axis, points, material, near, [0, 0, 0], segments, Math.PI / 2, Math.PI);
+    if (face) for (const side of [-1, 1]) this.face(new Shape(profile.map(([a, r]) => (axis === 'x' ? new Vector2(a, side * r) : new Vector2(side * r, a)))), face, far);
   }
 
   /** Smooth skin over rows of points (all rows equally long). Seen from the side where the rows run left to right, bottom to top. */

@@ -4,8 +4,8 @@ For the owner and for the next AI session. Plain language, newest state only.
 
 ## Where we are (24 December 2026)
 
-Nine things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
-Reißverschluss, Aufzug, Automotor, Waschmaschine**.
+Ten things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
+Reißverschluss, Aufzug, Automotor, Waschmaschine, Rakete**.
 The app runs in the browser, can be installed on the tablet and then works without internet.
 
 The look was chosen from three proposals: a museum model (A), which turns to glass in the middle of the slider (B).
@@ -32,6 +32,9 @@ The look was chosen from three proposals: a museum model (A), which turns to gla
     and stops it, too. Without a spark it runs down. It runs 15 times slower than a real one.
 13. **Waschmaschine**: let water in, then push the slide. Slowly the laundry tumbles, fast it sticks to the wall and the water
     flies out through the holes. Without holes the water stays inside as a ring.
+14. **Rakete**: push the gas slide. Below three quarters it only stands and burns, above it lifts off. When the lower tank is
+    empty, press "Abwerfen". With gas on, the second engine goes on into the dark, the nose opens, the satellite unfolds.
+    Pull the slide back for the next rocket. With a block of lead on top it has to burn fuel first before it can rise.
 
 To install it: in Chrome open the menu, then "Zum Startbildschirm hinzufügen".
 
@@ -39,7 +42,7 @@ A playtest with the child comes later. The questions for it wait in section 5 of
 
 ## What is certain and what is not
 
-Checked: 136 tests for the mechanics and the rules, 12 tests in a real browser, and pictures of every state.
+Checked: 155 tests for the mechanics and the rules, 13 tests in a real browser, and pictures of every state.
 
 Not checked: **speed, touch and the voice on the Tab S9**. They are open points for the later playtest.
 The machines are light enough on paper (Bagger: 212,000 triangles, about 300 draw calls).

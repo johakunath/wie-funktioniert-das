@@ -45,7 +45,9 @@
   const at = new Vector3();
 
   const phases = $derived(phasesAt(slider));
-  const night = $derived(phases.glass > 0.5);
+  /** High above the ground the sky is dark. */
+  let dark = $state(false);
+  const night = $derived(phases.glass > 0.5 || dark);
   const texts = $derived(thing.texts);
   const card = $derived.by(() => {
     if (riding) return null;
@@ -136,9 +138,10 @@
     rideAt = ride.s;
     ridePlaying = ride.playing;
     model.ride(ride.s);
+    dark = false;
     const narrow = canvas.clientWidth < canvas.clientHeight ? 1.5 : 1;
     const [x, y, z] = ride.view();
-    stage.follow(model.pathAt(ride.s, at), [x * narrow, y * narrow, z * narrow], model.home.size[1] * 0.012);
+    stage.follow(model.pathAt(ride.s, at), [x * narrow, y * narrow, z * narrow], Math.min(model.home.size[1] * 0.012, Math.hypot(x, y, z) * 0.035));
     stage.touchModel();
   }
 
@@ -201,7 +204,10 @@
             return false;
           }
           const moved = model!.step(slow ? dt * 0.2 : dt);
-          if (moved) keep();
+          if (moved) {
+            keep();
+            dark = (model!.around?.().dark ?? 0) > 0.5;
+          }
           return moved;
         };
         observer.observe(canvas);

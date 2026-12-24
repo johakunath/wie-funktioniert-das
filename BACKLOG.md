@@ -10,12 +10,11 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
 | Martinshorn | Woher kommt das Tatütata? | Trembling air is sound | See the tremble in slow motion | Medium, check first how the horn makes its sound |
-| Rakete | Warum fliegt die hoch? | Gas down pushes the rocket up | Drop the empty stage | Medium |
 | Feuerwehrauto | Wie spritzt das so weit? | Pump plus narrow nozzle | Ride from the tank to the jet | Very high |
 
 Suggested order, so that each one brings a new idea and the engine grows step by step:
 
-1. **Rakete**, **Martinshorn**, then **Feuerwehrauto** as the showpiece
+1. **Martinshorn**, then **Feuerwehrauto** as the showpiece
 
 Points from section 2 come in between only where it makes sense. New things have priority.
 
@@ -71,6 +70,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] Heating the water, with a thermometer
 - [ ] Dirt that comes off while the laundry tumbles, and foam
 - [ ] A small programme that washes, rinses and spins by itself
+
+**Rakete**
+- [ ] Tilt to the side after take-off and circle the earth
+- [ ] Bring the first stage back and land it on its feet
+- [ ] A balloon next to it: let go, and it flies the same way
 
 ## 3. The app
 
