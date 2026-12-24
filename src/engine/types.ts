@@ -78,6 +78,8 @@ export interface Sound {
   hiss: number;
   /** Something small and hard that is hit: heard once each time `count` changes. */
   knock?: { count: number; hz: number; power: number };
+  /** Strings: struck each time `count` goes up. `level` is what a damper leaves of the tone. */
+  strings?: { hz: number; count: number; power: number; level: number }[];
 }
 
 /** The 3D machine behind one thing. The engine knows nothing else about it. */
@@ -106,8 +108,8 @@ export interface ThingModel {
   sound?(): Sound;
   /** Points that should not leave the picture while the machine moves. */
   keepInView?(): [number, number, number][];
-  /** Tapping a part may also work it (the flush button). */
-  tap?(part: string): void;
+  /** Tapping a part may also work it (the flush button). `index` is the place in a row of equal pieces. True: it was played, so do not name it. */
+  tap?(part: string, object?: Object3D, index?: number): boolean | void;
 }
 
 export interface Thing {

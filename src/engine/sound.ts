@@ -8,6 +8,9 @@ export class Speaker {
   private readonly voices = new Map<number, { tone: OscillatorNode; level: GainNode }>();
   private wind: GainNode | null = null;
   private knocks: number | null = null;
+  private readonly struck = new Map<number, { count: number; level: GainNode | null }>();
+  /** Many strings at once must not crackle. */
+  private chord: DynamicsCompressorNode | null = null;
   private noise: AudioBuffer | null = null;
   /** For tests: listens to what comes out. */
   ear: AnalyserNode | null = null;
@@ -23,6 +26,8 @@ export class Speaker {
       this.out = new GainNode(context, { gain: 0.09 });
       this.ear = new AnalyserNode(context, { fftSize: 16384 });
       this.out.connect(bell).connect(soft).connect(this.ear).connect(context.destination);
+      this.chord = new DynamicsCompressorNode(context, { threshold: -14, ratio: 8, attack: 0.002, release: 0.2 });
+      this.chord.connect(this.ear);
       this.context = context;
       const noise = new AudioBuffer({ length: context.sampleRate * 2, sampleRate: context.sampleRate });
       const data = noise.getChannelData(0);
@@ -37,7 +42,7 @@ export class Speaker {
     void this.context.resume();
   }
 
-  play({ tones, hiss, knock }: Sound): void {
+  play({ tones, hiss, knock, strings }: Sound): void {
     if (!this.context || !this.out) return;
     const quiet = isMuted();
     for (const { hz, power } of tones) {
@@ -52,10 +57,40 @@ export class Speaker {
       this.set(voice.level.gain, quiet ? 0 : power * power);
     }
     if (this.wind) this.set(this.wind.gain, quiet ? 0 : hiss * 0.5);
+    for (const { hz, count, power, level } of strings ?? []) {
+      const string = this.struck.get(hz) ?? { count: 0, level: null };
+      this.struck.set(hz, string);
+      if (count !== string.count) {
+        string.count = count;
+        string.level?.gain.setTargetAtTime(0, this.context.currentTime, 0.01);
+        string.level = quiet || level < 0.02 ? null : this.strike(hz, power);
+      } else if (string.level) this.set(string.level.gain, quiet ? 0 : level);
+    }
     if (knock) {
       if (this.knocks !== null && knock.count !== this.knocks && knock.power > 0 && !quiet) this.hit(knock.hz, knock.power);
       this.knocks = knock.count;
     }
+  }
+
+  /** A struck string: overtones that die away the quicker the higher they are. A soft blow has fewer of them. */
+  private strike(hz: number, power: number): GainNode {
+    const context = this.context!;
+    const now = context.currentTime;
+    const level = new GainNode(context, { gain: 1 });
+    level.connect(this.chord!);
+    const long = 1.7 * Math.sqrt(262 / hz);
+    for (let k = 1; k <= 7 && k * hz < 9000; k++) {
+      const tone = new OscillatorNode(context, { type: 'sine', frequency: hz * k * Math.sqrt(1 + 0.0004 * k * k) });
+      const gain = new GainNode(context, { gain: 0 });
+      const loud = (0.2 * power * Math.abs(Math.sin((k * Math.PI) / 8)) * Math.exp(-(k - 1) * (0.75 - 0.4 * power))) / Math.sin(Math.PI / 8) / k;
+      gain.gain.setTargetAtTime(loud, now, 0.0015);
+      const fades = long / (1 + 0.45 * (k - 1));
+      gain.gain.setTargetAtTime(0, now + 0.008, fades);
+      tone.connect(gain).connect(level);
+      tone.start(now);
+      tone.stop(now + fades * 6);
+    }
+    return level;
   }
 
   /** Metal on metal: a short crack and a hum that dies away at once. */
@@ -89,8 +124,9 @@ export class Speaker {
 
   close(): void {
     void this.context?.close();
-    this.context = this.out = this.wind = this.ear = this.noise = null;
+    this.context = this.out = this.wind = this.ear = this.chord = this.noise = null;
     this.knocks = null;
     this.voices.clear();
+    this.struck.clear();
   }
 }

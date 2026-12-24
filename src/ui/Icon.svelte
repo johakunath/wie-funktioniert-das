@@ -43,6 +43,9 @@
     pendulum: '<path d="M12 5h18M21 5l8 24"/><circle class="fill" cx="30" cy="32" r="6"/><path d="M21 5l-8 24" stroke-dasharray="3 4"/><path d="M8 33l-3 3M8 39l-3-3"/>',
     bob: '<path d="M21 4v34"/><circle class="fill" cx="21" cy="21" r="6.500"/><path d="M33 14V6l-3.500 3.500M33 6l3.500 3.500M33 28v8l-3.500-3.500M33 36l3.500-3.500"/>',
     chain: '<rect x="14" y="3" width="8" height="13" rx="4"/><rect x="14" y="13" width="8" height="13" rx="4"/><circle cx="18" cy="31" r="5.500"/><path stroke-width="3" d="M32 12v18M26.500 25l5.500 6 5.500-6"/>',
+    keys: '<path d="M4 8h34v26H4zM12.500 22v12M21 22v12M29.500 22v12"/><path class="fill" d="M9.500 8h6v14h-6zM18 8h6v14h-6zM26.500 8h6v14h-6z"/>',
+    foot: '<path d="M6 12h12v8H6z"/><path class="fill" d="M18 14l17 7c3 1.500 2 7-2 6l-15-7z"/><path d="M6 36h30M27 6v7M23.500 10l3.500 3.500 3.500-3.500"/>',
+    finger: '<path d="M16 22V8a3.500 3.500 0 0 1 7 0v10l7 2c2.500.700 4 2.500 4 5v4c0 5-3 9-9 9s-8-3-10-7l-4-7c-1.500-3 2-5 4-3z"/>',
     stage: '<path d="M16 18v-6c0-4 2.500-7 5-9 2.500 2 5 5 5 9v6z"/><path class="fill" d="M16 25h10v9l2.500 4h-15l2.500-4z"/><path d="M33 23v10M30 30l3 3.500 3-3.500"/>',
     turn: '<path stroke-width="3" d="M34 14a15 15 0 1 0 2 9"/><path stroke-width="3" d="M36 6v9h-9"/>',
   };

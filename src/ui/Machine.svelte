@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { Vector3 } from 'three';
+  import { Vector3, type Object3D } from 'three';
   import { Kit } from '../engine/kit';
   import { MARKS, phasesAt } from '../engine/opening';
   import { Ride } from '../engine/ride';
@@ -81,8 +81,10 @@
     open(value);
   }
 
-  function select(next: string | null): void {
-    if (next) model?.tap?.(next);
+  function select(next: string | null, object?: Object3D, index?: number): void {
+    if (model?.sound) speaker.wake();
+    // Playing it is enough: nobody wants to hear the name of a key with every tone.
+    if (next && model?.tap?.(next, object, index)) return void stage?.touchModel();
     part = next && texts.parts[next] ? next : null;
     if (part) {
       asked = false;
@@ -106,6 +108,7 @@
 
   function setExperiment(on: boolean): void {
     experiment = on;
+    if (on && model?.sound) speaker.wake();
     model?.setExperiment(on);
     part = null;
     stage?.select(null);

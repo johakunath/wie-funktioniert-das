@@ -1,0 +1,156 @@
+{
+  "parts": {
+    "weisse-taste": {
+      "name": "Weiße Taste",
+      "kid": "Drück hier drauf, dann klingt es. Weiße Tasten heißen C, D, E, F, G, A, H.",
+      "adult": "Eine Taste ist eine Wippe. Vorne geht sie ungefähr einen Zentimeter hinunter, hinten geht sie dafür hoch. Unter den Tasten liegt Filz, damit es nicht klappert. Ein ganzes Klavier hat 88 Tasten, hier sind es 25 davon, zwei Oktaven aus der Mitte."
+    },
+    "schwarze-taste": {
+      "name": "Schwarze Taste",
+      "kid": "Die schwarzen Tasten klingen ein bisschen höher als die weiße links daneben.",
+      "adult": "Sie stehen in Gruppen von zwei und drei. Daran findet man sich zurecht: Links neben jeder Zweiergruppe liegt ein C. Von Taste zu Taste, schwarze mitgezählt, ist es immer derselbe Schritt, ein Halbton. Zwölf davon sind eine Oktave."
+    },
+    "taste-hinten": {
+      "name": "Hinteres Ende der Taste",
+      "kid": "Vorne geht die Taste runter. Hinten geht sie hoch, wie eine Wippe.",
+      "adult": "Die Taste ist viel länger, als man von außen sieht. Hinten steht ein kleiner Knopf aus Messing, die Pilote. Er schiebt das Hebeglied an. An ihm stellt der Klavierbauer ein, dass zwischen den Teilen keine Lücke bleibt."
+    },
+    "klaviaturboden": {
+      "name": "Klaviaturboden",
+      "kid": "Auf diesem Brett wippen alle Tasten.",
+      "adult": "Jede Taste sitzt in der Mitte auf einem Stift, vorne führt sie ein zweiter Stift, den man hier nicht sieht. Das grüne Filz macht die Tasten leise."
+    },
+    "hebeglied": {
+      "name": "Hebeglied",
+      "kid": "Die Taste schubst mich hoch, und ich schubse weiter.",
+      "adult": "Es überträgt die Bewegung der Taste nach oben. Auf ihm sitzt die Stoßzunge. Vorne trägt es den Fänger, das grüne Polster am Draht. Der fängt den Hammer nach dem Schlag auf, damit er nicht ein zweites Mal gegen die Saite hüpft."
+    },
+    "stosszunge": {
+      "name": "Stoßzunge",
+      "kid": "Ich schubse den Hammer an. Kurz vor der Saite lasse ich ihn los!",
+      "adult": "Das ist der wichtigste Trick im Klavier. Kurz bevor der Hammer die Saite erreicht, kippt die Stoßzunge weg. Das letzte Stückchen fliegt der Hammer allein. Fachleute sagen Auslösung. Ohne sie bliebe der Hammer an der Saite kleben und würde den Ton sofort ersticken."
+    },
+    "hammer": {
+      "name": "Hammer",
+      "kid": "Der Hammer schlägt gegen die Saite und springt gleich wieder weg.",
+      "adult": "Er ist aus Holz und Filz. Drückt man die Taste schnell, fliegt er schnell, und es klingt laut. Drückt man langsam, klingt es leise, und ganz langsam klingt gar nichts: Dann reicht der Schwung nicht bis zur Saite. Probier es mit dem Hebel aus! Daher kommt der alte Name Pianoforte, das heißt leise und laut."
+    },
+    "hammermechanik": {
+      "name": "Balken der Mechanik",
+      "kid": "An diesem Balken hängen alle Hämmer, schön in einer Reihe.",
+      "adult": "Klavierbauer können die ganze Mechanik mit allen Hämmern auf einmal herausheben. Sie besteht aus sehr vielen kleinen Teilen, die meisten aus Holz und Filz. Jede Taste hat ihre eigene Reihe: Hebeglied, Stoßzunge, Hammer und Dämpfer."
+    },
+    "daempfer": {
+      "name": "Dämpfer",
+      "kid": "Taste los: Der Dämpfer drückt auf die Saite, und es ist still.",
+      "adult": "Das grüne Polster liegt immer an der Saite. Nur wenn die Taste unten ist, hebt es ab, und die Saite darf klingen. Lässt man los, kommt es zurück und hält die Saite an, so wie du ein klingendes Glas mit der Hand still machst."
+    },
+    "saite": {
+      "name": "Saite",
+      "kid": "Die Saite zittert ganz schnell. Das hören wir als Ton.",
+      "adult": "Kurze Saiten zittern schneller und klingen hoch, lange zittern langsamer und klingen tief. Für das tiefste C hier sind es 262 Mal in der Sekunde, für das höchste 1047 Mal. Weil das Auge so schnell nicht mitkommt, sieht man nur einen verschwommenen Bauch. Zu jedem Ton gehören drei gleiche Saiten, damit er lauter wird."
+    },
+    "steg": {
+      "name": "Steg",
+      "kid": "Über dieses Holz läuft das Zittern in das große Brett.",
+      "adult": "Die Saiten drücken fest auf den Steg. Zittern sie, wackelt er mit, und mit ihm der Resonanzboden. Weil die Saiten links länger sind als rechts, ist er gebogen."
+    },
+    "resonanzboden": {
+      "name": "Resonanzboden",
+      "kid": "Das große Brett zittert mit. Darum hört man das Klavier im ganzen Haus.",
+      "adult": "Eine Saite allein ist fast nicht zu hören, sie ist zu dünn, um viel Luft zu bewegen. Das große, dünne Brett aus Fichtenholz bewegt viel Luft. Ausprobieren kann man das mit einer Spieluhr: in der Hand ist sie leise, auf dem Tisch laut."
+    },
+    "eisenrahmen": {
+      "name": "Eisenrahmen",
+      "kid": "Der Rahmen ist aus Eisen. Er hält alle Saiten stramm.",
+      "adult": "In einem ganzen Klavier ziehen die über 200 Saiten zusammen mit ungefähr 20 Tonnen, so viel wie rund 15 Autos wiegen. Holz allein würde sich dabei verziehen, darum ist der Rahmen aus Gusseisen. Er macht das Klavier auch so schwer. Oben sitzen die Stimmwirbel: Dreht man an ihnen, wird die Saite strammer und der Ton höher."
+    },
+    "pedal": {
+      "name": "Pedal",
+      "kid": "Fuß auf das Pedal: Alle Töne klingen weiter.",
+      "adult": "Das Pedal nimmt alle Dämpfer auf einmal von den Saiten. So klingen Töne ineinander, auch wenn die Finger schon woanders sind. Echte Klaviere haben zwei oder drei Pedale. Das hier ist das rechte."
+    },
+    "gehaeuse": {
+      "name": "Gehäuse",
+      "kid": "Unter dem schwarzen Holz versteckt sich die ganze Maschine.",
+      "adult": "Bei vielen echten Klavieren darf man den Deckel oben aufklappen und hineinschauen, während jemand spielt. Fragt vorher, und fasst innen nichts an: Die Hämmer brechen leicht."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Auf der Taste",
+      "text": "Ein Finger drückt. Ich bin der Schubs und sause los.",
+      "view": [
+        -2.3,
+        0.9,
+        -1.5
+      ]
+    },
+    {
+      "at": 0.16,
+      "title": "Hinten geht es hoch",
+      "text": "Die Taste ist eine Wippe. Vorne runter, hinten rauf!",
+      "view": [
+        -2.2,
+        0.6,
+        -0.7
+      ]
+    },
+    {
+      "at": 0.32,
+      "title": "An der Stoßzunge",
+      "text": "Die grüne Stange schubst den Hammer an. Gleich lässt sie ihn los.",
+      "view": [
+        -1.8,
+        0.4,
+        -0.5
+      ]
+    },
+    {
+      "at": 0.47,
+      "title": "Der Hammer fliegt",
+      "text": "Das letzte Stück fliegt der Hammer ganz allein. Gleich macht es Bong!",
+      "view": [
+        -1.7,
+        0.3,
+        -0.7
+      ]
+    },
+    {
+      "at": 0.56,
+      "title": "In der Saite",
+      "text": "Bong! Die Saite zittert ganz schnell. Der Hammer ist schon wieder weg.",
+      "view": [
+        -0.75,
+        0.5,
+        -1.7
+      ]
+    },
+    {
+      "at": 0.87,
+      "title": "Das große Brett",
+      "text": "Über den Steg komme ich in das große Brett. Es zittert mit und macht mich laut.",
+      "view": [
+        -1.3,
+        0.25,
+        -3.4
+      ]
+    },
+    {
+      "at": 0.98,
+      "title": "In dein Ohr",
+      "text": "Jetzt zittert die Luft bis in dein Ohr. Du hörst einen Ton!",
+      "view": [
+        -1.6,
+        0.8,
+        -4.2
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "der Hammer nicht loslässt",
+    "kid": "Dann drückt er auf die Saite, und sie kann nicht zittern. Es macht nur plopp!",
+    "adult": "Hier kippt die Stoßzunge nicht mehr weg. Sie presst den Hammer gegen die Saite, solange die Taste unten ist. Sein Filz hält die Saite an, so wie es sonst der Dämpfer tut. Um 1700 baute der Italiener Bartolomeo Cristofori das erste Klavier. Seine Hämmer schlugen an und fielen sofort wieder zurück, damit die Saite frei klingen kann."
+  }
+}
