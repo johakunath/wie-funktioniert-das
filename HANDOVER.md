@@ -4,9 +4,9 @@ For the owner and for the next AI session. Plain language, newest state only.
 
 ## Where we are (24 December 2026)
 
-Eleven things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
+Twelve things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
 Reißverschluss, Aufzug, Automotor, Waschmaschine, Rakete,
-Martinshorn**.
+Martinshorn, Staubsauger**.
 The app runs in the browser, can be installed on the tablet and then works without internet.
 
 The look was chosen from three proposals: a museum model (A), which turns to glass in the middle of the slider (B).
@@ -39,6 +39,9 @@ The look was chosen from three proposals: a museum model (A), which turns to gla
 15. **Martinshorn**: the first thing with a sound. "Ta" and "Tü" play one tone each, "Tatütata" the whole signal. Cut it open
     and look at the green discs: they tremble, and the rice on the drum hops. With the clamps on it only hisses. The snail
     helps to see it. The loudspeaker button on the shelf also switches this sound off.
+16. **Staubsauger**: push "Saugen" only a little: the fluff goes, the crumbs stay. With full power the beads go, too. Move the
+    nozzle over the rug and watch the dirt whirl in the bin. "Auskippen" puts it all back on the rug. With a sock in the
+    tube nothing moves any more, although the fan turns faster.
 
 To install it: in Chrome open the menu, then "Zum Startbildschirm hinzufügen".
 
@@ -46,7 +49,7 @@ A playtest with the child comes later. The questions for it wait in section 5 of
 
 ## What is certain and what is not
 
-Checked: 176 tests for the mechanics and the rules, 15 tests in a real browser, and pictures of every state.
+Checked: 193 tests for the mechanics and the rules, 16 tests in a real browser, and pictures of every state.
 
 Not checked: **speed, touch, the voice and the horn's sound on the Tab S9**. They are open points for the later playtest.
 The machines are light enough on paper (Bagger: 212,000 triangles, about 300 draw calls).

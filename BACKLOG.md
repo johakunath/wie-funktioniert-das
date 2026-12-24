@@ -9,7 +9,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Staubsauger | Warum saugt der? | A fan makes wind, a whirl drops the dust | Dirt flies round in the whirl and falls down | High |
 | Kühlschrank | Wo kommt die Kälte her? | It carries the heat outside | Ride along with the warmth, the back gets hot | High |
 | Pendeluhr | Warum tickt die? | The pendulum lets one tooth through at a time | Stop the pendulum, everything stops | Medium |
 | Klavier | Wie kommt der Ton aus der Taste? | A hammer hits a string and lets go at once | Play it yourself, see the string tremble | High |
@@ -85,6 +84,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] Take a trumpet off and put a longer one on: the tone gets lower
 - [ ] The loudspeaker kind next to it
 - [ ] The car drives past: the tone falls
+
+**Staubsauger**
+- [ ] Lift the nozzle off the rug: the wind gets weak
+- [ ] The kind with a bag next to it
+- [ ] A sound: the motor howls higher when the sock is stuck
 
 ## 3. The app
 
