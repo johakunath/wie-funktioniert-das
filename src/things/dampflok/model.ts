@@ -616,7 +616,8 @@ export function create(kit: Kit): ThingModel {
     const seen = 1 - smooth(0.05, 0.3, phases.apart);
     for (let i = 0; i < smoke.count; i++) {
       const p = puffs[i];
-      if (!p) {
+      // Part of a puff that has not left the chimney yet.
+      if (!p || p.age < 0) {
         smoke.put(i, 0, 0, 0, 0, 0);
         continue;
       }
