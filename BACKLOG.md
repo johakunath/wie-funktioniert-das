@@ -9,7 +9,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Taschenlampe | Wie kommt das Licht da rein? | Power needs a closed circle | Open the circle anywhere, the light goes out | Low |
 | Reißverschluss | Wie halten die Zähnchen? | A wedge joins and parts them | Ride inside the slider | Low |
 | Fahrradgang | Warum geht der Berg jetzt leichter? | Gears swap speed for force | Same pedalling, other hill | Medium |
 | Aufzug | Fällt der runter? | A counterweight helps lift | Take it away, the motor struggles | Medium |
@@ -21,12 +20,11 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 Suggested order, so that each one brings a new idea and the engine grows step by step:
 
-1. **Taschenlampe**: electricity, little work, and the child can take a real one apart
-2. **Fahrradgang**: gears and chain, needed again for many later things
-3. **Reißverschluss**: small, quick, a surprise
-4. **Aufzug**: ropes and weights
-5. **Automotor**: the big one, crank and pistons
-6. **Waschmaschine**, **Rakete**, **Martinshorn**, then **Feuerwehrauto** as the showpiece
+1. **Fahrradgang**: gears and chain, needed again for many later things
+2. **Reißverschluss**: small, quick, a surprise
+3. **Aufzug**: ropes and weights
+4. **Automotor**: the big one, crank and pistons
+5. **Waschmaschine**, **Rakete**, **Martinshorn**, then **Feuerwehrauto** as the showpiece
 
 Between two new things, take one point from section 2.
 
@@ -52,6 +50,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] Look through the keyhole
 - [ ] Two turns, as in many real locks, and the lever that holds the bolt
 - [ ] Make your own key: move five cuts up and down until it fits
+
+**Taschenlampe**
+- [ ] A wall that the light falls on, and a hand that makes a shadow
+- [ ] Second experiment: one battery the wrong way round
+- [ ] An LED head to swap with the bulb
 
 ## 3. The app
 
