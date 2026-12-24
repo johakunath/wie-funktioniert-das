@@ -145,6 +145,7 @@ export function step(lift: Lift, dt: number, hand: number, wanted: number, weigh
     return s;
   }
 
+  if (weight) s.wait = 0;
   if (!weight) s.target = TEST;
   else if (s.target === TEST) s.target = RISE;
   else if (hand > 0.15) s.target = RISE;

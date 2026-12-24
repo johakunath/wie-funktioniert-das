@@ -86,4 +86,12 @@ describe('without the counterweight', () => {
       const free = run(later, 9, 0, people, true);
       expect(free).toMatchObject({ mode: 'run', y: RISE, clamps: 0, weight: true, doors: 1 });
     });
+  it('comes to rest when the experiment is cancelled while the car waits', () => {
+    let s = parked(2);
+    for (let i = 0; i < 3000 && !s.wait; i++) s = run(s, 1 / 60, 0, 2, false);
+    expect(s.wait).toBeGreaterThan(0);
+    const after = run(s, 20, 0, 2);
+    expect(after).toMatchObject({ mode: 'run', y: RISE, doors: 1, v: 0, wait: 0 });
+    expect(run(after, 1 / 60, 0, 2)).toEqual(after);
+  });
 });
