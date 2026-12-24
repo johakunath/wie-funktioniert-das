@@ -22,6 +22,8 @@
     lid: '<path d="M8 15h26v18H8zM14 15v18M21 15v18M28 15v18"/><path d="M12 7c5-3 13-3 18 0M30 2.500V7h-4.500"/>',
     gear: '<circle cx="21" cy="21" r="4"/><circle cx="21" cy="21" r="10.500"/><path stroke-width="4.500" stroke-linecap="butt" d="M21 10.500V5M21 37v-5.500M10.500 21H5M37 21h-5.500M13.600 13.600l-3.900-3.900M32.300 32.300l-3.900-3.900M13.600 28.400l-3.900 3.900M32.300 9.700l-3.900 3.900"/>',
     pedal: '<circle cx="14" cy="27" r="8"/><circle class="fill" cx="14" cy="27" r="2.500"/><path stroke-width="4" d="M14 27 30 13"/><path stroke-width="4.500" d="M23 9.500h14"/>',
+    zip: '<path d="M12 4c0 8 6 9 6 16v18M30 4c0 8-6 9-6 16v18"/><path stroke-width="3" d="M18 26h3M21 30h3M18 34h3"/><path class="fill" d="M21 9l5 9h-10z"/>',
+    tug: '<path stroke-width="3" d="M15 21H4M9 15l-6 6 6 6M27 21h11M33 15l6 6-6 6"/><path d="M21 8v26" stroke-dasharray="4 4"/>',
     turn: '<path stroke-width="3" d="M34 14a15 15 0 1 0 2 9"/><path stroke-width="3" d="M36 6v9h-9"/>',
   };
   export type IconName = keyof typeof ICONS;

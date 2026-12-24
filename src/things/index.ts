@@ -2,8 +2,9 @@ import type { Thing } from '../engine/types';
 import bagger from './bagger';
 import fahrradgang from './fahrradgang';
 import klospuelung from './klospuelung';
+import reissverschluss from './reissverschluss';
 import taschenlampe from './taschenlampe';
 import tuerschloss from './tuerschloss';
 
 /** The shelf, in order. A new thing is one folder plus one line here. */
-export const THINGS: Thing[] = [bagger, klospuelung, tuerschloss, taschenlampe, fahrradgang];
+export const THINGS: Thing[] = [bagger, klospuelung, tuerschloss, taschenlampe, fahrradgang, reissverschluss];

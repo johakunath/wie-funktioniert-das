@@ -1,10 +1,10 @@
 # Wie funktioniert das?
 
-Open up real things and see how they work. A tablet app for a curious small child and a parent: a digger, a toilet, a door lock, a torch and a bicycle drive that can be turned, cut open, turned to glass, pulled apart and worked by hand. It runs in the browser, installs like an app and works offline.
+Open up real things and see how they work. A tablet app for a curious small child and a parent: a digger, a toilet, a door lock, a torch, a bicycle drive and a zip that can be turned, cut open, turned to glass, pulled apart and worked by hand. It runs in the browser, installs like an app and works offline.
 
 **[Open the app](https://johakunath.github.io/wie-funktioniert-das/)** (in German)
 
-![The shelf with the digger, the toilet and the door lock](docs/screenshots/shelf.jpg)
+![The shelf with digger, toilet, door lock, torch, bicycle and zip](docs/screenshots/shelf.jpg)
 
 | Cut open | Made of glass | Pulled apart |
 | --- | --- | --- |
@@ -28,6 +28,7 @@ Tapping a part speaks its name and one sentence. "Mehr wissen" opens a longer te
 
 - **Digger.** The length of the three hydraulic cylinders decides where the arm is. Oil volume and piston area decide how fast.
 - **Toilet.** Litres in, litres out: the float really closes the valve, and the trap keeps its 50 mm of water.
+- **Zip.** The teeth pass each other in the bend of the slider without touching, and catch when pulled straight.
 - **Bicycle.** A chain of exactly 96 links finds its way in every gear. Slope and gear decide how fast legs can turn.
 - **Torch.** Light only if switch, lid and batteries all touch. Current heats the wire, heat makes the light.
 - **Lock.** Five pins ride over the teeth of the key. The core is free only if every pair splits at its edge.
