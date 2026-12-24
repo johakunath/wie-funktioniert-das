@@ -65,6 +65,13 @@ function row(mesh: InstancedMesh, material: MeshPhysicalMaterial): InstancedMesh
   return veil;
 }
 
+/** How much further away the camera stands, and where the middle of the picture has moved, for a place of the slider. */
+function framing(home: HomeView, { cut, apart }: Phases): { zoom: number; shift: Vector3 } {
+  const inside = cut * (1 - apart);
+  const shift = new Vector3(...home.apartShift).multiplyScalar(apart).addScaledVector(new Vector3(...(home.cutShift ?? [0, 0, 0])), inside);
+  return { zoom: (1 + home.apartZoom * apart) * (1 + (home.cutZoom ?? 0) * inside), shift };
+}
+
 /**
  * The hall the machines stand in: camera, light, shadow, touch, highlight and the
  * drop of the "Verfolgen" ride. It draws a frame only when something has changed.
@@ -225,12 +232,16 @@ export class Stage {
   }
 
   setPhases(phases: Phases): void {
-    const zoom = this.model?.home.apartZoom ?? 0;
-    const ratio = (1 + zoom * phases.apart) / (1 + zoom * this.phases.apart);
-    if (Math.abs(ratio - 1) > 1e-5) {
-      const shift = new Vector3(...this.model!.home.apartShift).multiplyScalar(phases.apart - this.phases.apart);
-      this.camera.position.sub(this.controls.target).multiplyScalar(ratio).add(this.controls.target).add(shift);
-      this.controls.target.add(shift);
+    if (this.model && !this.following) {
+      const [before, after] = [framing(this.model.home, this.phases), framing(this.model.home, phases)];
+      const ratio = after.zoom / before.zoom;
+      const shift = after.shift.sub(before.shift);
+      // A flight that is under way has to land where the view belongs now.
+      const [position, target] = this.flight ? [this.flight.to, this.flight.toTarget] : [this.camera.position, this.controls.target];
+      if (Math.abs(ratio - 1) > 1e-5 || shift.lengthSq() > 1e-10) {
+        position.sub(target).multiplyScalar(ratio).add(target).add(shift);
+        target.add(shift);
+      }
     }
     this.phases = phases;
     this.model?.setPhases(phases);
@@ -287,11 +298,11 @@ export class Stage {
     // The part of the screen that no control covers.
     const free = { w: Math.max(120, w - m.left - m.right), h: Math.max(120, h - m.top - m.bottom) };
     const half = Math.tan((FOV * Math.PI) / 360);
-    const distance = Math.max((home.size[1] * h) / free.h / 2 / half, (home.size[0] * h) / free.w / 2 / half) * (1 + home.apartZoom * this.phases.apart);
+    const distance = Math.max((home.size[1] * h) / free.h / 2 / half, (home.size[0] * h) / free.w / 2 / half) * framing(home, this.phases).zoom;
     // On a narrow phone a wide thing needs more room than usual, pulled apart even more.
     this.controls.maxDistance = Math.min(80, Math.max(30, distance * (1 + home.apartZoom)));
     const direction = new Vector3(...home.direction).normalize();
-    const target = new Vector3(home.target[0], home.target[1] + this.rise, home.target[2]).addScaledVector(new Vector3(...home.apartShift), this.phases.apart);
+    const target = new Vector3(home.target[0], home.target[1] + this.rise, home.target[2]).add(framing(home, this.phases).shift);
     const position = target.clone().addScaledVector(direction, distance);
     // Shift the picture so the machine sits in the middle of the free part.
     const perPixel = (2 * half * distance) / h;

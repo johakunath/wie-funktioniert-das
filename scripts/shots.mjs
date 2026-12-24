@@ -47,6 +47,16 @@ if (first === '--thumbs') {
     const png = await p.evaluate(async () => {
       const { stage, open } = window.machine;
       open(0.29);
+      // Step back from a small inside, the shelf shows the whole thing.
+      const home = window.machine.model.home;
+      const close = 1 + (home.cutZoom ?? 0);
+      if (close !== 1) {
+        const { camera, controls } = stage;
+        const [x, y, z] = home.cutShift ?? [0, 0, 0];
+        camera.position.sub(controls.target).multiplyScalar(1 / close).add(controls.target);
+        for (const v of [camera.position, controls.target]) v.set(v.x - x, v.y - y, v.z - z);
+        controls.update();
+      }
       return stage.portrait();
     });
     const buffer = Buffer.from(png.split(',')[1], 'base64');
