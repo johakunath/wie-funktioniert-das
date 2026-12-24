@@ -17,6 +17,7 @@ import {
   type IUniform,
   type Material,
   type MeshPhysicalMaterial,
+  InstancedMesh,
   type Object3D,
 } from 'three';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
@@ -81,6 +82,18 @@ export function inset(corners: Corner[], by: number): Corner[] {
 export function still(geometry: BufferGeometry): BufferGeometry {
   geometry.setAttribute('along', new BufferAttribute(new Float32Array(geometry.getAttribute('position').count), 1));
   return geometry;
+}
+
+/**
+ * three.js remembers the outer bounds of a shape from the first tap on. Water, ropes and rows of balls are laid again
+ * all the time, and a tap would miss them at their new place. A changed attribute has a version above 0.
+ */
+export function freshBounds(root: Object3D): void {
+  root.traverse((o) => {
+    if (!(o instanceof Mesh)) return;
+    if ((o.geometry.getAttribute('position') as BufferAttribute | undefined)?.version) o.geometry.boundingSphere = o.geometry.boundingBox = null;
+    if (o instanceof InstancedMesh) o.boundingSphere = o.boundingBox = null;
+  });
 }
 
 /** Workshop for building machines in code: solid shapes, pieces that come apart, lids that come off. */

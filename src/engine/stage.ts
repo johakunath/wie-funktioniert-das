@@ -28,6 +28,7 @@ import {
   type Texture,
 } from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { freshBounds } from './kit';
 import { highlightMaterial, inWedge, type Wedge } from './materials';
 import { mix } from './opening';
 import type { HomeView, Phases, ThingModel } from './types';
@@ -383,6 +384,7 @@ export class Stage {
     if (!this.model) return;
     const rect = this.canvas.getBoundingClientRect();
     this.raycaster.setFromCamera(new Vector2(((x - rect.left) / rect.width) * 2 - 1, -((y - rect.top) / rect.height) * 2 + 1), this.camera);
+    freshBounds(this.model.root);
     const hits = this.raycaster.intersectObject(this.model.root, true).filter(({ object, point }) => {
       if (!partOf(object)) return false;
       for (let o: Object3D | null = object; o; o = o.parent) if (!o.visible) return false;

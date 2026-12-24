@@ -1,6 +1,6 @@
-import { InstancedMesh, Vector3, type Mesh, type Points } from 'three';
+import { InstancedMesh, Raycaster, Vector3, type Mesh, type Points } from 'three';
 import { describe, expect, it } from 'vitest';
-import { Kit } from '../src/engine/kit';
+import { Kit, freshBounds } from '../src/engine/kit';
 import { create } from '../src/things/feuerwehrauto/model';
 import * as M from '../src/things/feuerwehrauto/motion';
 
@@ -166,6 +166,21 @@ describe('model', () => {
     model.input('gas', 0);
     expect(wait(5)).toBe(true);
     expect(wait(40)).toBe(false);
+  });
+  it('can be tapped on the jet, also when the first tap came before there was one', () => {
+    const { model, wait } = setup();
+    const middle = new Vector3(-3.6, 3.6, 0);
+    const parts = (): unknown[] => {
+      freshBounds(model.root);
+      model.root.updateMatrixWorld(true);
+      // From the front, a fan of rays over the place where the jet flies by.
+      return Array.from({ length: 60 }, (_, i) => new Raycaster(new Vector3(middle.x, 1 + i * 0.06, -8), new Vector3(0, 0, 1)).intersectObject(model.root, true)).flat()
+        .map(({ object }) => object.parent?.userData.part);
+    };
+    expect(parts()).not.toContain('strahl');
+    model.setRunning(true);
+    wait(5);
+    expect(parts()).toContain('strahl');
   });
   it('keeps the experiment when it is switched off and on again', () => {
     const { model, wait, sane } = setup();
