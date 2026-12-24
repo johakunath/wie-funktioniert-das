@@ -28,7 +28,7 @@ import {
   type Texture,
 } from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
-import { highlightMaterial, type Wedge } from './materials';
+import { highlightMaterial, inWedge, type Wedge } from './materials';
 import { mix } from './opening';
 import type { HomeView, Phases, ThingModel } from './types';
 
@@ -390,7 +390,7 @@ export class Stage {
       if (!wedge) return true;
       // The cut-out wedge is only missing in the picture, so skip hits on it here.
       const p = object.worldToLocal(point.clone());
-      return Math.abs(Math.atan2(p.y, -p.z)) >= wedge.angle.value / 2;
+      return !inWedge(wedge, p.y, p.z);
     });
     // Through glass, a finger means the part behind it.
     const isShell = (o: Object3D): boolean => Boolean(((o as Mesh).material as MeshPhysicalMaterial).userData?.shell);

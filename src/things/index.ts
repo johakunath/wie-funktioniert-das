@@ -2,6 +2,7 @@ import type { Thing } from '../engine/types';
 import aufzug from './aufzug';
 import automotor from './automotor';
 import bagger from './bagger';
+import betonmischer from './betonmischer';
 import dampflok from './dampflok';
 import fahrradgang from './fahrradgang';
 import klavier from './klavier';
@@ -17,4 +18,4 @@ import tuerschloss from './tuerschloss';
 import waschmaschine from './waschmaschine';
 
 /** The shelf, in order. A new thing is one folder plus one line here. */
-export const THINGS: Thing[] = [bagger, klospuelung, tuerschloss, taschenlampe, fahrradgang, reissverschluss, aufzug, automotor, waschmaschine, rakete, martinshorn, staubsauger, kuehlschrank, pendeluhr, klavier, dampflok];
+export const THINGS: Thing[] = [bagger, klospuelung, tuerschloss, taschenlampe, fahrradgang, reissverschluss, aufzug, automotor, waschmaschine, rakete, martinshorn, staubsauger, kuehlschrank, pendeluhr, klavier, dampflok, betonmischer];

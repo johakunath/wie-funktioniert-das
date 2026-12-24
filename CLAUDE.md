@@ -101,6 +101,8 @@ The engine must never import from `src/things/`, and things never import from ea
   taps a control, stop by itself, and stay silent on the ride. The mute button on the shelf covers it. So far: Martinshorn, Pendeluhr (`knock`: something hard that is hit),
   Klavier (`strings`: struck strings with dampers).
 - **Rows of equal parts** (keys, hammers) are one `InstancedMesh` each, added after `bake()`. `tap(part, object, index)` says which one was touched.
+- **Round parts that turn** and stay cut open: `palette.wedge(material, { angle, turn })`. `turn` is the part's own angle, so the gap keeps facing
+  the viewer (Betonmischer).
 - **During the ride** the drop waits while its sentence is read. `step(dt)` goes on being called: return false to stand still,
   or keep the thing alive around the drop (Martinshorn).
 - `window.machine` exposes `stage`, `model`, `open(slider)`, `setRunning`, `setExperiment`, `startRide`, `select`
