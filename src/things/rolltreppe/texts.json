@@ -1,0 +1,171 @@
+{
+  "parts": {
+    "stufe": {
+      "name": "Stufe",
+      "kid": "Jede Stufe hat vier Räder. Sie bleibt immer gerade.",
+      "adult": "Alle Stufen hängen hintereinander an einer Kette und fahren im Kreis. Vorne ist jede Stufe rund gebogen. So bleibt der Spalt zur nächsten Stufe überall gleich schmal, auch wenn die Treppe aus dem Flachen herauswächst. Die Rillen greifen am Ende in den Kamm."
+    },
+    "kette": {
+      "name": "Stufenkette",
+      "kid": "Die Kette zieht alle Stufen nach oben.",
+      "adult": "Rechts und links läuft je eine Kette, fast wie am Fahrrad, nur viel dicker. Auf jede Stufe kommen drei Glieder. Reißt eine Kette, bleibt die Treppe sofort stehen."
+    },
+    "kettenrolle": {
+      "name": "Obere Rollen",
+      "kid": "Diese grünen Rollen hängen an der Kette und fahren auf der grünen Schiene.",
+      "adult": "Zwei der vier Rollen jeder Stufe sitzen auf derselben Achse wie die Kette. Sie tragen den oberen Teil der Stufe. Die Farben gibt es nur hier, damit man Rolle und Schiene leicht zuordnen kann."
+    },
+    "stuetzrolle": {
+      "name": "Untere Rollen",
+      "kid": "Diese orangen Rollen halten die Stufe gerade.",
+      "adult": "Sie sitzen tiefer und laufen auf einer eigenen Schiene. Ohne sie würde die Stufe an der Kette einfach abkippen."
+    },
+    "schiene": {
+      "name": "Erste Schiene",
+      "kid": "Auf ihr rollen die oberen Räder der Stufen.",
+      "adult": "Sie gibt den Weg vor: erst flach, dann schräg hinauf, dann wieder flach. Unter der Treppe führt eine zweite Bahn zurück."
+    },
+    "stuetzschiene": {
+      "name": "Zweite Schiene",
+      "kid": "Auf ihr rollen die unteren Räder. Das ist der ganze Trick!",
+      "adult": "Sie hat genau dieselbe Form wie die erste, ist aber ein Stück schräg nach unten versetzt. Deshalb steht jede Stufe überall waagerecht, egal wie steil der Weg ist. Aus der flachen Bahn wird von allein eine Treppe."
+    },
+    "kamm": {
+      "name": "Kamm",
+      "kid": "Die Zähne vom Kamm greifen in die Rillen. So rutscht nichts hinein.",
+      "adult": "Der Kamm hebt alles hoch, was auf der Stufe liegt. Klemmt doch etwas fest, wird er weggedrückt und ein Schalter hält die Treppe an. Schnürsenkel und weiche Schuhe gehören trotzdem weg vom Rand."
+    },
+    "platte": {
+      "name": "Bodenplatte",
+      "kid": "Hier gehst du drauf und wieder runter. Darunter dreht sich ein großes Rad.",
+      "adult": "Die Platte kann man abheben, damit Leute zum Warten hineinkommen. Darunter ist Platz für Antrieb und Umlenkung."
+    },
+    "antriebsrad": {
+      "name": "Antriebsrad",
+      "kid": "Dieses große Rad dreht sich und zieht die Kette.",
+      "adult": "Es sitzt oben, weil die Kette dann die beladenen Stufen zieht. Ziehen geht mit einer Kette, Schieben nicht. Hier hat es achtzehn Zähne und dreht sich ungefähr zwölfmal in der Minute."
+    },
+    "umlenkrad": {
+      "name": "Umlenkrad",
+      "kid": "Hier unten drehen die Stufen um und kommen wieder nach oben.",
+      "adult": "Das untere Rad hat keinen Motor. Es hält die Kette straff, meist mit Federn."
+    },
+    "antriebskette": {
+      "name": "Antriebskette",
+      "kid": "Diese Kette bringt die Kraft vom Motor zum großen Rad.",
+      "adult": "Das kleine Rad am Motor dreht sich gut dreimal, während sich das große einmal dreht. Dadurch wird die Drehung langsamer, aber viel kräftiger."
+    },
+    "motor": {
+      "name": "Motor",
+      "kid": "Der Motor treibt die ganze Treppe an.",
+      "adult": "Es ist ein Elektromotor mit einem Getriebe im Kasten darüber. Eine Bremse hält die Treppe fest, sobald der Strom ausfällt. Viele Rolltreppen fahren langsamer oder stehen still, wenn niemand kommt."
+    },
+    "handlauf": {
+      "name": "Handlauf",
+      "kid": "Am Handlauf hältst du dich fest. Er fährt genauso schnell wie die Stufen.",
+      "adult": "Der Handlauf ist ein langes Band aus Gummi und Gewebe, das innen zurückläuft. Er hängt am selben Antrieb wie die Stufen. Die hellen Striche zeigen, wie er sich bewegt."
+    },
+    "balustrade": {
+      "name": "Seitenwand aus Glas",
+      "kid": "Die Wand hält dich auf der Treppe. Hier ist sie aus Glas.",
+      "adult": "Unten an der Wand liegt ein glattes Blech dicht neben den Stufen. Dort sollte man nicht mit den Schuhen anstoßen."
+    },
+    "verkleidung": {
+      "name": "Verkleidung",
+      "kid": "Hinter dem Blech versteckt sich die ganze Maschine.",
+      "adult": "Sie schützt vor Staub und davor, dass jemand hineingreift."
+    },
+    "fachwerk": {
+      "name": "Fachwerk",
+      "kid": "Dieses Gerüst aus Stahl trägt die Treppe wie eine Brücke.",
+      "adult": "Die Stäbe bilden lauter Dreiecke, denn ein Dreieck kann sich nicht verziehen. Das Gerüst liegt nur oben und unten auf dem Boden auf, dazwischen schwebt es frei."
+    },
+    "boden": {
+      "name": "Stockwerk",
+      "kid": "Von hier geht es hinauf oder hinunter.",
+      "adult": "Die Rolltreppe verbindet zwei Stockwerke. Diese hier ist ein kurzes Stück mit etwa anderthalb Metern Höhe, damit alles ins Bild passt."
+    },
+    "koffer": {
+      "name": "Koffer",
+      "kid": "Der Koffer steht ganz ruhig, weil seine Stufe immer gerade bleibt.",
+      "adult": "Auf einer schrägen Fläche würde er rutschen, sobald sie steiler als ungefähr 22 Grad ist. Die Rolltreppe steigt mit 30 Grad. In echt nimmt man große Koffer und Kinderwagen lieber mit in den Aufzug."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Unter dem Kamm",
+      "text": "Ich fahre auf einer Stufe mit. Gleich kommen wir unter dem Kamm hervor.",
+      "view": [
+        0.4,
+        1.0,
+        -2.3
+      ]
+    },
+    {
+      "at": 0.07,
+      "title": "Aus flach wird Treppe",
+      "text": "Eben war alles flach. Jetzt wachsen die Stufen heraus!",
+      "view": [
+        0.4,
+        0.8,
+        -2.6
+      ]
+    },
+    {
+      "at": 0.17,
+      "title": "Es geht hinauf",
+      "text": "Der Weg ist schräg, aber meine Stufe bleibt gerade. Sie rollt auf zwei Schienen.",
+      "view": [
+        0.3,
+        0.6,
+        -2.1
+      ]
+    },
+    {
+      "at": 0.33,
+      "title": "Wieder flach",
+      "text": "Oben rücken die Stufen zusammen. Dann verschwinde ich unter dem Kamm.",
+      "view": [
+        0.2,
+        0.8,
+        -2.6
+      ]
+    },
+    {
+      "at": 0.44,
+      "title": "Um das große Rad",
+      "text": "Das große Rad zieht die Kette. Ich drehe mich auf den Kopf!",
+      "view": [
+        -0.3,
+        0.5,
+        -2.4
+      ]
+    },
+    {
+      "at": 0.62,
+      "title": "Kopfüber zurück",
+      "text": "Unter der Treppe fahre ich kopfüber zurück. Das sieht sonst niemand.",
+      "view": [
+        0.3,
+        0.3,
+        -2.6
+      ]
+    },
+    {
+      "at": 0.92,
+      "title": "Und noch einmal",
+      "text": "Unten dreht mich das zweite Rad um. Jetzt geht es wieder von vorne los.",
+      "view": [
+        0.5,
+        0.6,
+        -2.6
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "die zweite Schiene falsch liegt",
+    "kid": "Dann stehen die Stufen schräg, wie eine Rutsche. Der Koffer kommt nicht mehr hinauf.",
+    "adult": "Hier läuft die zweite Schiene überall im gleichen Abstand neben der ersten her. Die Stufen kippen dann mit dem Weg mit, und aus der Treppe wird ein schräges Band. Ab ungefähr 22 Grad hält die Reibung den Koffer nicht mehr, er rutscht unten immer wieder zurück. Nur weil die zweite Schiene versetzt ist, bleiben die Stufen waagerecht."
+  }
+}
