@@ -453,7 +453,7 @@ export function create(kit: Kit): ThingModel {
     });
 
     const z = plane(ride.mech);
-    const [gu, gv] = guideAt(ride.mech);
+    const [gu, gv] = guideAt(ride.gear, ride.mech);
     kit.put(knuckle, ...at(gu, gv, z));
     kit.put(cage, ...at(gu, gv, z), -path.cage);
     // Both pulleys have as many teeth as go by in links.

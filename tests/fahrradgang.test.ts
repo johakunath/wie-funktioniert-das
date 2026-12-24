@@ -10,9 +10,9 @@ function pedal(from: Ride, seconds: number, target: number, slope: number, ahead
 }
 
 describe('chain', () => {
-  it('has the same length in every gear and on the way between two gears', () => {
+  it('has the same length wherever chain and derailleur are, also far apart', () => {
     for (let gear = 0; gear <= GEARS - 1; gear += 0.25)
-      for (const mech of [Math.floor(gear), Math.ceil(gear)]) expect(chain(gear, mech).length / PITCH).toBeCloseTo(LINKS, 3);
+      for (let mech = 0; mech <= GEARS - 1; mech += 0.25) expect(chain(gear, mech).length / PITCH).toBeCloseTo(LINKS, 3);
   });
   it('is one closed line without jumps', () => {
     const path = chain(2, 2);
@@ -64,10 +64,16 @@ describe('riding', () => {
     expect(r.sprocket / r.crank).toBeCloseTo(RING / SPROCKETS[3], 2);
     expect(r.wheel).toBeCloseTo(r.sprocket, 2);
   });
-  it('gets stuck on the hill on the smallest sprocket and works on the biggest', () => {
-    expect(legSpeed(load(GEARS - 1, HILL))).toBe(0);
-    expect(pedal(parked(GEARS - 1), 3, GEARS - 1, HILL).crank).toBeLessThan(0.15);
+  it('gets hardly anywhere on the hill on the smallest sprocket and works on the biggest', () => {
+    expect(legSpeed(load(GEARS - 1, HILL))).toBe(LEGS.crawl);
+    expect(legSpeed(LEGS.peak)).toBe(0);
+    expect(pedal(parked(GEARS - 1), 3, GEARS - 1, HILL).crank).toBeLessThan(0.4);
     expect(pedal(parked(0), 3, 0, HILL).crank).toBeGreaterThan(2);
+  });
+  it('comes out of the hard gear on the hill by shifting and pedalling on', () => {
+    const r = pedal(parked(5), 10, 0, HILL);
+    expect(r.gear).toBeCloseTo(0);
+    expect(r.crank).toBeGreaterThan(3);
   });
   it('shifts only while pedalling', () => {
     let r = parked(6);

@@ -25,6 +25,10 @@ export const BIKE = {
 export const LEGS = {
   /** What a child of 22 kg can press at most: its own weight, averaged over a turn of the crank. N mm. */
   most: 22 * 9.81 * BIKE.crank * (2 / Math.PI),
+  /** Whole weight on the pedal while the crank points forward, N mm. */
+  peak: 22 * 9.81 * BIKE.crank,
+  /** Slowest way to get on, turns per second. */
+  crawl: 0.12,
   /** Without any load the legs cannot go faster than this. Turns per second. */
   fastest: 200 / 60,
 };
@@ -45,8 +49,11 @@ export const development = (gear: number): number => (ratio(gear) * 2 * Math.PI 
 export const push = (slope: number): number => BIKE.mass * 9.81 * (Math.sin(Math.atan(slope)) + BIKE.drag);
 /** Torque on the crank needed for that, N mm. */
 export const load = (gear: number, slope: number): number => push(slope) * BIKE.wheel * ratio(gear);
-/** The harder the legs have to press, the slower they get. */
-export const legSpeed = (torque: number): number => Math.max(0, LEGS.fastest * (1 - torque / LEGS.most));
+/**
+ * The harder the legs have to press, the slower they get. Above their average force only the moment with the pedal in
+ * front still helps, where the whole weight pushes: then it goes on in small jerks, slowly but just enough to shift.
+ */
+export const legSpeed = (torque: number): number => (torque >= LEGS.peak ? 0 : Math.max(LEGS.crawl, LEGS.fastest * (1 - torque / LEGS.most)));
 
 // --- the run of the chain ----------------------------------------------------------
 
@@ -107,9 +114,12 @@ function loop(wheels: Wheel[]): { legs: Leg[]; length: number } {
   return { legs, length };
 }
 
-/** Middle of the guide pulley: always a little below the sprocket the chain runs on. */
-export function guideAt(mech: number): [number, number] {
-  return [BIKE.axle[0] + 10, BIKE.axle[1] - radius(teethAt(mech)) - radius(PULLEY) - 11];
+/**
+ * Middle of the guide pulley: a little below the sprocket. As long as the chain still lies on a bigger one than the
+ * derailleur stands under, the pulley stays below that one, or it would run into its teeth.
+ */
+export function guideAt(gear: number, mech: number): [number, number] {
+  return [BIKE.axle[0] + 10, BIKE.axle[1] - radius(Math.max(teethAt(gear), teethAt(mech))) - radius(PULLEY) - 11];
 }
 
 /**
@@ -119,7 +129,7 @@ export function guideAt(mech: number): [number, number] {
 export function chain(gear: number, mech: number): ChainPath {
   const sprocket: Wheel = { u: BIKE.axle[0], v: BIKE.axle[1], r: radius(teethAt(gear)), sense: 1 };
   const ring: Wheel = { u: BIKE.bracket[0], v: BIKE.bracket[1], r: radius(RING), sense: 1 };
-  const [gu, gv] = guideAt(mech);
+  const [gu, gv] = guideAt(gear, mech);
   const guide: Wheel = { u: gu, v: gv, r: radius(PULLEY), sense: -1 };
   const at = (cage: number): Wheel => ({ u: gu + Math.cos(cage) * CAGE, v: gv + Math.sin(cage) * CAGE, r: radius(PULLEY), sense: 1 });
   const wanted = LINKS * PITCH;

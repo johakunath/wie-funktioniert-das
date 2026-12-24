@@ -19,14 +19,15 @@ Calculated, not looked up: 2.0 to 4.0 metres per turn of the pedals, on the hill
 - 20 inch tyre of 500 mm outer diameter (47-406), distances between axle and crank.
 - Child of 22 kg, bike of 9 kg, 1.2 % of the weight for rolling and air.
 - The legs: at most the child's own weight on the pedal, averaged over a turn, and less force the faster they turn
-  (a straight line up to 200 turns a minute).
+  (a straight line up to 200 turns a minute). If the hill asks for more than that average, they creep at 7 turns a
+  minute, as long as the whole weight on a pedal in front would be enough.
 - Yellow reflectors on pedals and spokes are required in Germany; left-hand thread on the left pedal.
 
 ## How the motion works
 
 `motion.ts` lays a chain of exactly 96 links around chainring, sprocket and two pulleys and turns the cage of the
 derailleur until nothing is slack. Slope and gear give the torque on the crank; the torque gives how fast a child's
-legs can still turn. So the control follows the finger on the big sprocket and refuses on the small one.
+legs can still turn. So the control follows the finger on the big sprocket and only creeps on the small one.
 The wheel is only driven if the sprockets are not slower than the wheel, otherwise the pawls slip.
 `tests/fahrradgang.test.ts` checks chain length, forces, shifting and freewheel.
 
