@@ -208,10 +208,20 @@ export class Kit {
   }
 
   /** Turned part: profile points are [position on the axis, radius]. */
-  turned(axis: 'x' | 'y', profile: P2[], material: MeshPhysicalMaterial, parent: Object3D, at: P3 = [0, 0, 0], segments = 40, start = 0, length = Math.PI * 2): Mesh {
+  turned(axis: 'x' | 'y' | 'z', profile: P2[], material: MeshPhysicalMaterial, parent: Object3D, at: P3 = [0, 0, 0], segments = 40, start = 0, length = Math.PI * 2): Mesh {
     const g = new LatheGeometry(profile.map(([a, r]) => new Vector2(r, a)), segments, start, length);
     if (axis === 'x') g.rotateZ(-Math.PI / 2);
+    if (axis === 'z') g.rotateX(Math.PI / 2);
     return this.add(g, material, parent, at);
+  }
+
+  /** Round rod from one point to another. */
+  rod(a: P3, b: P3, r: number, material: MeshPhysicalMaterial, parent: Object3D, segments = 16, r2 = r): Mesh {
+    const along = new Vector3(...b).sub(new Vector3(...a));
+    const g = new CylinderGeometry(r2, r, along.length(), segments);
+    const mesh = this.add(g, material, parent, [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2]);
+    mesh.quaternion.setFromUnitVectors(new Vector3(0, 1, 0), along.normalize());
+    return mesh;
   }
 
   /**

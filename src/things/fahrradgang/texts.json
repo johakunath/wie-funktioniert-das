@@ -1,0 +1,154 @@
+{
+  "parts": {
+    "pedal": {
+      "name": "Pedal",
+      "kid": "Hier drückt dein Fuß. Damit fängt alles an.",
+      "adult": "Der Fuß drückt am stärksten, wenn die Kurbel nach vorne zeigt. Ganz oben und ganz unten drückt er fast ins Leere. Rechts hat das Pedal ein normales Gewinde, links ein Linksgewinde, damit es sich beim Treten nicht losdreht. Die gelben Rückstrahler sind in Deutschland Pflicht."
+    },
+    "kurbel": {
+      "name": "Kurbel",
+      "kid": "Die Kurbel ist ein Hebel. Mit ihr dreht dein Fuß das große Zahnrad.",
+      "adult": "Diese Kurbel ist 127 Millimeter lang, das passt zu einem Kinderrad mit 20 Zoll. Ist sie zu lang für die Beine, wird das Treten unrund. Beide Kurbeln stehen sich gegenüber, so drückt immer ein Fuß, während der andere hochkommt."
+    },
+    "kettenblatt": {
+      "name": "Kettenblatt",
+      "kid": "Das große Zahnrad vorne zieht an der Kette.",
+      "adult": "Es hat 36 Zähne. Bei jeder Umdrehung laufen also genau 36 Kettenglieder darüber, egal welcher Gang hinten eingelegt ist. Viele Räder haben vorne zwei oder drei Kettenblätter und damit noch mehr Gänge."
+    },
+    "kette": {
+      "name": "Kette",
+      "kid": "Die Kette bringt deine Kraft nach hinten. Orange heißt: Hier zieht es stark.",
+      "adult": "Nur der obere Teil der Kette zieht, der untere läuft locker zurück. Von Bolzen zu Bolzen sind es immer 12,7 Millimeter, ein halber Zoll. Diese Kette hat 96 Glieder. Das Orange zeigt, wie stark sie gespannt ist. In echt sieht man das nicht."
+    },
+    "ritzel": {
+      "name": "Ritzel",
+      "kid": "Sieben Zahnräder in einer Reihe. Ein großes hilft am Berg, ein kleines macht schnell.",
+      "adult": "Die Ritzel haben 28, 24, 22, 20, 18, 16 und 14 Zähne. Auf dem größten bringt eine Umdrehung der Pedale das Rad 2 Meter weit, auf dem kleinsten 4 Meter. Dafür muss man auf dem kleinsten doppelt so stark drücken. Geschenkt bekommt man nichts: Leichter heißt immer auch öfter treten."
+    },
+    "freilauf": {
+      "name": "Freilauf",
+      "kid": "Du hörst auf zu treten, und das Rad rollt trotzdem weiter. Das macht der Freilauf.",
+      "adult": "Der äußere Ring dreht sich mit den Ritzeln und hat innen schräge Zähne. Beim Treten nimmt er das Rad mit. Beim Rollen dreht sich das Rad einfach weiter, und der Ring bleibt stehen. Das Surren beim Rollen kommt von hier."
+    },
+    "sperrklinke": {
+      "name": "Sperrklinke",
+      "kid": "Die goldene Klinke hakt sich ein, wenn du trittst. Beim Rollen klickt sie über die Zähne.",
+      "adult": "Kleine Federn drücken die Klinken nach außen, sie sind hier weggelassen. In die eine Richtung stoßen die Klinken gegen einen steilen Zahn und nehmen das Rad mit. In die andere rutschen sie über die schräge Seite. Dreh mal rückwärts oder lass das Rad rollen, am besten langsam."
+    },
+    "schaltwerk": {
+      "name": "Schaltwerk",
+      "kid": "Der Arm schiebt die Kette von einem Zahnrad zum nächsten. Dabei musst du treten!",
+      "adult": "Zwei parallele Hebel führen den Arm nach innen und außen, darum bleiben die Röllchen immer genau unter dem Ritzel. Nach innen zieht ihn das Schaltseil, nach außen drückt ihn eine Feder. Eine zweite Feder dreht den unteren Käfig und hält die Kette straff. Große Ritzel brauchen mehr Kette, dann streckt sich der Käfig nach vorne."
+    },
+    "roellchen": {
+      "name": "Schaltröllchen",
+      "kid": "Zwei kleine Rollen führen die Kette. Sie läuft hier wie ein S.",
+      "adult": "Das obere Röllchen führt die Kette unter das richtige Ritzel, das untere spannt sie. Weil die Kette ein S macht, drehen sich die beiden in verschiedene Richtungen. Sie sammeln viel Schmutz, ein alter Lappen wirkt hier Wunder."
+    },
+    "schaltzug": {
+      "name": "Schaltseil",
+      "kid": "In dem schwarzen Schlauch steckt ein Seil. Es kommt vom Schalter am Lenker.",
+      "adult": "Dreht man am Griff, zieht das Seil ein paar Millimeter und das Schaltwerk wandert ein Ritzel weiter. Schaltet das Rad ungenau, ist meist dieses Seil etwas länger geworden. Nachstellen kann man es an der kleinen Rändelschraube. Lenker und Schalter sind hier nicht gezeigt."
+    },
+    "speichen": {
+      "name": "Speichen",
+      "kid": "Viele dünne Drähte halten das Rad. Sie bringen deine Kraft nach außen.",
+      "adult": "Speichen sind gespannt wie Saiten. Das Rad hängt sozusagen an den Drähten. Sie laufen schräg von der Nabe weg, weil sie so beim Treten ziehen können. Genau gerade Speichen würden sich dabei nur verbiegen."
+    },
+    "reifen": {
+      "name": "Reifen",
+      "kid": "Der Reifen hält sich an der Straße fest und schiebt das Fahrrad nach vorne.",
+      "adult": "Unten steht der Reifen für einen Augenblick still, sonst würde er rutschen. Er drückt die Straße nach hinten, und die Straße drückt das Rad nach vorne. Auf Eis fehlt dieser Halt, dann hilft auch der beste Gang nicht."
+    },
+    "schlauch": {
+      "name": "Schlauch",
+      "kid": "Im Reifen steckt ein Schlauch voll Luft. Die Luft macht das Fahren weich.",
+      "adult": "Die Luft trägt das ganze Gewicht. Zu wenig Druck merkt man sofort: Das Rad rollt schwer. Der richtige Druck steht seitlich auf dem Reifen."
+    },
+    "rahmen": {
+      "name": "Rahmen",
+      "kid": "Der Rahmen hält alles zusammen. Vorne geht das Fahrrad noch weiter.",
+      "adult": "Der Rahmen besteht aus Dreiecken, denn ein Dreieck lässt sich nicht verschieben. Vorderrad, Lenker und Bremsen sind weggelassen, damit Kette und Ritzel groß genug zu sehen sind."
+    },
+    "sattel": {
+      "name": "Sattel",
+      "kid": "Hier sitzt du. Dann haben die Beine Kraft zum Treten.",
+      "adult": "Bei der richtigen Höhe ist das Bein unten fast gestreckt. Wer gerade erst fahren lernt, sitzt besser etwas tiefer und kommt mit den Füßen auf den Boden."
+    },
+    "kettenschutz": {
+      "name": "Kettenschutz",
+      "kid": "Er passt auf, dass deine Hose nicht in die Kette kommt.",
+      "adult": "Zwischen Kette und Zahnrad kann man sich böse klemmen. Darum gilt am echten Fahrrad: Finger weg, solange sich etwas dreht."
+    },
+    "strasse": {
+      "name": "Straße",
+      "kid": "Die weißen Striche zeigen, wie weit du kommst.",
+      "adult": "In echt fährt das Rad, hier läuft die Straße unter ihm durch. Vom Anfang eines Strichs bis zum nächsten sind es 25 Zentimeter. Zählt mit: Im schnellsten Gang sind es 16 Striche für eine Umdrehung der Pedale, im leichtesten nur 8."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Das Pedal",
+      "text": "Wir reisen mit deiner Kraft. Der Fuß drückt auf das Pedal, und los!",
+      "view": [
+        -0.9,
+        0.9,
+        -3.0
+      ]
+    },
+    {
+      "at": 0.325,
+      "title": "Das große Zahnrad",
+      "text": "Die Kurbel dreht das große Zahnrad. Seine Zähne greifen in die Kette.",
+      "view": [
+        -0.8,
+        0.5,
+        -2.9
+      ]
+    },
+    {
+      "at": 0.46,
+      "title": "Die Kette",
+      "text": "Oben zieht die Kette ganz stramm. Siehst du das Orange? Unten hängt sie locker.",
+      "view": [
+        -0.3,
+        0.5,
+        -2.6
+      ]
+    },
+    {
+      "at": 0.585,
+      "title": "Das Ritzel",
+      "text": "Hier zieht die Kette am kleinen Zahnrad. Jetzt muss sich das Hinterrad mitdrehen.",
+      "view": [
+        -0.7,
+        0.6,
+        -2.1
+      ]
+    },
+    {
+      "at": 0.664,
+      "title": "Die Klinken",
+      "text": "Die goldenen Klinken haken sich ein. Sie nehmen das Rad mit.",
+      "view": [
+        -0.35, 0.05, -1.75
+      ]
+    },
+    {
+      "at": 0.97,
+      "title": "Die Straße",
+      "text": "Durch die Speichen bis zum Reifen. Er drückt gegen die Straße, und das Fahrrad fährt!",
+      "view": [
+        -1.0,
+        0.8,
+        -3.0
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "es steil bergauf geht",
+    "kid": "Uff! Auf dem kleinen Zahnrad geht es kaum. Schieb den Gang nach links zum großen Zahnrad und tritt weiter.",
+    "adult": "Die Straße steigt jetzt um 10 Prozent. Am Berg muss man das eigene Gewicht mit hochheben, das braucht hier ungefähr neunmal so viel Kraft wie auf der Ebene. Im schnellsten Gang müsste ein Kind im Schnitt mit fast 18 Kilogramm auf das Pedal drücken. So geht es nur noch ruckweise voran. Im leichtesten Gang ist es die Hälfte, dafür muss es doppelt so oft treten. Die Arbeit bleibt gleich, sie wird nur in kleinere Stücke geteilt."
+  }
+}

@@ -65,7 +65,7 @@ finished work, not every step, to save Actions minutes.
 | One thing: geometry / mechanics / texts / facts | `src/things/<id>/model.ts` / `motion.ts` / `texts.json` / `SOURCES.md` |
 | What a thing must provide | `src/engine/types.ts` (`Thing`, `ThingModel`) |
 | Camera, light, shadow, tap, highlight, ride camera | `src/engine/stage.ts` |
-| Building blocks: pieces, lids, plates, cut round parts (`halves`), lofts, hoses, merging | `src/engine/kit.ts` |
+| Building blocks: pieces, lids, plates, cut round parts (`halves`), rods between two points (`rod`), lofts, hoses, merging | `src/engine/kit.ts` |
 | Things that shine: glow, beam of light | `src/engine/light.ts` |
 | Materials, glass effect, wedge cut, liquids | `src/engine/materials.ts` |
 | What the slider positions mean | `src/engine/opening.ts` |

@@ -20,6 +20,8 @@
     key: '<circle cx="11" cy="21" r="7"/><path stroke-width="3" d="M18 21h21M31 21v6M37 21v5"/>',
     switch: '<rect x="4" y="13" width="34" height="16" rx="8"/><circle class="fill" cx="29" cy="21" r="5"/><path d="M10 21h8"/>',
     lid: '<path d="M8 15h26v18H8zM14 15v18M21 15v18M28 15v18"/><path d="M12 7c5-3 13-3 18 0M30 2.500V7h-4.500"/>',
+    gear: '<circle cx="21" cy="21" r="4"/><circle cx="21" cy="21" r="10.500"/><path stroke-width="4.500" stroke-linecap="butt" d="M21 10.500V5M21 37v-5.500M10.500 21H5M37 21h-5.500M13.600 13.600l-3.900-3.900M32.300 32.300l-3.900-3.900M13.600 28.400l-3.900 3.900M32.300 9.700l-3.900 3.900"/>',
+    pedal: '<circle cx="14" cy="27" r="8"/><circle class="fill" cx="14" cy="27" r="2.500"/><path stroke-width="4" d="M14 27 30 13"/><path stroke-width="4.500" d="M23 9.500h14"/>',
     turn: '<path stroke-width="3" d="M34 14a15 15 0 1 0 2 9"/><path stroke-width="3" d="M36 6v9h-9"/>',
   };
   export type IconName = keyof typeof ICONS;

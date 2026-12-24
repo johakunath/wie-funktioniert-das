@@ -4,7 +4,7 @@ For the owner and for the next AI session. Plain language, newest state only.
 
 ## Where we are (24 December 2026)
 
-Four things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe**.
+Five things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang**.
 The app runs in the browser, can be installed on the tablet and then works without internet.
 
 The look was chosen from three proposals: a museum model (A), which turns to glass in the middle of the slider (B).
@@ -21,6 +21,8 @@ The look was chosen from three proposals: a museum model (A), which turns to gla
 8. **Taschenlampe**: cut it open, then pull the switch slowly and watch the copper bridge close the gap. Unscrew the lid a
    little: the light goes out. With "Was passiert, wenn?" a slip of paper sits between the batteries. That one can be
    repeated with a real torch.
+9. **Fahrradgang**: turn the pedals, then shift while turning. With "Was passiert, wenn?" the road gets steep: on the small
+   sprocket the pedals hardly move, on the big one they do. Cut it open, stop pedalling and look at the golden pawls.
 
 To install it: in Chrome open the menu, then "Zum Startbildschirm hinzufügen".
 
@@ -28,7 +30,7 @@ A playtest with the child comes later. The questions for it wait in section 5 of
 
 ## What is certain and what is not
 
-Checked: 54 tests for the mechanics and the rules, 7 tests in a real browser, and pictures of every state.
+Checked: 73 tests for the mechanics and the rules, 8 tests in a real browser, and pictures of every state.
 
 Not checked: **speed, touch and the voice on the Tab S9**. They are open points for the later playtest.
 The machines are light enough on paper (Bagger: 212,000 triangles, about 300 draw calls).
