@@ -157,6 +157,27 @@ describe('Schleuse', () => {
       }
     }
   });
+  it('recovers from the experiment wherever a boat was left lying', () => {
+    const full = new Play().boat(1).run(12).gate().run(4).lever(1).run(12).lever(0).run(2).gate().run(4);
+    for (const [start, from, to] of [[new Play(), PLACES[0], PLACES[1]], [full, PLACES[1], PLACES[2]]] as const)
+      for (let i = 0; i <= 12; i++) for (const after of [0.1, 0.3, 0.9, 1.3, 4]) {
+        const q = new Play();
+        [q.lock, q.wish] = [start.lock, { ...start.wish, boat: from + (i / 12) * (to - from) }];
+        q.run(9);
+        expect(q.lock.speed).toBe(0);
+        q.wish = { ...q.wish, gone: true, gates: [false, false] };
+        q.run(after);
+        q.wish = { ...q.wish, gone: false };
+        q.run(22);
+        expect(q.lock.gone).toBe(0);
+        expect(calm(q.lock, q.wish)).toBe(true);
+        // The controls work again.
+        q.gate().run(4);
+        expect(q.lock.gates[0]).toBe(1);
+        // And the water never jumps.
+        q.seen.forEach((l, k) => k && expect(Math.abs(l.level - q.seen[k - 1].level)).toBeLessThan(0.09));
+      }
+  });
   it('leads the drop through the tunnel under the gates, both ways downhill in the end', () => {
     for (let port = 0; port < 4; port++) {
       const [a, b] = [wayIn(port), wayOut(port)];

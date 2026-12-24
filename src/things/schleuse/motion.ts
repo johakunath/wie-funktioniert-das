@@ -102,8 +102,8 @@ export function step(l: Lock, w: Wish, dt: number): Lock {
   return l;
 }
 function tick(l: Lock, w: Wish, dt: number): Lock {
-  // The gates come back when the water has settled again and no boat lies in between.
-  const free = l.level === LOW && !inTheWay(l, 0) && !inTheWay(l, 1);
+  // The gates come back shut, when the water has settled again and no boat lies in between.
+  const free = l.level === LOW && l.gates[0] + l.gates[1] === 0 && !inTheWay(l, 0) && !inTheWay(l, 1);
   const gone = w.gone || free ? follow(l.gone, w.gone ? 1 : 0, dt / 1.2) : l.gone;
   const loose = gone > 0;
   // Before water may run, both gates have to be shut. The boat has to be out of their way.
@@ -139,9 +139,11 @@ function tick(l: Lock, w: Wish, dt: number): Lock {
   let goal = w.boat;
   if (gone === 1) goal = l.boat > GATES[1] ? Math.max(l.boat, GATES[1] + LEAF + NOSE + 0.2) : Math.min(goal, PLACES[0] + 1.6);
   else {
-    if (l.boat < 0) goal = Math.min(goal, gates[0] === 1 ? 99 : GATES[0] - NOSE - 0.6);
-    else if (l.boat < GATES[1]) goal = clamp(goal, gates[0] === 1 ? -99 : GATES[0] + LEAF + NOSE + 0.2, gates[1] === 1 ? 99 : PLACES[1]);
-    else goal = Math.max(goal, gates[1] === 1 ? -99 : GATES[1] + LEAF + NOSE + 0.2);
+    // While the gates vanish or come back a boat between them moves aside, or they could never return.
+    const [lower, upper] = gates.map((g) => g === 1 && !loose);
+    if (l.boat < 0) goal = Math.min(goal, lower ? 99 : GATES[0] - NOSE - 0.6);
+    else if (l.boat < GATES[1]) goal = clamp(goal, lower ? -99 : GATES[0] + LEAF + NOSE + 0.2, upper ? 99 : PLACES[1]);
+    else goal = Math.max(goal, upper ? -99 : GATES[1] + LEAF + NOSE + 0.2);
     // Not under way while the water moves.
     if (up > 0 || down > 0) goal = l.boat;
   }
