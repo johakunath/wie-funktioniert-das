@@ -65,7 +65,7 @@ describe('Waschmaschine', () => {
     expect(M.rest(1000)).toBeCloseTo(0.6, 1);
   });
   it('without holes the water stays in the drum, and the laundry gets wet again', () => {
-    const s = run(filled(false), 25, 1, false);
+    const s = run(filled(false), 25, 1, false, (x) => expect(x.pumping).toBe(false));
     expect(s.gone + s.tub).toBe(0);
     expect(s.drum).toBeGreaterThan(10);
     expect(M.ring(s.drum)).toBeGreaterThan(0.01);

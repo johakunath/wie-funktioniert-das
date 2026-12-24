@@ -149,7 +149,7 @@ export function step(s: Washer, dt: number, slide: number, holes: boolean): Wash
   // First pump, then spin: with a tub full of water the drum could not get fast.
   const wanted = wish(slide);
   const fast = wanted > SPIN.wash + 1;
-  const pumping = fast && (tub > 0.001 || s.out > 0);
+  const pumping = fast && (tub > 0.001 || (holes && s.out > 0));
   const away = pumping ? Math.min(tub, PUMP * dt) : 0;
   tub -= away;
   gone += away;

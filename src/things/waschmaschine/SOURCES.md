@@ -34,4 +34,4 @@ The ride looks up moments of one calculated wash.
 - Drops are drawn bigger and slower than they are. Their number follows the water that leaves the laundry.
 - The slide replaces the programme. Heating, rinsing, foam and dirt are not shown.
 - In the experiment the water is put straight into the drum, because without holes it could not get in.
-- The ripple of the tub is limited to 6 mm.
+- The swinging of the tub is limited to 6 mm.
