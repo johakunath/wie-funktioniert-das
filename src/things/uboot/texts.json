@@ -1,0 +1,216 @@
+{
+  "parts": {
+    "rumpf": {
+      "name": "Druckkörper",
+      "kid": "Hier drin sitzen die Leute. Hier ist es immer trocken.",
+      "adult": "Der Druckkörper ist ein dickes Rohr aus Stahl mit festen Wänden an beiden Enden. Er hält das Wasser draußen. Rund ist er, weil ein Rohr den Druck von allen Seiten am besten aushält. In zehn Metern Tiefe drückt das Wasser schon auf jeden Quadratmeter wie zehn Tonnen."
+    },
+    "tauchtank": {
+      "name": "Tauchtank",
+      "kid": "Ist hier Wasser drin, wird das Boot schwer. Dann taucht es.",
+      "adult": "Fachleute sagen Tauchzelle. Einer sitzt vorne, einer hinten, beide außerhalb des trockenen Rumpfes. Unten sind sie immer offen, oben sitzt eine Klappe. Weil innen und außen derselbe Druck herrscht, reicht hier dünnes Blech."
+    },
+    "ballast": {
+      "name": "Wasser im Tank",
+      "kid": "Dieses Wasser macht das U-Boot schwer.",
+      "adult": "Beide Tanks fassen zusammen etwa neun Kubikmeter, das sind neun Tonnen Wasser. Sind sie voll, wiegt das Boot ein kleines bisschen mehr als das Wasser, das es verdrängt. Dann sinkt es langsam."
+    },
+    "klappe": {
+      "name": "Entlüftungsklappe",
+      "kid": "Geht die Klappe auf, blubbert die Luft oben hinaus.",
+      "adult": "Das Wasser könnte unten jederzeit hinein, aber die Luft im Tank hält es auf. Erst wenn sie oben entweichen darf, läuft der Tank voll. Wie bei einem Glas, das man umgedreht ins Wasser drückt: Kippt man es, kommt das Wasser hinein."
+    },
+    "luftflasche": {
+      "name": "Luftflaschen",
+      "kid": "Hier ist ganz viel Luft eng zusammengepresst.",
+      "adult": "In den drei Flaschen steckt so viel Luft, wie draußen in 36 Kubikmetern ist. Sie ist 200-fach zusammengedrückt. Das reicht für mehr als zweimal Auftauchen. Die Besatzung taucht nur, wenn genug Luft für den Rückweg da ist."
+    },
+    "luftrohr": {
+      "name": "Luftrohr",
+      "kid": "Durch dieses Rohr saust die Luft in die Tauchtanks.",
+      "adult": "Zum Auftauchen lässt man Pressluft von oben in die Tanks. Sie drückt das Wasser unten hinaus. Fachleute nennen das Anblasen. In der Tiefe braucht man dafür mehr Luft, weil das Wasser dort stärker dagegen drückt."
+    },
+    "ventil": {
+      "name": "Ventil",
+      "kid": "Dreht man es auf, strömt die Luft aus den Flaschen.",
+      "adult": "Von hier führt ein Rohr zum vorderen und eines zum hinteren Tank. In echten Booten sitzt noch ein Druckminderer dazwischen, denn 200 bar wären für die Tanks viel zu viel."
+    },
+    "kompressor": {
+      "name": "Kompressor",
+      "kid": "Er pumpt oben am Wasser frische Luft in die Flaschen.",
+      "adult": "Das geht nur, wenn der Luftmast aus dem Wasser schaut. Hier sind die Flaschen nach wenigen Sekunden wieder voll. In echt dauert das Stunden."
+    },
+    "regelzelle": {
+      "name": "Regelzelle",
+      "kid": "Mit diesem kleinen Tank macht sich das Boot genau passend schwer.",
+      "adult": "Steigt jemand ein oder ist das Wasser salziger, stimmt das Gewicht nicht mehr genau. Dann pumpt die Besatzung hier ein paar Liter hinein oder hinaus. So kann ein Boot in der Tiefe fast schweben. Bei uns bewegt sich dieser Tank nicht."
+    },
+    "turm": {
+      "name": "Turm",
+      "kid": "Durch den Turm steigen alle ein und aus.",
+      "adult": "Der Turm hält die Luke hoch über den Wellen. So schwappt kein Wasser hinein, wenn sie offen ist."
+    },
+    "luke": {
+      "name": "Luke",
+      "kid": "Vor dem Tauchen wird sie fest zugemacht.",
+      "adult": "Unter Wasser drückt das Meer die Luke von außen zu. Man könnte sie dort mit Muskelkraft gar nicht öffnen."
+    },
+    "leiter": {
+      "name": "Leiter",
+      "kid": "Über die Leiter klettern die Leute hinunter ins Boot.",
+      "adult": "Sie führt von der Luke durch den Turm in den Rumpf."
+    },
+    "luftmast": {
+      "name": "Luftmast",
+      "kid": "Oben am Wasser holt das Boot hier Luft.",
+      "adult": "Das obere Ende ist nach unten gebogen, damit es nicht hineinregnet. Unter Wasser ist das Rohr geschlossen. Zum Atmen bleibt die Luft im Boot, dazu kommt Sauerstoff aus Flaschen."
+    },
+    "boden": {
+      "name": "Boden",
+      "kid": "Auf dem Boden stehen die Sitze. Darunter liegen schwere Sachen.",
+      "adult": "Batterien und Flaschen liegen möglichst tief. So bleibt das Boot von allein aufrecht, wie ein Stehaufmännchen."
+    },
+    "fenster": {
+      "name": "Bullaugen",
+      "kid": "Durch die runden Fenster sieht man die Fische.",
+      "adult": "Die Scheiben sind sehr dick und rund, weil Ecken unter Druck zuerst reißen würden."
+    },
+    "sitze": {
+      "name": "Sitze",
+      "kid": "Hier sitzen die Leute und schauen aus dem Fenster.",
+      "adult": "Solche Boote gibt es wirklich, man kann darin als Gast mitfahren. Große Ausflugs-U-Boote sind etwa 20 Meter lang und haben mehr als vierzig Plätze."
+    },
+    "steuerstand": {
+      "name": "Steuerstand",
+      "kid": "Hier lenkt die Kapitänin oder der Kapitän das U-Boot.",
+      "adult": "Von hier aus werden Motor, Ruder, Klappen und Pressluft bedient."
+    },
+    "tiefenmesser": {
+      "name": "Tiefenmesser",
+      "kid": "Der Zeiger zeigt, wie tief das U-Boot ist.",
+      "adult": "Er misst den Druck des Wassers. Je zehn Meter kommt etwa ein bar dazu, das ist so viel, wie die ganze Luft über uns drückt."
+    },
+    "batterie": {
+      "name": "Batterien",
+      "kid": "Aus den Batterien kommt der Strom für den Motor.",
+      "adult": "Ein Benzinmotor bräuchte Luft und würde Abgase machen. Darum fährt ein kleines U-Boot unter Wasser mit Strom. An Land werden die Batterien wieder geladen."
+    },
+    "motor": {
+      "name": "Elektromotor",
+      "kid": "Der Motor dreht die Schraube.",
+      "adult": "Er arbeitet leise und braucht keine Luft."
+    },
+    "welle": {
+      "name": "Welle",
+      "kid": "Diese Stange dreht sich mit und treibt die Schraube an.",
+      "adult": "Sie muss durch die Wand nach draußen. Eine Dichtung sorgt dafür, dass dabei kein Wasser hereinkommt."
+    },
+    "schraube": {
+      "name": "Schraube",
+      "kid": "Sie schiebt Wasser nach hinten. Dadurch fährt das Boot nach vorne.",
+      "adult": "Die Flügel stehen schräg, wie bei einem Ventilator. Hier dreht sie sich so langsam, dass man zuschauen kann."
+    },
+    "ruder": {
+      "name": "Seitenruder",
+      "kid": "Damit lenkt das Boot nach links und rechts.",
+      "adult": "Das Wasser strömt gegen das schräg gestellte Ruder und drückt das Heck zur Seite. Bei uns steht es still."
+    },
+    "tiefenruder": {
+      "name": "Tiefenruder",
+      "kid": "Diese Flossen lenken das Boot beim Fahren hinauf oder hinunter.",
+      "adult": "Sie wirken nur, wenn das Boot fährt. Echte U-Boote ändern ihre Tiefe unter Wasser meistens damit. Die großen Tanks sind für das Abtauchen und Auftauchen da."
+    },
+    "kufen": {
+      "name": "Kufen",
+      "kid": "Darauf steht das U-Boot, wenn es ganz unten ist.",
+      "adult": "So liegen die Öffnungen der Tanks nicht im Sand."
+    },
+    "licht": {
+      "name": "Scheinwerfer",
+      "kid": "Unten im Meer ist es dunkel. Darum hat das Boot Licht.",
+      "adult": "Wasser verschluckt das Licht, zuerst das rote. Deshalb sieht unter Wasser alles blau aus."
+    },
+    "meer": {
+      "name": "Meer",
+      "kid": "Das Wasser drückt von unten gegen das Boot und trägt es.",
+      "adult": "Ein Boot schwimmt, wenn es weniger wiegt als das Wasser, dem es den Platz wegnimmt. Das nennt man Auftrieb. Hier siehst du ein ausgeschnittenes Stück Meer, das nur sechs Meter tief ist. Ausflugsboote tauchen bis etwa 45 Meter tief."
+    },
+    "fische": {
+      "name": "Fische",
+      "kid": "Fische können auch schweben. Viele haben dafür eine Blase mit Luft im Bauch.",
+      "adult": "Das ist die Schwimmblase. Der Fisch macht sie größer oder kleiner und passt damit seinen Auftrieb an. Ein U-Boot macht mit seinen Tanks etwas Ähnliches."
+    },
+    "grund": {
+      "name": "Meeresgrund",
+      "kid": "Hier unten liegt Sand, und Pflanzen wachsen.",
+      "adult": "Seegras wächst nur dort, wo noch genug Licht hinkommt. Wenn das Boot fährt, zieht der Boden vorbei."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "In der Flasche",
+      "text": "Ich bin ein bisschen Luft. Hier drin ist es furchtbar eng!",
+      "view": [
+        -0.3,
+        0.35,
+        -1.9
+      ]
+    },
+    {
+      "at": 0.15,
+      "title": "Das Ventil geht auf",
+      "text": "Endlich Platz! Ich sause durch das Rohr nach vorne.",
+      "view": [
+        -0.3,
+        0.4,
+        -2.1
+      ]
+    },
+    {
+      "at": 0.32,
+      "title": "Im Tauchtank",
+      "text": "Hier ist alles voll Wasser. Wir Luftteilchen schieben es unten hinaus.",
+      "view": [
+        0.5,
+        0.4,
+        -2.6
+      ]
+    },
+    {
+      "at": 0.52,
+      "title": "Es geht hinauf",
+      "text": "Jetzt ist das U-Boot leicht. Es steigt, und ich fahre mit.",
+      "view": [
+        0.5,
+        0.6,
+        -4.4
+      ]
+    },
+    {
+      "at": 0.75,
+      "title": "Oben",
+      "text": "Wir sind oben! Mit mir im Tank schwimmt das Boot.",
+      "view": [
+        0.6,
+        0.9,
+        -4.0
+      ]
+    },
+    {
+      "at": 0.86,
+      "title": "Klappe auf",
+      "text": "Die Klappe geht auf. Ich fliege hinaus, und unten kommt Wasser hinein.",
+      "view": [
+        0.6,
+        0.8,
+        -3.0
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "oben die Klappe offen bleibt",
+    "kid": "Dann blubbert die ganze Luft oben hinaus. Das U-Boot bleibt unten.",
+    "adult": "Die Luft hilft nur, wenn sie im Tank gefangen ist. Kann sie oben entweichen, bleibt das Wasser drin und das Boot schwer. Für solche Fälle haben Tauchboote ein Notgewicht, das sie abwerfen können. Hier wird die Klappe einfach wieder geschlossen, dann kommt das Boot nach oben. Einen Rest Luft hebt die Besatzung dafür auf."
+  }
+}
