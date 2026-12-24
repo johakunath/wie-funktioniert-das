@@ -9,7 +9,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Pendeluhr | Warum tickt die? | The pendulum lets one tooth through at a time | Stop the pendulum, everything stops | Medium |
 | Klavier | Wie kommt der Ton aus der Taste? | A hammer hits a string and lets go at once | Play it yourself, see the string tremble | High |
 | Feuerwehrauto | Wie spritzt das so weit? | Pump plus narrow nozzle | Ride from the tank to the jet | Very high |
 | Dampflok | Warum macht die tsch-tsch? | Steam pushes the wheels | The puff comes with every push | Very high |
@@ -93,6 +92,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] Turn the knob: colder or warmer
 - [ ] A real kitchen thermometer to compare the back of the fridge with the front
 - [ ] The hum of the compressor
+
+**Pendeluhr**
+- [ ] A bell that strikes the hours
+- [ ] Set the hands by hand
+- [ ] A pocket watch next to it: a spring instead of the weight, a small wheel instead of the pendulum
 
 ## 3. The app
 

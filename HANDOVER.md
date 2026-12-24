@@ -4,9 +4,9 @@ For the owner and for the next AI session. Plain language, newest state only.
 
 ## Where we are (24 December 2026)
 
-Thirteen things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
+Fourteen things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
 Reißverschluss, Aufzug, Automotor, Waschmaschine, Rakete,
-Martinshorn, Staubsauger, Kühlschrank**.
+Martinshorn, Staubsauger, Kühlschrank, Pendeluhr**.
 The app runs in the browser, can be installed on the tablet and then works without internet.
 
 The look was chosen from three proposals: a museum model (A), which turns to glass in the middle of the slider (B).
@@ -44,6 +44,8 @@ The look was chosen from three proposals: a museum model (A), which turns to gla
     tube nothing moves any more, although the fan turns faster.
 17. **Kühlschrank**: watch the blue beads turn into gas and the orange clouds move from the food to the back. "Heiße Suppe": the
     thermometer inside climbs, and the heat takes a long time to get out again. With the door left open the kitchen gets warmer.
+18. **Pendeluhr**: "Pendel" starts the clock and holds it again. It ticks as long as somebody plays with it, then it gets quiet and goes on.
+    Move the disc: a short pendulum ticks faster. Cut it open and watch the yellow anchor with "Langsam". Without the anchor everything races.
 
 To install it: in Chrome open the menu, then "Zum Startbildschirm hinzufügen".
 
@@ -51,7 +53,7 @@ A playtest with the child comes later. The questions for it wait in section 5 of
 
 ## What is certain and what is not
 
-Checked: 212 tests for the mechanics and the rules, 17 tests in a real browser, and pictures of every state.
+Checked: 236 tests for the mechanics and the rules, 18 tests in a real browser, and pictures of every state.
 
 Not checked: **speed, touch, the voice and the horn's sound on the Tab S9**. They are open points for the later playtest.
 The machines are light enough on paper (Bagger: 212,000 triangles, about 300 draw calls).

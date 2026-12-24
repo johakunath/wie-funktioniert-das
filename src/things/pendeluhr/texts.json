@@ -1,0 +1,156 @@
+{
+  "parts": {
+    "gehaeuse": {
+      "name": "Gehäuse",
+      "kid": "Der Kasten hält Staub und Wind von der Uhr weg.",
+      "adult": "Staub im Öl bremst die Räder, und ein Luftzug stört das Pendel. Darum hat eine Pendeluhr ein Gehäuse. Es macht das Ticken auch lauter, so wie der hohle Bauch einer Gitarre. Wichtig ist, dass es ganz gerade steht. Steht es schief, tickt die Uhr ungleich und bleibt vielleicht stehen."
+    },
+    "zifferblatt": {
+      "name": "Zifferblatt",
+      "kid": "Auf dem Zifferblatt zeigen die Zeiger, wie spät es ist.",
+      "adult": "Es gibt zwölf dicke Striche für die Stunden und sechzig für die Minuten. Alle Räder dahinter sind nur dafür da, dass sich die beiden Zeiger gleichmäßig drehen."
+    },
+    "zeiger": {
+      "name": "Zeiger",
+      "kid": "Der lange Zeiger ist schnell. Der kurze ist langsam.",
+      "adult": "Der lange Zeiger braucht für eine Runde eine Stunde, der kurze zwölf. Hier bewegen sie sich genauso langsam wie in echt, darum sieht man fast nichts. Wer eine Minute wartet, sieht den Unterschied. Ohne den Anker rasen sie."
+    },
+    "zeigerwerk": {
+      "name": "Räder für die Zeiger",
+      "kid": "Diese Räder machen den kurzen Zeiger langsam.",
+      "adult": "Die beiden Zeiger drehen sich um dieselbe Mitte, aber verschieden schnell. Dafür sorgen zwei Radpaare: Das erste macht drei Mal langsamer, das zweite vier Mal. Drei mal vier ist zwölf, und genau so viel langsamer ist der Stundenzeiger."
+    },
+    "platine": {
+      "name": "Platte",
+      "kid": "Zwischen zwei Platten stecken alle Räder.",
+      "adult": "Uhrmacher sagen Platine. Jede Achse steckt vorne und hinten in einem kleinen Loch. Die Löcher müssen auf den Bruchteil eines Millimeters stimmen, sonst klemmen die Zähne."
+    },
+    "gewicht": {
+      "name": "Gewicht",
+      "kid": "Das Gewicht will runter. Es zieht an der Kette und treibt die Uhr an.",
+      "adult": "Das ist der ganze Motor, ohne Strom und ohne Batterie. Beim Hochziehen steckst du Kraft hinein, und das Gewicht gibt sie ganz langsam wieder ab. Es sinkt hier nur etwa acht Millimeter in der Stunde. Unten angekommen, bleibt die Uhr stehen."
+    },
+    "kette": {
+      "name": "Kette",
+      "kid": "Ziehst du am Ring, klettert das Gewicht wieder hoch.",
+      "adult": "Die Kette läuft über ein Rad mit Zapfen. Beim Hochziehen dreht sich nur das Kettenrad, das große Rad daneben bleibt stehen. Dafür sorgt eine Sperrklinke, die beim Ziehen klackert, wie der Freilauf beim Fahrrad."
+    },
+    "kettenrad": {
+      "name": "Kettenrad",
+      "kid": "Die Kette dreht dieses Rad ganz, ganz langsam.",
+      "adult": "Für eine einzige Runde braucht es zwölf Stunden. Seine Zapfen greifen in die Kettenglieder, damit nichts rutscht."
+    },
+    "grosses-rad": {
+      "name": "Großes Rad",
+      "kid": "Das große Rad dreht ein kleines Rad. Das kleine ist schneller.",
+      "adult": "96 Zähne greifen in 8 Zähne. Dreht sich das große Rad ein Mal, dreht sich das kleine zwölf Mal. So wird aus der langsamen, kräftigen Bewegung des Gewichts eine schnelle, schwache."
+    },
+    "minutenrad": {
+      "name": "Minutenrad",
+      "kid": "An diesem Rad sitzt der lange Zeiger.",
+      "adult": "Es dreht sich genau ein Mal in der Stunde. Vorne auf derselben Achse steckt der Minutenzeiger. Seine 80 Zähne treiben das nächste kleine Rad mit 8 Zähnen, also zehn Mal schneller."
+    },
+    "zwischenrad": {
+      "name": "Zwischenrad",
+      "kid": "Es gibt den Schwung an das nächste Rad weiter.",
+      "adult": "Von Rad zu Rad geht es zehn Mal schneller. Vom Minutenrad bis zum Ankerrad macht das zusammen hundert Mal. Mit nur einem Radpaar müsste das große Rad riesig sein."
+    },
+    "ankerrad": {
+      "name": "Ankerrad",
+      "kid": "Das Rad will sausen. Der Anker hält es fest: Zahn für Zahn.",
+      "adult": "Es heißt auch Hemmungsrad und hat 30 spitze Zähne. Bei jedem Tick rückt es um einen halben Zahn weiter. Für eine Runde braucht es 60 Mal Tick oder Tack, das sind 36 Sekunden. So wird aus dem Ziehen des Gewichts ein gleichmäßiger Takt."
+    },
+    "anker": {
+      "name": "Anker",
+      "kid": "Tick: ein Zahn darf durch. Tack: der nächste Zahn bleibt hängen!",
+      "adult": "Der Anker wippt mit dem Pendel hin und her. Seine zwei Klauen halten abwechselnd einen Zahn fest. Das Ticken ist der Zahn, der auf die Klaue fällt. Die Unterseite der Klauen ist schräg: Rutscht ein Zahn daran entlang, gibt er dem Pendel einen kleinen Schubs. Ohne den Schubs würde es bald stehen bleiben."
+    },
+    "pendel": {
+      "name": "Pendel",
+      "kid": "Das Pendel schwingt hin und her, immer gleich schnell.",
+      "adult": "Ob es weit schwingt oder nur wenig: Für einmal hin und her braucht ein Pendel fast genau dieselbe Zeit. Das ist der Trick jeder Pendeluhr. Ausprobieren kann man das mit einem Schlüssel an einer Schnur."
+    },
+    "scheibe": {
+      "name": "Pendelscheibe",
+      "kid": "Scheibe hoch: Es tickt schneller. Scheibe runter: Es tickt langsamer.",
+      "adult": "Wie schnell ein Pendel schwingt, hängt nur von seiner Länge ab, nicht davon, wie schwer es ist. Geht eine Uhr nach, schraubt man die Scheibe ein kleines Stück höher. In echt geht es um weniger als einen Millimeter, hier kann man sie zum Ausprobieren weit schieben. Auf der Schaukel ist es auch so: Lange Seile schwingen langsam."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Am Gewicht",
+      "text": "Das Gewicht will runter und zieht. Ich bin die Kraft und klettere los.",
+      "view": [
+        -1.0,
+        0.5,
+        -2.6
+      ]
+    },
+    {
+      "at": 0.2,
+      "title": "Das große Rad",
+      "text": "Die Kette dreht das große Rad. So langsam, dass man es nicht sieht.",
+      "view": [
+        -0.6,
+        0.4,
+        -2.0
+      ]
+    },
+    {
+      "at": 0.36,
+      "title": "Von Rad zu Rad",
+      "text": "Groß dreht klein. Das kleine Rad ist schneller. Hier sitzt auch der lange Zeiger.",
+      "view": [
+        -0.6,
+        0.4,
+        -2.0
+      ]
+    },
+    {
+      "at": 0.56,
+      "title": "Noch schneller",
+      "text": "Wieder dreht ein großes Rad ein kleines. Jetzt sieht man, wie es ruckt.",
+      "view": [
+        -0.5,
+        0.3,
+        -1.8
+      ]
+    },
+    {
+      "at": 0.72,
+      "title": "Tick und Tack",
+      "text": "Halt! Der Anker hält mich fest. Tick, ein Zahn darf durch. Tack, wieder Stopp.",
+      "view": [
+        -0.4,
+        0.3,
+        -1.3
+      ]
+    },
+    {
+      "at": 0.84,
+      "title": "Ein kleiner Schubs",
+      "text": "Beim Durchrutschen gebe ich dem Anker einen Schubs. Den bekommt das Pendel.",
+      "view": [
+        -0.9,
+        0.6,
+        -1.8
+      ]
+    },
+    {
+      "at": 0.98,
+      "title": "Am Pendel",
+      "text": "Hin und her, hin und her! Darum bleibt das Pendel nicht stehen.",
+      "view": [
+        -1.0,
+        0.4,
+        -2.8
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "der Anker fehlt",
+    "kid": "Keiner hält die Zähne mehr fest. Die Räder sausen, die Zeiger rasen, das Gewicht sinkt!",
+    "adult": "Das Gewicht will immer so schnell hinunter, wie es kann. Der Anker lässt es nur in kleinen, gleichen Schritten. Fehlt er, ist die Kraft eines ganzen Tages in etwa einer Minute verbraucht. Und das Pendel schwingt zwar noch eine Weile, aber keiner schubst es mehr, also wird es immer müder. Die Uhr braucht beide: das Pendel für den Takt und das Gewicht für den Schubs."
+  }
+}

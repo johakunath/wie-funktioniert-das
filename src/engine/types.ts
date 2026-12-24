@@ -76,6 +76,8 @@ export interface Sound {
   tones: { hz: number; power: number }[];
   /** Air that rushes out. */
   hiss: number;
+  /** Something small and hard that is hit: heard once each time `count` changes. */
+  knock?: { count: number; hz: number; power: number };
 }
 
 /** The 3D machine behind one thing. The engine knows nothing else about it. */
