@@ -167,3 +167,25 @@ it('is heard only after a tap, gets quiet by itself, and is silent on the ride',
   wait(1);
   expect(loud()).toBe(0);
 });
+
+it('catches the racing wheel when the ride starts in the middle of the experiment, and can still come to rest', () => {
+  const model = create(new Kit());
+  const wait = (seconds: number): boolean => {
+    let moves = true;
+    for (let i = 0; i < seconds * 60; i++) moves = model.step(1 / 60);
+    return moves;
+  };
+  model.setRunning(true);
+  model.setExperiment(true);
+  wait(6);
+  expect(model.sound!().hiss).toBeGreaterThan(0);
+  model.setExperiment(false);
+  model.ride(0);
+  wait(2);
+  model.ride(null);
+  model.input('kette', 1);
+  expect(model.sound!().hiss).toBe(0);
+  expect(model.sound!().knock!.power).toBe(1);
+  model.setRunning(false);
+  expect(wait(12)).toBe(false);
+});

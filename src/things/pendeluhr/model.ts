@@ -391,7 +391,8 @@ export function create(kit: Kit): ThingModel {
       heard = 99;
       hand1 = { ...hand1, missing: false, held: !riding && !on };
       if (riding) {
-        clock = { ...clock, rope: Math.max(clock.rope, ROPE * 0.55), out: 0 };
+        // A missing anchor comes back the usual way, so that it catches the racing wheel.
+        clock = { ...clock, rope: Math.max(clock.rope, ROPE * 0.55) };
         if (swing(clock) < 4 * DEG) clock = nudge(clock);
       }
       arrange();
