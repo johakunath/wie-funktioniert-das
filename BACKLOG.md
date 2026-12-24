@@ -12,13 +12,11 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 | Martinshorn | Woher kommt das Tatütata? | Trembling air is sound | See the tremble in slow motion | Medium, check first how the horn makes its sound |
 | Waschmaschine | Warum dreht die so schnell? | Water escapes through the holes | Look inside while it spins | Medium |
 | Rakete | Warum fliegt die hoch? | Gas down pushes the rocket up | Drop the empty stage | Medium |
-| Automotor | Was brummt da? | Small explosions turn a shaft | Crank the four strokes by hand | High |
 | Feuerwehrauto | Wie spritzt das so weit? | Pump plus narrow nozzle | Ride from the tank to the jet | Very high |
 
 Suggested order, so that each one brings a new idea and the engine grows step by step:
 
-1. **Automotor**: the big one, crank and pistons
-2. **Waschmaschine**, **Rakete**, **Martinshorn**, then **Feuerwehrauto** as the showpiece
+1. **Waschmaschine**, **Rakete**, **Martinshorn**, then **Feuerwehrauto** as the showpiece
 
 Points from section 2 come in between only where it makes sense. New things have priority.
 
@@ -64,6 +62,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] Buttons for the floors in the car, and a floor display
 - [ ] Something in the doorway: the doors open again
 - [ ] Power cut: the brake closes by itself
+
+**Automotor**
+- [ ] The oil pump and the way of the oil through the bearings
+- [ ] Injection nozzles, and the water on its way to the radiator
+- [ ] A sound of the four bangs, only when somebody taps for it
 
 ## 3. The app
 

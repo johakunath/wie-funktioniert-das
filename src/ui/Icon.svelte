@@ -26,6 +26,9 @@
     tug: '<path stroke-width="3" d="M15 21H4M9 15l-6 6 6 6M27 21h11M33 15l6 6-6 6"/><path d="M21 8v26" stroke-dasharray="4 4"/>',
     lift: '<path d="M10 5h22v32H10zM21 5v32"/><path class="fill" d="M15.500 14l3 5h-6zM26.500 28l3-5h-6z"/>',
     people: '<circle class="fill" cx="15" cy="11" r="4.500"/><path class="fill" d="M8 35c0-11 2-17 7-17s7 6 7 17z"/><circle cx="29" cy="15" r="3.500"/><path d="M26 35h9c0-9-2-13-6-13-1.500 0-2.700.600-3.600 1.800"/>',
+    gas: '<path d="M12 6l14 4-6 26-12-3z"/><path d="M14 13l8 2.300M12.700 19l8 2.300M11.400 25l8 2.300M30 36h6"/>',
+    ignition: '<path class="fill" d="M24 4L10 24h9l-3 14 15-21h-9z"/>',
+    crank: '<circle class="fill" cx="10" cy="30" r="5"/><path d="M10 30L26 12h10"/><path d="M28 12h8" stroke-width="6"/>',
     turn: '<path stroke-width="3" d="M34 14a15 15 0 1 0 2 9"/><path stroke-width="3" d="M36 6v9h-9"/>',
   };
   export type IconName = keyof typeof ICONS;
