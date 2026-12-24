@@ -1,3 +1,4 @@
+import type { Mesh } from 'three';
 import { describe, expect, it } from 'vitest';
 import { Kit } from '../src/engine/kit';
 import { create } from '../src/things/dampflok/model';
@@ -152,5 +153,22 @@ describe('model', () => {
     model.ride(null);
     expect(model.value('regler')).toBe(0);
     expect(wait(20)).toBe(false);
+  });
+  it('draws only clouds that have already left the chimney', () => {
+    const { model, wait } = setup();
+    const fine = (): void =>
+      model.root.traverse((o) => {
+        const g = (o as Mesh).geometry;
+        for (const name of ['position', 'look']) if (g?.getAttribute(name)) expect(Array.from(g.getAttribute(name).array).every(Number.isFinite)).toBe(true);
+      });
+    model.setRunning(true);
+    model.input('regler', 1);
+    for (let i = 0; i < 40; i++) {
+      wait(0.1);
+      fine();
+    }
+    model.ride(0.9);
+    model.ride(0.95);
+    fine();
   });
 });
