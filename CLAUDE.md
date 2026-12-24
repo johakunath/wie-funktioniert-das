@@ -102,3 +102,4 @@ The engine must never import from `src/things/`, and things never import from ea
 - Transparent water needs `depthWrite = false` and a `renderOrder`, and its mesh must not be baked.
 - Time-lapse belongs only to waiting. Speeding up the refill during the flush put 12 litres through a 9 litre tank.
 - Headless pictures are drawn by the processor. Camera flights need a second or two before the screenshot.
+- Browser tests never wait a fixed time for motion. GitHub's machines draw a few frames a second: use `expect.poll`.

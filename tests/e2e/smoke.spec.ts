@@ -59,9 +59,9 @@ test('pushing the lever lifts the arm', async ({ page }) => {
   await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
   await page.mouse.down();
   await page.mouse.move(box.x + box.width / 2, box.y + 12);
-  await page.waitForTimeout(2500);
+  // Hold until it is up: without a graphics card a few frames can take seconds.
+  await expect.poll(height, { timeout: 60_000 }).toBeGreaterThan(before + 0.05);
   await page.mouse.up();
-  expect(await height()).toBeGreaterThan(before + 0.05);
 });
 
 test('a link opens straight on a thing', async ({ page }) => {

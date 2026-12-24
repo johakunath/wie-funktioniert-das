@@ -3,7 +3,7 @@ import { defineConfig, devices } from '@playwright/test';
 /** Browser tests against the production build. Run `npm run build` first. */
 export default defineConfig({
   testDir: 'tests/e2e',
-  timeout: 90_000,
+  timeout: 180_000,
   workers: 1,
   reporter: [['list']],
   use: {
