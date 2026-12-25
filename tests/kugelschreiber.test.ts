@@ -126,6 +126,19 @@ describe('Kugelschreiber', () => {
     expect(pen.knocks).toBe(4);
   });
 
+  it('still writes after a ride: switched off and on again before the click has begun, or in the middle of it', () => {
+    for (const wait of [0, 0.02, 0.2, 0.35, 0.6, 3]) {
+      const pen = clicked(1);
+      pen.aim(false);
+      pen.on = false;
+      run(pen, wait);
+      pen.aim(true);
+      pen.on = true;
+      run(pen, 3);
+      expect([pen.out, pen.writes, pen.calm], `after ${wait} s`).toEqual([true, true, true]);
+    }
+  });
+
   it('rides the drop all the way without a jump inside each part', () => {
     let last = M.rideAt(0).s;
     for (let t = 0; t <= 1; t += 0.01) {

@@ -137,6 +137,11 @@ export class Pen {
   click(): void {
     this.waiting = true;
   }
+  /** Bring the tip out or in. A click that is still on its way counts. */
+  aim(out: boolean): void {
+    const clicks = this.clicks + (this.thumb === 'rest' ? 0 : 1) + (this.waiting ? 1 : 0);
+    if ((clicks % 2 === 1) !== out) this.waiting = !this.waiting;
+  }
   /** A new sheet: the hand lifts the pen, goes back to the start, and the old sheet is pulled away. */
   blank(): void {
     if (!this.sheet) this.sheet = 1e-6;

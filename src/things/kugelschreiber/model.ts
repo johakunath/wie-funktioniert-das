@@ -325,7 +325,7 @@ export function create(kit: Kit): ThingModel {
       arrange();
     },
     setRunning(on) {
-      if (on !== pen.on && on !== pen.out) pen.click();
+      if (on !== pen.on) pen.aim(on);
       pen.on = on;
     },
     input(control, value) {
