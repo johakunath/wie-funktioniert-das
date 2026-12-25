@@ -1,0 +1,151 @@
+{
+  "parts": {
+    "messer": {
+      "name": "Messer",
+      "kid": "Ein langes Messer. Es dreht sich so schnell, dass man es nicht mehr sieht.",
+      "adult": "Nur die beiden Enden sind scharf. In echt dreht es sich etwa 50 Mal in der Sekunde, die Spitzen sind dann über 200 Kilometer pro Stunde schnell. Der Halm hat keine Zeit auszuweichen, deshalb schneidet ein einzelnes Messer ohne Gegenstück. Hier ist alles 25 Mal langsamer. Weil es so gefährlich ist, fasst man nie unter einen Rasenmäher, auch nicht, wenn er aus ist."
+    },
+    "fluegel": {
+      "name": "Flügel am Messer",
+      "kid": "Die hochgebogenen Enden machen Wind, wie bei einem Ventilator.",
+      "adult": "Hinter der Schneide ist das Blech nach oben gebogen. So saugt das Messer Luft von unten an. Der Wind stellt die Halme auf, und danach bläst er das geschnittene Gras in den Korb. Ohne ihn würde der Mäher viele Halme nur umdrücken."
+    },
+    "gehaeuse": {
+      "name": "Gehäuse",
+      "kid": "Darunter wirbelt der Wind im Kreis. Es hält auch das Messer von den Füßen fern.",
+      "adult": "Innen ist es rund wie ein Schneckenhaus und nur zum Korb hin offen. So läuft die Luft im Kreis und nimmt das Gras mit. Der vordere Rand drückt die Halme erst einmal nach vorne, dann saugt sie der Wind wieder hoch."
+    },
+    "kanal": {
+      "name": "Auswurf",
+      "kid": "Durch dieses Loch fliegt das Gras nach oben in den Korb.",
+      "adult": "Der Auswurf sitzt dort, wo der Wirbel nach hinten zeigt. So fliegt das Gras mit seinem eigenen Schwung hinaus. Ist nasses Gras dabei, kann er verstopfen. Zum Saubermachen zieht man immer erst den Akku oder Stecker."
+    },
+    "korb": {
+      "name": "Fangkorb",
+      "kid": "Hier sammelt sich das Gras. Der Wind geht durch den Stoff hinaus.",
+      "adult": "Der Stoff hält das Gras fest und lässt die Luft durch. Ist der Korb voll, kommt keine Luft mehr hindurch, und das Gras bleibt auf dem Rasen liegen. Probier es aus: Lass den Rasen ein paar Mal wachsen und mähe ihn wieder."
+    },
+    "schnittgut": {
+      "name": "Geschnittenes Gras",
+      "kid": "So viel Gras! Es riecht ganz frisch.",
+      "adult": "Frisch geschnittenes Gras besteht zum größten Teil aus Wasser. Es kommt auf den Kompost oder dünn unter die Büsche. Ein großer Haufen wird innen warm, weil winzige Lebewesen es zersetzen."
+    },
+    "motor": {
+      "name": "Motor",
+      "kid": "Er dreht das Messer. Beide sitzen auf derselben Stange.",
+      "adult": "Außen stehen Spulen aus Kupferdraht, innen dreht sich ein Teil mit Magneten. Die Spulen werden reihum eingeschaltet und ziehen die Magnete im Kreis mit. Die Welle geht nach unten durch das Gehäuse, am Ende sitzt das Messer. Bei Mähern mit Benzin steht hier ein kleiner Verbrennungsmotor."
+    },
+    "haube": {
+      "name": "Haube",
+      "kid": "Sie schützt den Motor. Durch die Schlitze kommt kühle Luft.",
+      "adult": "Der Motor wird bei der Arbeit warm. Durch die Schlitze zieht Luft, damit er nicht zu heiß wird."
+    },
+    "akku": {
+      "name": "Akku",
+      "kid": "Darin steckt der Strom. Ist er leer, muss er ans Ladegerät.",
+      "adult": "Die grünen Zellen sind kleine Batterien, die man wieder aufladen kann. Viele zusammen geben genug Kraft für den Motor. Andere Mäher haben ein Kabel oder einen Tank für Benzin."
+    },
+    "griff": {
+      "name": "Griff",
+      "kid": "Hier hält man fest und schiebt.",
+      "adult": "Der Griff ist lang, damit die Füße weit weg vom Messer bleiben. In ihm läuft das Kabel vom Schalter zum Motor."
+    },
+    "buegel": {
+      "name": "Sicherheitsbügel",
+      "kid": "Nur wer ihn festhält, darf mähen. Lässt man los, bleibt das Messer stehen.",
+      "adult": "Schalte den Mäher aus und schau hin: Der orange Bügel klappt weg, und das Messer steht nach zwei Sekunden. Eine Bremse hält es an. So kommt niemand an ein laufendes Messer, wenn er loslässt oder stolpert."
+    },
+    "rad": {
+      "name": "Rad",
+      "kid": "Auf vier Rädern rollt der Mäher über die Wiese.",
+      "adult": "Die Räder bestimmen auch, wie hoch das Messer über dem Boden schwebt. Stellt man die Schnitthöhe um, bewegt sich das Gehäuse zwischen den Rädern auf und ab."
+    },
+    "gras": {
+      "name": "Gras",
+      "kid": "Langes Gras hängt um. Nach dem Schneiden steht es kurz und gerade.",
+      "adult": "Gras wächst von unten nach, nicht an der Spitze. Darum macht ihm das Mähen nichts aus. Gut sind etwa vier Zentimeter. Schneidet man viel tiefer, vertrocknet es leicht. Hier ist jeder Halm dicker und steht für viele echte."
+    },
+    "blume": {
+      "name": "Gänseblümchen",
+      "kid": "Eine kleine weiße Blume. Unter dem Mäher ist sie leider weg.",
+      "adult": "Die Blätter vom Gänseblümchen liegen flach am Boden, das Messer geht darüber hinweg. Deshalb blüht es bald wieder. Wer eine Ecke stehen lässt, macht den Bienen eine Freude."
+    },
+    "wiese": {
+      "name": "Erde",
+      "kid": "Unter dem Gras ist Erde. Darin halten sich die Wurzeln fest.",
+      "adult": "Die Wurzeln sind so tief wie das Gras hoch ist, oft sogar tiefer. Das hier ist nur ein kleines Stück Garten, etwas mehr als einen Meter lang."
+    },
+    "pflaster": {
+      "name": "Weg",
+      "kid": "Hier steht der Mäher, bevor es losgeht.",
+      "adult": "Man schaltet ihn auf einer ebenen Fläche ein und schiebt ihn dann in den Rasen."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Ein Grashalm",
+      "text": "Er ist so lang, dass er sich zur Seite neigt. Da kommt der Mäher!",
+      "view": [
+        -0.9,
+        0.45,
+        -1.2
+      ]
+    },
+    {
+      "at": 0.2,
+      "title": "Unter dem Mäher",
+      "text": "Der Wind saugt den Halm nach oben. Jetzt steht er ganz gerade.",
+      "view": [
+        -0.5,
+        0.3,
+        -1.3
+      ]
+    },
+    {
+      "at": 0.36,
+      "title": "Schnipp!",
+      "text": "Das Messer saust vorbei. Ab ist er!",
+      "view": [
+        -0.6,
+        0.5,
+        -1.3
+      ]
+    },
+    {
+      "at": 0.52,
+      "title": "Im Kreis",
+      "text": "Der Wind wirbelt den Halm im Gehäuse herum.",
+      "view": [
+        -0.3,
+        0.7,
+        -1.4
+      ]
+    },
+    {
+      "at": 0.76,
+      "title": "Hinaus",
+      "text": "Mit viel Schwung fliegt er durch den Auswurf.",
+      "view": [
+        -0.25,
+        0.35,
+        -1.4
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Im Korb",
+      "text": "Hier liegt schon ein ganzer Haufen. Der Wind geht durch den Stoff hinaus.",
+      "view": [
+        -0.3,
+        0.45,
+        -1.4
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "das Messer keine Flügel hat",
+    "kid": "Kein Wind! Viele Halme ducken sich weg, und das Gras bleibt liegen.",
+    "adult": "Jetzt ist das Messer ganz flach. Es schneidet noch, aber es macht keinen Wind. Lange Halme liegen schräg, das Messer trifft sie zu weit oben oder gar nicht. Danach ist der Rasen struppig. Das Geschnittene fällt einfach zu Boden, der Korb bleibt leer. Flach geschliffene oder falsche Messer machen genau dieses Problem. Schließ das Experiment, dann ist das richtige Messer wieder dran und das Gras steht wieder hoch."
+  }
+}

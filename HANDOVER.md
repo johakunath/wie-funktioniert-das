@@ -4,10 +4,10 @@ For the owner and for the next AI session. Plain language, newest state only.
 
 ## Where we are (24 December 2026)
 
-Forty-two things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
+Forty-three things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
 Reißverschluss, Aufzug, Automotor, Waschmaschine, Rakete,
 Martinshorn, Staubsauger, Kühlschrank, Pendeluhr, Klavier, Dampflok, Betonmischer, Müllauto, Feuerwehrauto, U-Boot, Rolltreppe, Spieluhr, Schleuse, Windrad, Toaster, Nähmaschine,
-Kaugummiautomat, Geldautomat, Heizung, Wärmepumpe, Straßenbahn, Kaffeemaschine, Triebwerk, Kugelschreiber, Kran, Fotoapparat, Hubschrauber, Regenschirm, Wasserhahn, Spülmaschine, Ampel, Feuerlöscher**.
+Kaugummiautomat, Geldautomat, Heizung, Wärmepumpe, Straßenbahn, Kaffeemaschine, Triebwerk, Kugelschreiber, Kran, Fotoapparat, Hubschrauber, Regenschirm, Wasserhahn, Spülmaschine, Ampel, Feuerlöscher, Rasenmäher**.
 The app runs in the browser, can be installed on the tablet and then works without internet.
 
 The look was chosen from three proposals: a museum model (A), which turns to glass in the middle of the slider (B).
@@ -104,6 +104,8 @@ The look was chosen from three proposals: a museum model (A), which turns to gla
     Turn the drum by hand as well. Then the experiment: one disc has slipped, the guard pulls its bar down, and yellow flashes.
 46. **Feuerlöscher**: switch it on, cut it open, pull the pin, hit the button, wait for the blue dots, then press the lever. Hit the button first once: it is blocked.
     Then the experiment: upside down only gas comes out. "Neues Feuer" fills the bottle and lights the wood again.
+47. **Rasenmäher**: switch it on, cut it open and push it slowly into the tall grass. Watch the leaves stand up, get cut and fly into the bag. Let the lawn grow and mow again.
+    Then the experiment: with a flat blade the lawn stays ragged and the bag stays empty.
 
 To install it: in Chrome open the menu, then "Zum Startbildschirm hinzufügen".
 
@@ -111,7 +113,7 @@ A playtest with the child comes later. The questions for it wait in section 5 of
 
 ## What is certain and what is not
 
-Checked: 800 tests for the mechanics and the rules, 49 tests in a real browser, and pictures of every state.
+Checked: 817 tests for the mechanics and the rules, 51 tests in a real browser, and pictures of every state.
 
 Not checked: **speed, touch, the voice and the horn's sound on the Tab S9**. They are open points for the later playtest.
 The machines are light enough on paper (Bagger: 212,000 triangles, about 300 draw calls).

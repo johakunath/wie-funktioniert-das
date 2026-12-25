@@ -107,8 +107,11 @@ export interface ThingModel {
   pathAt(s: number, out: Vector3): Vector3;
   /** Bring the machine into the state that belongs to this place on the path; null ends the ride. */
   ride(s: number | null): void;
-  /** Things that fly: how far they have left the floor, in scene units (the camera comes along), and how dark the sky is, 0 to 1. */
-  around?(): { rise: number; dark: number };
+  /**
+   * Things that travel: how far they have left the floor and how far they have gone along x, in scene units (the camera comes along),
+   * and how dark the sky is, 0 to 1.
+   */
+  around?(): { rise: number; dark: number; along?: number };
   /** Things that can be heard. Silent unless somebody tapped for it. */
   sound?(): Sound;
   /** Its sound is what it is for (a music box): "Anmachen" alone already lets it be heard. */
