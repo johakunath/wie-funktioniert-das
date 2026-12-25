@@ -172,9 +172,9 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] A slide for a sum, the machine works out which notes it needs
 
 **Heizung**
-- [ ] A second room with its own valve on the distributor
-- [ ] A radiator under the window next to the warm floor, to compare: hot and small against lukewarm and big
-- [ ] A thick carpet to lay on the floor, and see how the warmth stays below
+- [ ] Let the air out by hand: a small key at the valve on the radiator, it hisses until water comes
+- [ ] A second radiator in another room with its own thermostat
+- [ ] A thick curtain in front of the radiator, and see how the warmth stays behind it
 
 **Wärmepumpe**
 - [ ] Defrosting: the machine runs backwards for a moment, the ice melts and it steams

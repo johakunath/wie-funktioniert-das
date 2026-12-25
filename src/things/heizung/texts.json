@@ -1,39 +1,39 @@
 {
   "parts": {
-    "fliesen": {
-      "name": "Fliesen",
-      "kid": "Die Fliesen werden schön warm unter deinen Füßen.",
-      "adult": "Fliesen leiten Wärme gut, darum passen sie besonders gut auf eine Fußbodenheizung. Ein dicker Teppich würde die Wärme unten festhalten. Der Boden wird höchstens handwarm, heiß darf er nicht werden."
+    "heizkoerper": {
+      "name": "Heizkörper",
+      "kid": "Der Heizkörper wird innen heiß und wärmt die Luft.",
+      "adult": "Viele dünne Rohre berühren viel Luft. Die Luft daran wird warm, steigt hoch und holt unten kühle Luft nach. So wandert sie im ganzen Zimmer herum. Ein Heizkörper ist viel kleiner als ein warmer Fußboden, darum muss er auch viel heißer sein."
     },
-    "estrich": {
-      "name": "Estrich",
-      "kid": "Im Estrich liegen die Rohre gut versteckt.",
-      "adult": "Estrich ist eine Art Beton, der flüssig oder feucht über die Rohre kommt und dann hart wird. Er nimmt die Wärme auf und verteilt sie zwischen den Rohren. Weil er schwer ist, dauert es Stunden, bis der Boden warm ist. Dafür bleibt er auch lange warm."
+    "thermostat": {
+      "name": "Thermostat",
+      "kid": "Dreh ihn weiter auf, dann wird das Zimmer wärmer.",
+      "adult": "Die Zahlen auf einem Thermostat stehen für eine Temperatur, nicht für mehr oder weniger Kraft. Ganz aufdrehen macht das Zimmer also nicht schneller warm, sondern nur am Ende wärmer. Der orange Pfeil am Thermometer zeigt, was eingestellt ist. Er braucht dafür weder Strom noch Batterie."
     },
-    "daemmung": {
-      "name": "Dämmung",
-      "kid": "Die Dämmung hält die Wärme oben bei dir.",
-      "adult": "Schaumstoff ist voller Luft, und Luft lässt Wärme schlecht durch. Ohne diese Schicht würde ein großer Teil der Wärme nach unten verschwinden. Sie dämpft außerdem das Geräusch von Schritten."
+    "fuehler": {
+      "name": "Fühler",
+      "kid": "Wird es warm, wird der Fühler länger und drückt den Stift.",
+      "adult": "In der gefalteten Dose steckt eine Flüssigkeit, die sich bei Wärme ausdehnt. Ist das Zimmer warm genug, schiebt sie den Stift nach vorn und macht das Loch im Ventil zu. Wird es kälter, zieht sie sich zusammen, und eine Feder öffnet das Loch wieder. Der Weg ist in Wirklichkeit viel kleiner als hier."
     },
-    "decke": {
-      "name": "Betondecke",
-      "kid": "Ganz unten trägt der Beton das ganze Zimmer.",
-      "adult": "Auf der Betonplatte liegt alles andere. Der fertige Boden darüber ist je nach Aufbau etwa sieben bis sechzehn Zentimeter dick. Diese Höhe muss man beim Bauen von Anfang an einplanen."
+    "ventil": {
+      "name": "Heizkörperventil",
+      "kid": "Durch dieses Loch kommt das heiße Wasser in den Heizkörper.",
+      "adult": "Eine kleine Platte mit Gummi verschließt das Loch. Sie steht oft halb offen und lässt nur so viel Wasser durch, wie gerade nötig ist. Im Sommer kann der Stift festklemmen, wenn er sich monatelang nicht bewegt."
     },
-    "heizrohr": {
-      "name": "Heizrohr",
-      "kid": "Das lange Rohr macht viele Kurven unter dem Boden.",
-      "adult": "Meist ist es ein einziges Rohr aus Kunststoff ohne Verbindung, damit im Boden nichts undicht werden kann. Hier ist es gut zwölf Meter lang, in einem echten Zimmer oft achtzig oder hundert. Am Anfang ist das Wasser wärmer als am Ende, das siehst du an den Farben."
+    "entluefter": {
+      "name": "Entlüftungsventil",
+      "kid": "Hier lässt man Luft heraus, dann zischt es.",
+      "adult": "Mit einem kleinen Vierkantschlüssel dreht man die Schraube auf. Erst zischt Luft heraus, dann kommt Wasser, und man dreht sie wieder zu. Einen Lappen und einen Becher sollte man bereithalten, denn das Wasser kann heiß sein."
     },
-    "waerme": {
-      "name": "Wärme im Boden",
-      "kid": "Orange heißt warm, blaugrün heißt kalt.",
-      "adult": "So würde eine Wärmekamera den Boden ungefähr zeigen. Über dem Rohr wird es zuerst warm, dann wandert die Wärme zu den Seiten. Die Farben werden für jedes kleine Feld einzeln berechnet."
+    "boden": {
+      "name": "Holzboden",
+      "kid": "Dieser Boden wird nicht von unten warm.",
+      "adult": "Wärme steigt mit der Luft nach oben. Darum ist es bei einem Heizkörper unter der Decke wärmer als an den Füßen. Bei der Wärmepumpe im Regal nebenan ist es umgekehrt, dort steckt die Heizung im Boden."
     },
     "wasser": {
       "name": "Wasser",
-      "kid": "Das Wasser trägt die Wärme vom Feuer zum Boden.",
-      "adult": "Es ist immer dasselbe Wasser, es läuft im Kreis und wird nicht verbraucht. Wasser kann sehr viel Wärme mitnehmen, mehr als fast jeder andere Stoff. Zum Trinken oder Duschen ist dieses Wasser nicht da."
+      "kid": "Das Wasser trägt die Wärme vom Feuer zum Heizkörper.",
+      "adult": "Es ist immer dasselbe Wasser, es läuft im Kreis und wird nicht verbraucht. Wasser kann sehr viel Wärme mitnehmen, mehr als fast jeder andere Stoff. Zum Trinken oder Duschen ist dieses Wasser nicht da. Orange heißt warm, blaugrün heißt kalt."
     },
     "kasten": {
       "name": "Heizkessel",
@@ -88,47 +88,37 @@
     "kondensat": {
       "name": "Tropfschlauch",
       "kid": "Hier tropft Wasser aus dem Abgas heraus.",
-      "adult": "Beim Verbrennen von Gas entsteht Wasserdampf. Trifft er auf kühle Rohre, wird er flüssig und gibt dabei noch einmal Wärme ab. Das ist der Trick beim Brennwertgerät. Es klappt nur, wenn das Wasser kühl zurückkommt, und genau das tut es bei einer Fußbodenheizung."
+      "adult": "Beim Verbrennen von Gas entsteht Wasserdampf. Trifft er auf kühle Rohre, wird er flüssig und gibt dabei noch einmal Wärme ab. Das ist der Trick beim Brennwertgerät. Es klappt nur, wenn das Wasser kühl genug zurückkommt, also unter etwa 55 Grad."
     },
     "pumpe": {
       "name": "Pumpe",
       "kid": "Die Pumpe schiebt das Wasser immer im Kreis.",
-      "adult": "Ein kleines Rad dreht sich im Wasser und drückt es weiter. Ohne die Pumpe bleibt die Wärme im Kessel stecken. Moderne Pumpen brauchen weniger Strom als eine alte Glühlampe."
+      "adult": "Ein kleines Rad dreht sich im Wasser und drückt es weiter. Ohne die Pumpe bleibt die Wärme im Kessel stecken. Früher gab es Heizungen ganz ohne Pumpe, dort stieg das heiße Wasser von selbst durch sehr dicke Rohre nach oben."
     },
     "steuerung": {
       "name": "Steuerung",
       "kid": "Die Steuerung passt auf, dass alles richtig läuft.",
-      "adult": "Sie vergleicht, wie warm es ist und wie warm es sein soll. Danach stellt sie Gas, Gebläse und Pumpe ein. Wird das Wasser im Kessel zu heiß, schaltet sie die Flamme ab."
-    },
-    "verteiler": {
-      "name": "Verteiler",
-      "kid": "Von hier geht das warme Wasser in alle Zimmer.",
-      "adult": "Jedes Zimmer hat sein eigenes Rohr im Boden und sein eigenes kleines Ventil. So kann es im Bad wärmer sein als im Schlafzimmer. Hier ist nur ein Rohr angeschlossen, die anderen Anschlüsse sind zu."
+      "adult": "Sie misst, wie warm das Wasser aus dem Kessel kommt, und stellt danach Gas und Gebläse ein. Braucht der Heizkörper nur wenig, wird die Flamme klein oder geht eine Weile aus. Wird das Wasser im Kessel zu heiß, schaltet sie die Flamme ab."
     },
     "vorlauf": {
       "name": "Warmes Rohr",
-      "kid": "In diesem Rohr fließt das warme Wasser zum Boden.",
-      "adult": "Fachleute nennen es Vorlauf. Bei einer Fußbodenheizung reichen etwa 30 bis 35 Grad, bei alten Heizkörpern müssen es oft 60 oder mehr sein. Hier wird es etwas wärmer, damit du nicht so lange warten musst."
+      "kid": "In diesem Rohr fließt das heiße Wasser zum Heizkörper.",
+      "adult": "Fachleute nennen es Vorlauf. Hier sind es bis zu 60 Grad, bei alten Heizkörpern manchmal noch mehr. Eine Fußbodenheizung kommt mit 30 bis 35 Grad aus. Meistens liegen diese Rohre versteckt in der Wand oder im Boden."
     },
     "ruecklauf": {
       "name": "Kühles Rohr",
       "kid": "Hier kommt das Wasser zurück und ist nicht mehr so warm.",
-      "adult": "Das ist der Rücklauf. Der Unterschied zum warmen Rohr ist genau die Wärme, die im Zimmer geblieben ist. Je kühler das Wasser zurückkommt, desto mehr Wärme holt der Kessel aus dem Abgas."
-    },
-    "regler": {
-      "name": "Regler",
-      "kid": "Hier stellst du ein, wie warm es werden soll.",
-      "adult": "Der Regler misst die Luft im Zimmer und sagt der Steuerung Bescheid. Der orange Pfeil am Thermometer zeigt, was eingestellt ist. Höher drehen macht es nicht schneller warm, sondern nur am Ende wärmer."
+      "adult": "Das ist der Rücklauf. Der Unterschied zum warmen Rohr ist genau die Wärme, die im Zimmer geblieben ist. Fließt das Wasser langsam durch den Heizkörper, kommt es kühler zurück. Dann holt der Kessel mehr Wärme aus dem Abgas."
     },
     "thermometer": {
       "name": "Thermometer",
       "kid": "Je höher das Orange steigt, desto wärmer ist das Zimmer.",
-      "adult": "Flüssigkeit dehnt sich aus, wenn sie warm wird, und steigt im dünnen Rohr nach oben. Der lange Strich in der Mitte steht für zwanzig Grad. Der Boden ist schon lange warm, bevor es die Luft auch ist."
+      "adult": "Flüssigkeit dehnt sich aus, wenn sie warm wird, und steigt im dünnen Rohr nach oben. Der lange Strich in der Mitte steht für zwanzig Grad. Im Thermostat am Heizkörper steckt derselbe Trick."
     },
     "fenster": {
       "name": "Fenster",
       "kid": "Tipp auf das Fenster, dann kommt kalte Luft herein.",
-      "adult": "Kalte Luft ist schwerer als warme und sinkt zum Boden. Ist das Fenster offen, geht viel mehr Wärme verloren, und die Flammen werden größer. Kurz und weit öffnen ist besser als lange einen Spalt offen lassen."
+      "adult": "Kalte Luft ist schwerer als warme und sinkt zum Boden, genau auf den Heizkörper. Der Thermostat merkt die Kälte und dreht ganz auf, obwohl die Wärme gleich wieder hinausfliegt. Darum dreht man ihn beim Lüften zu. Kurz und weit öffnen ist besser als lange einen Spalt offen lassen."
     },
     "draussen": {
       "name": "Winter",
@@ -142,15 +132,15 @@
     },
     "schuhe": {
       "name": "Hausschuhe",
-      "kid": "Auf dem warmen Boden kannst du auch barfuß laufen.",
-      "adult": "Barfuß spürt man Unterschiede von wenigen Grad sofort. Fliesen fühlen sich ohne Heizung kälter an als Holz, obwohl beide gleich warm sind. Sie leiten die Wärme nur schneller vom Fuß weg."
+      "kid": "Der Boden ist hier kühl, da helfen warme Hausschuhe.",
+      "adult": "Holz fühlt sich wärmer an als Fliesen, obwohl beide gleich warm sind. Fliesen leiten die Wärme nur schneller vom Fuß weg. Bei einer Fußbodenheizung braucht man keine Hausschuhe."
     }
   },
   "stations": [
     {
       "at": 0,
       "title": "Kühles Wasser",
-      "text": "Du bist ein Wassertropfen und kommst kühl aus dem Boden zurück.",
+      "text": "Du bist ein Wassertropfen und kommst kühl vom Heizkörper zurück.",
       "view": [
         -0.5,
         0.3,
@@ -179,8 +169,8 @@
     },
     {
       "at": 0.38,
-      "title": "Richtig warm",
-      "text": "Nach fünf Runden bist du schön warm.",
+      "title": "Richtig heiß",
+      "text": "Nach fünf Runden bist du richtig heiß.",
       "view": [
         -0.25,
         0.35,
@@ -188,49 +178,49 @@
       ]
     },
     {
-      "at": 0.52,
-      "title": "Der Verteiler",
-      "text": "Hier biegst du ab in dein Zimmer.",
+      "at": 0.55,
+      "title": "Das Ventil",
+      "text": "Hier kommst du nur durch, wenn das kleine Loch offen ist.",
       "view": [
-        -0.6,
-        0.5,
-        -1.7
+        0.12,
+        0.25,
+        -0.95
       ]
     },
     {
-      "at": 0.66,
-      "title": "Unter dem Boden",
-      "text": "Über dir wird der Boden warm. Du gibst ihm deine Wärme.",
+      "at": 0.68,
+      "title": "Im Heizkörper",
+      "text": "Jetzt fällst du langsam durch ein dünnes Rohr nach unten.",
       "view": [
-        0.5,
-        1.1,
-        -1.7
+        0.2,
+        0.3,
+        -1.6
       ]
     },
     {
       "at": 0.84,
-      "title": "Viele Kurven",
-      "text": "Du läufst hin und her unter dem ganzen Zimmer.",
+      "title": "Wärme abgeben",
+      "text": "Du gibst deine Wärme an die Luft. Sie steigt im Zimmer hoch.",
       "view": [
-        0.4,
-        1.3,
+        0.25,
+        0.35,
         -1.9
       ]
     },
     {
       "at": 1,
       "title": "Zurück",
-      "text": "Jetzt bist du wieder kühl. Es geht zurück zur Pumpe.",
+      "text": "Jetzt bist du wieder kühler. Es geht zurück zur Pumpe.",
       "view": [
-        -0.7,
-        0.8,
+        -0.3,
+        0.4,
         -1.7
       ]
     }
   ],
   "experiment": {
-    "question": "die Pumpe stehen bleibt",
-    "kid": "Das Feuer brennt, aber das Wasser bleibt stehen. Schau auf den Boden: Er wird nicht warm.",
-    "adult": "Nur das Wasser in der Rohrspirale wird heiß, die Wärme kommt nicht zum Boden. Damit das Wasser nicht kocht, schaltet die Steuerung die Flamme bald ab und versucht es später noch einmal. Früher gab es Heizungen ganz ohne Pumpe: Dort stieg das heiße Wasser von selbst durch sehr dicke Rohre nach oben. Unter einem Fußboden, der tiefer liegt als der Kessel, geht das nicht."
+    "question": "Luft im Heizkörper steckt",
+    "kid": "Oben ist nur Luft, da kommt kein Wasser hin. Der Heizkörper bleibt fast ganz kalt.",
+    "adult": "Luft ist leichter als Wasser und sammelt sich immer oben. Das heiße Wasser kommt dann nicht mehr zu den hinteren Rohren, sondern fällt gleich vorn hinunter und läuft zurück. Dabei gluckert es oft. Hier steckt sehr viel Luft darin, meistens bleibt nur der obere Teil kalt. Ist das Experiment zu Ende, zischt die Luft am kleinen Ventil heraus."
   }
 }

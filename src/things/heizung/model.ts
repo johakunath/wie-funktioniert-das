@@ -1,30 +1,30 @@
-import { Group, InstancedMesh, Matrix4, Quaternion, SphereGeometry, Vector3, type Mesh, type MeshPhysicalMaterial, type Object3D } from 'three';
-import { inset, shape, type Corner, type Kit, type P3 } from '../../engine/kit';
+import { Color, CylinderGeometry, Group, InstancedMesh, Matrix4, Quaternion, SphereGeometry, Vector3, type Mesh, type MeshPhysicalMaterial, type Object3D } from 'three';
+import { inset, shape, type Corner, type Kit, type P2, type P3 } from '../../engine/kit';
 import { Specks, glow } from '../../engine/light';
 import { clamp, mix, smooth } from '../../engine/opening';
 import type { Phases, ThingModel } from '../../engine/types';
-import { Rods } from '../../engine/warmfloor';
-import { Circulator, Dial, FloorLayers, RisingWarmth, SINK, Thermometer, arc, box, noise, pipe as tube, slab as plate, slippers } from '../../engine/warmroom';
-import { BAR, COIL, FLOOR, FLOW, House, PLACE, PUMP, RETURN, RUSH, SNAKE, SUPPLY, course, wishOf } from './motion';
+import { Rods, heatColour } from '../../engine/warmfloor';
+import { Circulator, Thermometer, arc, box, noise, pipe as tube, slab as plate, slippers } from '../../engine/warmroom';
+import { CELLS, COIL, House, INSIDE, OPEN, PLACE, PUMP, RAD, RETURN, ROOM, SUPPLY, VALVE, course, long, movedIn, spot, stopAt, tubeX, wishOf } from './motion';
 
 const SCALE = 0.021; // one centimetre
 const OUT = 1.75; // pipe outside
 const CUT = COIL.z; // the boiler is cut through the middle of its coil
 const CASE = { x0: 54, x1: 109, y0: 94, y1: 171, z0: 27, z1: 61 };
-const WALL = { z0: 62, z1: 68, top: 178 };
+const WALL = { z0: 62, z1: 68, low: 10, top: 178 };
 const WINDOW = { x0: -84, x1: -28, y0: 78, y1: 146 };
 const FAN: P3 = [78.9, 161.5, CUT];
 export function create(kit: Kit): ThingModel {
   const { palette, root } = kit;
   const { steel, steelDark, cut, black } = palette;
   root.scale.setScalar(SCALE);
+  root.position.y = -WALL.low * SCALE;
   const plaster = palette.shell('#EDE8DD', 0.9);
   const paint = palette.shell('#F4F4F1', 0.35, 0, { clearcoat: 0.6 });
   const wood = palette.solid('#B98A55', 0.6);
   const white = palette.solid('#F2F1EC', 0.5);
   const copper = palette.early(palette.shell('#C98353', 0.32, 0.8));
   const coilSkin = palette.early(palette.shell('#C7CDD0', 0.3, 0.85));
-  const plastic = palette.early(palette.shell('#EFE9DA', 0.5));
   const brass = palette.early(palette.shell('#CDA24C', 0.35, 0.8));
   const chamberSkin = palette.shell('#9AA4A8', 0.4, 0.75);
   const cover = palette.shell('#5B6569', 0.45, 0.4);
@@ -35,16 +35,23 @@ export function create(kit: Kit): ThingModel {
   const slab = (corners: Corner[], z0: number, z1: number, material: MeshPhysicalMaterial, parent: Object3D, ...holes: Corner[][]): Mesh => plate(kit, corners, z0, z1, material, parent, ...holes);
   const pipe = (points: P3[], r: number, material: MeshPhysicalMaterial, parent: Object3D, fine: number, around = 12): Mesh => tube(kit, points, r, material, parent, fine, around);
 
-  // --- floor: concrete, foam, pipe, screed, tiles ----------------------------------------------------------------------------------------------------------------
+  // --- floor: planks on concrete ------------------------------------------------------------------------------------------------------------------------------------
   const now = new House();
-  const [fx0, fx1] = [FLOOR.x0, FLOOR.x0 + FLOOR.nx * FLOOR.tile];
-  const floor = new FloorLayers(kit, now.floor, { tiles: 36, screed: -12 });
+  const [fx0, fx1] = [ROOM.x0, ROOM.x1];
+  const ground = kit.piece('boden');
+  kit.box([fx1 - fx0, 5.2, ROOM.z1 - ROOM.z0], palette.solid('#8D918F', 0.95), ground, [0, 12.6, (ROOM.z0 + ROOM.z1) / 2], 0);
+  const planks = ['#B98A55', '#AE7F4B', '#C2945F'].map((c) => palette.solid(c, 0.55, 0, { clearcoat: 0.2 }));
+  for (let k = 0; k < 7; k++) {
+    const z = ROOM.z0 + 6 + 12 * k;
+    const joint = mix(fx0 + 50, fx1 - 50, noise(k + 3));
+    for (const [a, b, n] of [[fx0, joint, 0], [joint, fx1, 1]]) kit.box([b - a - 0.35, 3.1, 11.7], planks[Math.floor(noise(k * 5 + n) * 3)], ground, [(a + b) / 2, 16.85, z], 0.25);
+  }
 
   // --- wall with window, winter outside ------------------------------------------------------------------------------------------------------------------------------
   const wall = kit.piece('wand');
   const hole = box(WINDOW.x0, WINDOW.x1, WINDOW.y0, WINDOW.y1);
-  slab(box(fx0, fx1, 0, WALL.top), WALL.z0, WALL.z1, plaster, wall, hole);
-  kit.box([fx1 - fx0 - 58, 7, 1.4], white, wall, [fx0 + (fx1 - fx0 - 58) / 2, 22, WALL.z0 - 0.7], 0.4);
+  slab(box(fx0, fx1, WALL.low, WALL.top), WALL.z0, WALL.z1, plaster, wall, hole);
+  kit.box([fx1 - fx0, 5, 1.4], white, wall, [0, 21, WALL.z0 - 0.7], 0.4);
   const outside = kit.piece('draussen');
   const winter = [palette.solid('#C6D5D9', 0.9), palette.solid('#F6F8F8', 0.9), palette.solid('#4E7565', 0.9), palette.solid('#E2E9EA', 0.9)];
   slab(box(WINDOW.x0 - 9, WINDOW.x1 + 9, WINDOW.y0 - 9, WINDOW.y1 + 9), 86, 87.5, winter[0], outside);
@@ -76,38 +83,99 @@ export function create(kit: Kit): ThingModel {
 
   // --- thermometer and thermostat ----------------------------------------------------------------------------------------------------------------------------------------
   const thermometer = new Thermometer(kit, 'thermometer', [9, 90, WALL.z0], { from: 8, to: 27, degree: 3, every: 1 }, orange, pane);
-  const dial = new Dial(kit, [36.5, 107, WALL.z0], thermometer, orange, 18.4);
+  const arrow = kit.piece('thermostat');
+  slab([[18.4, 0], [23.4, -2.6], [23.4, 2.6]], WALL.z0 - 3, WALL.z0 - 2.3, orange, arrow);
   const wires = kit.piece('steuerung', [0, -10, -24]);
   const cable = (points: P3[], r = 0.38): Mesh => pipe(points, r, black, wires, 40, 6);
-  cable([[36.5, 96.5, WALL.z0 - 0.7], [36.5, 91, WALL.z0 - 0.7], [40, 88.6, WALL.z0 - 0.7], [70, 88.6, WALL.z0 - 0.7], [78, 89.5, WALL.z0 - 1], [80, 97, 58]]);
 
-  slippers(kit, 1, 46);
+  slippers(kit, 38, 14);
 
-  // --- pipes and distributor ------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  pipe(SUPPLY, OUT, copper, kit.piece('vorlauf'), 110);
-  pipe(RETURN.slice(0, -1).concat([[75, COIL.low, COIL.z]]), OUT, copper, kit.piece('ruecklauf'), 130);
-  const manifold = kit.piece('verteiler');
-  const bar = (x0: number, x1: number, y: number, z: number, taps: number[], open: number): void => {
-    kit.bar('x', 2.7, x1 - x0, brass, manifold, [(x0 + x1) / 2, y, z], 20);
-    for (const x of [x0, x1]) kit.bar('x', 3.1, 1.4, brass, manifold, [x, y, z], 6);
-    for (const x of taps) {
-      kit.bar('y', 2.2, 4.6, brass, manifold, [x, y - 3.8, z], 6);
-      if (x !== open) kit.bar('y', 2.6, 1.6, steelDark, manifold, [x, y - 6.6, z], 16);
-      kit.bar('y', 1, 3, steel, manifold, [x, y + 3.6, z], 12);
-      kit.turned('y', [[0, 2.6], [2.4, 2.4], [2.8, 0]], x === open ? orange : black, manifold, [x, y + 4.6, z], 20);
-    }
-    for (const x of [x0 + 5, x1 - 5]) kit.box([1.6, 7.4, WALL.z0 - z], steelDark, manifold, [x, y, (WALL.z0 + z) / 2 + 1], 0.3);
+  // --- pipes ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  const top = SUPPLY.findIndex(([x, y]) => x < 0 && y > 60);
+  pipe([...SUPPLY.slice(0, top), [VALVE.x, 63.4, VALVE.z]], OUT, copper, kit.piece('vorlauf'), 150);
+  pipe([[RAD.x + 2.4, RAD.low, RAD.z], ...RETURN.slice(1, -1), [75, COIL.low, COIL.z]], OUT, copper, kit.piece('ruecklauf'), 190);
+
+  // --- radiator ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  const pull: P3 = [0, 4, -40];
+  const enamel = palette.shell('#F6F6F3', 0.3, 0, { clearcoat: 0.7 });
+  const [radFar, radNear] = [kit.piece('heizkoerper', pull), kit.piece('heizkoerper', pull)];
+  const [xl, xr] = [tubeX(RAD.many - 1) - 2.4, RAD.x + 2.4];
+  const [thin, wide] = [RAD.tube + RAD.wall, RAD.head + RAD.wall];
+  /** The same place in both halves, for a round part that is cut open. */
+  const both = (x: number, y: number): [Group, Group] => {
+    const pair: [Group, Group] = [new Group(), new Group()];
+    for (const g of pair) g.position.set(x, y, RAD.z);
+    radFar.add(pair[0]);
+    radNear.add(pair[1]);
+    return pair;
   };
-  bar(68, 103.5, BAR.supply, BAR.z, [86, 78, 71], 86);
-  bar(60, 101, BAR.back, BAR.zBack, [98, 90, 78, 70], 98);
-  const snake = kit.piece('heizrohr', [0, SINK.pipe, 0]);
-  pipe(SNAKE, OUT, plastic, snake, 560, 10);
-  for (let i = 0; i < 6; i++)
-    for (const x of [-84, -36, 12, 60]) {
-      const z = [42, 27, 12, -3, -18, -33][i];
-      kit.box([2.4, 0.5, 5.6], steelDark, snake, [x, 14.6, z], 0.1);
-      for (const s of [-1, 1]) kit.box([2.4, 3.6, 0.5], steelDark, snake, [x, 12.8, z + s * 2.5], 0.1);
-    }
+  for (let i = 0; i < RAD.many; i++) {
+    kit.halves([[RAD.low, RAD.tube], [RAD.high, RAD.tube], [RAD.high, thin], [RAD.low, thin]], enamel, ...both(tubeX(i), 0), null, 14, 'y');
+    kit.bar('y', thin, RAD.high - RAD.low, enamel, radFar, [tubeX(i), (RAD.low + RAD.high) / 2, RAD.z + 6.4], 14);
+  }
+  for (const y of [RAD.low, RAD.high]) {
+    kit.halves([[xl, 0], [xl, wide], [xr, wide], [xr, 1.4], [xr - 0.5, 1.4], [xr - 0.5, RAD.head], [xl + 0.5, RAD.head], [xl + 0.5, 0]], enamel, ...both(0, y), null, 20, 'x');
+    kit.bar('x', wide, xr - xl, enamel, radFar, [(xl + xr) / 2, y, RAD.z + 6.4], 20);
+    for (const x of [xl + 3.4, xr - 3.4]) kit.bar('z', 1.3, 6, enamel, radFar, [x, y, RAD.z + 4], 14);
+  }
+  kit.lid(radNear, [0, 0, -20]);
+  const edge = (corners: Corner[], ...holes: Corner[][]): Mesh => kit.face(shape(corners, ...holes.map((h) => [...h].reverse())), cut, radFar, RAD.z - 0.05);
+  const [yl, yh, w] = [RAD.low - wide, RAD.high + wide, RAD.wall];
+  edge([[xr, RAD.high + 1.4], [xr, yh], [xl, yh], [xl, yl], [xr, yl], [xr, RAD.low - 1.4], [xr - w, RAD.low - 1.4], [xr - w, yl + w], [xl + w, yl + w], [xl + w, yh - w], [xr - w, yh - w], [xr - w, RAD.high + 1.4]]);
+  edge(box(xr - w, xr, RAD.low + 1.4, RAD.high - 1.4));
+  for (let i = 0; i < RAD.many - 1; i++) {
+    const gap = box(tubeX(i + 1) + thin, tubeX(i) - thin, RAD.low + wide, RAD.high - wide);
+    edge(inset(gap, -w), gap);
+  }
+  edge(box(xr - w - 0.01, xr - 0.98, RAD.low + wide, RAD.high - wide));
+  for (const x of [xl + 9, xr - 9]) for (const y of [34, 60]) kit.box([2, 2.4, 5], steelDark, kit.piece('wand'), [x, y, 60], 0.2);
+  const vent = kit.piece('entluefter', pull);
+  kit.bar('x', 1.25, 2.2, brass, vent, [xl - 1, RAD.high, RAD.z], 6);
+  kit.bar('x', 0.7, 2, steel, vent, [xl - 2.8, RAD.high, RAD.z], 4);
+  kit.bar('y', 0.45, 1.6, brass, vent, [xl - 1.2, RAD.high - 1.6, RAD.z], 10);
+
+  // --- valve and thermostat: x runs along their axis -------------------------------------------------------------------------------------------------------------------------------------------------
+  const out: P3 = [6, 10, -52];
+  const [valveFar, valveNear] = [kit.piece('ventil', out), kit.piece('ventil', out)];
+  const [seat, z] = [VALVE.seat, VALVE.z];
+  for (const g of [valveFar, valveNear]) kit.put(g, 0, VALVE.y, z);
+  const body: P2[] = [[xr, 1.9], [seat - 1.8, 1.9], [seat - 1, 3], [-5.2, 3], [-5.2, 0.55], [-6, 0.55], [-6, 2.2], [seat, 2.2], [seat, 1.15], [seat - 0.8, 1.15], [seat - 0.8, 1.4], [xr, 1.4]];
+  kit.halves(body, brass, valveFar, valveNear, null, 28, 'x');
+  kit.face(shape(body.map(([a, b]): Corner => [a, b])), cut, valveFar);
+  // Below, the pipe comes in: no wall there.
+  kit.face(shape([[xr, -1.9], [seat - 1.8, -1.9], [seat - 1, -3], [-10.4, -3], [-10.4, -2.2], [seat, -2.2], [seat, -1.15], [seat - 0.8, -1.15], [seat - 0.8, -1.4], [xr, -1.4]]), cut, valveFar);
+  kit.face(shape([[-7.6, -3], [-5.2, -3], [-5.2, -0.55], [-6, -0.55], [-6, -2.2], [-7.6, -2.2]]), cut, valveFar);
+  kit.lid(valveNear, [0, 0, -16]);
+  const headOut: P3 = [16, 10, -52];
+  const [headFar, headNear] = [kit.piece('thermostat', headOut), kit.piece('thermostat', headOut)];
+  for (const g of [headFar, headNear]) kit.put(g, 0, VALVE.y, z);
+  const grip = palette.shell('#F2F1EC', 0.45, 0, { clearcoat: 0.3 });
+  kit.halves([[-5, 0.8], [-5, 3.4], [-3.6, 4.9], [11.8, 4.7], [11.8, 4], [-3.4, 4.1], [-4.2, 3], [-4.2, 0.8]], grip, headFar, headNear, cut, 36, 'x');
+  kit.lid(headNear, [0, 0, -16]);
+  const cap = kit.piece('thermostat', [24, 10, -52]);
+  kit.turned('x', [[11.9, 4.9], [13.2, 4.9], [13.9, 4.2], [13.9, 0], [11.9, 0]], white, cap, [0, 0, 0], 36);
+  for (let i = 0; i < 18; i++) kit.box([1.6, 0.5, 0.9], white, cap, [12.6, 4.95 * Math.cos((i * Math.PI) / 9), 4.95 * Math.sin((i * Math.PI) / 9)], 0.1, [(i * Math.PI) / 9, 0, 0]);
+  kit.box([0.5, 4.2, 1], orange, cap, [13.8, 2.6, 0], 0.15);
+  // Inside: the liquid in its folded tin, held by the cap, and the pin that carries its push to the plate.
+  const hold = kit.piece('fuehler', headOut);
+  kit.bar('x', 3.7, 0.5, steel, hold, [0.25, 0, 0], 28);
+  const thread = kit.bar('x', 0.8, 1, steel, hold, [0, 0, 0], 14);
+  thread.geometry.translate(0.5, 0, 0);
+  thread.userData.moves = true;
+  const folds: P2[] = [[0, 0]];
+  for (let i = 0; i <= 14; i++) folds.push([-i / 14, i === 0 || i === 14 ? 3 : i % 2 ? 3.4 : 2.7]);
+  folds.push([-1, 0]);
+  const liquid = kit.turned('x', folds.reverse(), orange, hold, [0, 0, 0], 28);
+  liquid.userData.moves = true;
+  const push = kit.piece('fuehler', headOut);
+  kit.bar('x', 0.45, VALVE.front - seat - 0.4, steel, push, [(seat + 0.4 + VALVE.front) / 2, 0, 0], 12);
+  kit.bar('x', 2.2, 0.5, steel, push, [VALVE.front - 0.25, 0, 0], 24);
+  kit.bar('x', 1.55, 0.45, steelDark, push, [seat + 0.7, 0, 0], 24);
+  kit.bar('x', 1.45, 0.5, black, push, [seat + 0.25, 0, 0], 24);
+  const spring = kit.piece('fuehler', headOut);
+  const wind: P3[] = Array.from({ length: 61 }, (_, i): P3 => [i / 60, 1.2 * Math.cos((i / 60) * 9 * Math.PI), 1.2 * Math.sin((i / 60) * 9 * Math.PI)]);
+  const coilSpring = pipe(wind.map(([a, b, c]): P3 => [a * 2, b, c]), 0.17, steel, spring, 90, 6);
+  coilSpring.userData.moves = true;
 
   // --- boiler: case ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
   const [caseFar, caseNear] = [kit.piece('kasten', [52, 6, 0]), kit.piece('kasten', [52, 6, -46])];
@@ -214,6 +282,12 @@ export function create(kit: Kit): ThingModel {
   // --- everything that lives -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
   const drop = palette.solid('#FFFFFF', 0.25);
   const flow = kit.piece('wasser');
+  const pool = kit.piece('wasser', pull);
+  const RODS = { tube: 11, head: 2 };
+  const inside = new InstancedMesh(new CylinderGeometry(1, 1, 1, 8), drop, RAD.many * (RODS.tube + 2 * RODS.head));
+  inside.frustumCulled = false;
+  inside.setColorAt(0, new Color());
+  pool.add(inside);
   const stream = new Rods(course, now.water.warm.length, 1.02, drop);
   flow.add(stream.mesh);
   const flameMaterial = [palette.solid('#FFC23A', 0.6, 0, { emissive: '#FFA81E', emissiveIntensity: 1.1, transparent: true, opacity: 0.85 }), palette.solid('#FFF8DC', 0.6, 0, { emissive: '#FFF1B8', emissiveIntensity: 1.3 })];
@@ -229,38 +303,37 @@ export function create(kit: Kit): ThingModel {
   const shine = glow(44, '#FF8A2A');
   shine.mesh.position.set(COIL.x, 139, COIL.z - 5);
   fire.add(shine.mesh);
-  const warmth = new RisingWarmth(130, [-102, 50], [-40, 52]);
+  const [rising, sinking] = [new Specks(120, '#F2913A', '#F2913A', 0.85), new Specks(120, '#4D9AA0', '#4D9AA0', 0.85)];
+  const bubbles = new Specks(24, '#FFFFFF', '#FFFFFF', 0.2);
   const cold = new Specks(110, '#FFFFFF', '#DCE8EA', 1);
   const smoke = new Specks(26, '#FFFFFF', '#E4E8E8', 1);
   const snow = new Specks(46, '#FFFFFF', '#FFFFFF', 0.35);
-  for (const s of [warmth, cold, smoke, snow]) root.add(s.points);
+  for (const s of [rising, sinking, bubbles, cold, smoke, snow]) root.add(s.points);
 
   let phases: Phases = { cut: 0, glass: 0, apart: 0 };
   let lent = false;
   let riding: number | null = null;
 
   // --- the ride: the same calculation, recorded once -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  const STOPS = [0, 0.1, 0.24, 0.38, 0.52, 0.66, 0.84, 1];
-  const film: { house: House; way: number }[] = [];
-  let hero = 0;
+  const STOPS = [0, 0.1, 0.24, 0.38, 0.55, 0.68, 0.84, 1];
+  const film: House[] = [];
+  let start = 0;
   let marks: number[] = [];
   const develop = (): void => {
     if (film.length) return;
     const h = new House();
-    h.knob = 0.8;
-    for (let i = 0; i < 48 * 60; i++) h.step(1 / 60);
-    const start = PLACE.pump - 34;
-    hero = h.water.warm.reduce((best, _, i) => (Math.abs(h.water.place(i) - start) < Math.abs(h.water.place(best) - start) ? i : best), 0);
-    let way = start - PLACE.pump;
-    const end = PLACE.back - 26 + course.long - PLACE.pump;
-    while (way < end) {
-      film.push({ house: h.copy(), way });
+    h.knob = 0.85;
+    for (let i = 0; i < 17 * 60; i++) h.step(1 / 60);
+    // Begin on a piece of water a little before the pump.
+    const wanted = PLACE.pump - 34;
+    start = h.water.warm.reduce((best, _, i) => (Math.abs(h.water.place(i) - wanted) < Math.abs(best - wanted) ? h.water.place(i) : best), 0) - course.long;
+    h.way = 0;
+    while (start + h.way < PLACE.inlet + INSIDE + 110) {
+      film.push(h.copy());
       h.step(1 / 60);
-      way += (h.speed * FLOW * RUSH) / 60;
     }
-    const from = course.long - PLACE.pump;
-    const at = (w: number): number => film.findIndex((f) => f.way >= w);
-    marks = [0, at(0), at(from + 24), at(from + PLACE.coil - 36), at(from + PLACE.floor - 62), at(from + PLACE.floor + 70), at(from + PLACE.floor + 640), film.length - 1];
+    const at = (way: number): number => film.findIndex((f) => start + f.way >= way);
+    marks = [0, at(PLACE.pump - course.long), at(24), at(PLACE.coil - 36), at(PLACE.valve - 5), at(PLACE.inlet + INSIDE * 0.04), at(PLACE.inlet + INSIDE * 0.55), film.length - 1];
   };
   const filmAt = (s: number): House => {
     develop();
@@ -268,7 +341,7 @@ export function create(kit: Kit): ThingModel {
     while (i < STOPS.length - 2 && s > STOPS[i + 1]) i++;
     const f = mix(marks[i], marks[i + 1], clamp((s - STOPS[i]) / (STOPS[i + 1] - STOPS[i])));
     const a = Math.min(film.length - 1, Math.floor(f));
-    const h = film[a].house.copy();
+    const h = film[a].copy();
     if (f > a) h.step((f - a) / 60);
     return h;
   };
@@ -279,18 +352,59 @@ export function create(kit: Kit): ThingModel {
   const aim = new Vector3();
   const place = new Vector3();
   const size = new Vector3();
+  const scale = new Vector3();
+  const colour = new Color();
+  /** Way of the air: up from the radiator, under the ceiling to the boiler, down, and over the floor back again. */
+  const corner = (i: number, k: number): P3 => {
+    const [x, deep, side] = [mix(xl + 2, xr - 2, noise(i + 11)), mix(-18, 40, noise(i + 47)), mix(8, 48, noise(i + 23))];
+    return ([[x, 26, 46], [x, 72, 46], [x * 0.98, 118, 42], [x * 0.8, 158 + 12 * noise(i), 34], [mix(x, side, 0.6), 166 + 8 * noise(i), deep], [side, 120, deep], [side, 34, deep], [mix(side, x, 0.5), 23, mix(deep, 30, 0.5)]] as P3[])[((k % 8) + 8) % 8];
+  };
+  const drift = (i: number, t: number, to: Vector3): void => {
+    const k = Math.floor(t * 8);
+    const u = t * 8 - k;
+    const [a, b, c, d] = [corner(i, k - 1), corner(i, k), corner(i, k + 1), corner(i, k + 2)];
+    const at = (q: number): number => b[q] + 0.5 * u * (c[q] - a[q] + u * (2 * a[q] - 5 * b[q] + 4 * c[q] - d[q] + u * (3 * (b[q] - c[q]) + d[q] - a[q])));
+    to.set(at(0), at(1), at(2));
+  };
 
   const arrange = (): void => {
     const h = riding === null ? now : filmAt(riding);
     const { time, flame } = h;
-    stream.mesh.visible = phases.cut > 0.02;
-    if (stream.mesh.visible) 
+    stream.mesh.visible = inside.visible = phases.cut > 0.02;
+    if (stream.mesh.visible) {
       stream.draw(h.water.gone, (i, s, out) => {
         out.warm = h.water.warm[i];
-        if (s > PLACE.floor && s < PLACE.back) out.up = SINK.pipe * phases.apart;
+        // In the valve the water goes round the plate and then through the hole.
+        if (s < PLACE.valve - 5 || s > PLACE.outlet - 1) return;
+        if (phases.apart > 0.02 || s > PLACE.inlet - 1) out.long = out.thick = 0;
+        else if (s > PLACE.valve - 2 && s < PLACE.inlet - 8.5) Object.assign(out, { long: 0.55, thick: 0.5, up: -1.6 * smooth(0, 2, PLACE.inlet - 8.5 - s) });
       });
-
-    floor.draw(h.floor, phases);
+      let n = 0;
+      const rod = (x: number, y: number, flat: boolean, t: number, r: number, size: number): void => {
+        place.set(x, y, RAD.z);
+        quaternion.setFromUnitVectors(up, aim.set(flat ? 1 : 0, flat ? 0 : 1, 0));
+        inside.setMatrixAt(n, matrix.compose(place, quaternion, scale.set(r * size, flat ? 2.5 : 3, r * size)));
+        inside.setColorAt(n++, heatColour(t, colour));
+      };
+      const deep = RAD.high - RAD.low;
+      for (let c = 0; c < RAD.many; c++) {
+        for (let k = 0; k < RODS.tube; k++) {
+          const y = RAD.high - ((((k + 0.5) * deep) / RODS.tube + movedIn.tube(h, c)) % deep);
+          // Where there is air, only the first tube has water: it falls down in a thin stream.
+          rod(tubeX(c), y, false, h.radiator.tube(c, y), 1.05, Math.max(clamp((h.level - y) / 3), c ? 0 : 0.5 * h.valve));
+        }
+        if (c < RAD.many - 1)
+          for (const [row, y, side] of [[0, RAD.high, -1], [CELLS + 1, RAD.low, 1]])
+            for (let k = 0; k < RODS.head; k++) {
+              const t = ((k + 0.5) / RODS.head + movedIn.head(h, c) / RAD.gap) % 1;
+              const along = side < 0 ? t : 1 - t;
+              rod(tubeX(c) - along * RAD.gap, y, true, mix(h.radiator.at(c, row), h.radiator.at(c + 1, row), along), 1.35, clamp((h.level - y) / 1.5));
+            }
+      }
+      inside.count = n;
+      inside.instanceMatrix.needsUpdate = true;
+      inside.instanceColor!.needsUpdate = true;
+    }
 
     // Flame: many small ones all round the burner.
     fire.visible = flame > 0.01;
@@ -315,17 +429,47 @@ export function create(kit: Kit): ThingModel {
 
     // Fan and pump
     kit.put(wheel, FAN[0], FAN[1], FAN[2], -h.burnt / 900);
-    pump.turn(h.way);
+    pump.turn(h.spin);
+
+    // Thermostat: the liquid gets longer with the warmth of the room, the knob moves what holds it.
+    const stop = stopAt(h.knob);
+    const gap = OPEN * h.valve;
+    kit.put(push, gap, VALVE.y, VALVE.z);
+    kit.put(hold, stop, VALVE.y, VALVE.z);
+    kit.put(cap, 0, VALVE.y, VALVE.z);
+    kit.put(spring, -4.1, VALVE.y, VALVE.z);
+    cap.rotation.x = mix(-0.75, 0.75, h.knob) * Math.PI;
+    liquid.scale.x = Math.min(long(h.room), stop - VALVE.front - gap);
+    thread.position.x = 0.5;
+    thread.scale.x = 12 - stop;
+    coilSpring.scale.x = (VALVE.front - 0.5 + gap + 4.1) / 2;
+    kit.put(arrow, 0, thermometer.height(wishOf(h.knob)), 0);
+    arrow.visible = h.on;
 
     // Room
     thermometer.set(h.room);
-    dial.set(h.knob, wishOf(h.knob), h.on);
     kit.put(hang, WINDOW.x0 + 1.7, WINDOW.y0 + 1.7, WALL.z0 - 1.2);
     sash.rotation.y = 1.25 * smooth(0.25, 1, h.sash);
     handle.rotation.z = (Math.PI / 2) * smooth(0, 0.25, h.sash);
 
     // What cannot be seen: warmth goes up, cold falls in
-    warmth.draw(time, clamp((h.floor.mean() - h.room) / 9) * (1 - phases.apart));
+    const blow = clamp(h.power / 450) * (1 - phases.apart);
+    for (let i = 0; i < rising.count; i++) {
+      const t = (h.wind * (0.075 + 0.03 * noise(i)) + noise(i + 90)) % 1;
+      drift(i, t, place);
+      const wobble = 2.5 * Math.sin(time * 0.9 + i * 1.7);
+      const shown = 0.8 * blow;
+      rising.put(i, place.x + wobble, place.y, place.z, 3.8, shown * smooth(0, 0.07, t) * (1 - smooth(0.38, 0.62, t)));
+      sinking.put(i, place.x + wobble, place.y, place.z, 3.8, shown * smooth(0.45, 0.68, t) * (1 - smooth(0.93, 1, t)));
+    }
+    // Air in the radiator: bubbles climb where the water falls in, and it hisses out at the small valve.
+    const gurgle = h.air > 0.05 && h.airy ? h.valve * phases.cut * (1 - phases.apart) : 0;
+    const hiss = !h.airy && h.air > 0 && h.air < 1 ? 1 : 0;
+    for (let i = 0; i < bubbles.count; i++) {
+      const t = (time * (0.5 + 0.4 * noise(i)) + noise(i + 7)) % 1;
+      if (hiss) bubbles.put(i, xl - 3.5 - 16 * t, RAD.high + 7 * t * (noise(i + 4) - 0.3), RAD.z - 3 * t, 2 + 5 * t, 0.8 * (1 - t));
+      else bubbles.put(i, tubeX(i % 2) + 0.5 * Math.sin(time * 7 + i), mix(RAD.low + 2, h.level, t), RAD.z - 1.4, 0.8 + 0.8 * noise(i + 1), 0.95 * gurgle);
+    }
     const draught = h.sash * (1 - phases.apart);
     for (let i = 0; i < cold.count; i++) {
       const t = (time * (0.2 + 0.1 * noise(i)) + noise(i + 60)) % 1;
@@ -340,7 +484,7 @@ export function create(kit: Kit): ThingModel {
       const t = (time * (0.09 + 0.03 * noise(i)) + noise(i + 20)) % 1;
       snow.put(i, mix(WINDOW.x0 - 4, WINDOW.x1 + 4, noise(i + 2)) + 2 * Math.sin(time * 0.6 + i), WINDOW.y1 + 5 - 78 * t, 72 + 9 * noise(i + 6), 1.5 + noise(i), 0.95);
     }
-    for (const s of [cold, smoke, snow]) s.done();
+    for (const s of [rising, sinking, bubbles, cold, smoke, snow]) s.done();
     kit.setPhases(phases);
   };
 
@@ -349,10 +493,10 @@ export function create(kit: Kit): ThingModel {
   return {
     root,
     home: {
-      direction: [3.4, 3.6, -8], target: [-4 * SCALE, 85 * SCALE, 8 * SCALE], size: [240 * SCALE, 215 * SCALE],
+      direction: [1.5, 2.7, -8], target: [2 * SCALE, 92 * SCALE, 22 * SCALE], size: [226 * SCALE, 202 * SCALE],
       apartZoom: 0.3, apartShift: [12 * SCALE, -18 * SCALE, 0],
     },
-    footprint: [118 * SCALE, 66 * SCALE],
+    footprint: [118 * SCALE, 54 * SCALE],
     setPhases(next: Phases) {
       phases = next;
       arrange();
@@ -380,7 +524,7 @@ export function create(kit: Kit): ThingModel {
       return true;
     },
     setExperiment(on) {
-      now.pump = !on;
+      now.airy = on;
       if (on && !now.on) {
         now.knob = 0.8;
         lent = true;
@@ -395,10 +539,7 @@ export function create(kit: Kit): ThingModel {
       return true;
     },
     pathAt(s, out) {
-      const h = filmAt(clamp(s));
-      const w = h.water.place(hero);
-      course.at(w, out);
-      if (w > PLACE.floor && w < PLACE.back) out.y += SINK.pipe * phases.apart;
+      spot(start + filmAt(clamp(s)).way, out);
       return out.multiplyScalar(SCALE).add(root.position);
     },
     ride(s) {

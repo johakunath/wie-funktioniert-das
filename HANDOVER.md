@@ -75,8 +75,8 @@ The look was chosen from three proposals: a museum model (A), which turns to gla
     the dark finger that drops into the gap. Take the little roof away and count the balls.
 32. **Geldautomat**: cut it open, tap the three notes and follow them with your eyes. Tap the money in the slot to take it, or leave it there
     for twenty seconds. Then the experiment: watch the orange pointer and the flap when two notes stick together.
-33. **Heizung**: switch it on and cut it open. The water turns orange at the fire, the floor follows, and only then the thermometer climbs. Tap the
-    window: cold air falls in and the flames grow. Then the experiment: the pump stands still, and the floor stays cold.
+33. **Heizung**: switch it on and cut it open. The hot water runs from the fire into the radiator and gets paler from top to bottom. Zoom to the thermostat:
+    the orange tin gets longer as the room gets warm, until the hole is shut. Open the window, and it opens again. Then the experiment with the air.
 34. **Wärmepumpe**: switch it on and look at the two bars on the wall: a little yellow electricity, a lot of warmth from the air. Cut it open, zoom to
     the two spirals and use "Langsam". Make it colder outside, and the yellow part grows. Then the experiment: without the fan ice closes the ribs.
 
@@ -86,7 +86,7 @@ A playtest with the child comes later. The questions for it wait in section 5 of
 
 ## What is certain and what is not
 
-Checked: 597 tests for the mechanics and the rules, 36 tests in a real browser, and pictures of every state.
+Checked: 601 tests for the mechanics and the rules, 36 tests in a real browser, and pictures of every state.
 
 Not checked: **speed, touch, the voice and the horn's sound on the Tab S9**. They are open points for the later playtest.
 The machines are light enough on paper (Bagger: 212,000 triangles, about 300 draw calls).
