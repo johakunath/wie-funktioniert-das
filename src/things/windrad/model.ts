@@ -3,7 +3,8 @@ import { shape, Track, type Corner, type Kit, type P2, type P3 } from '../../eng
 import { Specks } from '../../engine/light';
 import { clamp, mix, smooth } from '../../engine/opening';
 import type { Phases, ThingModel } from '../../engine/types';
-import { DIRECTIONS, HOUSES, POLES, RATED, SECOND, TALL, TEETH, TURN, calm, drive, fresh, lamp, power, radius, rim, slideAt, step as advance, train, wake, windAt, wish, type Mill, type Wish } from './motion';
+import { toothed } from '../../engine/teeth';
+import { DIRECTIONS, HOUSES, POLES, RATED, SECOND, TALL, TEETH, TURN, calm, drive, fresh, lamp, power, radius, slideAt, step as advance, train, wake, windAt, wish, type Mill, type Wish } from './motion';
 
 const SCALE = 0.2; // one metre of the head
 const HUB = 10.4; // height of the big shaft. Tower and blades are far too short, so that the inside can be seen
@@ -43,15 +44,6 @@ export function create(kit: Kit): ThingModel {
     const a = from + (i / (to - from > 6.28 ? n : n - 1)) * (to - from);
     return [r * Math.cos(a), r * Math.sin(a)];
   });
-  /** A toothed outline with a tooth at angle 0. For a ring with inner teeth `tall` is negative. */
-  const teeth = (n: number, r: number, tall: number, from = 0, to = 2 * Math.PI): Corner[] => {
-    const count = Math.round(((to - from) / (2 * Math.PI)) * n * 6);
-    return Array.from({ length: count + (to - from > 6.28 ? 0 : 1) }, (_, i): Corner => {
-      const a = from + (i / count) * (to - from);
-      const q = rim(n, r, tall, a);
-      return [q * Math.cos(a), q * Math.sin(a)];
-    });
-  };
   const holes = (n: number, at: number, r: number): Corner[][] => Array.from({ length: n }, (_, i) => arc(r, 16).map(([x, y]): Corner => [x + at * Math.cos((i / n) * 2 * Math.PI), y + at * Math.sin((i / n) * 2 * Math.PI)]).reverse());
 
   // --- meadow, houses, cable ----------------------------------------------------------------------------------------------------------------------
@@ -105,7 +97,7 @@ export function create(kit: Kit): ThingModel {
   // --- the turning seat of the head --------------------------------------------------------------------------------------------------------------------------
   const crown = kit.piece('drehkranz', [0, 2.2, 0]);
   const CROWN = 1.24;
-  const crownTeeth = teeth(TEETH.crown, CROWN, 0.03).map(([a, b]): Corner => [a, b]);
+  const crownTeeth = toothed(TEETH.crown, CROWN, 0.03).map(([a, b]): Corner => [a, b]);
   kit.add(new ExtrudeGeometry(shape(crownTeeth, arc(1.02, 48).reverse()), { depth: 0.16, bevelEnabled: false }).rotateX(-Math.PI / 2), steelDark, crown, [0, TOP, 0]);
 
   // --- head: everything in here turns into the wind ---------------------------------------------------------------------------------------------------------------
@@ -171,7 +163,7 @@ export function create(kit: Kit): ThingModel {
     kit.bar('y', 0.23, 0.1, steelDark, motor, [x, -0.82, z], 24);
     kit.bar('y', 0.25, 0.1, steelDark, motor, [x, -1.58, z], 24);
     const wheel = kit.piece('drehmotor', [0, 0.7, a > 0 && a < Math.PI ? 2 : -2.4], head);
-    kit.add(new ExtrudeGeometry(shape(teeth(TEETH.drive, (CROWN * TEETH.drive) / TEETH.crown, 0.03)), { depth: 0.2, bevelEnabled: false }).rotateX(-Math.PI / 2), brass, wheel, [0, 0, 0]);
+    kit.add(new ExtrudeGeometry(shape(toothed(TEETH.drive, (CROWN * TEETH.drive) / TEETH.crown, 0.03)), { depth: 0.2, bevelEnabled: false }).rotateX(-Math.PI / 2), brass, wheel, [0, 0, 0]);
     kit.put(wheel, x, FOOT - 0.02, z);
     return { wheel, a };
   });
@@ -244,7 +236,7 @@ export function create(kit: Kit): ThingModel {
   const [box, boxNear] = [kit.piece('getriebe', [0.2, 0, 0.9], head), kit.piece('getriebe', [0.2, 0, -2.4], head)];
   for (const [g, from] of [[box, -Math.PI / 2], [boxNear, Math.PI / 2]] as const) {
     // The ring stands still, its teeth look inwards.
-    across([...arc(RING + 0.17, 40, from, from + Math.PI), ...teeth(TEETH.ring, RING, -TALL, from, from + Math.PI).reverse()], DEEP, steel, g, [SUN_X, 0, 0]);
+    across([...arc(RING + 0.17, 40, from, from + Math.PI), ...toothed(TEETH.ring, RING, -TALL, from, from + Math.PI).reverse()], DEEP, steel, g, [SUN_X, 0, 0]);
   }
   for (const s of [-1, 1]) kit.face(shape([[SUN_X - DEEP / 2, s * (RING + 0.05)], [SUN_X + DEEP / 2, s * (RING + 0.05)], [SUN_X + DEEP / 2, s * (RING + 0.17)], [SUN_X - DEEP / 2, s * (RING + 0.17)]]), cut, box, -0.012);
   kit.halves([[-0.9, RING + 0.3], [1, RING + 0.3], [1, RING + 0.17], [-0.9, RING + 0.17]], green, box, boxNear, cut, 48);
@@ -254,21 +246,21 @@ export function create(kit: Kit): ThingModel {
 
   const planets = [0, 1, 2].map(() => {
     const wheel = kit.piece('planet', [1, 0, 0], head);
-    across(teeth(TEETH.planet, radius(TEETH.planet), TALL), DEEP - 0.04, brass, wheel, [0, 0, 0], ...holes(6, 0.25, 0.07), arc(0.13, 20).reverse());
+    across(toothed(TEETH.planet, radius(TEETH.planet), TALL), DEEP - 0.04, brass, wheel, [0, 0, 0], ...holes(6, 0.25, 0.07), arc(0.13, 20).reverse());
     kit.bar('x', 0.13, DEEP + 0.3, steelDark, wheel, [0.08, 0, 0], 20);
     // One tooth is marked.
     kit.box([DEEP - 0.02, 0.05, 0.08], black, wheel, [0, 0, 0.34], 0);
     return wheel;
   });
   const middle = kit.piece('sonne', [-0.1, 0, 0], head);
-  across(teeth(TEETH.sun, radius(TEETH.sun), TALL), DEEP + 0.06, amber, middle, [SUN_X, 0, 0]);
+  across(toothed(TEETH.sun, radius(TEETH.sun), TALL), DEEP + 0.06, amber, middle, [SUN_X, 0, 0]);
   kit.bar('x', 0.15, 1.3, steel, middle, [0, 0, 0], 24);
   const WHEEL_X = -0.4;
   const BIG = 0.64;
-  across(teeth(TEETH.wheel, BIG, 0.024), 0.34, brass, middle, [WHEEL_X, 0, 0], ...holes(6, 0.4, 0.12));
+  across(toothed(TEETH.wheel, BIG, 0.024), 0.34, brass, middle, [WHEEL_X, 0, 0], ...holes(6, 0.4, 0.12));
   const quick = kit.piece('bremse', [-1.1, 0.5, 0], head);
   kit.put(quick, 0, FAST, 0);
-  across(teeth(TEETH.pinion, BIG / SECOND, 0.024), 0.4, amber, quick, [WHEEL_X, 0, 0]);
+  across(toothed(TEETH.pinion, BIG / SECOND, 0.024), 0.4, amber, quick, [WHEEL_X, 0, 0]);
   kit.bar('x', 0.1, 4.6, steel, quick, [-2.4, 0, 0], 20);
   across(arc(0.44, 48), 0.07, steelDark, quick, [-1.35, 0, 0], ...holes(9, 0.3, 0.055));
   kit.bar('x', 0.2, 0.3, amber, quick, [-1.62, 0, 0], 8);

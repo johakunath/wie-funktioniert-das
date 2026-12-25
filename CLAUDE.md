@@ -70,6 +70,7 @@ finished work, not every step, to save Actions minutes.
 | A lorry's cab and wheels, for all lorries | `src/engine/lorry.ts` |
 | Things that shine or float: glow, beam of light, flame (`plume`), smoke, clouds and stars (`Specks`) | `src/engine/light.ts` |
 | Materials, glass effect, wedge cut, liquids | `src/engine/materials.ts` |
+| Wheels with teeth that fit into each other | `src/engine/teeth.ts` |
 | Water that carries warmth round in a pipe, and a heated floor, for all heatings | `src/engine/warmfloor.ts` |
 | The room of a heating: floor in layers, thermometer, knob, pump, slippers | `src/engine/warmroom.ts` |
 | What the slider positions mean | `src/engine/opening.ts` |

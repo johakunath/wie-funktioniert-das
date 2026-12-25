@@ -2,6 +2,7 @@ import { Vector3 } from 'three';
 import { describe, expect, it } from 'vitest';
 import { Kit } from '../src/engine/kit';
 import { create } from '../src/things/windrad/model';
+import { rim } from '../src/engine/teeth';
 import * as M from '../src/things/windrad/motion';
 
 const run = (m: M.Mill, w: M.Wish, seconds: number, watch: (m: M.Mill) => void = () => {}): M.Mill => {
@@ -118,10 +119,10 @@ describe('Windrad: gears', () => {
       for (const { at, turn } of t.planets) {
         for (let i = 0; i < 720; i++) {
           const b = (i / 720) * 2 * Math.PI;
-          const q = M.rim(planet, M.radius(planet), M.TALL, b);
+          const q = rim(planet, M.radius(planet), M.TALL, b);
           const [x, y] = [orbit * Math.cos(at) + q * Math.cos(b + turn), orbit * Math.sin(at) + q * Math.sin(b + turn)];
           const [far, angle] = [Math.hypot(x, y), Math.atan2(y, x)];
-          deepest = Math.max(deepest, far - M.rim(ring, M.radius(ring), -M.TALL, angle), M.rim(sun, M.radius(sun), M.TALL, angle - t.sun) - far);
+          deepest = Math.max(deepest, far - rim(ring, M.radius(ring), -M.TALL, angle), rim(sun, M.radius(sun), M.TALL, angle - t.sun) - far);
         }
       }
     }
