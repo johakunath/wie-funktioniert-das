@@ -1,0 +1,191 @@
+{
+  "parts": {
+    "glas": {
+      "name": "Glaskugel",
+      "kid": "Im runden Glas liegen ganz viele bunte Kugeln.",
+      "adult": "Durch das Glas sieht man, was es gibt, und das macht Lust darauf. Rund ist es auch praktisch: Es gibt keine Ecken, in denen Kugeln liegen bleiben. Ihr eigenes Gewicht schiebt sie immer nach unten zum Rad."
+    },
+    "deckel": {
+      "name": "Deckel",
+      "kid": "Oben kommen neue Kugeln hinein.",
+      "adult": "Der Deckel ist sonst abgeschlossen, nur der Besitzer kann nachfüllen. Bei uns fällt nach jeder neuen Münze die alte Kugel von oben wieder ins Glas. So wird der Automat nie leer."
+    },
+    "kugeln": {
+      "name": "Kaugummikugeln",
+      "kid": "Die Kugeln drängeln, und eine rutscht in jede Mulde.",
+      "adult": "Jede Kugel hier rollt, stößt und fällt wirklich, das wird für alle einzeln gerechnet. Darum sieht es jedes Mal ein bisschen anders aus. Wichtig ist, dass alle gleich groß sind, sonst passt eine nicht in die Mulde oder es rutschen zwei hinein."
+    },
+    "rad": {
+      "name": "Rad mit Mulden",
+      "kid": "In jede Mulde passt genau eine Kugel.",
+      "adult": "Das Rad zählt, ohne rechnen zu können. Es hat sechs Mulden, und jede ist gerade so tief und so breit wie eine Kugel. Eine Umdrehung am Griff dreht das Rad um genau eine Mulde weiter, also ist eine Mulde eine Kugel."
+    },
+    "platte": {
+      "name": "Platte mit Loch",
+      "kid": "Die Platte hat nur ein Loch, dort fällt die Kugel durch.",
+      "adult": "Die Platte steht still und ist der Boden für alle Mulden. Nur an einer Stelle hat sie ein Loch. Sobald eine Mulde darüber steht, verliert ihre Kugel den Boden und fällt."
+    },
+    "dach": {
+      "name": "Kleines Dach",
+      "kid": "Das Dach passt auf, dass keine zweite Kugel nachrutscht.",
+      "adult": "Über dem Loch liegt ein Deckel, der sich nicht mitdreht. Er streift alle Kugeln ab, die noch auf der Mulde liegen. In echten Automaten ist das oft eine Platte mit Bürsten oder Federn, damit nichts klemmt."
+    },
+    "rutsche": {
+      "name": "Rutsche",
+      "kid": "Durch das Rohr kullert die Kugel nach unten.",
+      "adult": "Die Rutsche bringt die Kugel vom Loch zur Klappe. Ihr Gewicht reicht dafür aus, einen Motor braucht der Automat nicht. Das Rohr ist nur wenig weiter als eine Kugel."
+    },
+    "klappe": {
+      "name": "Klappe",
+      "kid": "Die Kugel stößt die Klappe auf und kullert heraus.",
+      "adult": "Die Klappe hängt lose an einer Stange und fällt von selbst wieder zu. Sie hält Staub und Regen draußen. Von außen kommt niemand mit den Fingern an die anderen Kugeln."
+    },
+    "schale": {
+      "name": "Schale",
+      "kid": "Hier landet deine Kugel.",
+      "adult": "Die Schale fängt die Kugel auf, damit sie nicht wegrollt. In vielen Automaten bleibt sie hinter der Klappe liegen, bis man diese anhebt. Unsere Schale ist offen, damit man alles sieht."
+    },
+    "griff": {
+      "name": "Griff",
+      "kid": "Am Griff drehst du, und innen dreht sich alles mit.",
+      "adult": "Deine Hand ist der Motor. Der Griff sitzt auf derselben Stange wie die Münzscheibe und das kleine Zahnrad. Ohne passende Münze lässt er sich nur ein kleines Stück bewegen."
+    },
+    "welle": {
+      "name": "Stange mit Zahnrad",
+      "kid": "Das kleine Zahnrad dreht das große Rad ganz langsam.",
+      "adult": "Das kleine Zahnrad hat zehn Zähne, der Kranz unter dem Rad hat sechzig. Eine ganze Umdrehung am Griff schiebt das Rad also um ein Sechstel weiter. Genau so weit ist es bis zur nächsten Mulde."
+    },
+    "scheibe": {
+      "name": "Münzscheibe",
+      "kid": "In diese Lücke setzt sich die Münze und fährt mit.",
+      "adult": "Die Scheibe dreht sich mit dem Griff. Fehlt die Münze, ist an ihrem Rand ein Loch, und dort fällt der Riegel hinein. Erst die Münze macht den Rand wieder rund, deshalb ist sie so etwas wie ein Schlüssel."
+    },
+    "sperre": {
+      "name": "Riegel",
+      "kid": "Der Riegel rutscht in die Lücke und hält den Griff fest.",
+      "adult": "Der Riegel schleift mit seiner Nase am Rand der Münzscheibe. Über eine große Münze gleitet er hinweg. Bei einer leeren Lücke oder einer zu kleinen Münze sinkt er ein und hakt fest."
+    },
+    "ratsche": {
+      "name": "Sperrrad",
+      "kid": "Klick, klick! Zurück geht es nicht mehr.",
+      "adult": "Die Zähne sind auf einer Seite flach und auf der anderen steil. Vorwärts hebt jeder Zahn den kleinen Finger an, rückwärts bleibt er an der steilen Seite hängen. So kann niemand halb drehen, zurückdrehen und die Münze wieder herausnehmen."
+    },
+    "muenzschlitz": {
+      "name": "Münzplatte",
+      "kid": "Hier legst du die Münze hinein.",
+      "adult": "Die Vertiefung ist unten rund wie die Münze. Eine zu große Münze passt gar nicht hinein. Der Pfeil aus Punkten zeigt, wie herum gedreht wird."
+    },
+    "muenze": {
+      "name": "Münze",
+      "kid": "Mit der Münze lässt sich der Griff ganz herumdrehen.",
+      "adult": "Der Automat erkennt die Münze nur an ihrer Größe. Unten fällt sie aus der Lücke und rutscht in die Kasse. Im Automaten zählt also nicht, was sie wert ist, sondern ob sie die Lücke füllt."
+    },
+    "kleinmuenze": {
+      "name": "Kleine Münze",
+      "kid": "Die kleine Münze ist zu klein, der Riegel hält fest.",
+      "adult": "Sie liegt zu tief in der Lücke. Der Riegel sinkt über ihr ein, und der Griff bleibt nach einem kleinen Stück stehen. Beim Zurückdrehen kommt sie wieder nach oben und lässt sich herausnehmen."
+    },
+    "kasse": {
+      "name": "Kasse",
+      "kid": "In der Kasse sammeln sich die Münzen.",
+      "adult": "Die Münze rutscht auf zwei Schienen in den Kasten. Er ist sonst hinter einer verschlossenen Tür. Der Automat zählt nicht mit, das macht der Besitzer beim Leeren."
+    },
+    "gehaeuse": {
+      "name": "Gehäuse",
+      "kid": "Das Gehäuse trägt das Glas und versteckt die Räder.",
+      "adult": "Das Gehäuse ist aus Metall und schwer, damit der Automat nicht umfällt. Innen hält es die Lager für die Stange, den Riegel und das Sperrrad. Strom gibt es hier nirgends."
+    },
+    "brett": {
+      "name": "Brett mit Rand",
+      "kid": "Der Rand passt auf, dass keine Kugel vom Brett rollt.",
+      "adult": "Einen solchen Rand hat ein echter Automat nicht, er steht auf einem Fuß oder hängt an der Wand. Hier fängt er die Kugeln auf, wenn beim Versuch zu viele herauskommen."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Im Glas",
+      "text": "Du bist eine Kugel. Von oben drücken alle anderen.",
+      "view": [
+        -0.7,
+        0.75,
+        -1.5
+      ]
+    },
+    {
+      "at": 0.14,
+      "title": "In der Mulde",
+      "text": "Plumps, du liegst in einer Mulde. Hier ist nur Platz für dich.",
+      "view": [
+        -0.75,
+        0.22,
+        1.05
+      ]
+    },
+    {
+      "at": 0.26,
+      "title": "Karussell",
+      "text": "Jemand dreht am Griff. Das Rad trägt dich ein Stück weiter.",
+      "view": [
+        1.05,
+        0.25,
+        0.95
+      ]
+    },
+    {
+      "at": 0.42,
+      "title": "Klick, klick",
+      "text": "Mit jeder Münze kommst du dem Loch ein Stück näher.",
+      "view": [
+        1.4,
+        0.22,
+        -0.3
+      ]
+    },
+    {
+      "at": 0.56,
+      "title": "Unter dem Dach",
+      "text": "Das kleine Dach schiebt die anderen weg. Jetzt bist du allein.",
+      "view": [
+        -1.0,
+        0.6,
+        -1.0
+      ]
+    },
+    {
+      "at": 0.65,
+      "title": "Über dem Loch",
+      "text": "Unter dir ist ein Loch. Gleich fällst du hinein!",
+      "view": [
+        -1,
+        -0.05,
+        -0.8
+      ]
+    },
+    {
+      "at": 0.87,
+      "title": "Durch die Klappe",
+      "text": "Du kullerst durch das Rohr und stößt die Klappe auf.",
+      "view": [
+        -0.7,
+        0.35,
+        -1.1
+      ]
+    },
+    {
+      "at": 1,
+      "title": "In der Schale",
+      "text": "Geschafft! Eine Münze, eine Kugel.",
+      "view": [
+        -0.8,
+        0.8,
+        -1.3
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "das kleine Dach fehlt",
+    "kid": "Das Dach ist weg. Jetzt rutschen über dem Loch immer mehr Kugeln nach. Schau, wie viele herauskommen!",
+    "adult": "Das Rad allein kann nicht zählen. Steht eine Mulde über dem Loch, fällt ihre Kugel hinaus, und von oben rutscht sofort die nächste nach. Das geht so lange, bis sich die Kugeln gegenseitig verkeilen oder die Mulde weiterwandert. Erst das Dach trennt eine Kugel von allen anderen. Wie viele es werden, ist jedes Mal anders."
+  }
+}
