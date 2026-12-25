@@ -91,6 +91,16 @@ describe('two that stick together', () => {
     expect(M.count(end)).toBe(M.count(M.machine()));
   });
 
+  it('stick again with every new order', () => {
+    let m = M.machine();
+    for (let round = 1; round <= 3; round++) {
+      m = last(until(M.order(m, 1), (s) => s.phase === 'wait', true));
+      expect(m.bin.length).toBe(round);
+      m = last(until(M.take(m), (s) => s.phase === 'fetch', true));
+    }
+    expect(m.given).toBe(30);
+  });
+
   it('find the gate turned before they get there', () => {
     for (const s of until(M.order(M.machine(), 1), (x) => x.phase === 'wait', true))
       for (const n of s.running) {
@@ -111,7 +121,10 @@ describe('the slot', () => {
   });
 
   it('takes forgotten money back into its own box', () => {
-    const m = last(until(M.order(M.machine(), 2), (s) => s.lost.length > 0, false, 60));
+    const states = until(M.order(M.machine(), 2), (s) => s.lost.length > 0, false, 60);
+    const m = last(states);
+    // The rollers pull it back in: they turn the other way round.
+    for (let i = 1; i < states.length; i++) if (states[i].bundle < states[i - 1].bundle && states[i].phase === 'back') expect(states[i].run).toBeLessThan(states[i - 1].run);
     expect(m.lost).toEqual([2]);
     expect(m.given).toBe(0);
   });

@@ -567,7 +567,7 @@ export function create(kit: Kit): ThingModel {
       now = take(now);
       return true;
     },
-    sound: () => ({ tones: [], hiss: (0.05 * now.speed) / SPEED, knock: { count: knocks, hz: 620, power: 0.4 } }),
+    sound: () => ({ tones: [], hiss: (0.05 * Math.abs(now.speed)) / SPEED, knock: { count: knocks, hz: 620, power: 0.4 } }),
     pathAt(s, out) {
       const m = filmAt(clamp(s));
       const hero = m.running[0]?.kind === 0 ? m.running[0] : null;

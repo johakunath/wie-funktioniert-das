@@ -114,7 +114,7 @@ export interface Machine {
   /** Place of the bundle: 0 on the tray, 1 out of the slot, -1 in the box for forgotten notes; 2 is in the hand. */
   bundle: number;
   waited: number;
-  /** Way the rollers have run. */
+  /** Way the rollers have run, and how fast: backwards while forgotten money is pulled in. */
   run: number;
   speed: number;
   feeler: number;
@@ -126,11 +126,13 @@ export interface Machine {
   lampFor: number;
   given: number;
   landed: number;
+  /** The next note is a second try, for two that stuck together. */
+  again: boolean;
 }
 export const STOCK = 2600;
 export const machine = (): Machine => ({
   want: [], running: [], pile: [], bin: [], lost: [], stock: [STOCK, STOCK, STOCK], phase: 'fetch', bundle: 0, waited: 0,
-  run: 0, speed: 0, feeler: 0, gate: 0, gateTo: 0, shutter: 0, lamp: 'none', lampFor: 0, given: 0, landed: 0,
+  run: 0, speed: 0, feeler: 0, gate: 0, gateTo: 0, shutter: 0, lamp: 'none', lampFor: 0, given: 0, landed: 0, again: false,
 });
 const toward = (from: number, to: number, by: number): number => (from < to ? Math.min(to, from + by) : Math.max(to, from - by));
 
@@ -145,22 +147,23 @@ export const take = (m: Machine): Machine => ((m.phase === 'wait' || m.phase ===
 export function advance(from: Machine, dt: number, sticky: boolean): Machine {
   const m: Machine = { ...from, want: [...from.want], running: from.running.map((n) => ({ ...n })), pile: [...from.pile], bin: [...from.bin], lost: [...from.lost], stock: [...from.stock] };
   const busy = m.phase === 'fetch' && (m.want.length > 0 || m.running.length > 0);
-  m.speed = toward(m.speed, busy || (m.phase !== 'wait' && m.phase !== 'fetch') ? SPEED : 0, 160 * dt);
+  m.speed = toward(m.speed, m.phase === 'back' ? -SPEED : busy || m.phase === 'out' || m.phase === 'taken' ? SPEED : 0, 160 * dt);
   const go = m.speed * dt;
   m.run += go;
 
   // --- fetch
   if (m.phase === 'fetch') {
-    for (const n of m.running) n.s += go;
+    for (const n of m.running) n.s += Math.max(0, go);
     // The next one starts when all others are far enough ahead: counted from the gate, where the ways meet.
     if (m.want.length && m.speed > SPEED * 0.6) {
       const kind = m.want[0];
       const ahead = (n: Note): number => way(kind, true).gate - (way(n.kind, true).gate - n.s);
       if (m.running.every((n) => ahead(n) >= PITCH)) {
         // Of two that stick together, the first try goes wrong and the next one works.
-        const double = sticky && !m.bin.slice(-1).some((b) => b.double) && !m.running.some((n) => n.double);
+        const double = sticky && !m.again && !m.running.some((n) => n.double);
         m.running.push({ kind, double, s: 0, felt: 0, good: null });
         m.want.shift();
+        m.again = false;
         m.stock[kind] -= double ? 2 : 1;
       }
     }
@@ -193,6 +196,7 @@ export function advance(from: Machine, dt: number, sticky: boolean): Machine {
     else {
       m.bin.push({ kind: n.kind, double: n.double });
       m.want.unshift(n.kind);
+      m.again = true;
     }
   }
   // --- hand over
@@ -200,12 +204,12 @@ export function advance(from: Machine, dt: number, sticky: boolean): Machine {
   if (busy || m.phase !== from.phase) m.waited = 0;
   if (m.phase === 'fetch' && !busy && m.pile.length && m.waited > 0.9) Object.assign(m, { phase: 'out', waited: 0 });
   else if (m.phase === 'out') {
-    if (m.shutter > 0.8) m.bundle = toward(m.bundle, 1, go / (OUTSIDE - TRAY[0]));
+    if (m.shutter > 0.8) m.bundle = toward(m.bundle, 1, Math.max(0, go) / (OUTSIDE - TRAY[0]));
     if (m.bundle === 1) Object.assign(m, { phase: 'wait', waited: 0 });
   } else if (m.phase === 'wait' && m.waited > WAIT) Object.assign(m, { phase: 'back', waited: 0 });
   else if (m.phase === 'back') {
     const long = m.bundle > 0 ? OUTSIDE - TRAY[0] : TRAY[0] - LOST[0];
-    m.bundle = toward(m.bundle, -1, go / long);
+    m.bundle = toward(m.bundle, -1, Math.max(0, -go) / long);
     if (m.bundle === -1) Object.assign(m, { phase: 'fetch', lost: [...m.lost, ...m.pile], pile: [], bundle: 0, waited: 0 });
   } else if (m.phase === 'taken') {
     m.bundle = toward(m.bundle, 2, dt / 0.6);
