@@ -557,19 +557,20 @@ export function create(kit: Kit): ThingModel {
       if (s === null) {
         if (riding === null) return;
         riding = null;
-        const { parked, alone } = tram;
+        const { parked, alone, strokes } = tram;
         tram = new Tram();
-        Object.assign(tram, { parked, alone, up: !parked });
+        // The strokes go on counting: a changed number would ring the bell.
+        Object.assign(tram, { parked, alone, strokes, up: !parked });
         arrange();
         return;
       }
       riding = s;
       const ride = rideAt(s);
-      const { parked, alone } = tram;
-      tram = Object.assign(ride.tram, { parked, alone, phase: ride.way });
+      const { parked, alone, strokes } = tram;
+      tram = Object.assign(ride.tram, { parked, alone, strokes, phase: ride.way });
       arrange();
     },
-    sound: (): Sound => ({ tones: [], hiss: 0, tongues: [{ hz: 1245, count: riding === null ? tram.strokes : 0, power: riding === null ? 0.9 : 0, level: 1 }] }),
+    sound: (): Sound => ({ tones: [], hiss: 0, tongues: [{ hz: 1245, count: tram.strokes, power: riding === null ? 0.9 : 0, level: 1 }] }),
     tap(part) {
       if (part === 'glocke') {
         tram.ring();

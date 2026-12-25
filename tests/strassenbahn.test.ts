@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
+import { Kit } from '../src/engine/kit';
 import { rim } from '../src/engine/teeth';
+import { create } from '../src/things/strassenbahn/model';
 import * as M from '../src/things/strassenbahn/motion';
 
 const DT = 1 / 60;
@@ -167,5 +169,21 @@ describe('Straßenbahn', () => {
     expect(Math.abs(last[0] - house)).toBeLessThan(0.01);
     expect(house - 0.6).toBeGreaterThan(-M.EDGE);
     expect(M.rideAt(M.STOPS.motor).tram.pos).toBe(0);
+  });
+
+  it('does not ring by itself after a ride', () => {
+    const tram = create(new Kit());
+    const strokes = (): number => tram.sound!().tongues![0].count;
+    tram.setRunning(true);
+    tram.tap!('glocke');
+    for (let i = 0; i < 120; i++) tram.step(1 / 60);
+    const rung = strokes();
+    expect(rung).toBeGreaterThan(0);
+    for (const s of [0, 0.4, 1]) {
+      tram.ride(s);
+      expect(strokes()).toBe(rung);
+    }
+    tram.ride(null);
+    expect(strokes()).toBe(rung);
   });
 });
