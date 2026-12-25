@@ -140,6 +140,13 @@ describe('Kaffeemaschine', () => {
     expect(moving).toBe(false);
   });
 
+  it('rests after every kind of brew, also when the tank is dry', () => {
+    for (const [on, wish] of [[20, {}], [70, {}], [75, {}], [110, {}], [110, { jug: 1 }], [40, { lost: true }], [130, { lost: true }]] as [number, Partial<M.Wish>][]) {
+      const after = run({ ...wish, on: false }, 60, run(wish, on));
+      expect(M.calm(after, { ...M.wish(), ...wish, on: false }), `${on} s with ${JSON.stringify(wish)}`).toBe(true);
+    }
+  });
+
   it('carries the drop all the way in the ride, always above the bubble', () => {
     let last = -1;
     for (let r = 0; r <= 1; r += 0.01) {

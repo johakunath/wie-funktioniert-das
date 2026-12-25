@@ -209,6 +209,13 @@ function move(b: Brew, w: Wish, dt: number): void {
 }
 
 /** Water from the tank runs in until it stands equally high on both sides. */
+/** How high the water stands on the side of the tank and in the riser. */
+const levels = (b: Brew): [number, number] => [b.tank > 0 ? levelOf(b.tank) : pointAt(b.tail)[1], pointAt(b.low)[1]];
+/** Nothing flows any more: equally high on both sides, nothing left, or held up by the ball. */
+function still(b: Brew, w: Wish): boolean {
+  const [left, right] = levels(b);
+  return (b.tank === 0 && b.low <= b.tail) || Math.abs(left - right) < 0.02 || (right > left && !w.lost);
+}
 function settle(b: Brew, w: Wish, dt: number): void {
   if (b.swap > 0) return;
   if (b.tank > 0 && b.tail > 0) {
@@ -216,7 +223,7 @@ function settle(b: Brew, w: Wish, dt: number): void {
     b.tank = Math.max(0, b.tank - AREA * b.tail);
     b.tail = 0;
   }
-  const [left, right] = [b.tank > 0 ? levelOf(b.tank) : pointAt(b.tail)[1], pointAt(b.low)[1]];
+  const [left, right] = levels(b);
   let way = clamp(9 * (left - right), -45, 45) * dt;
   // Back into the tank it cannot go, the ball is in the way.
   if (way < 0 && !w.lost) way = 0;
@@ -335,7 +342,7 @@ export const brimful = (b: Brew): boolean => JUG.most - water(b) < 150;
 
 export const calm = (b: Brew, w: Wish): boolean =>
   !b.plug && b.can === 0 && b.swap === 0 && b.puff === 0 && b.burp === 0 && !w.water && !w.powder && b.flow === 0 && (free(b) === 0 || !dripOpen(b)) &&
-  Math.abs(b.out - AWAY * w.jug) < 1e-6 && (b.ball === 0) && Math.abs(levelOf(b.tank) - pointAt(b.low)[1]) < 0.02;
+  Math.abs(b.out - AWAY * w.jug) < 1e-6 && b.ball === 0 && still(b, w);
 
 // --- the ride ---------------------------------------------------------------------------------------------------------------------------------------
 /** Pairs of [place on the ride, centimetres in the pipe]. */
