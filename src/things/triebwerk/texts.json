@@ -1,0 +1,166 @@
+{
+  "parts": {
+    "haube": {
+      "name": "Haube",
+      "kid": "Die Haube leitet die Luft hinein und hält das Triebwerk glatt.",
+      "adult": "Die Verkleidung heißt Gondel. Ihre runde Lippe vorn sorgt dafür, dass die Luft ohne Wirbel hineinfindet. In der Wand stecken Waben, die den Lärm schlucken. Der hintere Teil lässt sich nach hinten schieben, dann wird die Schubumkehr frei."
+    },
+    "nase": {
+      "name": "Nase",
+      "kid": "Dreht sich die weiße Schnecke, dann läuft das Triebwerk.",
+      "adult": "Die Nabenhaube teilt die Luft und lenkt sie auf die Schaufeln. Die weiße Spirale ist eine Warnung für die Leute am Boden: So sehen sie auf einen Blick, ob sich das Triebwerk dreht. Von einem laufenden Triebwerk hält man vorn mehrere Meter Abstand, weil es stark saugt."
+    },
+    "fan": {
+      "name": "Großes Rad",
+      "kid": "Das große Rad schaufelt die Luft nach hinten und schiebt so das Flugzeug.",
+      "adult": "Das große Rad vorn heißt Fan und hat hier 24 Schaufeln und gut anderthalb Meter Durchmesser. Es dreht sich beim Start etwa 5000 Mal in der Minute, die Spitzen der Schaufeln sind dabei schneller als der Schall. Vier Fünftel der Schubkraft kommen allein von diesem Rad. Im Modell dreht sich alles 160-mal langsamer."
+    },
+    "verdichter": {
+      "name": "Verdichter",
+      "kid": "Rad für Rad wird die Luft enger zusammengedrückt.",
+      "adult": "Jeder Kranz drückt die Luft ein Stück weiter zusammen, am Ende ist der Druck etwa dreißigmal so hoch wie draußen. Allein vom Drücken wird die Luft dabei fast 500 Grad heiß. Die drei vorderen Kränze (gelb) drehen sich mit dem großen Rad, die hinteren (Kupfer) fast dreimal so schnell. Echt sind es hinten neun Kränze, im Modell sieben."
+    },
+    "leitrad": {
+      "name": "Stehende Schaufeln",
+      "kid": "Diese Schaufeln drehen sich nicht: Sie lenken die Luft wieder gerade.",
+      "adult": "Hinter jedem drehenden Kranz wirbelt die Luft im Kreis. Die stehenden Schaufeln richten sie gerade, damit der nächste Kranz wieder zupacken kann. Vor den Turbinen machen sie das Gegenteil: Sie lenken das heiße Gas schräg auf die Räder. Die großen hinter dem Fan halten außerdem den Kern in der Mitte."
+    },
+    "gehaeuse": {
+      "name": "Kerngehäuse",
+      "kid": "In diesem Rohr steckt der heiße Teil. Außen herum weht die kalte Luft.",
+      "adult": "Das Gehäuse hält den Druck im Inneren aus und trägt die stehenden Schaufeln. Außen strömt der kalte Wind vom großen Rad vorbei. Er kühlt das Gehäuse und legt sich wie ein Mantel um den heißen Strahl, das macht das Triebwerk leiser. Deshalb heißt diese Bauart Mantelstromtriebwerk."
+    },
+    "brennkammer": {
+      "name": "Brennkammer",
+      "kid": "Hier brennt das Feuer die ganze Zeit, rundherum im Ring.",
+      "adult": "In der ringförmigen Brennkammer brennt Kerosin mit der verdichteten Luft. Die Flamme ist über 1400 Grad heiß, heißer als das Metall aushält. Darum strömt durch viele kleine Löcher kühlere Luft an den Wänden entlang, diese Löcher sind im Modell nicht gezeichnet. Anders als im Automotor zündet es nur einmal beim Start, danach brennt die Flamme von selbst weiter."
+    },
+    "duesen": {
+      "name": "Einspritzdüsen",
+      "kid": "Die Düsen sprühen Kerosin hinein, fein wie Nebel.",
+      "adult": "Eine Pumpe drückt das Kerosin durch ein Ringrohr zu den Düsen. Dort zerstäubt es in winzige Tropfen, die sofort verdampfen und verbrennen. Mit dem Schubhebel bestimmen die Piloten, wie viel Kerosin fließt. Im Modell sind es 14 Düsen, echt sind es mehr."
+    },
+    "turbine": {
+      "name": "Heiße Turbine",
+      "kid": "Das heiße Gas pustet dieses Rad an wie ein Windrad.",
+      "adult": "Das Gas kommt mit weit über 1000 Grad aus der Brennkammer und treibt die Schaufeln an. Über die äußere Welle dreht dieses eine Rad alle hinteren Verdichterkränze. Die Schaufeln sind innen hohl und werden mit Luft gekühlt, sonst würden sie weich. Deshalb glühen sie im Modell."
+    },
+    "niederdruck": {
+      "name": "Hintere Turbine",
+      "kid": "Diese drei Räder treiben vorn das große Rad an.",
+      "adult": "Hinter der heißen Turbine hat das Gas noch viel Kraft. Die drei hinteren Räder holen sie heraus und geben sie über die innere Welle an das große Rad vorn. Gelb gehört zu Gelb: Alles Gelbe sitzt auf derselben Welle und dreht sich gemeinsam. Beim Vorbild sind es hinten vier Räder."
+    },
+    "welle_aussen": {
+      "name": "Schnelle Welle",
+      "kid": "Diese Welle ist hohl, und in ihr dreht sich noch eine.",
+      "adult": "Die äußere, kupferfarbene Welle verbindet die heiße Turbine mit dem hinteren Verdichter. Sie dreht sich beim Start rund 14.000 Mal in der Minute. Weil sie hohl ist, passt die langsame Welle mitten hindurch. So darf sich jedes Rad so schnell drehen, wie es ihm am besten passt."
+    },
+    "welle_innen": {
+      "name": "Lange Welle",
+      "kid": "Die lange Welle geht ganz durch und dreht vorn das große Rad.",
+      "adult": "Die innere, gelbe Welle reicht von den hinteren Turbinen bis zum großen Rad. Sie dreht sich fast dreimal langsamer als die äußere. Das muss sein, denn das große Rad würde bei der hohen Drehzahl zerreißen. Ein Getriebe zwischen den Wellen gibt es hier nicht, nur das heiße Gas verbindet sie."
+    },
+    "schubduese": {
+      "name": "Schubdüse",
+      "kid": "Hier schießt das heiße Gas nach hinten hinaus.",
+      "adult": "Die Düse wird nach hinten enger, dadurch wird das Gas noch einmal schneller. Der Kegel in der Mitte sorgt dafür, dass hinter der Turbine kein Wirbel entsteht. Etwa ein Fünftel des Schubs kommt aus dieser Düse. Der Rest kommt vom kalten Wind drumherum."
+    },
+    "umkehr": {
+      "name": "Schubumkehr",
+      "kid": "Klappen zu, Gitter frei: Jetzt pustet der Wind nach vorn und bremst.",
+      "adult": "Nach der Landung schiebt sich die hintere Haube zurück. Klappen versperren dem kalten Wind den Weg, und die Gitter lenken ihn schräg nach vorn. Das hilft den Bremsen, vor allem auf nasser Bahn. Der heiße Strahl schiebt weiter nach vorn, darum bremst die Umkehr viel schwächer, als das Triebwerk sonst schiebt."
+    },
+    "anlasser": {
+      "name": "Anlasser",
+      "kid": "Der Anlasser dreht das Triebwerk an, bis das Feuer allein genug Kraft hat.",
+      "adult": "Der Anlasser ist selbst eine kleine Turbine und wird mit Druckluft angeblasen. Über das Getriebe und eine dünne senkrechte Welle dreht er den schnellen Teil an. Bei etwa einem Fünftel der Drehzahl kommt das Kerosin dazu, bei der Hälfte kuppelt der Anlasser aus. Danach läuft es andersherum: Das Triebwerk treibt über dieselbe Welle Pumpen und einen Stromgenerator an."
+    },
+    "aufhaengung": {
+      "name": "Aufhängung",
+      "kid": "Daran hängt das Triebwerk, und daran zieht es das ganze Flugzeug.",
+      "adult": "Am Flugzeug sitzt dieser Träger unter dem Flügel. Er hält das Gewicht von mehr als zwei Tonnen und gibt den Schub an den Flügel weiter. Auf dem Prüfstand hängt er an zwei beweglichen Armen. So kann das Triebwerk ein kleines Stück nach vorn und drückt gegen die Feder."
+    },
+    "pruefstand": {
+      "name": "Prüfstand",
+      "kid": "Hier wird das Triebwerk ausprobiert, bevor es an ein Flugzeug kommt.",
+      "adult": "Nach dem Bau und nach großen Reparaturen läuft jedes Triebwerk auf einem Prüfstand. Dort misst man Schub, Drehzahl, Temperatur und Verbrauch. Der echte Prüfstand ist eine Halle mit dicken Wänden, weil es sehr laut wird und stark weht. Hier sind die Wände weggelassen."
+    },
+    "waage": {
+      "name": "Schubwaage",
+      "kid": "Der Zeiger zeigt, wie stark das Triebwerk schiebt.",
+      "adult": "Das Triebwerk drückt eine Feder zusammen, und der Zeiger zeigt, wie fest. Bei vollem Schub sind es rund 100 Kilonewton, so viel, wie zehn Tonnen wiegen. Beim orangen Teil der Skala zieht das Triebwerk nach hinten, das ist die Schubumkehr. Echte Prüfstände messen mit Messdosen statt mit einer Feder, und das Triebwerk bewegt sich dabei fast gar nicht."
+    },
+    "flugzeug": {
+      "name": "Flugzeug",
+      "kid": "Zwei solche Triebwerke hängen unter den Flügeln.",
+      "adult": "Das kleine Modell zeigt, wo die Triebwerke sitzen: Sie sind orange. So ein Flugzeug für etwa 180 Leute wiegt voll beladen fast 80 Tonnen. Fällt ein Triebwerk aus, kann es mit dem anderen weiterfliegen und sogar noch starten. Gehalten wird das Flugzeug von den Flügeln, die Triebwerke schieben nur."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Vor dem Triebwerk",
+      "text": "Ich bin ein bisschen Luft. Das große Rad saugt mich an!",
+      "view": [
+        1.6,
+        0.7,
+        -2.6
+      ]
+    },
+    {
+      "at": 0.17,
+      "title": "Großes Rad",
+      "text": "Die meisten wehen außen herum. Ich fliege mitten hinein.",
+      "view": [
+        0.9,
+        0.5,
+        -1.9
+      ]
+    },
+    {
+      "at": 0.44,
+      "title": "Verdichter",
+      "text": "Hier wird es eng. Rad für Rad werde ich zusammengedrückt und heiß.",
+      "view": [
+        0.35,
+        0.35,
+        -1.35
+      ]
+    },
+    {
+      "at": 0.63,
+      "title": "Brennkammer",
+      "text": "Feuer! Jetzt werde ich riesig heiß und brauche viel Platz.",
+      "view": [
+        0.25,
+        0.3,
+        -1.2
+      ]
+    },
+    {
+      "at": 0.8,
+      "title": "Turbine",
+      "text": "Ich puste die Räder an. Sie drehen vorn das große Rad.",
+      "view": [
+        -0.1,
+        0.35,
+        -1.35
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Hinter der Düse",
+      "text": "Hui, raus! Ich fliege nach hinten, und das Flugzeug fliegt nach vorn.",
+      "view": [
+        -0.6,
+        0.8,
+        -3.0
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "das Feuer ausgeht",
+    "kid": "Das Feuer ist aus. Mach das Triebwerk an und schau auf das große Rad!",
+    "adult": "Ohne Feuer fehlt das heiße Gas, das die Turbinen antreibt. Der Anlasser allein schafft nur etwa ein Viertel der Drehzahl, und das große Rad bewegt sich kaum. Geht das Feuer im Flug aus, dreht der Fahrtwind das Triebwerk weiter, und die Piloten können es neu starten. Das kommt sehr selten vor, und ein Flugzeug fällt dann nicht herunter: Es kann mit dem anderen Triebwerk weiterfliegen oder lange gleiten."
+  }
+}

@@ -9,13 +9,12 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Flugzeugturbine | Wie schiebt die das Flugzeug? | Suck in, squeeze, burn, blow out. The big fan does most of the pushing | Full thrust | High |
 | Kran | Warum kippt der nicht um? | A heavy weight on the other side | Lift too much and see it lean | Medium |
 | Kugelschreiber | Wie kommt die Farbe aufs Papier? | A tiny ball rolls and takes the ink along | Click it, and look at the ball up close | Low |
 | Fotoapparat | Wie kommt das Bild da rein? | A lens draws the world upside down | See the picture upside down on the back wall | Medium |
 | Hubschrauber | Wie bleibt der in der Luft stehen? | Turning wings push air down, tilting them steers | Fly it by hand | High |
 
-The first one is the owner's idea (25 Dec 2026), the rest are suggestions. In the order of building.
+All of them are suggestions. In the order of building.
 
 Points from section 2 come in between only where it makes sense. New things have priority.
 
@@ -187,6 +186,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] A cup that is filled from the jug
 - [ ] Lime in the pipe: the machine gets slow and loud, vinegar makes it quick again
 - [ ] Bubbling that can be heard with every burst
+
+**Triebwerk**
+- [ ] A bird in front of it, and why the big wheel can stand that
+- [ ] The holes in the fire chamber and the cool air along its walls
+- [ ] The whole plane rolls when both engines push
 
 ## 3. The app
 
