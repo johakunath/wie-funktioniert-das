@@ -1,0 +1,181 @@
+{
+  "parts": {
+    "gegengewicht": {
+      "name": "Gegengewicht",
+      "kid": "Diese schweren Betonblöcke ziehen auf der anderen Seite. Darum kippt der Kran nicht um.",
+      "adult": "Der Kran ist eine Wippe. Auf der einen Seite zieht die Last, auf der anderen ziehen die Blöcke. Sie sind so schwer gewählt, dass bei halber Belastung beide Seiten genau gleich ziehen. Ohne Last neigt sich der Turm deshalb ein wenig nach hinten, mit voller Last ein wenig nach vorn. Hier wiegen die vier Blöcke zusammen knapp vier Tonnen, bei großen Kranen sind es viele mehr."
+    },
+    "ausleger": {
+      "name": "Ausleger",
+      "kid": "Das ist der lange Arm. Er ist aus dünnen Stangen gebaut und trotzdem stark.",
+      "adult": "Die Stangen bilden lauter Dreiecke. Ein Dreieck lässt sich nicht verbiegen, ohne dass eine Seite reißt oder knickt. So wird der Arm leicht und steif zugleich, und der Wind bläst hindurch. Dieser Arm ist 20 Meter lang. Auf Baustellen sind 50 Meter und mehr üblich."
+    },
+    "gegenausleger": {
+      "name": "Gegenausleger",
+      "kid": "Hier hinten wohnen die Winde und die Betonblöcke.",
+      "adult": "Der kurze Arm trägt das Gewicht und die Seilwinde. Er darf kurz sein, weil seine Last schwer ist: Auf der Wippe zählt Gewicht mal Abstand. Ein kurzer Arm stößt beim Drehen auch nicht so leicht an Nachbarhäuser. Auf dem Gitter kann jemand zur Wartung gehen."
+    },
+    "turm": {
+      "name": "Turm",
+      "kid": "Der Turm ist innen hohl. Man kann darin hinaufklettern.",
+      "adult": "Der Turm besteht aus gleichen Stücken, die aufeinandergesetzt werden. Manche Krane können sich selbst höher machen: Sie heben ihren oberen Teil an und schieben ein neues Stück dazwischen. Der Turm muss vor allem Druck aushalten und nur wenig Biegung, dafür sorgt das Gegengewicht. Hier biegt er sich etwa achtmal so stark wie in echt, damit man es sehen kann."
+    },
+    "leiter": {
+      "name": "Leiter",
+      "kid": "Auf der Leiter steigt der Kranführer jeden Morgen nach oben.",
+      "adult": "Viele Krane haben noch immer nur eine Leiter, mit kleinen Plattformen zum Ausruhen. Bei hohen Kranen gibt es inzwischen Aufzüge. Heute werden manche Krane auch vom Boden aus mit einer Fernsteuerung gefahren."
+    },
+    "fuss": {
+      "name": "Fuß",
+      "kid": "Der Fuß steht breit auf dem Boden. Die Blöcke halten ihn unten.",
+      "adult": "Ein Kran kann nur über den Rand seines Fußes kippen. Je breiter der Fuß und je schwerer alles darauf ist, desto sicherer steht er. Große Krane bekommen ein Fundament aus Beton in der Erde. Hier steht er auf einem Kreuz, damit man im Versuch sieht, wie es sich hebt."
+    },
+    "drehkranz": {
+      "name": "Drehkranz",
+      "kid": "Hier dreht sich der Kran. Der Ring hat außen viele Zähne.",
+      "adult": "Der gezahnte Ring ist fest mit dem Turm verschraubt und dreht sich nie. Der innere Ring gehört zum oberen Teil. Zwischen beiden rollen Kugeln. Nachts und bei Sturm wird die Bremse gelöst: Dann dreht der Wind den Arm wie eine Wetterfahne, und er bietet ihm wenig Fläche."
+    },
+    "kugeln": {
+      "name": "Kugeln",
+      "kid": "Auf diesen Kugeln rollt der ganze obere Teil im Kreis.",
+      "adult": "Ohne Kugeln würden Tonnen von Stahl aufeinander reiben. So genügt ein kleiner Motor. Dasselbe Prinzip steckt in jedem Fahrradrad. Die Kugeln müssen den Kran auch festhalten, wenn er sich neigt, darum greifen die Ringe um sie herum. Das ist hier vereinfacht."
+    },
+    "drehmotor": {
+      "name": "Drehmotor",
+      "kid": "Das kleine Zahnrad läuft am großen Ring entlang. So nimmt es den Kran mit.",
+      "adult": "Der Motor sitzt auf dem drehenden Teil und fährt mit. Sein kleines Zahnrad hat 11 Zähne, der Ring 60. Es muss sich also fünfeinhalb Mal drehen, bis der Kran einmal herum ist. In echt sitzt noch ein Getriebe dazwischen, denn ein Kran braucht für eine Runde über eine Minute."
+    },
+    "drehbuehne": {
+      "name": "Drehbühne",
+      "kid": "Auf dieser Platte steht alles, was sich dreht.",
+      "adult": "Sie verbindet den inneren Ring mit der Turmspitze. Hier kommt die ganze Kraft von beiden Armen zusammen und geht hinunter in den Turm."
+    },
+    "turmspitze": {
+      "name": "Turmspitze",
+      "kid": "Oben halten Seile aus Stahl die beiden Arme fest.",
+      "adult": "Die schrägen Stangen übernehmen einen Teil der Last, die sonst die Arme verbiegen würde. Viele neue Krane kommen ohne Spitze aus. Dann passen auf einer Baustelle mehrere Krane knapp übereinander."
+    },
+    "warnlampe": {
+      "name": "Warnlampe",
+      "kid": "Die Lampe sagt: Halt! Weiter hinaus darf die Last nicht.",
+      "adult": "Ein Sensor misst, wie stark das Seil zieht. Gewicht mal Abstand darf eine Grenze nicht überschreiten, hier sind es 20 Tonnenmeter. Wird es zu viel, bleibt die Katze stehen, und nur der Weg zurück ist frei. Zwei Tonnen Steine kommen deshalb nur halb so weit hinaus wie eine."
+    },
+    "kabine": {
+      "name": "Kabine",
+      "kid": "Von hier oben sieht man die ganze Baustelle.",
+      "adult": "Die Kabine dreht sich mit dem Arm. So hat der Kranführer die Last immer vor sich. Durch die Scheibe unten kann er senkrecht hinunterschauen. Sieht er die Last nicht, hilft ihm jemand am Boden über Funk."
+    },
+    "kranfuehrer": {
+      "name": "Kranführer",
+      "kid": "Er hat links und rechts einen Hebel. Damit steuert er alles.",
+      "adult": "Mit der einen Hand dreht man und fährt die Katze, mit der anderen hebt man. Gute Kranführer lenken sanft gegen, damit die Last nicht pendelt. Hier übernimmt das Programm diese Arbeit, deshalb hängt die Last nach kurzer Zeit wieder still."
+    },
+    "katze": {
+      "name": "Laufkatze",
+      "kid": "Dieser kleine Wagen heißt Katze. Er fährt auf dem Arm hin und her.",
+      "adult": "Fährt die Katze hinaus, wird der Hebel länger und die Last zieht stärker am Kran. Der Haken bleibt dabei immer gleich hoch. Das liegt am Seil: Es läuft über die Rollen der Katze bis zur Spitze, und was es auf einer Seite verliert, bekommt es auf der anderen dazu."
+    },
+    "seil": {
+      "name": "Seil",
+      "kid": "Das Seil ist aus vielen dünnen Drähten gedreht. Es geht einmal ganz bis zur Spitze.",
+      "adult": "Das Seil kommt von der Winde, läuft zur Katze, hinunter zum Haken, wieder hinauf und ist an der Spitze festgemacht. Die Last hängt also an zwei Strängen, und jeder trägt nur die Hälfte. Dafür muss die Winde zwei Meter aufwickeln, damit der Haken einen Meter steigt."
+    },
+    "winde": {
+      "name": "Winde",
+      "kid": "Die Trommel wickelt das Seil auf. Dann steigt der Haken.",
+      "adult": "Damit das Seil sauber liegt, hat die Trommel Rillen. Eine Bremse hält sie fest, sobald der Motor steht. Auch wenn der Strom ausfällt, bleibt die Last oben hängen. Hier liegt das Seil immer gleich dick auf der Trommel, in echt in mehreren Lagen."
+    },
+    "hubmotor": {
+      "name": "Hubmotor",
+      "kid": "Dieser Motor hebt die Steine. Er ist kaum größer als ein Koffer.",
+      "adult": "Zwei Tonnen mit einem halben Meter pro Sekunde zu heben, braucht etwa 11 Kilowatt. Das ist so viel wie fünf Wasserkocher. Stark wird der Motor erst durch das Getriebe: Er dreht schnell, die Trommel langsam."
+    },
+    "getriebe": {
+      "name": "Getriebe",
+      "kid": "Das kleine Rad dreht schnell, das große langsam. Dafür ist es stark.",
+      "adult": "Das kleine Zahnrad hat 10 Zähne, das große 40. Die Trommel dreht sich viermal langsamer als der Motor und zieht viermal stärker. Echte Winden haben mehrere solcher Stufen hintereinander."
+    },
+    "haken": {
+      "name": "Haken",
+      "kid": "Der Haken hängt an einer Rolle. So verteilt sich die Last auf zwei Seile.",
+      "adult": "Die Rolle ist eine lose Rolle, wie beim Flaschenzug. Jeder Strang trägt nur die halbe Last. Mit vier Strängen könnte derselbe Kran doppelt so viel heben, aber nur halb so schnell. Der Haken ist mit Absicht schwer, damit er auch ohne Last sauber nach unten zieht."
+    },
+    "last": {
+      "name": "Bühne",
+      "kid": "Auf dem Brett liegen die Steine. Vier Seile halten es gerade.",
+      "adult": "Die vier Seile treffen sich genau über der Mitte. Liegt eine Last schief, dreht sie sich so lange, bis ihr Schwerpunkt unter dem Haken ist. Unter einer hängenden Last darf niemand stehen."
+    },
+    "steine": {
+      "name": "Steine",
+      "kid": "Ein Paket Steine wiegt so viel wie ein kleines Auto.",
+      "adult": "Ein solches Paket wiegt etwa eine Tonne. Tippst du auf die Steine, kommt ein Paket dazu. Mit zwei Paketen lässt der Kran die Katze nur noch halb so weit hinaus."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Bei den Steinen",
+      "text": "Wir sind die Kraft. Die Steine ziehen uns nach unten.",
+      "view": [
+        -1,
+        0.5,
+        -3
+      ]
+    },
+    {
+      "at": 0.24,
+      "title": "An der Katze",
+      "text": "Das Seil bringt uns hinauf. Jetzt zieht die Last am langen Arm.",
+      "view": [
+        -0.9,
+        0.5,
+        -2.8
+      ]
+    },
+    {
+      "at": 0.44,
+      "title": "Über dem Turm",
+      "text": "Hier ist die Mitte der Wippe. Der Arm will nach vorne kippen!",
+      "view": [
+        0.9,
+        0.7,
+        -3
+      ]
+    },
+    {
+      "at": 0.62,
+      "title": "Beim Gegengewicht",
+      "text": "Die Betonblöcke ziehen genauso stark, nur auf der anderen Seite.",
+      "view": [
+        0.8,
+        0.5,
+        -2.8
+      ]
+    },
+    {
+      "at": 0.76,
+      "title": "Zurück am Turm",
+      "text": "Beide Seiten ziehen gleich. Für den Turm bleibt nur Drücken übrig.",
+      "view": [
+        -0.8,
+        0.4,
+        -2.8
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Am Boden",
+      "text": "Der Turm drückt uns in den Boden. Und der Boden hält alles fest.",
+      "view": [
+        -1,
+        0.7,
+        -3.2
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "das Gegengewicht fehlt",
+    "kid": "Die Blöcke kommen weg. Oh, der Kran kippt! Schieb die Katze zum Turm zurück.",
+    "adult": "Ohne die Blöcke fehlt der Wippe die eine Seite. Weit draußen reicht die Last, um den ganzen Kran über den Rand seines Fußes zu heben. Er hält erst an, wenn die Steine auf dem Boden stehen, denn dann ziehen sie nicht mehr. Fährt die Katze zum Turm, wird der Hebel kürzer, und der Kran richtet sich wieder auf. In echt ginge das viel schneller und wäre ein schwerer Unfall. Hier kippt er langsam, und die Last bleibt mit Absicht knapp über dem Boden."
+  }
+}

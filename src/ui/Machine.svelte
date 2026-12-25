@@ -302,7 +302,7 @@
     </div>
     {#if running}
       <div class="dock"><div class="slow"><RoundButton icon="snail" label="Langsam" toggle on={slow} onclick={() => (slow = !slow)} /></div>
-      <div class={['controls', { wide: thing.controls.length > 2 && thing.controls.some((c) => c.kind === 'turn') }]}>
+      <div class={['controls', { wide: thing.controls.length > 2 && thing.controls.some((c) => c.kind === 'turn'), many: thing.controls.length > 3 }]}>
         {#each thing.controls as control (control.id)}
           {#if control.kind === 'lever'}
             <Lever label={control.label} icon={control.icon} oninput={(v) => work(control.id, v)} />
@@ -398,6 +398,10 @@
   .controls.wide {
     max-width: 340px;
   }
+  /* Four controls: two rows of two. */
+  .controls.many {
+    max-width: 390px;
+  }
   .card-place {
     right: max(18px, env(safe-area-inset-right));
     top: max(18px, env(safe-area-inset-top));
@@ -449,6 +453,10 @@
     .controls {
       gap: 8px;
     }
+    .controls.many {
+      --rail: 150px;
+      max-width: 290px;
+    }
     .corner {
       top: 8px;
       flex-direction: row;
@@ -485,6 +493,11 @@
       bottom: calc(max(8px, env(safe-area-inset-bottom)) + 176px);
       flex-direction: row;
       justify-content: space-between;
+    }
+    .controls.many {
+      --rail: 150px;
+      gap: 12px 8px;
+      max-width: 290px;
     }
     .card-place {
       left: 12px;
