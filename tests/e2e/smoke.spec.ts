@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 
-const THINGS = ['Bagger', 'Klospülung', 'Türschloss', 'Taschenlampe', 'Fahrradgang', 'Reißverschluss', 'Aufzug', 'Automotor', 'Waschmaschine', 'Rakete', 'Martinshorn', 'Staubsauger', 'Kühlschrank', 'Pendeluhr', 'Klavier', 'Dampflok', 'Betonmischer', 'Müllauto', 'Feuerwehrauto', 'U-Boot', 'Rolltreppe', 'Spieluhr', 'Schleuse', 'Windrad'];
+const THINGS = ['Bagger', 'Klospülung', 'Türschloss', 'Taschenlampe', 'Fahrradgang', 'Reißverschluss', 'Aufzug', 'Automotor', 'Waschmaschine', 'Rakete', 'Martinshorn', 'Staubsauger', 'Kühlschrank', 'Pendeluhr', 'Klavier', 'Dampflok', 'Betonmischer', 'Müllauto', 'Feuerwehrauto', 'U-Boot', 'Rolltreppe', 'Spieluhr', 'Schleuse', 'Windrad', 'Toaster'];
 
 function listen(page: Page): string[] {
   const errors: string[] = [];
@@ -99,4 +99,15 @@ test('the Spieluhr plays as soon as it is switched on, and falls silent again', 
     return Math.max(...wave.map(Math.abs));
   });
   await expect.poll(loud, { timeout: 20_000 }).toBeLessThan(0.001);
+});
+
+test('a slide follows the hand even while the machine is at rest', async ({ page }) => {
+  await open(page, 'Toaster');
+  await page.getByRole('button', { name: 'Anmachen' }).click();
+  const slide = page.getByRole('slider', { name: 'Hell oder dunkel' });
+  const before = Number(await slide.getAttribute('aria-valuenow'));
+  await slide.press('ArrowRight');
+  await expect(slide).toHaveAttribute('aria-valuenow', String(before + 10));
+  await slide.press('ArrowRight');
+  await expect(slide).toHaveAttribute('aria-valuenow', String(before + 20));
 });
