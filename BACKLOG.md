@@ -9,7 +9,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Feuerlöscher | Warum schießt das so raus? | Squeezed gas pushes everything out as soon as there is a way | The cartridge opens, the powder is whirled up and flies | small |
 | Achterbahn | Warum fällt der Wagen oben nicht raus? | Height becomes speed, and speed presses you into the seat | Loose teddy in the loop, and what happens when the start is too low | big |
 | Rasenmäher | Wie schneidet der so schnell? | The blade is also a fan: it stands the grass up, cuts it and blows it into the bag | Tall grass becomes a lawn, seen from below | medium |
 | Mikrowelle | Warum wird der Teller nicht heiß? | Waves turn the tiny water parts to and fro, and that is warmth | Hot and cold spots, and why the plate has to turn | medium, hard to show truthfully |
@@ -234,6 +233,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] The ticking for blind people, louder at green, only after a tap
 - [ ] Move the raised parts: longer green for the figure, and see how the cars queue
 - [ ] The small computer of today beside the drum
+
+**Feuerlöscher**
+- [ ] Aim the gun by hand: too high and the fire burns on
+- [ ] A second one beside it that is always under pressure, with its gauge
+- [ ] Foam or water instead of powder
 
 ## 3. The app
 

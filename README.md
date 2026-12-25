@@ -1,6 +1,6 @@
 # Wie funktioniert das?
 
-Open up real things and see how they work. A tablet app for a curious small child and a parent: a digger, a toilet, a door lock, a torch, a bicycle drive, a zip, a lift, a car engine, a washing machine, a rocket, an emergency horn, a vacuum cleaner, a fridge, a pendulum clock, a piano, a steam engine, a concrete mixer, a dustcart, a fire engine, a submarine, an escalator, a music box, a canal lock, a wind turbine, a toaster, a sewing machine, a gumball machine, a cash machine, a gas heating, a heat pump, a tram, a coffee machine, a jet engine, a ballpoint pen, a tower crane, a camera, a helicopter, an umbrella, a tap, a dishwasher and a traffic light that can be turned, cut open, turned to glass, pulled apart and worked by hand. It runs in the browser, installs like an app and works offline.
+Open up real things and see how they work. A tablet app for a curious small child and a parent: a digger, a toilet, a door lock, a torch, a bicycle drive, a zip, a lift, a car engine, a washing machine, a rocket, an emergency horn, a vacuum cleaner, a fridge, a pendulum clock, a piano, a steam engine, a concrete mixer, a dustcart, a fire engine, a submarine, an escalator, a music box, a canal lock, a wind turbine, a toaster, a sewing machine, a gumball machine, a cash machine, a gas heating, a heat pump, a tram, a coffee machine, a jet engine, a ballpoint pen, a tower crane, a camera, a helicopter, an umbrella, a tap, a dishwasher, a traffic light and a fire extinguisher that can be turned, cut open, turned to glass, pulled apart and worked by hand. It runs in the browser, installs like an app and works offline.
 
 **[Open the app](https://johakunath.github.io/wie-funktioniert-das/)** (in German)
 
@@ -28,6 +28,8 @@ Tapping a part speaks its name and one sentence. "Mehr wissen" opens a longer te
 
 - **Digger.** The length of the three hydraulic cylinders decides where the arm is. Oil volume and piston area decide how fast.
 - **Toilet.** Litres in, litres out: the float really closes the valve, and the trap keeps its 50 mm of water.
+- **Fire extinguisher.** Pressure is calculated from the gas and the room it has: it rises when the cartridge is pierced and sinks as the powder leaves. Upside down the riser ends in the
+  gas, so only gas comes out and the powder stays.
 - **Traffic light.** The outline of each disc on the drum follows from the times when its lamp shines. One shaft carries them all, so two greens can never meet. If a disc slips, two
   magnets catch it, and yellow flashes at the pace of the motor. The toy cars brake, keep their distance and stop at the line.
 - **Dishwasher.** Nothing drives the spray arms but the water they throw back. Every nozzle has its place and its slant, and a spot on a plate shrinks only while a jet
