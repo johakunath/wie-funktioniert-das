@@ -3,13 +3,33 @@ import type { P3 } from './kit';
 
 /** Colour of a temperature: cold is teal, warm is orange. Water and floor use the same scale, in degrees Celsius. */
 const SCALE: [number, Color][] = [
-  [8, new Color('#1F6F8C')], [20, new Color('#6FB3B8')], [28, new Color('#F3E2AE')], [36, new Color('#F3A33B')], [48, new Color('#EC6A12')],
+  [-22, new Color('#123B4C')], [8, new Color('#1F6F8C')], [20, new Color('#6FB3B8')], [28, new Color('#F3E2AE')], [36, new Color('#F3A33B')], [48, new Color('#EC6A12')], [75, new Color('#C94A08')],
 ];
 export function heatColour(t: number, out: Color): Color {
   let i = 0;
   while (i < SCALE.length - 2 && t > SCALE[i + 1][0]) i++;
   const [[a, from], [b, to]] = [SCALE[i], SCALE[i + 1]];
   return out.copy(from).lerp(to, Math.min(1, Math.max(0, (t - a) / (b - a))));
+}
+
+/** The same way with a quarter turn at each corner. */
+export function bends(points: P3[], r: number): P3[] {
+  const out: P3[] = [points[0]];
+  for (let i = 1; i < points.length - 1; i++) {
+    const [p, a, b] = [points[i], points[i - 1], points[i + 1]];
+    const to = (q: P3): P3 => {
+      const d = Math.hypot(q[0] - p[0], q[1] - p[1], q[2] - p[2]);
+      const t = d ? Math.min(r, d * 0.5) / d : 0;
+      return [0, 1, 2].map((c) => p[c] + (q[c] - p[c]) * t) as P3;
+    };
+    const [from, end] = [to(a), to(b)];
+    for (let k = 0; k <= 8; k++) {
+      const t = k / 8;
+      out.push([0, 1, 2].map((c) => (1 - t) ** 2 * from[c] + 2 * t * (1 - t) * p[c] + t * t * end[c]) as P3);
+    }
+  }
+  out.push(points[points.length - 1]);
+  return out;
 }
 
 /** A closed way through all pipes, as points with equal distances. */
@@ -116,38 +136,48 @@ export class WarmFloor {
   }
 }
 
-/** The parcels of water, drawn as short rods in the colour of their warmth. */
-export class WaterRods {
+/** What one rod looks like: warmth in degrees, length and thickness (1 is full, 0 is not there), and how far it is moved up. */
+export interface Look {
+  warm: number;
+  long: number;
+  thick: number;
+  up: number;
+}
+
+/** What runs through a pipe, drawn as short rods in the colour of their warmth. */
+export class Rods {
   readonly mesh: InstancedMesh;
   private readonly a = new Vector3();
   private readonly b = new Vector3();
   private readonly turn = new Quaternion();
   private readonly matrix = new Matrix4();
-  private readonly one = new Vector3(1, 1, 1);
+  private readonly scale = new Vector3();
   private readonly colour = new Color();
   private readonly middle = new Vector3();
   private readonly up = new Vector3(0, 1, 0);
-  constructor(public water: Water, readonly course: Course, r: number, material: MeshPhysicalMaterial) {
-    this.mesh = new InstancedMesh(new CylinderGeometry(r, r, water.size * 0.86, 10), material, water.warm.length);
-    this.mesh.userData.moves = true;
+  private readonly look: Look = { warm: 0, long: 1, thick: 1, up: 0 };
+  readonly size: number;
+  constructor(readonly course: Course, readonly count: number, r: number, material: MeshPhysicalMaterial) {
+    this.size = course.long / count;
+    this.mesh = new InstancedMesh(new CylinderGeometry(r, r, this.size * 0.86, 8), material, count);
     this.mesh.frustumCulled = false;
     this.mesh.setColorAt(0, this.colour);
   }
-  /** `shown` gives the shift of a place when the thing is pulled apart, or null where nothing is to be seen. */
-  draw(shown?: (s: number, y: number) => number | null): void {
-    const { middle, up } = this;
-    for (let i = 0; i < this.water.warm.length; i++) {
-      const s = this.water.place(i);
-      const half = this.water.size * 0.43;
-      this.course.at(s - half, this.a);
-      this.course.at(s + half, this.b);
-      middle.copy(this.a).add(this.b).multiplyScalar(0.5);
-      const shift = shown ? shown(s, middle.y) : 0;
-      this.turn.setFromUnitVectors(up, this.b.sub(this.a).normalize());
-      if (shift === null) this.matrix.makeScale(0, 0, 0);
-      else this.matrix.compose(middle.setY(middle.y + shift), this.turn, this.one);
-      this.mesh.setMatrixAt(i, this.matrix);
-      this.mesh.setColorAt(i, heatColour(this.water.warm[i], this.colour));
+  /** `gone` is how far everything has moved. `look` is asked for each rod: its number, its place on the way. */
+  draw(gone: number, look: (i: number, s: number, out: Look) => void): void {
+    const { middle, up, a, b, scale, matrix, size, course } = this;
+    for (let i = 0; i < this.count; i++) {
+      const s = (((i + 0.5) * size + gone) % course.long + course.long) % course.long;
+      Object.assign(this.look, { long: 1, thick: 1, up: 0 });
+      look(i, s, this.look);
+      course.at(s - size * 0.43, a);
+      course.at(s + size * 0.43, b);
+      middle.copy(a).add(b).multiplyScalar(0.5);
+      middle.y += this.look.up;
+      this.turn.setFromUnitVectors(up, b.sub(a).normalize());
+      matrix.compose(middle, this.turn, scale.set(this.look.thick, this.look.long, this.look.thick));
+      this.mesh.setMatrixAt(i, matrix);
+      this.mesh.setColorAt(i, heatColour(this.look.warm, this.colour));
     }
     this.mesh.instanceMatrix.needsUpdate = true;
     this.mesh.instanceColor!.needsUpdate = true;

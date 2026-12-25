@@ -1,0 +1,246 @@
+{
+  "parts": {
+    "kasten": {
+      "name": "Außengerät",
+      "kid": "Dieser Kasten holt Wärme aus der kalten Luft.",
+      "adult": "Im Außengerät stecken Ventilator, Rippenrohr, Verdichter und Ventil. Es steht draußen, weil es dort die Luft findet, aus der die Wärme kommt. Zum Haus führen nur zwei dünne, gut verpackte Rohre."
+    },
+    "ventilator": {
+      "name": "Ventilator",
+      "kid": "Der Ventilator zieht immer neue Luft durch den Kasten.",
+      "adult": "Vorne kommt die Luft einige Grad kälter heraus, als sie hinten hineinging. Der Unterschied ist die Wärme, die im Gerät geblieben ist. Weil in Luft nur wenig Wärme steckt, muss sehr viel davon durch. Darum ist der Ventilator so groß."
+    },
+    "lamellen": {
+      "name": "Rippen",
+      "kid": "Viele dünne Rippen berühren ganz viel Luft.",
+      "adult": "Durch die Rippen wird die Fläche, an der die Luft vorbeistreicht, viele Male größer. Feuchtigkeit aus der Luft kann hier zu Reif gefrieren. Echte Wärmepumpen tauen sich deshalb ab und zu selbst ab, dann dampft es kurz."
+    },
+    "verdampfer": {
+      "name": "Kaltes Rohr",
+      "kid": "Das Rohr ist noch kälter als die Luft im Winter.",
+      "adult": "Fachleute sagen Verdampfer. Wärme wandert immer vom Wärmeren zum Kälteren, also auch von Luft mit null Grad in ein Rohr mit minus zehn Grad. Darin kocht die Flüssigkeit und wird zu Gas, obwohl alles eiskalt ist. Zum Kochen braucht sie Wärme, und die nimmt sie aus der Luft."
+    },
+    "kaeltemittel": {
+      "name": "Kältemittel",
+      "kid": "Diese Flüssigkeit kocht schon, wenn es eiskalt ist.",
+      "adult": "Bei hohem Druck wird das Kältemittel warm und flüssig, bei niedrigem Druck kalt und gasförmig. Volle Stäbe zeigen Flüssigkeit, kleine Stücke zeigen Gas. Es bleibt immer dasselbe Mittel und läuft im Kreis. Viele neue Geräte nehmen dafür Propan, das kennt man vom Camping."
+    },
+    "sauggas": {
+      "name": "Rohr zum Verdichter",
+      "kid": "Hier kommt kaltes Gas zum Verdichter.",
+      "adult": "Das Gas hat jetzt die Wärme der Luft aufgenommen, ist aber immer noch kalt. So könnte es ein Zimmer nicht heizen. Erst muss es zusammengedrückt werden."
+    },
+    "verdichter": {
+      "name": "Verdichter",
+      "kid": "Der Verdichter quetscht das Gas zusammen, davon wird es heiß.",
+      "adult": "Das kennt man von der Luftpumpe: Beim Pumpen wird sie unten warm. Der Verdichter ist das Einzige hier, was viel Strom braucht. Der Strom macht nicht selbst die ganze Wärme, er hebt nur die Wärme aus der Luft auf eine höhere Temperatur."
+    },
+    "spirale": {
+      "name": "Zwei Spiralen",
+      "kid": "Eine Spirale kreist in der anderen und quetscht das Gas.",
+      "adult": "Die dunkle Spirale steht fest, die helle kreist, ohne sich dabei zu drehen. Zwischen beiden wandern Taschen mit Gas nach innen und werden immer kleiner. In der Mitte ist das Gas heiß und steht unter hohem Druck. Bauteile dieser Art heißen Scrollverdichter."
+    },
+    "heissgas": {
+      "name": "Heißes Rohr",
+      "kid": "Durch dieses Rohr kommt die Hitze ins Haus.",
+      "adult": "Das Gas ist jetzt heißer als das Wasser der Heizung. Nur darum kann es ihm Wärme abgeben. Die schwarze Hülle sorgt dafür, dass unterwegs nichts verloren geht."
+    },
+    "waermetauscher": {
+      "name": "Wärmetauscher",
+      "kid": "Hier gibt das heiße Rohr seine Wärme an das Wasser.",
+      "adult": "Kältemittel und Wasser laufen dicht aneinander vorbei, aber sie mischen sich nie. Das Gas wird dabei wieder flüssig und gibt alle Wärme ab, die es draußen aufgenommen hat. In echten Geräten sind es viele dünne Platten, hier sind es Rohre, damit man den Weg sieht."
+    },
+    "fluessig": {
+      "name": "Rohr zurück nach draußen",
+      "kid": "Hier fließt die Flüssigkeit wieder nach draußen.",
+      "adult": "Das Kältemittel ist wieder flüssig, aber der Druck ist noch hoch. Es ist noch lauwarm. Damit es neue Wärme aus kalter Luft holen kann, muss es erst wieder sehr kalt werden."
+    },
+    "ventil": {
+      "name": "Enges Ventil",
+      "kid": "Hinter der engen Stelle wird die Flüssigkeit eiskalt.",
+      "adult": "Vor dem Ventil ist der Druck hoch, dahinter niedrig. Beim Entspannen verdampft sofort ein kleiner Teil, und der Rest wird dadurch schlagartig kalt. Eine Spraydose wird aus demselben Grund beim Sprühen kalt."
+    },
+    "steuerung": {
+      "name": "Steuerung",
+      "kid": "Die Steuerung sagt, wie schnell alles laufen soll.",
+      "adult": "Sie misst die Temperaturen draußen, im Wasser und im Zimmer. Moderne Wärmepumpen laufen lieber lange und langsam als kurz und schnell. Das spart Strom und ist leiser."
+    },
+    "inneneinheit": {
+      "name": "Innengerät",
+      "kid": "Im Haus wird mit der Wärme das Wasser warm.",
+      "adult": "Hier trifft der Kreislauf von draußen auf das Wasser der Heizung. Bei manchen Geräten steckt auch dieser Teil draußen, dann laufen Wasserrohre durch die Wand. Ein Feuer gibt es nirgends."
+    },
+    "zaehler": {
+      "name": "Wärmezähler",
+      "kid": "Gelb ist Strom, Blaugrün kommt aus der Luft, Orange wird Wärme.",
+      "adult": "Oben steht, was hineingeht, unten steht, was herauskommt. Beide Balken sind immer gleich lang, denn Wärme entsteht nicht aus nichts. Je kälter es draußen ist, desto länger wird das gelbe Stück. Aus einem Teil Strom werden je nach Wetter etwa zweieinhalb bis vier Teile Wärme."
+    },
+    "draussen": {
+      "name": "Garten",
+      "kid": "Auch in kalter Luft steckt noch Wärme.",
+      "adult": "Ganz ohne Wärme wäre Luft erst bei minus 273 Grad. Bei null Grad ist also noch sehr viel davon da. Mit dem Schieber machst du es draußen kälter oder milder, dann schmilzt der Schnee."
+    },
+    "thermometerdraussen": {
+      "name": "Thermometer draußen",
+      "kid": "Hier siehst du, wie kalt es draußen ist.",
+      "adult": "Der lange Strich in der Mitte steht für null Grad. Darunter friert Wasser. Eine Wärmepumpe arbeitet auch bei minus zehn Grad, sie braucht dann aber mehr Strom."
+    },
+    "wand": {
+      "name": "Hauswand",
+      "kid": "Die dicke Wand hält die Wärme im Haus.",
+      "adult": "Zwischen Stein und Putz steckt eine Schicht zum Dämmen. Je besser ein Haus gedämmt ist, desto kühler darf das Wasser in der Heizung sein. Und je kühler das Wasser sein darf, desto weniger Strom braucht die Wärmepumpe."
+    },
+    "thermometer": {
+      "name": "Thermometer im Zimmer",
+      "kid": "Je höher das Orange steigt, desto wärmer ist das Zimmer.",
+      "adult": "Der orange Pfeil zeigt, was am Regler eingestellt ist. Zuerst wird das Wasser warm, dann der Boden und zuletzt die Luft. Hier läuft alles viel schneller als in Wirklichkeit."
+    },
+    "regler": {
+      "name": "Regler",
+      "kid": "Hier stellst du ein, wie warm es werden soll.",
+      "adult": "Ein Grad mehr im Zimmer kostet spürbar mehr Strom. Bei einer Fußbodenheizung lohnt es sich kaum, nachts weit herunterzudrehen. Der Boden braucht zu lange, bis er wieder warm ist."
+    },
+    "pumpe": {
+      "name": "Wasserpumpe",
+      "kid": "Diese Pumpe schiebt das Wasser durch den Boden.",
+      "adult": "Sie bewegt nur das Wasser und macht es nicht warm. Der Name Wärmepumpe meint etwas anderes: Dort wird Wärme von einem kalten an einen warmen Ort gebracht. Das ist so, als würde man Wasser den Berg hinaufpumpen."
+    },
+    "vorlauf": {
+      "name": "Warmes Rohr",
+      "kid": "Hier fließt das warme Wasser zum Boden.",
+      "adult": "Für einen warmen Boden reichen etwa 30 bis 35 Grad. Das passt besonders gut zur Wärmepumpe. Müsste sie Wasser mit 60 Grad machen, bräuchte sie viel mehr Strom."
+    },
+    "ruecklauf": {
+      "name": "Kühles Rohr",
+      "kid": "Hier kommt das Wasser kühler wieder zurück.",
+      "adult": "Es hat seine Wärme an den Boden abgegeben und holt sich neue. Es ist immer dasselbe Wasser. Auf dem Weg durch das Zimmer verliert es nur wenige Grad."
+    },
+    "heizrohr": {
+      "name": "Heizrohr",
+      "kid": "Das lange Rohr macht viele Kurven unter dem Boden.",
+      "adult": "Der ganze Boden ist wie ein sehr großer, lauwarmer Heizkörper. Weil er so groß ist, muss er nicht heiß sein. Darum passen Fußbodenheizung und Wärmepumpe so gut zusammen."
+    },
+    "wasser": {
+      "name": "Wasser",
+      "kid": "Das Wasser trägt die Wärme vom Innengerät zum Boden.",
+      "adult": "Orange heißt warm, blaugrün heißt kalt. Jedes kleine Stück Wasser hat hier seine eigene Temperatur, die berechnet wird. Es mischt sich nie mit dem Kältemittel."
+    },
+    "waerme": {
+      "name": "Wärme im Boden",
+      "kid": "Orange heißt warm, blaugrün heißt kalt.",
+      "adult": "So würde eine Wärmekamera den Boden ungefähr zeigen. Über dem Rohr wird es zuerst warm, dann wandert die Wärme zur Seite. Die Farben werden für jedes kleine Feld berechnet."
+    },
+    "fliesen": {
+      "name": "Fliesen",
+      "kid": "Die Fliesen werden schön warm unter deinen Füßen.",
+      "adult": "Fliesen leiten Wärme gut nach oben. Holz geht auch, es braucht nur etwas wärmeres Wasser. Dicke Teppiche halten die Wärme unten fest."
+    },
+    "estrich": {
+      "name": "Estrich",
+      "kid": "Im Estrich liegen die Rohre gut versteckt.",
+      "adult": "Der Estrich speichert viel Wärme. Darum darf die Wärmepumpe auch einmal eine Pause machen. Der Boden bleibt trotzdem lange warm."
+    },
+    "daemmung": {
+      "name": "Dämmung",
+      "kid": "Die Dämmung hält die Wärme oben bei dir.",
+      "adult": "Schaumstoff ist voller Luft, und Luft lässt Wärme schlecht durch. Ohne ihn würde ein großer Teil der Wärme im Untergrund verschwinden. Auch die Rohre nach draußen sind so verpackt."
+    },
+    "decke": {
+      "name": "Betonplatte",
+      "kid": "Ganz unten trägt der Beton das ganze Haus.",
+      "adult": "Auf der Betonplatte liegt der ganze übrige Aufbau. Im Winter ist sie kühl, darum liegt die Dämmung gleich darüber. Man sieht sie später nie wieder."
+    },
+    "schuhe": {
+      "name": "Hausschuhe",
+      "kid": "Auf dem warmen Boden kannst du auch barfuß laufen.",
+      "adult": "Der Boden ist höchstens so warm wie deine Hand. Heiß wird er nie, das wäre für die Füße unangenehm. Eiskalte Füße gibt es trotzdem nicht mehr."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Eiskalt",
+      "text": "Du bist ein Tropfen im kalten Rohr. Du bist kälter als der Schnee.",
+      "view": [
+        -0.35,
+        0.4,
+        -1.6
+      ]
+    },
+    {
+      "at": 0.16,
+      "title": "Du kochst",
+      "text": "Die Luft wärmt dich ein wenig. Schon kochst du und wirst zu Gas.",
+      "view": [
+        -0.4,
+        0.3,
+        -1.7
+      ]
+    },
+    {
+      "at": 0.3,
+      "title": "Auf zum Verdichter",
+      "text": "Jetzt bist du Gas. Es geht hinunter zu den zwei Spiralen.",
+      "view": [
+        -0.3,
+        0.35,
+        -1.3
+      ]
+    },
+    {
+      "at": 0.44,
+      "title": "Gequetscht",
+      "text": "Die Spiralen drücken dich zusammen. Davon wirst du richtig heiß.",
+      "view": [
+        -0.15,
+        0.15,
+        -1.0
+      ]
+    },
+    {
+      "at": 0.56,
+      "title": "Ins Haus",
+      "text": "Heiß saust du durch die Wand ins warme Haus.",
+      "view": [
+        -0.7,
+        0.6,
+        -1.8
+      ]
+    },
+    {
+      "at": 0.72,
+      "title": "Wärme abgeben",
+      "text": "Du gibst dem Wasser deine Wärme. Dabei wirst du wieder flüssig.",
+      "view": [
+        0.1,
+        0.3,
+        -1.5
+      ]
+    },
+    {
+      "at": 0.86,
+      "title": "Die enge Stelle",
+      "text": "Hinter der engen Stelle hast du viel Platz. Schon bist du eiskalt.",
+      "view": [
+        -0.1,
+        0.4,
+        -1.2
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Von vorne",
+      "text": "Du bist wieder im kalten Rohr. Gleich holst du neue Wärme.",
+      "view": [
+        -0.35,
+        0.4,
+        -1.6
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "der Ventilator stehen bleibt",
+    "kid": "Es kommt keine neue Luft mehr. Schau auf die Rippen: Dort wächst Eis.",
+    "adult": "Ohne frische Luft bekommt das kalte Rohr kaum noch Wärme. Es wird immer kälter, und die Feuchtigkeit der Luft gefriert an den Rippen. Das Eis verstopft die Lücken, und die Balken am Wärmezähler werden kurz. Auch im Normalbetrieb bildet sich etwas Reif. Dann läuft die Wärmepumpe einige Minuten rückwärts und taut sich mit Wärme aus dem Haus ab."
+  }
+}
