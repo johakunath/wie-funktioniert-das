@@ -53,7 +53,7 @@
     "buegel": {
       "name": "Sicherheitsbügel",
       "kid": "Nur wer ihn festhält, darf mähen. Lässt man los, bleibt das Messer stehen.",
-      "adult": "Schalte den Mäher aus und schau hin: Der orange Bügel klappt weg, und das Messer steht nach zwei Sekunden. Eine Bremse hält es an. So ist es Vorschrift, damit niemand an ein laufendes Messer kommt, wenn er loslässt oder stolpert."
+      "adult": "Schalte den Mäher aus und schau hin: Der orange Bügel klappt weg, und das Messer steht nach zwei Sekunden. Eine Bremse hält es an. So kommt niemand an ein laufendes Messer, wenn er loslässt oder stolpert."
     },
     "rad": {
       "name": "Rad",

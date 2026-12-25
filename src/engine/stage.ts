@@ -236,12 +236,13 @@ export class Stage {
     if (this.model && !this.following) {
       const [before, after] = [framing(this.model.home, this.phases), framing(this.model.home, phases)];
       const ratio = after.zoom / before.zoom;
-      const shift = after.shift.sub(before.shift);
+      // Grow and shrink about the middle of the machine. The camera's own target lies beside it, because the controls cover part of the screen.
+      const middle = this.middle(this.model.home).add(before.shift);
+      const next = this.middle(this.model.home).add(after.shift);
       // A flight that is under way has to land where the view belongs now.
       const [position, target] = this.flight ? [this.flight.to, this.flight.toTarget] : [this.camera.position, this.controls.target];
-      if (Math.abs(ratio - 1) > 1e-5 || shift.lengthSq() > 1e-10) {
-        position.sub(target).multiplyScalar(ratio).add(target).add(shift);
-        target.add(shift);
+      if (Math.abs(ratio - 1) > 1e-5 || next.distanceToSquared(middle) > 1e-10) {
+        for (const point of [position, target]) point.sub(middle).multiplyScalar(ratio).add(next);
       }
     }
     this.phases = phases;
@@ -300,6 +301,11 @@ export class Stage {
     this.dirty = true;
   }
 
+  /** Where the machine is, once it has risen or driven off. */
+  private middle(home: HomeView): Vector3 {
+    return new Vector3(home.target[0] + this.along, home.target[1] + this.rise, home.target[2]);
+  }
+
   private homeView(home: HomeView): { position: Vector3; target: Vector3 } {
     const { clientWidth: w, clientHeight: h } = this.canvas;
     const m = this.margins;
@@ -310,7 +316,7 @@ export class Stage {
     // On a narrow phone a wide thing needs more room than usual, pulled apart even more.
     this.controls.maxDistance = Math.min(80, Math.max(30, distance * (1 + home.apartZoom)));
     const direction = new Vector3(...home.direction).normalize();
-    const target = new Vector3(home.target[0] + this.along, home.target[1] + this.rise, home.target[2]).add(framing(home, this.phases).shift);
+    const target = this.middle(home).add(framing(home, this.phases).shift);
     const position = target.clone().addScaledVector(direction, distance);
     // Shift the picture so the machine sits in the middle of the free part.
     const perPixel = (2 * half * distance) / h;

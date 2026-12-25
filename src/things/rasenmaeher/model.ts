@@ -220,16 +220,24 @@ export function create(kit: Kit): ThingModel {
     const g = s < 0 ? handleNear : handle;
     kit.rod([low[0], low[1], s * 24.6], [end[0], end[1], s * 21], 1.25, steelDark, g, 16);
     kit.bar('z', 2, 3, black, g, [low[0], low[1], s * 24.4], 16);
-    kit.ball(1.25, steelDark, handle, [end[0], end[1], s * 21]);
+    kit.ball(1.25, steelDark, g, [end[0], end[1], s * 21]);
   }
-  kit.bar('z', 1.25, 42, steelDark, handle, [end[0], end[1], 0], 16);
-  kit.bar('z', 1.9, 34, grip, handle, [end[0], end[1], 0], 20);
+  for (const [group, s] of [[handle, 1], [handleNear, -1]] as const) {
+    kit.bar('z', 1.25, 21, steelDark, group, [end[0], end[1], s * 10.5], 16);
+    kit.bar('z', 1.9, 17, grip, group, [end[0], end[1], s * 8.5], 20);
+  }
   kit.box([7, 5, 6], grip, handle, [64, 66, 20.6], 1.4, [0, 0, 0.86]);
   kit.lid(handleNear, [0, 6, -34]);
   const bar = piece('buegel', [22, 34, 0], deck);
-  for (const s of [-1, 1]) kit.rod([0, 0, s * 19.2], [15.4, 0, s * 18], 0.6, orange, bar, 12);
-  kit.bar('z', 0.6, 36, orange, bar, [15.4, 0, 0], 12);
-  for (const s of [-1, 1]) kit.ball(0.6, orange, bar, [15.4, 0, s * 18]);
+  kit.bar('z', 1.8, 0.2, palette.cut, handle, [end[0], end[1], 0], 20);
+  kit.bar('z', 0.56, 0.2, palette.cut, bar, [15.4, 0, 0], 12);
+  const barNear = piece('buegel', [22, 34, 0], deck);
+  for (const [group, s] of [[bar, 1], [barNear, -1]] as const) {
+    kit.rod([0, 0, s * 19.2], [15.4, 0, s * 18], 0.6, orange, group, 12);
+    kit.bar('z', 0.6, 18, orange, group, [15.4, 0, s * 9], 12);
+    kit.ball(0.6, orange, group, [15.4, 0, s * 18]);
+  }
+  kit.lid(barNear, [0, 6, -34]);
 
   kit.bake();
 
@@ -437,7 +445,7 @@ export function create(kit: Kit): ThingModel {
     const lift = state.emptying ? Math.sin(Math.PI * clamp(state.bag / Math.max(1, emptiedFrom))) : 0;
     kit.put(bag, 10 * lift, 9 * lift, 0, 0);
     for (const { g, x, r, z } of wheels) kit.put(g, x, r, z, (WAY.from - state.at) / r);
-    kit.put(bar, 67.6, 69.4, 0, mix(0.35, 0.865, barAt));
+    for (const g of [bar, barNear]) kit.put(g, 67.6, 69.4, 0, mix(0.35, 0.865, barAt));
     kit.setPhases(phases);
     if (state.bag !== piled) {
       piled = state.bag;

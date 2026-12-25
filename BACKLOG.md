@@ -10,7 +10,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
 | Achterbahn | Warum fällt der Wagen oben nicht raus? | Height becomes speed, and speed presses you into the seat | Loose teddy in the loop, and what happens when the start is too low | big |
-| Rasenmäher | Wie schneidet der so schnell? | The blade is also a fan: it stands the grass up, cuts it and blows it into the bag | Tall grass becomes a lawn, seen from below | medium |
 | Mikrowelle | Warum wird der Teller nicht heiß? | Waves turn the tiny water parts to and fro, and that is warmth | Hot and cold spots, and why the plate has to turn | medium, hard to show truthfully |
 
 All of them are suggestions. In the order of building.
@@ -238,6 +237,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] Aim the gun by hand: too high and the fire burns on
 - [ ] A second one beside it that is always under pressure, with its gauge
 - [ ] Foam or water instead of powder
+
+**Rasenmäher**
+- [ ] Its hum after a tap: the tone goes down when the grass is thick
+- [ ] Mulching: close the way to the bag, and the grass is cut again and again until it is tiny
+- [ ] Wet grass that clogs the way out
 
 ## 3. The app
 
