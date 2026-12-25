@@ -34,6 +34,8 @@
     notefish: '<rect x="4" y="10" width="34" height="22" rx="2"/><path class="fill" d="M12 21c3-5 10-5 13 0l5-4v8l-5-4c-3 5-10 5-13 0z"/>',
     notetree: '<rect x="4" y="10" width="34" height="22" rx="2"/><path class="fill" d="M21 12l6 8h-3l4 5H14l4-5h-3z"/><path d="M21 25v4"/>',
     notestar: '<rect x="4" y="10" width="34" height="22" rx="2"/><path class="fill" d="M21 13l2.400 5 5.500.700-4 3.800 1 5.500-4.900-2.700-4.900 2.700 1-5.500-4-3.800 5.500-.700z"/>',
+    warmer: '<path d="M17 24V9a4 4 0 0 1 8 0v15a8 8 0 1 1-8 0z"/><circle class="fill" cx="21" cy="30" r="4"/><path d="M21 27V14"/><path d="M31 10h5M31 16h5M31 22h5"/>',
+    window: '<rect x="7" y="6" width="28" height="30" rx="1.5"/><path d="M21 6v30M7 21h28"/>',
     crank: '<circle class="fill" cx="10" cy="30" r="5"/><path d="M10 30L26 12h10"/><path d="M28 12h8" stroke-width="6"/>',
     spin: '<circle cx="21" cy="21" r="15"/><path d="M21 12a9 9 0 1 1-8.500 6"/><path class="fill" d="M9 20l3-6 5 4.500z"/>',
     tap: '<path d="M6 14h18a7 7 0 0 1 7 7v2"/><path d="M15 14V7M9 7h12"/><path class="fill" d="M31 27c3 4 4 5.500 4 7.500a4 4 0 0 1-8 0c0-2 1-3.500 4-7.500z"/>',
