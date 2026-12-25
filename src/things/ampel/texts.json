@@ -1,0 +1,156 @@
+{
+  "parts": {
+    "autoampel": {
+      "name": "Ampel für Autos",
+      "kid": "Rot heißt stehen, Grün heißt fahren. Gelb heißt: Gleich wird es rot.",
+      "adult": "Bei Tempo 50 leuchtet Gelb drei Sekunden lang. Wer noch gut bremsen kann, muss dann anhalten. Vor Grün leuchten Rot und Gelb kurz zusammen. Über jedem Glas sitzt eine Blende, damit die Sonne nicht hineinscheint und man die Lampe nur von vorne sieht."
+    },
+    "fussampel": {
+      "name": "Ampel für Fußgänger",
+      "kid": "Steht der kleine Mann rot da, warten wir. Läuft er grün, gehen wir.",
+      "adult": "Fußgänger haben kein Gelb. Wird es mitten auf der Straße rot, geht man einfach zügig weiter. Dafür ist nach dem Grün noch Zeit eingeplant, in der alle Rot haben. Auf der anderen Straßenseite steht sonst eine zweite Ampel, hier ist sie weggelassen."
+    },
+    "birne": {
+      "name": "Glühlampe",
+      "kid": "Der dünne Draht wird so heiß, dass er leuchtet.",
+      "adult": "Hinter jedem Glas steckt eine eigene Lampe, dahinter ein Spiegel. Er wirft das Licht nach vorne. Die Lampe selbst leuchtet gelblich weiß, erst das farbige Glas macht das Licht rot, gelb oder grün. Heute sitzen dort viele kleine Leuchtdioden. Sie brauchen viel weniger Strom und halten länger."
+    },
+    "taster": {
+      "name": "Knopf",
+      "kid": "Drück drauf! Dann leuchtet er und merkt sich, dass du gehen willst.",
+      "adult": "Der Knopf schaltet nicht selbst auf Grün. Er meldet nur, dass jemand wartet, und die Ampel beginnt dann ihre Runde. Mehrmals drücken hilft nicht. An großen Kreuzungen kommt das Grün oft auch ohne Knopf, weil die Runde dort immer weiterläuft."
+    },
+    "mast": {
+      "name": "Mast",
+      "kid": "Er ist hohl. Innen laufen die Kabel nach oben.",
+      "adult": "Der Mast trägt die Ampeln und schützt die Kabel. Ein echter ist gut drei Meter hoch, damit auch Lastwagen die Ampel nicht verdecken."
+    },
+    "kabel": {
+      "name": "Kabel",
+      "kid": "Jede Lampe hat ihr eigenes Kabel. Die bunten Perlen zeigen den Strom.",
+      "adult": "Vom Schaltkasten führt zu jeder Lampe eine eigene Leitung, unter dem Gehweg hindurch und im Mast hinauf. Die Perlen zeigen, wo gerade Strom fließt. Der Rückweg des Stroms ist hier weggelassen. In echt sieht man von alldem nichts, und der Strom ist fast sofort da."
+    },
+    "kasten": {
+      "name": "Schaltkasten",
+      "kid": "In dem grauen Kasten an der Kreuzung steckt die Ampel-Maschine.",
+      "adult": "So ein Kasten steht an fast jeder Kreuzung mit Ampel. Früher drehte sich darin eine Walze wie hier. Heute arbeitet darin ein kleiner Computer. Er kann auch zählen, wie viele Autos kommen, und das Grün verlängern. Die Regeln sind dieselben geblieben."
+    },
+    "walze": {
+      "name": "Walze",
+      "kid": "Sie dreht sich ganz langsam. Eine Runde ist einmal rot und wieder grün.",
+      "adult": "Alle Scheiben sitzen fest auf derselben Welle. Darum kann keine Lampe aus der Reihe tanzen. Eine Runde dauert hier 24 Sekunden, echte Ampeln brauchen oft länger als eine Minute. Du kannst die Walze auch selbst drehen und sehen, was dann leuchtet."
+    },
+    "scheibe": {
+      "name": "Scheibe",
+      "kid": "Jede Lampe hat eine Scheibe. Der bunte Buckel macht sie an.",
+      "adult": "Auf jeder Scheibe ist ein Stück höher als der Rest. Solange es oben unter dem Hebel vorbeiläuft, leuchtet die Lampe. Ein langes Stück bedeutet lange Licht. Die beiden grünen Stücke liegen nie gleichzeitig oben. Die dunkle Scheibe hat nur eine Kerbe: Sie hält den Motor am Ende der Runde an."
+    },
+    "hebel": {
+      "name": "Hebel",
+      "kid": "Der Buckel hebt ihn hoch. Dann berührt er den Kontakt, und es wird hell.",
+      "adult": "Am Hebel läuft eine kleine Rolle auf der Scheibe. Kommt der Buckel, geht der Hebel hoch und schließt vorne den Kontakt. So einfache Nockenschalter gab es auch in alten Waschmaschinen. Die Spieluhr macht aus Stiften auf einer Walze Töne, diese Walze macht aus Buckeln Licht."
+    },
+    "kontakte": {
+      "name": "Kontakte",
+      "kid": "Berührt der Hebel den Knopf oben, kann der Strom weiter.",
+      "adult": "Der Kontakt ist nur eine Brücke für den Strom. Ist er offen, ist der Weg unterbrochen und die Lampe dunkel. Genauso ist es beim Schalter der Taschenlampe."
+    },
+    "motor": {
+      "name": "Motor",
+      "kid": "Er dreht die Walze, wenn jemand gedrückt hat.",
+      "adult": "Der Motor läuft immer gleich schnell, darum stimmen die Zeiten. Nach einer Runde fällt der Hebel in die Kerbe der dunklen Scheibe, und der Motor bekommt keinen Strom mehr. Erst der nächste Knopfdruck bringt ihn wieder in Gang."
+    },
+    "zahnrad": {
+      "name": "Zahnräder",
+      "kid": "Das kleine Rad dreht schnell, das große langsam.",
+      "adult": "Das kleine Rad hat 12 Zähne, das große 72. Darum dreht sich die Walze sechsmal langsamer als der Motor. Der helle Stern auf der Motorwelle hat vier Zacken. Mit ihm blinkt das gelbe Licht, wenn etwas nicht stimmt."
+    },
+    "aufpasser": {
+      "name": "Aufpasser",
+      "kid": "Er passt auf, dass nie zwei Grüns gleichzeitig leuchten.",
+      "adult": "Jedes Grün schaltet einen Magneten ein. Einer allein ist zu schwach gegen die Feder. Ziehen beide, klappt der Balken herunter und schaltet alles auf gelbes Blinken. So eine Sicherung gegen zwei feindliche Grüns muss jede Ampel haben, heute überwacht das ein eigener Teil des Computers. Die Bauart mit zwei Magneten habe ich mir für diese Ampel ausgedacht."
+    },
+    "strasse": {
+      "name": "Spielstraße",
+      "kid": "Hier fahren die kleinen Autos im Kreis.",
+      "adult": "Die Ampel ist fast so groß wie in echt, nur der Mast ist kürzer. Die Straße, die Autos und die Figur sind Spielzeug. Vor der Ampel ist die Haltelinie, zwischen den gestrichelten Linien gehen die Fußgänger."
+    },
+    "auto": {
+      "name": "Spielzeugauto",
+      "kid": "Es hält bei Rot an der Linie und fährt bei Grün weiter.",
+      "adult": "Die Autos halten Abstand und bremsen rechtzeitig. Ist eines beim Umschalten auf Gelb schon zu nah an der Linie, fährt es noch durch. Genau dafür gibt es die Gelbzeit und danach zwei Sekunden, in denen alle Rot haben."
+    },
+    "figur": {
+      "name": "Spielfigur",
+      "kid": "Sie möchte über die Straße. Dafür muss jemand auf den Knopf drücken.",
+      "adult": "Die Figur geht nur bei Grün los. Auch wer in der letzten grünen Sekunde startet, ist drüben, bevor die Autos fahren dürfen. Auch bei Grün gilt: erst nach links und rechts schauen."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Am Knopf",
+      "text": "Jemand drückt. Der Knopf sagt im Kasten Bescheid.",
+      "view": [
+        1.5,
+        0.45,
+        -0.9
+      ]
+    },
+    {
+      "at": 0.2,
+      "title": "Der Motor",
+      "text": "Jetzt läuft der Motor los und dreht die Walze.",
+      "view": [
+        0.9,
+        0.5,
+        -1.6
+      ]
+    },
+    {
+      "at": 0.42,
+      "title": "Der Buckel",
+      "text": "Der grüne Buckel hebt den Hebel hoch. Der Weg für den Strom ist frei!",
+      "view": [
+        0.75,
+        0.45,
+        -1.3
+      ]
+    },
+    {
+      "at": 0.68,
+      "title": "Unter dem Gehweg",
+      "text": "Der Strom läuft durch das Kabel zum Mast und hinauf.",
+      "view": [
+        1.3,
+        1,
+        -1.6
+      ]
+    },
+    {
+      "at": 0.86,
+      "title": "In der Lampe",
+      "text": "Der dünne Draht wird heiß und leuchtet.",
+      "view": [
+        1.1,
+        0.3,
+        -0.95
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Grün!",
+      "text": "Der grüne Mann leuchtet. Jetzt dürfen alle hinüber.",
+      "view": [
+        1.9,
+        0.5,
+        -1.5
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "beide zugleich Grün bekommen",
+    "kid": "Eine Scheibe ist verrutscht. Aber der Aufpasser merkt es: Alles blinkt gelb!",
+    "adult": "Die Scheibe für das grüne Männchen sitzt jetzt verdreht auf der Welle. Kurz nach dem Start wären beide Grüns gleichzeitig an. In diesem Moment ziehen beide Magnete, der Balken fällt, und die Ampel schaltet auf gelbes Blinken. Das heißt: Die Ampel gilt nicht mehr, alle müssen selbst aufpassen, und die Schilder regeln die Vorfahrt. Die Figur bleibt stehen. Schließ das Experiment, dann sitzt die Scheibe wieder richtig, und die Ampel beginnt mit Rot für alle."
+  }
+}

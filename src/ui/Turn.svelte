@@ -19,6 +19,8 @@
   };
   function down(event: PointerEvent): void {
     disc.setPointerCapture(event.pointerId);
+    keyed = null;
+    released = false;
     last = angle(event);
     wanted = value;
   }
@@ -37,12 +39,35 @@
   function up(): void {
     oninput(Number.NaN);
   }
+  const STEPS: Record<string, number> = { ArrowRight: 0.05, ArrowLeft: -0.05 };
+  /** Where an arrow key wants it. Once the key is up, it lets go as a finger does, but only when the machine has got there. */
+  let keyed = $state<number | null>(null);
+  let released = $state(false);
   function key(event: KeyboardEvent): void {
-    const step = { ArrowRight: 0.05, ArrowLeft: -0.05 }[event.key];
+    const step = STEPS[event.key];
     if (!step) return;
     event.preventDefault();
-    oninput(value + step);
+    released = false;
+    keyed = value + step;
+    oninput(keyed);
   }
+  function keyUp(event: KeyboardEvent): void {
+    if (STEPS[event.key]) released = true;
+  }
+  function letGo(): void {
+    keyed = null;
+    released = false;
+    up();
+  }
+  $effect(() => {
+    if (released && keyed !== null && Math.abs(value - keyed) < 0.005) letGo();
+  });
+  $effect(() => {
+    if (!released) return;
+    // It may be blocked and never get there.
+    const late = setTimeout(letGo, 8000);
+    return () => clearTimeout(late);
+  });
 </script>
 
 <div class="turn">
@@ -60,6 +85,7 @@
     onpointerup={up}
     onpointercancel={up}
     onkeydown={key}
+    onkeyup={keyUp}
   >
     <div class="hand" style:transform="rotate({value}turn)"><span class="knob"><span style:transform="rotate({-value}turn)"><Icon name={icon} size={34} /></span></span></div>
   </div>

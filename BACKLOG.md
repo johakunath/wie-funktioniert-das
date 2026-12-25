@@ -9,7 +9,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Ampel | Woher weiß die, wann Grün kommt? | Never green for both: one switch asks the other | Press the button for walkers, and the cars get yellow and red | small |
 | Feuerlöscher | Warum schießt das so raus? | Squeezed gas pushes everything out as soon as there is a way | The cartridge opens, the powder is whirled up and flies | small |
 | Achterbahn | Warum fällt der Wagen oben nicht raus? | Height becomes speed, and speed presses you into the seat | Loose teddy in the loop, and what happens when the start is too low | big |
 | Rasenmäher | Wie schneidet der so schnell? | The blade is also a fan: it stands the grass up, cuts it and blows it into the bag | Tall grass becomes a lawn, seen from below | medium |
@@ -229,6 +228,12 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] Turn the arm with the finger when the door is open
 - [ ] The swish of the jets, only after a tap
 - [ ] A lid or a big pot that keeps the water from the plate behind it
+
+**Ampel**
+- [ ] A second light and button on the other side of the road
+- [ ] The ticking for blind people, louder at green, only after a tap
+- [ ] Move the raised parts: longer green for the figure, and see how the cars queue
+- [ ] The small computer of today beside the drum
 
 ## 3. The app
 
