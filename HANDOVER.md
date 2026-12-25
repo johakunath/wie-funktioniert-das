@@ -4,9 +4,9 @@ For the owner and for the next AI session. Plain language, newest state only.
 
 ## Where we are (24 December 2026)
 
-Twenty-five things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
+Twenty-six things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
 Reißverschluss, Aufzug, Automotor, Waschmaschine, Rakete,
-Martinshorn, Staubsauger, Kühlschrank, Pendeluhr, Klavier, Dampflok, Betonmischer, Müllauto, Feuerwehrauto, U-Boot, Rolltreppe, Spieluhr, Schleuse, Windrad, Toaster**.
+Martinshorn, Staubsauger, Kühlschrank, Pendeluhr, Klavier, Dampflok, Betonmischer, Müllauto, Feuerwehrauto, U-Boot, Rolltreppe, Spieluhr, Schleuse, Windrad, Toaster, Nähmaschine**.
 The app runs in the browser, can be installed on the tablet and then works without internet.
 
 The look was chosen from three proposals: a museum model (A), which turns to glass in the middle of the slider (B).
@@ -68,6 +68,8 @@ The look was chosen from three proposals: a museum model (A), which turns to gla
     knob. Slide the wind to a storm: the blades turn edge on and it stops. Cut it open and look at the gears. Then the experiment without magnets.
 29. **Toaster**: switch it on, pull the lever down and wait until the yellow in the glass has reached the top. Cut it open and do it again.
     Try the darkest setting, then "Neues Brot". Pull the lever up early. Then the experiment: the magnet does not let go.
+30. **Nähmaschine**: cut it open and turn the wheel with your finger, slowly, one stitch. Watch the beak of the hook catch the orange loop and lead it
+    round the bobbin. Then let it run and change the length of the stitch. Then the experiment without the lower thread: the layers rise.
 
 To install it: in Chrome open the menu, then "Zum Startbildschirm hinzufügen".
 
@@ -75,7 +77,7 @@ A playtest with the child comes later. The questions for it wait in section 5 of
 
 ## What is certain and what is not
 
-Checked: 504 tests for the mechanics and the rules, 31 tests in a real browser, and pictures of every state.
+Checked: 526 tests for the mechanics and the rules, 32 tests in a real browser, and pictures of every state.
 
 Not checked: **speed, touch, the voice and the horn's sound on the Tab S9**. They are open points for the later playtest.
 The machines are light enough on paper (Bagger: 212,000 triangles, about 300 draw calls).

@@ -9,7 +9,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Nähmaschine | Wie hält der Faden? | A hook leads the upper thread round the lower one | Watch one stitch in slow motion | High |
 | Kaugummiautomat | Warum kommt nur eine Kugel raus? | A wheel with one gap lets one ball through | Put in a coin and turn | Low |
 | Kaffeemaschine | Wie klettert das Wasser hoch? | Steam bubbles push the water up a thin pipe | The filter bubbles and drips | Low |
 | Kran | Warum kippt der nicht um? | A heavy weight on the other side | Lift too much and see it lean | Medium |
@@ -155,6 +154,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] A slice that is too thick and gets stuck
 - [ ] A frozen slice: the ice has to melt first, so it needs longer
 - [ ] The old kind with a strip of two metals that bends, next to it
+
+**Nähmaschine**
+- [ ] Too much and too little tension: loops on the underside, loops on top
+- [ ] Zigzag: the needle bar swings from side to side
+- [ ] Thread the needle yourself, eye by eye
 
 ## 3. The app
 
