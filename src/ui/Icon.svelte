@@ -59,6 +59,7 @@
     snow: '<path d="M21 5v32M7.200 13l27.600 16M34.800 13L7.200 29"/><path d="M16.500 8.500L21 12l4.500-3.500M16.500 33.500L21 30l4.500 3.500M7.500 18.500l5.300-1.900-1-5.500M34.500 23.500l-5.300 1.900 1 5.500M34.500 18.500l-5.300-1.900 1-5.500M7.500 23.500l5.300 1.900-1 5.500"/>',
     lever: '<path d="M14 38V24h12v14M10 38h20"/><path class="fill" d="M14 21c0-4 3-6 6-6l14-9 2 4-11 9c1 1 1 2 1 4z"/><path d="M38 14v14m-3-3l3 3 3-3M35 17l3-3 3 3"/>',
     plate: '<circle cx="21" cy="21" r="15.500"/><circle cx="21" cy="21" r="9"/><circle class="fill" cx="18" cy="19" r="2.800"/><circle class="fill" cx="24.500" cy="23.500" r="2"/><circle class="fill" cx="29" cy="12" r="2.200"/>',
+    cam: '<path d="M21 9a14 14 0 1 0 14 14h-5a9 9 0 0 0-9-9z"/><path class="fill" d="M23 5a18 18 0 0 1 16 16h-9a9 9 0 0 0-7-7z"/><circle class="fill" cx="21" cy="23" r="2.800"/>',
     umbrella: '<path class="fill" d="M5 21a16 14 0 0 1 32 0c-3-3-6-3-8 0-3-3-13-3-16 0-2-3-5-3-8 0z"/><path d="M21 4v30a4 4 0 0 1-8 0"/>',
     crank: '<circle class="fill" cx="10" cy="30" r="5"/><path d="M10 30L26 12h10"/><path d="M28 12h8" stroke-width="6"/>',
     spin: '<circle cx="21" cy="21" r="15"/><path d="M21 12a9 9 0 1 1-8.500 6"/><path class="fill" d="M9 20l3-6 5 4.500z"/>',
