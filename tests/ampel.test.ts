@@ -1,4 +1,8 @@
+import { Mesh, type MeshPhysicalMaterial } from 'three';
 import { describe, expect, it } from 'vitest';
+import { Kit } from '../src/engine/kit';
+import { partOf } from '../src/engine/stage';
+import { create } from '../src/things/ampel/model';
 import * as M from '../src/things/ampel/motion';
 
 const run = (c: M.Crossing, seconds: number, each?: () => void, fps = 60): void => {
@@ -127,5 +131,31 @@ describe('ampel', () => {
       expect(Math.hypot(b.x - a.x, b.z - a.z)).toBeCloseTo(0.01, 3);
       expect(Math.cos(a.way) * (b.x - a.x) + Math.sin(a.way) * (b.z - a.z)).toBeCloseTo(0.01, 3);
     }
+  });
+
+  it('lights up both halves of a glass, also the one that comes off as a lid', () => {
+    const model = create(new Kit());
+    /** Strength of every glass of the car light, by colour. The far and the near half are two materials. */
+    const glasses = (): Map<string, number[]> => {
+      const seen = new Map<string, number[]>();
+      model.root.traverse((o) => {
+        const m = o instanceof Mesh ? (o.material as MeshPhysicalMaterial) : null;
+        if (!m || partOf(o) !== 'autoampel' || m.clearcoat !== 1 || m.emissive.getHex() === 0) return;
+        seen.set(m.color.getHexString(), [...(seen.get(m.color.getHexString()) ?? []), m.emissiveIntensity]);
+      });
+      return seen;
+    };
+    model.setRunning(true);
+    model.input('druecken', 1);
+    const most = new Map<string, number>();
+    for (let i = 0; i < 60 * 24; i++) {
+      model.step(1 / 60);
+      if (i % 20) continue;
+      for (const [colour, [far, near]] of glasses()) {
+        expect(near).toBe(far);
+        most.set(colour, Math.max(most.get(colour) ?? 0, far));
+      }
+    }
+    expect([...most.values()].map((p) => p > 0.9)).toEqual([true, true, true]);
   });
 });

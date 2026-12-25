@@ -112,3 +112,17 @@ test('a slide follows the hand even while the machine is at rest', async ({ page
   await slide.press('ArrowRight');
   await expect(slide).toHaveAttribute('aria-valuenow', String(before + 20));
 });
+
+test('the drum of the Ampel runs on by itself after it was turned with the arrow keys', async ({ page }) => {
+  await open(page, 'Ampel');
+  await page.getByRole('button', { name: 'Anmachen' }).click();
+  type Light = { machine: { model: { value(control: string): number } } };
+  const turned = (): Promise<number> => page.evaluate(() => (window as unknown as Light).machine.model.value('walze'));
+  const before = await turned();
+  await page.getByRole('slider', { name: 'Walze drehen' }).focus();
+  await page.keyboard.press('ArrowRight');
+  await expect.poll(turned, { timeout: 60_000 }).toBeGreaterThan(before + 0.02);
+  await page.getByRole('button', { name: 'Drücken' }).click();
+  // The hand moves it by a twentieth of a turn at most, the motor goes on.
+  await expect.poll(turned, { timeout: 90_000 }).toBeGreaterThan(before + 0.12);
+});
