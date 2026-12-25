@@ -109,14 +109,16 @@ describe('regenschirm', () => {
   });
 
   it('keeps the teddy dry only while the roof is open', () => {
-    const after = (d: number, w: number, wind: number): M.Rain => {
+    const after = (d: number, w: number, wind: number, rate = 60): M.Rain => {
       const all = Array.from({ length: M.RIBS }, () => M.ribAt(d, w));
       const rain = new M.Rain(200);
-      for (let i = 0; i < 60 * 15; i++) rain.step(1 / 60, true, all, wind);
+      for (let i = 0; i < rate * 15; i++) rain.step(1 / rate, true, all, wind);
       return rain;
     };
     const open = after(M.OPEN, 0, 0);
     expect([open.hits, open.wet]).toEqual([0, 0]);
+    // Also on a slow tablet, where a drop falls 8 cm from one picture to the next.
+    for (const rate of [20, 25, 33]) expect(after(M.OPEN, 0, 0, rate).hits).toBe(0);
     expect(open.drops.some((d) => d.state === 'runs')).toBe(true);
     expect(after(M.SHUT, 0, 0).wet).toBeGreaterThan(0.5);
   });

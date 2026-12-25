@@ -385,12 +385,14 @@ export class Rain {
       d.vz -= d.vz * Math.min(1, dt * 3);
       d.vy = Math.max(-FALL, d.vy - 700 * dt);
       const old = roofAt(all, d.x, d.z);
-      const was = old ? d.y - old[0] : 1;
       d.x += d.vx * dt;
       d.y += d.vy * dt;
       d.z += d.vz * dt;
       const roof = roofAt(all, d.x, d.z);
-      if (roof && d.y <= roof[0] && was > -4 && d.vy < 0 && d.y > roof[0] - 6) {
+      // Above the cloth before and below it now: caught, however far a slow device lets it fall in one step.
+      // Where there was open sky before, only a drop close to the cloth counts, or one blown in under the roof would jump up to it.
+      const caught = roof && d.y <= roof[0] && (old && d.y - d.vy * dt >= old[0] ? true : d.y > roof[0] - 4);
+      if (roof && caught && d.vy < 0) {
         Object.assign(d, { state: 'runs', angle: Math.atan2(d.z, d.x), u: roof[1], v: 6, age: 0 });
         this.splash(d.x, roof[0], d.z);
       } else if (Math.hypot(d.x - BEAR.x, d.z - BEAR.z) < BEAR.r && d.y < BEAR.high) {
