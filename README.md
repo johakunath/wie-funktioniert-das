@@ -1,6 +1,6 @@
 # Wie funktioniert das?
 
-Open up real things and see how they work. A tablet app for a curious small child and a parent: a digger, a toilet, a door lock, a torch, a bicycle drive, a zip, a lift, a car engine, a washing machine, a rocket, an emergency horn, a vacuum cleaner, a fridge, a pendulum clock, a piano, a steam engine, a concrete mixer, a dustcart, a fire engine, a submarine, an escalator, a music box, a canal lock, a wind turbine, a toaster, a sewing machine and a gumball machine that can be turned, cut open, turned to glass, pulled apart and worked by hand. It runs in the browser, installs like an app and works offline.
+Open up real things and see how they work. A tablet app for a curious small child and a parent: a digger, a toilet, a door lock, a torch, a bicycle drive, a zip, a lift, a car engine, a washing machine, a rocket, an emergency horn, a vacuum cleaner, a fridge, a pendulum clock, a piano, a steam engine, a concrete mixer, a dustcart, a fire engine, a submarine, an escalator, a music box, a canal lock, a wind turbine, a toaster, a sewing machine, a gumball machine and a cash machine that can be turned, cut open, turned to glass, pulled apart and worked by hand. It runs in the browser, installs like an app and works offline.
 
 **[Open the app](https://johakunath.github.io/wie-funktioniert-das/)** (in German)
 
@@ -28,6 +28,8 @@ Tapping a part speaks its name and one sentence. "Mehr wissen" opens a longer te
 
 - **Digger.** The length of the three hydraulic cylinders decides where the arm is. Oil volume and piston area decide how fast.
 - **Toilet.** Litres in, litres out: the float really closes the valve, and the trap keeps its 50 mm of water.
+- **Cash machine.** Each note runs along one way through all rollers. A feeler measures how thick it is, and the gate turns before the note gets there. No note
+  is ever lost: box, way, pile and bin always add up.
 - **Gumball machine.** Every ball rolls, falls and pushes the others, all 78 of them calculated one by one. Sixty coins gave sixty balls. A finger feels the size
   of the coin: it glides over the right one and drops in when the coin is missing or too small.
 - **Sewing machine.** The hook turns twice for each stitch and catches the loop just when the needle rises. The take-up lever gives and takes exactly the
