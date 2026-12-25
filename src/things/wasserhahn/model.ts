@@ -448,15 +448,19 @@ export function create(kit: Kit): ThingModel {
       return true;
     }
     if (tap.calm) {
-      const rest = tap.chamber !== seen;
+      // The last moment has to be drawn as well: the drop that has just landed is gone.
+      const last = !rested || tap.chamber !== seen;
+      rested = true;
       seen = tap.chamber;
-      if (rest) pour();
-      return rest;
+      if (last) pour();
+      return last;
     }
+    rested = false;
     pour();
     return true;
   }
   let seen = tap.chamber;
+  let rested = false;
   arrange();
 
   // --- the ride ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------

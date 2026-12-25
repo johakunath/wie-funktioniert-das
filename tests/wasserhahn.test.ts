@@ -1,4 +1,6 @@
 import { describe, expect, it } from 'vitest';
+import { Kit } from '../src/engine/kit';
+import { create } from '../src/things/wasserhahn/model';
 import * as M from '../src/things/wasserhahn/motion';
 
 const run = (t: M.Tap, seconds: number, each?: () => void): void => {
@@ -96,5 +98,29 @@ describe('wasserhahn', () => {
     const before = t.drops;
     run(t, 4);
     expect([t.drops, t.calm]).toEqual([before, true]);
+  });
+});
+
+describe('wasserhahn, what is drawn', () => {
+  it('leaves no drop hanging in the air when it comes to rest', () => {
+    // Stop at different moments, so that at least once a drop is on its way.
+    for (let wait = 60; wait < 130; wait += 7) {
+      const model = create(new Kit());
+      const seen = (): string => {
+        const all: string[] = [];
+        model.root.traverse((o) => all.push([o.visible, ...o.position.toArray(), ...o.scale.toArray()].map((v) => (typeof v === 'number' ? v.toFixed(4) : v)).join(' ')));
+        return all.join('\n');
+      };
+      model.setRunning(true);
+      model.setExperiment(true);
+      for (let i = 0; i < 300 + wait; i++) model.step(1 / 60);
+      model.setRunning(false);
+      model.setExperiment(false);
+      for (let i = 0; i < 1200 && model.step(1 / 60); i++);
+      expect(model.step(1 / 60)).toBe(false);
+      const atRest = seen();
+      model.setPhases({ cut: 0, glass: 0, apart: 0 });
+      expect(seen()).toBe(atRest);
+    }
   });
 });
