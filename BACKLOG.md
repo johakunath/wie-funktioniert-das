@@ -10,7 +10,12 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
 | Nähmaschine | Wie hält der Faden? | A hook leads the upper thread round the lower one | Watch one stitch in slow motion | High |
-| Toaster | Warum springt das Brot hoch? | A magnet holds, a spring waits | Toast jumps out | Low |
+| Kaugummiautomat | Warum kommt nur eine Kugel raus? | A wheel with one gap lets one ball through | Put in a coin and turn | Low |
+| Kaffeemaschine | Wie klettert das Wasser hoch? | Steam bubbles push the water up a thin pipe | The filter bubbles and drips | Low |
+| Kran | Warum kippt der nicht um? | A heavy weight on the other side | Lift too much and see it lean | Medium |
+| Kugelschreiber | Wie kommt die Farbe aufs Papier? | A tiny ball rolls and takes the ink along | Click it, and look at the ball up close | Low |
+| Fotoapparat | Wie kommt das Bild da rein? | A lens draws the world upside down | See the picture upside down on the back wall | Medium |
+| Hubschrauber | Wie bleibt der in der Luft stehen? | Turning wings push air down, tilting them steers | Fly it by hand | High |
 
 The owner's list is done. These are suggestions, in the order of building.
 
@@ -145,6 +150,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] A turbine without a gearbox beside it, with a big slow ring of magnets
 - [ ] Evening: the hall gets darker while the lamps shine, so that one sees the village light up better
 - [ ] A soft whoosh of the blades
+
+**Toaster**
+- [ ] A slice that is too thick and gets stuck
+- [ ] A frozen slice: the ice has to melt first, so it needs longer
+- [ ] The old kind with a strip of two metals that bends, next to it
 
 ## 3. The app
 
