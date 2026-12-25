@@ -1,6 +1,6 @@
 import type { P3 } from '../../engine/kit';
 import { clamp } from '../../engine/opening';
-import { Course, Water, WarmFloor } from '../../engine/warmfloor';
+import { Course, Water, WarmFloor, bends } from '../../engine/warmfloor';
 
 /**
  * Gas heating with a warm floor. One unit is one centimetre, the floor of the room is at 18.5.
@@ -21,31 +21,12 @@ for (let i = 0; i <= 200; i++) {
   const a = Math.PI + (i / 200) * COIL.turns * 2 * Math.PI;
   corners.push([COIL.x + COIL.r * Math.cos(a), COIL.low + ((COIL.high - COIL.low) * i) / 200, COIL.z + COIL.r * Math.sin(a)]);
 }
-/** Quarter turns at the corners of a row of points. */
-function rounded(points: P3[], r: number): P3[] {
-  const out: P3[] = [points[0]];
-  for (let i = 1; i < points.length - 1; i++) {
-    const [p, a, b] = [points[i], points[i - 1], points[i + 1]];
-    const to = (q: P3): P3 => {
-      const d = Math.hypot(q[0] - p[0], q[1] - p[1], q[2] - p[2]);
-      const t = Math.min(r, d * 0.5) / d;
-      return [0, 1, 2].map((c) => p[c] + (q[c] - p[c]) * t) as P3;
-    };
-    const [from, end] = [to(a), to(b)];
-    for (let k = 0; k <= 8; k++) {
-      const t = k / 8;
-      out.push([0, 1, 2].map((c) => (1 - t) ** 2 * from[c] + 2 * t * (1 - t) * p[c] + t * t * end[c]) as P3);
-    }
-  }
-  out.push(points[points.length - 1]);
-  return out;
-}
-export const SUPPLY: P3[] = rounded([[93, COIL.high, COIL.z], [101, COIL.high - 1, COIL.z], [101, 90, COIL.z], [101, 76, BAR.z], [101, BAR.supply, BAR.z], [86, BAR.supply, BAR.z], [86, PIPE, BAR.z]], 4);
+export const SUPPLY: P3[] = bends([[93, COIL.high, COIL.z], [101, COIL.high - 1, COIL.z], [101, 90, COIL.z], [101, 76, BAR.z], [101, BAR.supply, BAR.z], [86, BAR.supply, BAR.z], [86, PIPE, BAR.z]], 4);
 const snake: P3[] = [[86, PIPE, BAR.z], [86, PIPE, ROWS[0]]];
 ROWS.forEach((z, i) => snake.push(...((i % 2 ? [[ROW_RIGHT, PIPE, z], [ROW_LEFT, PIPE, z]] : [[i ? ROW_LEFT : 80, PIPE, z], [ROW_RIGHT, PIPE, z]]) as P3[])));
 snake.push([98, PIPE, ROWS[5]], [98, PIPE, BAR.zBack]);
-export const SNAKE: P3[] = rounded(snake, 7.4);
-export const RETURN: P3[] = rounded([[98, PIPE, BAR.zBack], [98, BAR.back, BAR.zBack], [62, BAR.back, BAR.zBack], [62, 84, BAR.zBack], [62, 92, COIL.z], [62, 103, COIL.z], [PUMP[0], 103, COIL.z], [71, 103, COIL.z], [71, COIL.low - 1, COIL.z], [75, COIL.low, COIL.z]], 3.4);
+export const SNAKE: P3[] = bends(snake, 7.4);
+export const RETURN: P3[] = bends([[98, PIPE, BAR.zBack], [98, BAR.back, BAR.zBack], [62, BAR.back, BAR.zBack], [62, 84, BAR.zBack], [62, 92, COIL.z], [62, 103, COIL.z], [PUMP[0], 103, COIL.z], [71, 103, COIL.z], [71, COIL.low - 1, COIL.z], [75, COIL.low, COIL.z]], 3.4);
 export const course = new Course([...corners, ...SUPPLY.slice(1), ...SNAKE.slice(1), ...RETURN.slice(1)]);
 /** Where the parts of the way begin: coil, supply, floor, return, pump. */
 export const PLACE = {
