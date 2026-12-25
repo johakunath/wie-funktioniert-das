@@ -1,0 +1,156 @@
+{
+  "parts": {
+    "kasten": {
+      "name": "Holzkasten",
+      "kid": "Der Kasten zittert mit und macht die Töne laut.",
+      "adult": "Eine Stahlzunge allein ist sehr leise, sie bewegt kaum Luft. Der Kasten hat große Flächen aus dünnem Holz. Über die Grundplatte zittern sie mit und schieben viel mehr Luft an. So arbeitet auch der Körper einer Gitarre."
+    },
+    "deckel": {
+      "name": "Deckel",
+      "kid": "Unter dem Deckel wohnt die Musik.",
+      "adult": "Er hält den Staub fern. Staub und altes Öl sind der häufigste Grund, warum eine alte Spieluhr zu langsam läuft."
+    },
+    "schluessel": {
+      "name": "Schlüssel",
+      "kid": "Dreh ihn, dann bekommt die Feder deine Kraft.",
+      "adult": "Einmal herumdrehen reicht hier für anderthalb Lieder. Hör auf, sobald es schwer geht. Rückwärts drehen lässt er sich nicht, das Sperrrad hält ihn fest."
+    },
+    "sperrrad": {
+      "name": "Sperrrad",
+      "kid": "Es klackert beim Drehen und hält den Schlüssel fest.",
+      "adult": "Die Zähne sind auf einer Seite flach und auf der anderen steil. In die eine Richtung rutscht der kleine Haken darüber, in die andere steht er fest. Sonst würde die Feder den Schlüssel gleich wieder zurückdrehen."
+    },
+    "feder": {
+      "name": "Feder",
+      "kid": "Die Feder ist ein langes Band aus Stahl. Aufgewickelt will sie wieder auseinander.",
+      "adult": "Beim Aufziehen wandern die Windungen von außen nach innen und liegen eng um die Mitte. Das Band wird dabei nicht länger, nur anders verteilt. Beim Spielen gibt es die Kraft langsam wieder her."
+    },
+    "federhaus": {
+      "name": "Federhaus",
+      "kid": "In dieser Dose steckt die Feder. Sie dreht sich und treibt alles an.",
+      "adult": "Innen hängt die Feder am Schlüssel, außen an der Dose. Während die Musik läuft, steht der Schlüssel still und die Dose dreht sich. Ihre 36 Zähne schieben das Rad an der Walze."
+    },
+    "antrieb": {
+      "name": "Räder der Walze",
+      "kid": "Diese Räder drehen sich zusammen mit der Walze.",
+      "adult": "Rechts bekommt die Walze ihre Kraft vom Federhaus. Links gibt das große Zahnrad sie weiter an die kleinen Räder, die das Tempo halten."
+    },
+    "walze": {
+      "name": "Walze",
+      "kid": "Auf der Walze stehen drei Lieder, aus lauter kleinen Stiften.",
+      "adult": "Einmal herum ist ein Lied. Sie kann ein kleines Stück zur Seite rücken, dann kommen andere Stifte unter den Kamm. So passen drei Lieder auf dieselbe Walze. Bei echten Spieldosen geschieht das in der Pause zwischen zwei Liedern."
+    },
+    "stift": {
+      "name": "Stift",
+      "kid": "Jeder Stift ist ein Ton. Die Stifte in Orange spielen gerade das Lied.",
+      "adult": "Wo der Stift quer steht, bestimmt, welche Zunge er trifft, also wie hoch der Ton ist. Wo er rundherum steht, bestimmt, wann der Ton kommt. Auf dieser Walze sind es 157 Stifte. Die Farbe gibt es nur hier, echte Stifte sind alle gleich."
+    },
+    "kamm": {
+      "name": "Kamm",
+      "kid": "Der Kamm hat 18 Zungen. Jede singt ihren eigenen Ton.",
+      "adult": "Er ist aus einem Stück Stahl gesägt und fest angeschraubt. Töne, die schnell hintereinander kommen, gibt es doppelt. Sonst würde der nächste Stift die Zunge berühren, während sie noch klingt."
+    },
+    "zunge": {
+      "name": "Zunge",
+      "kid": "Tipp sie an, dann singt sie! Lange Zungen klingen tief, kurze klingen hoch.",
+      "adult": "Eine doppelt so lange Zunge klingt schon zwei Oktaven tiefer. Die drei tiefsten müssten für den Kasten zu lang sein. Darum hängt unter ihnen ein Tropfen Blei, der sie langsamer zittern lässt."
+    },
+    "getriebe": {
+      "name": "Kleine Räder",
+      "kid": "Diese Räder drehen sich viel schneller als die Walze.",
+      "adult": "Das große Zahnrad der Walze hat 54 Zähne, das kleine hier nur neun. Es dreht sich also sechsmal so schnell. Auf derselben Achse sitzt das Rad, das die Schnecke antreibt."
+    },
+    "schnecke": {
+      "name": "Schnecke",
+      "kid": "Die Schnecke ist wie eine Schraube. Sie saust ganz schnell herum.",
+      "adult": "Rückt das Rad um einen einzigen Zahn weiter, dreht sich die Schnecke einmal ganz herum. Insgesamt dreht sie sich 192 Mal, während die Walze einmal herumgeht."
+    },
+    "windfluegel": {
+      "name": "Windflügel",
+      "kid": "Der Flügel bremst mit Luft. So läuft die Musik nicht zu schnell.",
+      "adult": "Je schneller er sich dreht, desto stärker hält ihn die Luft auf: doppelt so schnell heißt viermal so viel Widerstand. Dadurch stellt sich von allein ein gleichmäßiges Tempo ein, obwohl die Feder nicht immer gleich stark ist."
+    },
+    "grundplatte": {
+      "name": "Grundplatte",
+      "kid": "Auf dieser Platte ist alles festgeschraubt.",
+      "adult": "Sie hält alle Achsen an ihrem Platz und gibt das Zittern des Kamms an den Holzkasten weiter. Hält man das Werk ohne Kasten in der Hand, ist es viel leiser."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Am Schlüssel",
+      "text": "Eine Hand dreht den Schlüssel. Ich bin ihre Kraft und reise mit.",
+      "view": [
+        -0.6,
+        0.9,
+        -3.0
+      ]
+    },
+    {
+      "at": 0.2,
+      "title": "In der Feder",
+      "text": "Hier ist die Feder ganz eng gewickelt. Sie will wieder auseinander!",
+      "view": [
+        -0.3,
+        0.5,
+        -2.2
+      ]
+    },
+    {
+      "at": 0.4,
+      "title": "Zur Walze",
+      "text": "Die Feder dreht die Dose, und die Dose dreht die Walze.",
+      "view": [
+        -0.9,
+        1.3,
+        -2.0
+      ]
+    },
+    {
+      "at": 0.55,
+      "title": "Auf dem Stift",
+      "text": "Jetzt sitze ich auf einem Stift. Gleich kommt eine Zunge!",
+      "view": [
+        0.5,
+        1.2,
+        -1.6
+      ]
+    },
+    {
+      "at": 0.78,
+      "title": "Pling!",
+      "text": "Der Stift hebt die Zunge hoch und lässt sie los. Pling!",
+      "view": [
+        0.6,
+        0.7,
+        -1.3
+      ]
+    },
+    {
+      "at": 0.9,
+      "title": "In den Kasten",
+      "text": "Die Zunge zittert, und der Kasten zittert mit. So hört man sie gut.",
+      "view": [
+        0.4,
+        1.1,
+        -2.2
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Ins Ohr",
+      "text": "Die Luft trägt das Zittern bis in dein Ohr. Das ist der Ton.",
+      "view": [
+        0.4,
+        0.7,
+        -3.0
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "der Windflügel fehlt",
+    "kid": "Dann saust die Walze los, und das Lied ist in ein paar Sekunden vorbei.",
+    "adult": "Der Flügel ist die Bremse. Ohne ihn hält nur noch die Reibung in den Lagern dagegen, und das ist wenig. Die Töne bleiben dabei gleich hoch, denn die Höhe hängt nur von der Zunge ab, nicht vom Tempo. Bei echten Spieldosen ist das gefährlich: Die Stifte schlagen so schnell zu, dass sie sich verbiegen und Zungen abbrechen. Darum nie am Flügel basteln, solange die Feder gespannt ist."
+  }
+}

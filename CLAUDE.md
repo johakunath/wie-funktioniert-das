@@ -101,7 +101,7 @@ The engine must never import from `src/things/`, and things never import from ea
   the sky is. The Rakete is the only one so far.
 - **Sound.** A thing that can be heard returns `sound()`: tones with their pitch and strength. It must be silent until somebody
   taps a control, stop by itself, and stay silent on the ride. The mute button on the shelf covers it. So far: Martinshorn, Pendeluhr (`knock`: something hard that is hit),
-  Klavier (`strings`: struck strings with dampers).
+  Klavier (`strings`: struck strings with dampers), Spieluhr (`tongues`: plucked steel; `musical: true`, so "Anmachen" alone lets it be heard).
 - **Rows of equal parts** (keys, hammers) are one `InstancedMesh` each, added after `bake()`. `tap(part, object, index)` says which one was touched.
 - **Round parts that turn** and stay cut open: `palette.wedge(material, { angle, turn })`. `turn` is the part's own angle, so the gap keeps facing
   the viewer (Betonmischer).

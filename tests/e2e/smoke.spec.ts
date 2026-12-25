@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 
-const THINGS = ['Bagger', 'Klospülung', 'Türschloss', 'Taschenlampe', 'Fahrradgang', 'Reißverschluss', 'Aufzug', 'Automotor', 'Waschmaschine', 'Rakete', 'Martinshorn', 'Staubsauger', 'Kühlschrank', 'Pendeluhr', 'Klavier', 'Dampflok', 'Betonmischer', 'Müllauto', 'Feuerwehrauto', 'U-Boot', 'Rolltreppe'];
+const THINGS = ['Bagger', 'Klospülung', 'Türschloss', 'Taschenlampe', 'Fahrradgang', 'Reißverschluss', 'Aufzug', 'Automotor', 'Waschmaschine', 'Rakete', 'Martinshorn', 'Staubsauger', 'Kühlschrank', 'Pendeluhr', 'Klavier', 'Dampflok', 'Betonmischer', 'Müllauto', 'Feuerwehrauto', 'U-Boot', 'Rolltreppe', 'Spieluhr'];
 
 function listen(page: Page): string[] {
   const errors: string[] = [];
@@ -80,4 +80,23 @@ test('the Martinshorn is silent until somebody taps, and falls silent again', as
   await page.getByRole('button', { name: 'Ta', exact: true }).click();
   expect(await awake()).toBe(true);
   await expect.poll(power, { timeout: 20_000 }).toBe(0);
+});
+
+test('the Spieluhr plays as soon as it is switched on, and falls silent again', async ({ page }) => {
+  await open(page, 'Spieluhr');
+  type Box = { machine: { speaker: { ear: AnalyserNode | null }; model: { sound(): { tongues: { count: number }[] } } } };
+  const notes = (): Promise<number> => page.evaluate(() => (window as unknown as Box).machine.model.sound().tongues.reduce((n, t) => n + t.count, 0));
+  const awake = (): Promise<boolean> => page.evaluate(() => (window as unknown as Box).machine.speaker.ear !== null);
+  expect(await awake()).toBe(false);
+  await page.getByRole('button', { name: 'Anmachen' }).click();
+  expect(await awake()).toBe(true);
+  await expect.poll(notes, { timeout: 30_000 }).toBeGreaterThan(2);
+  await page.getByRole('button', { name: 'Anmachen' }).click();
+  const loud = (): Promise<number> => page.evaluate(() => {
+    const ear = (window as unknown as Box).machine.speaker.ear!;
+    const wave = new Float32Array(ear.fftSize);
+    ear.getFloatTimeDomainData(wave);
+    return Math.max(...wave.map(Math.abs));
+  });
+  await expect.poll(loud, { timeout: 20_000 }).toBeLessThan(0.001);
 });

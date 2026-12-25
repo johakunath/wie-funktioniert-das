@@ -102,6 +102,7 @@
 
   function setRunning(on: boolean): void {
     running = on;
+    if (on && model?.musical) speaker.wake();
     model?.setRunning(on);
     stage?.touchModel();
   }

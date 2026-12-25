@@ -12,7 +12,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 | Nähmaschine | Wie hält der Faden? | A hook leads the upper thread round the lower one | Watch one stitch in slow motion | High |
 | Toaster | Warum springt das Brot hoch? | A magnet holds, a spring waits | Toast jumps out | Low |
 | Windrad | Wie macht Wind Strom? | Wind turns magnets, magnets move the current | Turn the head into the wind, lamps light up | Medium |
-| Spieluhr | Woher weiß die das Lied? | Every pin on the drum is one note | Set your own pins and hear them | Medium |
 | Schleuse | Wie fährt ein Schiff den Berg hoch? | Water finds its level, without any motor | Go up with the boat | Medium |
 
 The owner's list is done. These are suggestions, in the order of building.
@@ -133,6 +132,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] Second experiment: the comb is missing, a scarf gets pulled in
 - [ ] The emergency stop button, with the brake that grips
 - [ ] The drive of the handrail
+
+**Spieluhr**
+- [ ] Set your own pins and hear them (needs a new way of touching: show a picture first)
+- [ ] A small figure on the lid that turns with the drum
+- [ ] The song changes in the pause, with the little lever that pushes the drum
 
 ## 3. The app
 
