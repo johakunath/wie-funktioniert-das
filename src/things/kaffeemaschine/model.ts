@@ -355,7 +355,7 @@ export function create(kit: Kit): ThingModel {
     return mesh;
   };
   const column = row(new CylinderGeometry(BORE - 0.015, BORE - 0.015, 1, 14), stream, COUNT);
-  const steam = row(new CylinderGeometry(BORE - 0.05, BORE - 0.05, 1, 10), vapour, COUNT);
+  const steam = row(new CylinderGeometry(BORE - 0.03, BORE - 0.03, 1, 14, 1, true), vapour, COUNT);
   steam.renderOrder = 3;
   column.setColorAt(0, new Color());
   const BUBBLES = 46;
@@ -401,7 +401,7 @@ export function create(kit: Kit): ThingModel {
       column.setMatrixAt(i, long > 0.01 ? matrix.compose(at, turn, size.set(1, long * 1.12, 1)) : matrix.makeScale(0, 0, 0));
       column.setColorAt(i, tint.lerpColors(COLD, WARM, warmth(now, a)));
       const gap = now.plug && now.push && a >= now.low - 0.2 && b <= now.plug[0] + 0.2;
-      steam.setMatrixAt(i, gap ? matrix.compose(p, turn, size.set(1, PITCH * 1.05, 1)) : matrix.makeScale(0, 0, 0));
+      steam.setMatrixAt(i, gap ? matrix.compose(p, turn, size.set(1, PITCH, 1)) : matrix.makeScale(0, 0, 0));
     });
     column.instanceMatrix.needsUpdate = steam.instanceMatrix.needsUpdate = column.instanceColor!.needsUpdate = true;
 
