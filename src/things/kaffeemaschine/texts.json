@@ -1,0 +1,231 @@
+{
+ "parts": {
+  "arbeitsplatte": {
+   "name": "Arbeitsplatte",
+   "kid": "Auf der Arbeitsplatte steht die Kaffeemaschine.",
+   "adult": "Hier stehen Kaffeemaschine und Wasserkrug. Im Betrieb wird die Maschine heiß, und das Kabel führt Strom. Deshalb gehört sie nach hinten an die Wand, wo kein Kind am Kabel ziehen kann."
+  },
+  "gehaeuse": {
+   "name": "Gehäuse",
+   "kid": "Das Gehäuse hält alles zusammen.",
+   "adult": "Rechts steht der Wassertank, unten sitzt die Heizung, oben hängt der Filter. Eine Pumpe mit Motor suchst du vergeblich: Das Wasser wird allein von Dampfblasen nach oben gebracht. Darum ist die Maschine so einfach gebaut und hält oft viele Jahre."
+  },
+  "deckel": {
+   "name": "Deckel",
+   "kid": "Den Deckel klappst du auf. Dann kommt frisches Wasser hinein.",
+   "adult": "Unter dem Deckel liegt der Tank. Er muss nicht dicht schließen, denn im Tank herrscht kein Druck. Es muss sogar Luft hinein, sonst könnte das Wasser unten nicht herauslaufen."
+  },
+  "tank": {
+   "name": "Wassertank",
+   "kid": "Im Tank wartet das kalte Wasser.",
+   "adult": "Der Tank liegt höher als das Heizrohr. Das Wasser läuft deshalb von selbst nach unten, bis es im Steigrohr genauso hoch steht wie im Tank. Weiter kommt es ohne Hilfe nicht: Bis zum Filter fehlen noch mehr als zehn Zentimeter. Hier passen drei Tassen hinein, in eine echte Maschine oft acht bis zwölf."
+  },
+  "wasser": {
+   "name": "Wasser",
+   "kid": "Das ist das Wasser. Unten ist es kalt, oben kommt es heiß an.",
+   "adult": "Blau bedeutet hier kalt, hell bedeutet heiß. Echtes Wasser ändert seine Farbe natürlich nicht. Um einen Liter von 20 auf 95 Grad zu bringen, braucht es rund 0,09 Kilowattstunden Strom."
+  },
+  "fenster": {
+   "name": "Fenster",
+   "kid": "Durch das Fenster siehst du, wie viel Wasser noch da ist.",
+   "adult": "Die Striche zeigen, wie viele Tassen es werden. In der Kanne kommt immer etwas weniger an, als du einfüllst: Das Kaffeepulver saugt sich voll und behält ungefähr das Doppelte seines Gewichts an Wasser."
+  },
+  "ventil": {
+   "name": "Ventil",
+   "kid": "Durch das Ventil kann Wasser nur nach unten laufen, nie zurück.",
+   "adult": "Das Rückschlagventil lässt Wasser aus dem Tank ins Heizrohr. Drückt von unten der Dampf, macht es zu. So bleibt dem heißen Wasser nur der Weg nach oben zum Filter. Verkalkt das Ventil, wird die Maschine langsam und laut. In vielen Maschinen sitzt es im Schlauch und ist kleiner als hier."
+  },
+  "kugel": {
+   "name": "Kugel",
+   "kid": "Die Kugel ist die Tür. Drückt der Dampf, macht sie zu.",
+   "adult": "Läuft Wasser aus dem Tank, liegt die Kugel unten auf ihren Stegen und lässt es vorbei. Kommt der Druck von unten, presst er sie gegen die enge Öffnung. Niemand muss sie steuern. Solche Rückschlagventile sitzen auch in Fahrradschläuchen und in deinem Herzen, dort sind es Klappen."
+  },
+  "schlauch": {
+   "name": "Schlauch",
+   "kid": "Der Schlauch bringt das kalte Wasser zur Heizung.",
+   "adult": "Die Schläuche sind aus Silikon. Das wird auch bei 100 Grad nicht hart und gibt keinen Geschmack ab. Metallklammern halten sie auf dem Heizrohr fest."
+  },
+  "heizrohr": {
+   "name": "Heizrohr",
+   "kid": "In diesem Rohr wird das Wasser heiß. Dann blubbert es.",
+   "adult": "Das Rohr ist aus Aluminium und wie ein Hufeisen gebogen. Es hat zwei Kanäle nebeneinander: In einem fließt das Wasser, im anderen steckt der Heizdraht. Das Rohr wird etwa 130 Grad heiß. An der Wand entstehen Dampfblasen, und die wachsen zu einer großen zusammen."
+  },
+  "heizdraht": {
+   "name": "Heizdraht",
+   "kid": "Der Draht wird heiß, wenn Strom hindurchfließt.",
+   "adult": "Der Draht aus Eisen, Chrom und Aluminium steckt in weißem Pulver. Das Pulver leitet Wärme, aber keinen Strom. So bleibt das Rohr außen ungefährlich. Die Maschine nimmt rund 1000 Watt auf. Wie hell der Draht im Inneren leuchtet, ist hier übertrieben."
+  },
+  "warmhalteplatte": {
+   "name": "Warmhalteplatte",
+   "kid": "Die Platte hält den Kaffee warm.",
+   "adult": "Die Platte liegt direkt auf dem Heizrohr. Ein und dieselbe Heizung kocht also erst das Wasser und hält danach die Kanne warm. Die Platte wird ungefähr 100 Grad heiß, auch noch einige Zeit nach dem Ausschalten. Nach langer Zeit auf der Platte schmeckt Kaffee bitter."
+  },
+  "thermostat": {
+   "name": "Temperaturschalter",
+   "kid": "Wird es zu heiß, macht er klick und schaltet die Heizung aus.",
+   "adult": "Solange Wasser im Rohr ist, kühlt es das Rohr. Ist der Tank leer, wird das Rohr schnell heißer. Der Temperaturschalter merkt das und unterbricht den Strom, bis es wieder kühler ist. So hält er danach auch die Platte warm. Bei welcher Temperatur er schaltet, ist hier geschätzt."
+  },
+  "sicherung": {
+   "name": "Sicherung",
+   "kid": "Die Sicherung passt auf, falls der Temperaturschalter kaputt ist.",
+   "adult": "Klebt der Temperaturschalter fest, würde das Rohr immer heißer. Bei etwa 200 Grad schmilzt die Sicherung und trennt den Strom für immer. Danach heizt die Maschine nicht mehr. Das ist gewollt, denn sonst könnte sie brennen."
+  },
+  "schalter": {
+   "name": "Schalter",
+   "kid": "Mit dem Schalter geht die Maschine an. Dann leuchtet er.",
+   "adult": "Der Schalter gibt den Strom für die Heizung frei. Die Lampe darin zeigt, dass die Maschine an ist. Neue Maschinen mit Glaskanne schalten sich nach einiger Zeit selbst ab, das spart Strom."
+  },
+  "steckdose": {
+   "name": "Steckdose",
+   "kid": "Aus der Steckdose kommt der Strom.",
+   "adult": "Die Maschine braucht rund 1000 Watt, so viel wie ein Toaster. Beide zusammen an einer Mehrfachsteckdose sind meist noch in Ordnung. Kommt ein Wasserkocher dazu, kann die Sicherung im Haus auslösen."
+  },
+  "kabel": {
+   "name": "Kabel",
+   "kid": "Durch das Kabel fließt der Strom in die Maschine.",
+   "adult": "Der Strom geht der Reihe nach durch Schalter, Sicherung, Temperaturschalter und Heizdraht und dann zurück. Fehlt nur eine Stelle, ist der Kreis offen und nichts wird warm. Der grüngelbe Schutzleiter ist hier nicht gezeichnet."
+  },
+  "steigrohr": {
+   "name": "Steigrohr",
+   "kid": "Hier schieben die Blasen das heiße Wasser nach oben.",
+   "adult": "Dampf braucht mehr als tausendmal so viel Platz wie das Wasser, aus dem er entsteht. Eine Blase füllt das enge Rohr ganz aus und schiebt das Wasser vor sich her wie ein Kolben. Oben kommt es darum in Schüben an. Danach läuft kaltes Wasser nach, und alles beginnt von vorn."
+  },
+  "brause": {
+   "name": "Brause",
+   "kid": "Aus der Brause regnet heißes Wasser auf das Kaffeepulver.",
+   "adult": "Die Brause verteilt das Wasser, damit das ganze Pulver nass wird. Am Filter sollte es etwa 92 bis 96 Grad heiß sein. Einfache Maschinen schaffen oft weniger. Ist es zu kalt, schmeckt der Kaffee dünn, ist es zu heiß, wird er bitter."
+  },
+  "filterhalter": {
+   "name": "Filterhalter",
+   "kid": "Der Filterhalter trägt die Papiertüte mit dem Kaffee.",
+   "adult": "Der Halter lässt sich herausziehen, damit du die Tüte wechseln kannst. Unten hat er nur ein kleines Loch. Dort staut sich das Wasser ein wenig und bleibt lange genug beim Pulver."
+  },
+  "filtertuete": {
+   "name": "Filtertüte",
+   "kid": "Das Papier lässt Kaffee durch. Das Pulver bleibt drin.",
+   "adult": "Zwischen den Papierfasern sind winzige Lücken. Wasser und gelöster Kaffee passen hindurch, die Körner nicht. Den Papierfilter hat 1908 Melitta Bentz aus Dresden erfunden, mit Löschpapier aus einem Schulheft."
+  },
+  "kaffeepulver": {
+   "name": "Kaffeepulver",
+   "kid": "Das Wasser holt Farbe und Geschmack aus dem Pulver.",
+   "adult": "Kaffeebohnen werden geröstet und gemahlen. Klein gemahlen gibt das Pulver seinen Geschmack schneller ab. Etwa ein Fünftel seines Gewichts löst sich im Wasser, der Rest bleibt als Kaffeesatz im Filter. Darum wird der Kaffee dünn, wenn du dasselbe Pulver zweimal nimmst. Probier es hier aus."
+  },
+  "tropfstopp": {
+   "name": "Tropfstopp",
+   "kid": "Nimmst du die Kanne weg, macht der Tropfstopp zu.",
+   "adult": "Der Deckel der Kanne drückt den Stift nach oben, und der Weg ist frei. Ohne Kanne fällt der Stift herunter und schließt das Loch. Das Wasser sammelt sich dann im Filter. Bleibt die Kanne bei voller Maschine zu lange weg, läuft der Filter über. Hier passt alles hinein."
+  },
+  "kanne": {
+   "name": "Kanne",
+   "kid": "In die Glaskanne tropft der fertige Kaffee.",
+   "adult": "Die Kanne ist aus dünnem Glas, das Hitze gut aushält. Ihr Deckel hat in der Mitte ein Loch, durch das der Kaffee läuft. Und er drückt den Tropfstopp auf. Darum muss der Deckel auf der Kanne bleiben."
+  },
+  "kaffee": {
+   "name": "Kaffee",
+   "kid": "Das ist der Kaffee. Er ist sehr heiß.",
+   "adult": "Der erste Kaffee aus dem Filter ist der stärkste, danach wird er immer dünner. Erst in der Kanne mischt sich alles. Normaler Filterkaffee besteht zu fast 99 Prozent aus Wasser. Kaffee ist nichts für Kinder, und an heißem Kaffee verbrühen sich viele kleine Kinder. Stell Tassen nie an den Rand."
+  },
+  "krug": {
+   "name": "Wasserkrug",
+   "kid": "Mit dem Krug füllst du frisches Wasser nach.",
+   "adult": "Drück auf \"Wasser\", dann gießt der Krug den Tank voll. Er selbst wird hier nie leer. Kaltes, frisches Wasser ist am besten. In Gegenden mit hartem Wasser setzt sich Kalk im Heizrohr ab, darum muss die Maschine ab und zu entkalkt werden."
+  }
+ },
+ "stations": [
+  {
+   "at": 0,
+   "title": "Wassertank",
+   "text": "Ich bin ein Tropfen Wasser. Hier ist es noch kalt.",
+   "view": [
+    -1.0,
+    0.9,
+    -2.6
+   ]
+  },
+  {
+   "at": 0.12,
+   "title": "Ventil",
+   "text": "An der Kugel vorbei geht es nach unten. Zurück kann ich nicht.",
+   "view": [
+    -0.5,
+    0.4,
+    -1.2
+   ]
+  },
+  {
+   "at": 0.27,
+   "title": "Heizrohr",
+   "text": "Jetzt wird es heiß. Neben mir glüht der Heizdraht.",
+   "view": [
+    -0.6,
+    1.1,
+    -1.3
+   ]
+  },
+  {
+   "at": 0.42,
+   "title": "Dampfblase",
+   "text": "Hinter mir wird Wasser zu Dampf. Die Blase wächst und schiebt mich an.",
+   "view": [
+    -0.3,
+    0.8,
+    -1.3
+   ]
+  },
+  {
+   "at": 0.51,
+   "title": "Steigrohr",
+   "text": "Hui, nach oben! Die Blase schiebt mich durch das enge Rohr.",
+   "view": [
+    -0.5,
+    0.3,
+    -1.8
+   ]
+  },
+  {
+   "at": 0.62,
+   "title": "Brause",
+   "text": "Oben angekommen! Die Brause lässt mich auf den Kaffee regnen.",
+   "view": [
+    -0.7,
+    0.6,
+    -2.0
+   ]
+  },
+  {
+   "at": 0.74,
+   "title": "Kaffeepulver",
+   "text": "Im Pulver werde ich braun. Der Geschmack kommt mit mir mit.",
+   "view": [
+    -0.5,
+    0.8,
+    -1.9
+   ]
+  },
+  {
+   "at": 0.87,
+   "title": "Tropfstopp",
+   "text": "Die Kanne steht unten, also ist der Weg offen.",
+   "view": [
+    -0.4,
+    0.2,
+    -1.5
+   ]
+  },
+  {
+   "at": 1,
+   "title": "Kanne",
+   "text": "Platsch! Jetzt bin ich Kaffee.",
+   "view": [
+    -0.8,
+    0.9,
+    -2.6
+   ]
+  }
+ ],
+ "experiment": {
+  "question": "die Kugel im Ventil fehlt",
+  "kid": "Die Kugel ist weg. Mach die Maschine an und schau in den Tank!",
+  "adult": "Der Dampf nimmt immer den leichtesten Weg. Ohne die Kugel ist das der Weg zurück in den Tank, denn dort muss er das Wasser nicht so hoch heben. Es blubbert im Tank, das Wasser darin wird langsam warm, aber oben kommt nichts an. Die Kugel hat selbst keine Kraft. Sie sorgt nur dafür, dass die Kraft in die richtige Richtung wirkt."
+ }
+}

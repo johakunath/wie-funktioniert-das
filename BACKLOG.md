@@ -10,7 +10,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
 | Flugzeugturbine | Wie schiebt die das Flugzeug? | Suck in, squeeze, burn, blow out. The big fan does most of the pushing | Full thrust | High |
-| Kaffeemaschine | Wie klettert das Wasser hoch? | Steam bubbles push the water up a thin pipe | The filter bubbles and drips | Low |
 | Kran | Warum kippt der nicht um? | A heavy weight on the other side | Lift too much and see it lean | Medium |
 | Kugelschreiber | Wie kommt die Farbe aufs Papier? | A tiny ball rolls and takes the ink along | Click it, and look at the ball up close | Low |
 | Fotoapparat | Wie kommt das Bild da rein? | A lens draws the world upside down | See the picture upside down on the back wall | Medium |
@@ -183,6 +182,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] A stop where people get on and off, with the bell before it leaves
 - [ ] Hum of the motor that rises with the speed
 - [ ] A second tram that uses the current the first one gives back
+
+**Kaffeemaschine**
+- [ ] A cup that is filled from the jug
+- [ ] Lime in the pipe: the machine gets slow and loud, vinegar makes it quick again
+- [ ] Bubbling that can be heard with every burst
 
 ## 3. The app
 

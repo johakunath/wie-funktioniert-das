@@ -39,6 +39,8 @@
     tram: '<path d="M9 15h24v16H9zM9 23h24M21 15l-5-4 5-5M13 6h16"/><circle class="fill" cx="15" cy="34" r="2.500"/><circle class="fill" cx="27" cy="34" r="2.500"/>',
     panto: '<path d="M6 7h30M12 13h18M21 13L10 23l11 11M13 36h16"/>',
     bell: '<path d="M9 30h24c-3-3-4-6-4-11 0-6-3-9-8-9s-8 3-8 9c0 5-1 8-4 11z"/><path d="M21 6v4"/><circle class="fill" cx="21" cy="34" r="2.500"/>',
+    jug: '<path d="M8 9h20l-2 5 2 5v15H8V19l2-5z"/><path class="fill" d="M8 23h20v11H8z"/><path d="M28 17h4a4 4 0 0 1 4 4v4a4 4 0 0 1-4 4h-4"/>',
+    scoop: '<path class="fill" d="M5 17h22v5a10 10 0 0 1-10 10h-2A10 10 0 0 1 5 22z"/><path stroke-width="3.200" d="M27 19l11-6"/><path d="M9 17c2-6 12-6 14 0M6 37h20"/>',
     snow: '<path d="M21 5v32M7.200 13l27.600 16M34.800 13L7.200 29"/><path d="M16.500 8.500L21 12l4.500-3.500M16.500 33.500L21 30l4.500 3.500M7.500 18.500l5.300-1.900-1-5.500M34.500 23.500l-5.300 1.900 1 5.500M34.500 18.500l-5.300-1.900 1-5.500M7.500 23.500l5.300 1.900-1 5.500"/>',
     crank: '<circle class="fill" cx="10" cy="30" r="5"/><path d="M10 30L26 12h10"/><path d="M28 12h8" stroke-width="6"/>',
     spin: '<circle cx="21" cy="21" r="15"/><path d="M21 12a9 9 0 1 1-8.500 6"/><path class="fill" d="M9 20l3-6 5 4.500z"/>',
