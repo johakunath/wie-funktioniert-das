@@ -169,7 +169,7 @@ export function create(kit: Kit): ThingModel {
   kit.box([1.5, 0.45, 0.5], orange, sled, [ROD + 1.7, 1.6, -0.5], 0.08);
   kit.box([0.6, 0.8, 1.5], orange, sled, [ROD + 2.15, 1.6, -1.45], 0.1);
   const plate = kit.piece('anker', [0, 6.6, -6]);
-  kit.box([1.3, 0.4, 2.4], steelDark, plate, [ROD, 3.6, -1.2], 0.05);
+  kit.box([1.3, 0.26, 1.6], steelDark, plate, [ROD, 3.6, -0.7], 0.05);
   kit.box([2.6, 0.4, 2.2], steel, plate, [ROD, 3.6, NEAR], 0.06);
   const lever = kit.piece('hebel', [-6, 5.6, -1]);
   kit.box([HOOK - RIGHT + 1.2, 0.5, 0.5], steel, lever, [(HOOK + RIGHT - 1.2) / 2, 0.5, 0], 0.06);
