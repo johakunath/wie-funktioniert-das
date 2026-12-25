@@ -19,6 +19,7 @@
   };
   function down(event: PointerEvent): void {
     disc.setPointerCapture(event.pointerId);
+    clearTimeout(release);
     last = angle(event);
     wanted = value;
   }
@@ -37,12 +38,22 @@
   function up(): void {
     oninput(Number.NaN);
   }
+  const STEPS: Record<string, number> = { ArrowRight: 0.05, ArrowLeft: -0.05 };
+  let release: ReturnType<typeof setTimeout> | undefined;
   function key(event: KeyboardEvent): void {
-    const step = { ArrowRight: 0.05, ArrowLeft: -0.05 }[event.key];
+    const step = STEPS[event.key];
     if (!step) return;
     event.preventDefault();
+    clearTimeout(release);
     oninput(value + step);
   }
+  /** Lets go as a finger does, but only after the machine had time for the step. */
+  function keyUp(event: KeyboardEvent): void {
+    if (!STEPS[event.key]) return;
+    clearTimeout(release);
+    release = setTimeout(up, 400);
+  }
+  $effect(() => () => clearTimeout(release));
 </script>
 
 <div class="turn">
@@ -60,6 +71,7 @@
     onpointerup={up}
     onpointercancel={up}
     onkeydown={key}
+    onkeyup={keyUp}
   >
     <div class="hand" style:transform="rotate({value}turn)"><span class="knob"><span style:transform="rotate({-value}turn)"><Icon name={icon} size={34} /></span></span></div>
   </div>

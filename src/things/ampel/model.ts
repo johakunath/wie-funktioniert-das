@@ -307,6 +307,14 @@ export function create(kit: Kit): ThingModel {
   }
   for (const l of LAMPS.slice(0, 3)) bulb(lamps, l, ROOM[l], -0.6);
   kit.lid(headNear, [22, 0, 0]);
+  // The lid has copied its materials: the near half of every glass has to light up as well.
+  const nearLenses = LAMPS.map((l) => {
+    const found = new Set<MeshPhysicalMaterial>();
+    headNear.traverse((o) => {
+      if (o instanceof Mesh && (o.material as MeshPhysicalMaterial).color.equals(lenses[l].color)) found.add(o.material as MeshPhysicalMaterial);
+    });
+    return [...found];
+  });
   const arm = piece('mast', [0, 0, 22]);
   for (const y of [HEAD.y - 24, HEAD.y + 24]) kit.box([3, 2, 13], pole, arm, [MAST.x, y, -1], 0.3);
   kit.box([10, 2, 3], pole, arm, [MAST.x + 6, SMALL.y - 14, MAST.z], 0.3);
@@ -440,6 +448,8 @@ export function create(kit: Kit): ThingModel {
 
   function shine(): void {
     const dim = phases.apart > 0.5 ? 0.6 : 1;
+    // The copies in the lid know only the lamps for cars.
+    LAMPS.slice(0, 3).forEach((l, i) => nearLenses[i].forEach((m) => void (m.emissiveIntensity = 0.95 * state.light[l])));
     for (const l of LAMPS) {
       const p = state.light[l];
       lenses[l].emissiveIntensity = 0.95 * p;
