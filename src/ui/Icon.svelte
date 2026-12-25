@@ -72,6 +72,9 @@
     hydrant: '<path class="fill" d="M14 15a7 7 0 0 1 14 0v21H14z"/><path d="M10 37h22M9 20v7M33 20v7M9 23.500h24M21 4v4"/>',
     whistle: '<path class="fill" d="M16 14h10v22H16zM14 38h14v3H14z"/><path d="M18 9h6M30 16l6-4M30 21h7M12 16l-6-4M12 21H5"/>',
     stage: '<path d="M16 18v-6c0-4 2.500-7 5-9 2.500 2 5 5 5 9v6z"/><path class="fill" d="M16 25h10v9l2.500 4h-15l2.500-4z"/><path d="M33 23v10M30 30l3 3.500 3-3.500"/>',
+    handwheel: '<circle cx="21" cy="21" r="14" stroke-width="3.4"/><circle class="fill" cx="21" cy="21" r="3.4"/><path d="M21 17.6V7M24 23l9 5.4M18 23l-9 5.4"/>',
+    needle: '<path stroke-width="3" d="M27 5v27l-1.5 5-1.5-5V5z"/><path d="M25.500 29.500c-5 0-6 5-11 3.500S9 25 15 21s4-9-3-12"/>',
+    stitches: '<path d="M5 14h32M5 28h32" class="soft"/><path stroke-width="3.600" d="M6 21h6M18 21h6M30 21h6"/>',
     turn: '<path stroke-width="3" d="M34 14a15 15 0 1 0 2 9"/><path stroke-width="3" d="M36 6v9h-9"/>',
   };
   export type IconName = keyof typeof ICONS;

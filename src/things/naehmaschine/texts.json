@@ -1,0 +1,206 @@
+{
+  "parts": {
+    "gehaeuse": {
+      "name": "Gehäuse",
+      "kid": "Das Gehäuse hält alles fest und deckt die Räder zu.",
+      "adult": "Der Arm steht frei über dem Tisch, damit viel Stoff darunter Platz hat. Innen laufen oben und unten je eine Welle, die ein Riemen verbindet. Nur deshalb wissen Nadel und Greifer immer genau, wo der andere gerade ist."
+    },
+    "brett": {
+      "name": "Holzbrett",
+      "kid": "Auf dem Brett steht die Maschine ganz ruhig.",
+      "adult": "Früher war die Maschine oft fest in einen Tisch eingebaut. Ein schwerer Boden schluckt das Rütteln, das die auf und ab gehende Nadel macht. Unsere Maschine zeigt ihr Inneres, darum sitzen die Lager hier direkt auf dem Brett."
+    },
+    "knopf": {
+      "name": "Stichlänge",
+      "kid": "Hier stellst du ein, ob die Stiche kurz oder lang werden.",
+      "adult": "Der Knopf ändert, wie weit die Zähnchen den Stoff bei jedem Stich schieben. Kurze Stiche halten fester, lange lassen sich leichter wieder auftrennen. In echt sind sie etwa ein bis fünf Millimeter lang, hier sind sie stark vergrößert."
+    },
+    "stichplatte": {
+      "name": "Stichplatte",
+      "kid": "Durch das kleine Loch taucht die Nadel nach unten.",
+      "adult": "Die glatte Platte stützt den Stoff rund um das Nadelloch. Durch zwei Schlitze greifen die Zähnchen von unten an den Stoff. Wäre das Loch zu groß, würde die Nadel dünnen Stoff mit hineinziehen."
+    },
+    "welle": {
+      "name": "Hauptwelle",
+      "kid": "Die lange Stange dreht vorne und hinten alles zugleich.",
+      "adult": "An der Hauptwelle hängt die ganze Maschine: Kurbel, Fadenhebel, Riemen und Handrad. Eine Umdrehung ist genau ein Stich. Haushaltsmaschinen schaffen mehrere Hundert Stiche in der Minute, Maschinen in Fabriken mehrere Tausend."
+    },
+    "kurbel": {
+      "name": "Kurbel und Stange",
+      "kid": "Die Kurbel dreht sich, und die Stange macht daraus Auf und Ab.",
+      "adult": "Das ist die gleiche Idee wie bei Kolben und Kurbelwelle im Automotor, nur umgekehrt. Der Zapfen sitzt außerhalb der Mitte und nimmt die Stange im Kreis mit. Das dicke Ende der Kurbel ist ein Gegengewicht, damit die Maschine nicht so rüttelt."
+    },
+    "kurve": {
+      "name": "Kurvenscheibe",
+      "kid": "In dieser krummen Rille läuft der Fadenhebel.",
+      "adult": "Die Rille ist wie eine gespeicherte Bewegung: Ihre Form sagt dem Fadenhebel in jedem Augenblick, wo er sein soll. Sie ist hier aus dem Fadenbedarf berechnet. Viele Maschinen lösen dieselbe Aufgabe mit einem Gelenk aus mehreren Stangen."
+    },
+    "riemen": {
+      "name": "Riemen",
+      "kid": "Der Riemen trägt das Drehen von oben nach unten.",
+      "adult": "Der lange Zahnriemen hat Zähne und kann nicht rutschen. Das muss so sein, denn der Greifer darf die Nadel nie verfehlen und auch nie treffen. Der kleine Riemen hinten kommt vom Motor."
+    },
+    "handrad": {
+      "name": "Handrad",
+      "kid": "Mit dem Handrad nähst du einen Stich ganz langsam.",
+      "adult": "Das Handrad sitzt direkt auf der Hauptwelle. Damit setzt man die Nadel genau an die richtige Stelle oder dreht sie heraus, wenn etwas klemmt. Man dreht es immer so, dass die Oberseite auf einen zukommt."
+    },
+    "nadelstange": {
+      "name": "Nadelstange",
+      "kid": "Die Stange trägt die Nadel hinunter und wieder hinauf.",
+      "adult": "Zwei Buchsen führen die Stange, darum kann sie nur auf und ab. Unten klemmt eine kleine Schraube die Nadel fest. So lässt sich eine stumpfe oder verbogene Nadel schnell wechseln."
+    },
+    "nadel": {
+      "name": "Nadel",
+      "kid": "Diese Nadel hat ihr Loch ganz unten an der Spitze.",
+      "adult": "Bei einer Nähnadel für die Hand sitzt das Öhr am anderen Ende. Hier muss der Faden vorne sein, damit er mit der Spitze unter den Stoff kommt. Die Nadel selbst geht nie ganz hindurch, sie bringt nur eine Schlinge nach unten."
+    },
+    "fadenhebel": {
+      "name": "Fadenhebel",
+      "kid": "Der Fadenhebel gibt Faden her und zieht ihn wieder stramm.",
+      "adult": "Der Greifer braucht für einen Augenblick viel Faden, um ihn um die Spule zu legen. Der Hebel sinkt dann und lässt ihn frei. Danach schnellt er hoch, zieht die Schlinge in den Stoff und holt ein kleines Stück neuen Faden von der Rolle."
+    },
+    "fuss": {
+      "name": "Nähfuß",
+      "kid": "Der Nähfuß drückt den Stoff sanft nach unten.",
+      "adult": "Eine Feder drückt den Fuß auf den Stoff, sonst würde die Nadel ihn beim Hochgehen mitnehmen. Außerdem greifen die Zähnchen nur, wenn von oben etwas gegenhält. Vorne ist der Fuß geschlitzt, damit man die Nadel sieht."
+    },
+    "spannung": {
+      "name": "Fadenspannung",
+      "kid": "Zwei Scheibchen halten den Faden fest, damit er nicht schlabbert.",
+      "adult": "Eine Feder drückt zwei Scheiben zusammen, und der Faden läuft gebremst dazwischen durch. Ist sie richtig eingestellt, treffen sich beide Fäden genau in der Mitte des Stoffs. Zieht der obere Faden zu stark, sieht man unten liegende Schlingen auf der Oberseite, und umgekehrt."
+    },
+    "garnrolle": {
+      "name": "Garnrolle",
+      "kid": "Hier wohnt der lange orange Faden.",
+      "adult": "Von der Rolle läuft der Oberfaden durch mehrere Ösen bis zur Nadel. Für jeden Stich braucht er nur wenig neues Garn, etwas mehr als der Stich lang ist. Trotzdem wandert jedes Stückchen Faden viele Male durch das Nadelöhr hin und her, bevor es im Stoff bleibt."
+    },
+    "zahnraeder": {
+      "name": "Zahnräder",
+      "kid": "Das kleine Rad dreht sich doppelt so schnell wie das große.",
+      "adult": "Das große Rad hat 40 Zähne, das kleine 20. Darum dreht sich der Greifer bei jedem Stich zweimal: einmal holt er die Schlinge, einmal läuft er leer. In der leeren Runde hat der Fadenhebel Zeit, den Stich festzuziehen."
+    },
+    "transport": {
+      "name": "Zähnchen",
+      "kid": "Die Zähnchen schieben den Stoff ein kleines Stück weiter.",
+      "adult": "Sie kommen durch die Platte hoch, schieben, tauchen ab und kehren unten zurück. Das geschieht nur, solange die Nadel aus dem Stoff ist. Wie weit sie schieben, bestimmt die Stichlänge."
+    },
+    "greifer": {
+      "name": "Greifer",
+      "kid": "Der Greifer fängt den Faden mit seiner Spitze.",
+      "adult": "Wenn die Nadel ein kleines Stück hochgeht, wölbt sich der Faden neben ihr zu einer Schlinge. Genau dann kommt die Spitze vorbei und fährt hinein. In echt ist die Nadel dabei nur rund zwei Millimeter gestiegen, darum muss alles sehr genau eingestellt sein."
+    },
+    "spule": {
+      "name": "Spule",
+      "kid": "Auf der Spule wartet der grüne Faden von unten.",
+      "adult": "Die Spule liegt lose in ihrer Kapsel, und die Kapsel wird von einem Finger festgehalten. Nur so kann die Schlinge rundherum gleiten, vorne und hinten vorbei. Der Finger hat etwas Spiel, damit der Faden zwischen ihm und der Kapsel durchpasst."
+    },
+    "unterfaden": {
+      "name": "Unterfaden",
+      "kid": "Der grüne Faden hält den orangen Faden fest.",
+      "adult": "Eine Naht wie diese braucht immer zwei Fäden. Der Unterfaden liegt unter dem Stoff und wird bei jedem Stich vom Oberfaden umschlungen. Geht er zur Neige, näht die Maschine ohne Warnung weiter, aber nichts hält."
+    },
+    "motor": {
+      "name": "Motor",
+      "kid": "Der Motor dreht, damit du es nicht tun musst.",
+      "adult": "Der Motor treibt über einen kleinen Riemen die Hauptwelle an. Er dreht sich schneller als sie und muss dafür weniger stark sein. Ältere Maschinen hatten statt des Motors ein Pedal, das man mit den Füßen wippte."
+    },
+    "stoff": {
+      "name": "Stoff",
+      "kid": "Zwei Lagen Stoff sollen fest zusammenhalten.",
+      "adult": "Rechts liegen die beiden Lagen noch lose übereinander, links hält sie die Naht. Der Schnitt vor der Naht zeigt, wie sich die Fäden im Inneren des Stoffs treffen. Stoff, Faden und Stiche sind hier viel dicker als in echt."
+    },
+    "oberfaden": {
+      "name": "Oberfaden",
+      "kid": "Der orange Faden kommt von oben durch das Nadelöhr.",
+      "adult": "Man nennt diese Naht Doppelsteppstich, weil sie von oben und unten gleich aussieht. Der Oberfaden geht dabei nie mit seinem Ende durch den Stoff, er wird nur als Schlinge durchgesteckt. Das war der entscheidende Einfall: Kein Fadenende muss den ganzen Weg mitmachen, wie beim Nähen von Hand."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Garnrolle",
+      "text": "Du bist ein Stück vom orangen Faden. Die Reise geht zur Nadel.",
+      "view": [
+        -2.2,
+        0.9,
+        -2.2
+      ]
+    },
+    {
+      "at": 0.2704,
+      "title": "Fadenspannung",
+      "text": "Zwei Scheibchen bremsen dich. So bleibt der Faden stramm.",
+      "view": [
+        -1.5,
+        0.4,
+        -1.7
+      ]
+    },
+    {
+      "at": 0.3151,
+      "title": "Fadenhebel",
+      "text": "Oben hältst du dich am Hebel fest. Gleich zieht er dich hoch.",
+      "view": [
+        -1.7,
+        0.4,
+        -2.1
+      ]
+    },
+    {
+      "at": 0.44,
+      "title": "Nadelöhr",
+      "text": "Du schlüpfst in das Loch der Nadel. Jetzt geht es durch den Stoff!",
+      "view": [
+        -1.2,
+        0.35,
+        -1.7
+      ]
+    },
+    {
+      "at": 0.54,
+      "title": "Greifer",
+      "text": "Schnapp! Die Spitze vom Greifer hat deine Schlinge erwischt.",
+      "view": [
+        -1.1,
+        0.1,
+        -1.7
+      ]
+    },
+    {
+      "at": 0.62,
+      "title": "Um die Spule",
+      "text": "Er zieht dich um die ganze Spule mit dem grünen Faden herum.",
+      "view": [
+        -1.1,
+        0.2,
+        -1.9
+      ]
+    },
+    {
+      "at": 0.84,
+      "title": "Festgezogen",
+      "text": "Der Hebel zieht. Der grüne Faden hält dich mitten im Stoff fest.",
+      "view": [
+        -1.2,
+        0.5,
+        -1.7
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Naht",
+      "text": "Du bist jetzt ein Stich. Die Zähnchen schieben dich mit dem Stoff weiter.",
+      "view": [
+        -1.5,
+        1,
+        -2.2
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "der Faden unten fehlt",
+    "kid": "Die Spule ist leer. Der orange Faden findet unten nichts zum Festhalten. Schau auf den Stoff!",
+    "adult": "Die Nadel sticht wie immer, der Greifer fängt die Schlinge und führt sie um die Spule. Aber dort ist kein grüner Faden, den sie umschlingen könnte. Der Fadenhebel zieht sie deshalb einfach wieder nach oben heraus. Der orange Faden liegt lose auf dem Stoff, und die beiden Lagen gehen auseinander. In echt merkt man das oft erst nach einem ganzen Stück Naht."
+  }
+}
