@@ -15,7 +15,7 @@ const BAR = { r: 1.1, y: -1.75, long: 12.4 };
 const GRIP = 1.42;
 const FLOOR = -5.2;
 /** Where the bell goes when all is pulled apart: aside, so that it does not hide the rest. */
-const LIFTED: P3 = [-6.4, 1.5, 1.2];
+const LIFTED: P3 = [-6.4, 2.0, 1.2];
 
 /** A bicycle bell on its handlebar. Centimetres; the middle of the bell stands at 0. */
 export function create(kit: Kit): ThingModel {
@@ -57,31 +57,31 @@ export function create(kit: Kit): ThingModel {
   }
   kit.box([11.6, 0.4, 4.6], wood, stand, [0.1, FLOOR + 0.2, 0], 0.1);
 
-  const bar = piece('lenker', [0, -1.1, 0]);
+  const bar = piece('lenker');
   const pipe = (r: number, wall: number, a: number, b: number): P2[] => [[a, r - wall], [a, r], [b, r], [b, r - wall]];
   kit.turned('x', [[-BAR.long / 2, 0.92], [-BAR.long / 2, BAR.r], [BAR.long / 2, BAR.r], [BAR.long / 2, 0.92], [-BAR.long / 2, 0.92]], tube, bar, [0, BAR.y, 0], 48);
-  const grip = piece('griff', [0.9, -1.1, 0]);
+  const grip = piece('griff', [0.9, 0, 0]);
   const ribs: [number, number][] = [[3.3, BAR.r + 0.01], [3.3, 1.75], [3.5, 1.82], [3.62, 1.75], [3.66, GRIP]];
   for (let x = 3.8; x < 5.9; x += 0.3) ribs.push([x, GRIP], [x + 0.05, GRIP - 0.06], [x + 0.13, GRIP - 0.06], [x + 0.18, GRIP]);
   ribs.push([6.22, GRIP - 0.03], [6.3, 1.2], [6.3, 0]);
   kit.turned('x', ribs, rubber, grip, [0, BAR.y, 0], 48);
 
-  const clamp1 = piece('schelle', [0, -0.55, 0]);
+  const clamp1 = piece('schelle');
   kit.turned('x', [...pipe(1.36, 0.25, -0.55, 0.55), [-0.55, 1.11]], steelDark, clamp1, [0, BAR.y, 0], 48);
   kit.box([1.1, 0.5, 1.1], steelDark, clamp1, [0, -0.3, 0], 0.08);
   for (const z of [-1.62, -1.44]) kit.box([0.9, 0.62, 0.13], steelDark, clamp1, [0, BAR.y, z], 0.03);
   kit.bar('z', 0.17, 0.12, chrome, clamp1, [0, BAR.y, -1.74], 6);
 
   // --- base plate, post, spring --------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  const base = piece('platte', [0, 0.1, 0]);
+  const base = piece('platte', [0, 1, 0]);
   kit.turned('y', [[0, 0], [0, 2.52], [0.05, 2.6], [0.24, 2.6], [0.24, 2.5], [0.12, 2.46], [0.12, 0]], plate, base, [0, 0, 0], 72);
   kit.bar('y', 0.15, 0.7, steel, base, at(AXLE, 0.45), 20);
   kit.bar('y', 0.17, 0.5, steel, base, at(PIVOT, 0.33), 20);
-  const post = piece('achse', [0, 0.1, 0]);
+  const post = piece('achse', [0, 1, 0]);
   kit.turned('y', [[0.1, 0], [0.1, 0.36], [0.24, 0.3], [0.24, 0.15], [Y.top + 0.42, 0.15], [Y.top + 0.46, 0.11], [Y.top + 0.46, 0]], steel, post, [0, 0, 0], 28);
   kit.turned('y', [[1.62, 0.15], [1.62, 0.34], [1.68, 0.36], [Y.top - 0.02, 0.36], [Y.top - 0.02, 0.15]], steelDark, post, [0, 0, 0], 6);
 
-  const spring = piece('feder', [0, 0.75, 0]);
+  const spring = piece('feder', [0, 1.7, 0]);
   const coil: Vector3[] = [];
   const out = HANDLE.a + 100 * DEG;
   coil.push(new Vector3(...at([PIVOT[0] - 0.95, PIVOT[1] + 0.42], 0.6)));
@@ -93,7 +93,7 @@ export function create(kit: Kit): ThingModel {
   kit.bar('y', 0.06, 0.52, steel, base, at([PIVOT[0] - 0.95, PIVOT[1] + 0.36], 0.38), 14);
 
   // --- lever: thumb piece, arc of teeth ----------------------------------------------------------------------------------------------------------------------------------------------------------------
-  const lever = piece('hebel', [0, 0.3, -0.9]);
+  const lever = piece('hebel', [0, 1.1, -0.9]);
   const polar = (r: number, a: number): Corner => [r * Math.cos(a), r * Math.sin(a)];
   const wide = (from: number, to: number, half: number, half2: number, a: number): Corner[] => {
     const [c, s] = [Math.cos(a), Math.sin(a)];
@@ -107,21 +107,21 @@ export function create(kit: Kit): ThingModel {
   pad.rotation.y = HANDLE.a;
   kit.box([1.25, 0.62, 0.36], orange, pad, [0.1, 0, 0], 0.15);
   for (let i = 0; i < 5; i++) kit.box([0.07, 0.5, 0.42], orange, pad, [-0.26 + i * 0.18, 0, 0], 0.03);
-  const arc = piece('zahnbogen', [0, 0.3, -0.9]);
+  const arc = piece('zahnbogen', [0, 1.1, -0.9]);
   const teeth = toothed(TEETH.sector, radius(TEETH.sector), TALL, SECTOR.from, SECTOR.to);
   const middle = (SECTOR.from + SECTOR.to) / 2;
   const window1: Corner[] = [polar(0.95, middle + 0.1), polar(1.95, SECTOR.from + 0.13), polar(2.02, middle), polar(1.95, SECTOR.to - 0.13)].map(([x, y]): Corner => [x, y, 0.06]);
   flat([...teeth, polar(0.36, SECTOR.to + 0.5), polar(0.36, SECTOR.from - 0.5)], [window1], 0.13, steel, arc, Y.lever);
 
   // --- big wheel with a small one, and the striking arm on another small one ------------------------------------------------------------------------------------------------------------------------------
-  const big = piece('rad', [0, 1.35, 0]);
+  const big = piece('rad', [0, 2.1, 0]);
   const rBig = radius(TEETH.big);
   flat(toothed(TEETH.big, rBig, TALL), [circle(0.16, 24), ...[0, 1, 2, 3].map((i) => circle(0.25, 24, [0.66 * Math.cos((i * Math.PI) / 2), 0.66 * Math.sin((i * Math.PI) / 2)]))], 0.12, brass, big, Y.big);
-  const small = piece('ritzel', [0, 1.35, 0]);
+  const small = piece('ritzel', [0, 2.1, 0]);
   flat(toothed(TEETH.first, radius(TEETH.first), TALL), [circle(0.155, 20)], 0.36, copper, small, Y.lever + 0.09);
-  const last = piece('ritzel', [0, 2.35, 0]);
+  const last = piece('ritzel', [0, 3.1, 0]);
   flat(toothed(TEETH.last, radius(TEETH.last), TALL), [circle(0.16, 20)], 0.3, copper, last, Y.big + 0.03);
-  const arm = piece('arm', [0, 2.35, 0]);
+  const arm = piece('arm', [0, 3.1, 0]);
   kit.turned('y', [[0.86, 0.16], [0.86, 0.26], [1.12, 0.26], [1.12, 0.42], [1.36, 0.42], [1.4, 0.38], [1.4, 0.16]], steelDark, arm, [0, 0, 0], 28);
   flat([[-RING.at - 0.2, -0.14, 0.1], [-0.5, -0.24, 0.3], [0.5, -0.24, 0.3], [RING.at + 0.2, -0.14, 0.1], [RING.at + 0.2, 0.14, 0.1], [0.5, 0.24, 0.3], [-0.5, 0.24, 0.3], [-RING.at - 0.2, 0.14, 0.1]], [circle(0.16, 20)], 0.09, steelDark, arm, Y.arm);
   for (const s of [-1, 1]) {
@@ -129,7 +129,7 @@ export function create(kit: Kit): ThingModel {
     kit.turned('y', [[0, 0], [0, 0.3], [0.05, 0.3], [0.09, 0.2], [0.09, 0]], steel, arm, [s * RING.at, Y.arm + 0.27, 0], 24);
   }
   const rings = [0, 1].map(() => {
-    const g = piece('scheibe', [0, 3.0, 0]);
+    const g = piece('scheibe', [0, 3.7, 0]);
     kit.turned('y', [[-0.07, RING.hole], [-0.07, RING.r - 0.03], [-0.04, RING.r], [0.04, RING.r], [0.07, RING.r - 0.03], [0.07, RING.hole], [-0.07, RING.hole]], copper, g, [0, 0, 0], 40);
     return g;
   });
@@ -288,8 +288,8 @@ export function create(kit: Kit): ThingModel {
       size: [S(15.5), S(11)],
       cutZoom: -0.36,
       cutShift: [S(0.4), S(1.8), S(-0.6)],
-      apartZoom: 0.12,
-      apartShift: [S(-2.4), S(1.6), 0],
+      apartZoom: 0.15,
+      apartShift: [S(-2.4), S(2), 0],
     },
     footprint: [S(7), S(3.4)],
     setPhases(next: Phases) {
