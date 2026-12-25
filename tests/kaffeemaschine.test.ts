@@ -119,7 +119,8 @@ describe('Kaffeemaschine', () => {
     const machine = create(new Kit());
     machine.setRunning(true);
     const wait = (s: number): void => {
-      for (let i = 0; i < s * 60; i++) machine.step(DT);
+      // Eight minutes in all: thirty pictures a second are enough.
+      for (let i = 0; i < s * 30; i++) machine.step(1 / 30);
     };
     for (let i = 0; i < 4; i++) {
       wait(95);
