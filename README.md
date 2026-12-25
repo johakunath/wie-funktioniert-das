@@ -1,6 +1,6 @@
 # Wie funktioniert das?
 
-Open up real things and see how they work. A tablet app for a curious small child and a parent: a digger, a toilet, a door lock, a torch, a bicycle drive, a zip, a lift, a car engine, a washing machine, a rocket, an emergency horn, a vacuum cleaner, a fridge, a pendulum clock, a piano, a steam engine, a concrete mixer, a dustcart, a fire engine, a submarine, an escalator, a music box, a canal lock, a wind turbine, a toaster, a sewing machine, a gumball machine, a cash machine, a gas heating, a heat pump, a tram and a coffee machine that can be turned, cut open, turned to glass, pulled apart and worked by hand. It runs in the browser, installs like an app and works offline.
+Open up real things and see how they work. A tablet app for a curious small child and a parent: a digger, a toilet, a door lock, a torch, a bicycle drive, a zip, a lift, a car engine, a washing machine, a rocket, an emergency horn, a vacuum cleaner, a fridge, a pendulum clock, a piano, a steam engine, a concrete mixer, a dustcart, a fire engine, a submarine, an escalator, a music box, a canal lock, a wind turbine, a toaster, a sewing machine, a gumball machine, a cash machine, a gas heating, a heat pump, a tram, a coffee machine and a jet engine that can be turned, cut open, turned to glass, pulled apart and worked by hand. It runs in the browser, installs like an app and works offline.
 
 **[Open the app](https://johakunath.github.io/wie-funktioniert-das/)** (in German)
 
@@ -28,6 +28,8 @@ Tapping a part speaks its name and one sentence. "Mehr wissen" opens a longer te
 
 - **Digger.** The length of the three hydraulic cylinders decides where the arm is. Oil volume and piston area decide how fast.
 - **Toilet.** Litres in, litres out: the float really closes the valve, and the trap keeps its 50 mm of water.
+- **Jet engine.** Thrust is the air every second times its speed: 100 kilonewtons, four fifths of it from the big wheel. Two shafts, one inside the other, turn at
+  their real ratio. The starter, the fire and the turbine share the work as in a real start, and a spring with a dial shows the push.
 - **Coffee machine.** There is no pump. The water stands as high in the pipe as in the tank, then a steam bubble pushes it up, because a ball shuts the way back.
   Size and rhythm of the bursts follow from 1000 watts and the heat the water needs. Not a drop gets lost between tank and jug.
 - **Tram.** The current goes in one closed way: wire, pantograph, motor, wheel, rail and back. Open it anywhere and nothing moves. When the motor brakes,
