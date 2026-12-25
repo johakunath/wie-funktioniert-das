@@ -104,8 +104,9 @@ export class Stage {
   private anchor: { mesh: Object3D; point: Vector3 } | null = null;
   private flight: Flight | null = null;
   private following: { offset: Vector3; fresh: boolean } | null = null;
-  /** What the camera and the light have already followed of a thing that flies. */
+  /** What the camera and the light have already followed of a thing that flies or drives. */
   private rise = 0;
+  private along = 0;
   private margins: Margins = { top: 0, right: 0, bottom: 0, left: 0 };
   private dirty = true;
   private frame = 0;
@@ -261,16 +262,23 @@ export class Stage {
     this.contact.material.opacity = (0.3 * (1 - 0.8 * phases.apart) * (1 - 0.4 * d)) / (1 + 4 * rise);
   }
 
-  /** Go along with a thing that leaves the floor. */
+  /** Go along with a thing that leaves the floor or drives away. */
   private travel(): void {
-    const rise = this.model?.around?.().rise ?? 0;
+    const { rise = 0, along = 0 } = this.model?.around?.() ?? {};
     const by = rise - this.rise;
+    const aside = along - this.along;
     this.rise = rise;
-    if (!by) return;
+    this.along = along;
+    if (!by && !aside) return;
+    // Driving, a thing stays on its ground, and the light over it stays too.
     this.key.position.y += by;
     this.key.target.position.y += by;
     if (this.following) return;
-    for (const v of [this.camera.position, this.controls.target, this.flight?.from, this.flight?.to, this.flight?.fromTarget, this.flight?.toTarget]) if (v) v.y += by;
+    for (const v of [this.camera.position, this.controls.target, this.flight?.from, this.flight?.to, this.flight?.fromTarget, this.flight?.toTarget])
+      if (v) {
+        v.x += aside;
+        v.y += by;
+      }
   }
 
   setMargins(margins: Margins): void {
@@ -302,7 +310,7 @@ export class Stage {
     // On a narrow phone a wide thing needs more room than usual, pulled apart even more.
     this.controls.maxDistance = Math.min(80, Math.max(30, distance * (1 + home.apartZoom)));
     const direction = new Vector3(...home.direction).normalize();
-    const target = new Vector3(home.target[0], home.target[1] + this.rise, home.target[2]).add(framing(home, this.phases).shift);
+    const target = new Vector3(home.target[0] + this.along, home.target[1] + this.rise, home.target[2]).add(framing(home, this.phases).shift);
     const position = target.clone().addScaledVector(direction, distance);
     // Shift the picture so the machine sits in the middle of the free part.
     const perPixel = (2 * half * distance) / h;
