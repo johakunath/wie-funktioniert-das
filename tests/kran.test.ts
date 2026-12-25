@@ -48,6 +48,37 @@ describe('Kran', () => {
     expect(c.limited).toBe(false);
   });
 
+  it('never lifts more than its limit, and never drags a load over the ground', () => {
+    for (const plan of [[1, 1, 2, 2], [1, 0, 2, 1], [0, 1, 1, 2]]) {
+      const c = Object.assign(new M.Crane(), { on: true });
+      let old = c.trolley.at;
+      const watch = (): void => {
+        if (c.lifted > 0) expect(M.loadOf(c.packs) * c.trolley.at).toBeLessThan(M.LIMIT + 0.1);
+        if (c.hook.at < 0.2) expect(Math.abs(c.trolley.at - old)).toBeLessThan(0.02);
+        old = c.trolley.at;
+      };
+      run(c, 10, watch);
+      for (const packs of plan) {
+        c.out = 1;
+        c.up = packs / 2;
+        run(c, 25, watch);
+        c.next();
+        run(c, 25, watch);
+      }
+      expect(c.packs).toBe(c.wanted);
+    }
+  });
+
+  it('brings the trolley in for a second pack, also when it is switched off', () => {
+    const c = new M.Crane();
+    c.next();
+    run(c, 30);
+    expect(c.packs).toBe(2);
+    expect(c.trolley.at).toBeCloseTo(M.reach(2), 1);
+    expect(c.hook.at).toBe(0);
+    expect(c.calm).toBe(true);
+  });
+
   it('keeps the hook at the same height while the trolley moves', () => {
     const c = working();
     const h = c.hook.at;

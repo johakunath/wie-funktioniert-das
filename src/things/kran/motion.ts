@@ -54,6 +54,8 @@ export const low = (r: number): number => -sunk(0, r, TILT_MAX);
 /** Everything runs three times as fast as on a building site. */
 export const FAST = 3;
 const SPEED = { hook: 0.5, trolley: 0.7, slew: 0.085 };
+/** So high a load hangs at least while it is moved. */
+const LOW = 0.35;
 const START = { hook: 0.6, trolley: 0.35, slew: 0.04 };
 /** The mast really bends by a few centimetres. Here it is shown about eight times as much. */
 export const LEAN = 0.016;
@@ -129,10 +131,22 @@ export class Crane {
     const still = [this.hook, this.trolley, this.slew].every((d) => d.v === 0) && this.turn === 0;
     return still && this.packs === this.wanted && !this.rolling && this.swing[0] === 0 && this.swing[1] === 0 && this.lean === this.leaning() && this.fall === 0 && this.weight === (this.without ? 0 : 1) && this.hook.at === this.goal;
   }
+  /** As far out as the load allows, and the one that is about to come. */
+  private get most(): number {
+    return reach(Math.max(this.packs, this.wanted));
+  }
+  /** Where the trolley should be now. For a heavier load it comes in before the load is changed. */
+  private get place(): number {
+    if (this.packs !== this.wanted) return Math.min(this.trolley.at, this.most);
+    return this.on ? Math.min(this.wish.trolley, this.most) : this.trolley.at;
+  }
   private get goal(): number {
     // The load stands on the ground while the counterweight is hung back.
-    if (this.packs !== this.wanted || (!this.without && this.weight < 1)) return 0;
-    const free = this.wish.hook;
+    if (!this.without && this.weight < 1) return 0;
+    // Nothing is dragged over the ground: to go sideways the load has to hang.
+    const travels = Math.abs(this.place - this.trolley.at) > 0.01 || (this.on && this.turn !== 0);
+    if (this.packs !== this.wanted) return Math.abs(this.place - this.trolley.at) > 0.01 ? LOW : 0;
+    const free = travels ? Math.max(LOW, this.wish.hook) : this.wish.hook;
     return this.without ? Math.min(free, low(this.trolley.at)) : free;
   }
 
@@ -152,16 +166,15 @@ export class Crane {
     if (this.weight !== off && (this.without || this.tilt === 0)) this.weight = this.weight + clamp(off - this.weight, -dt / 5, dt / 5);
 
     const loading = this.packs !== this.wanted;
-    if (loading && this.hook.at === 0) {
+    if (loading && this.hook.at === 0 && this.trolley.v === 0 && this.trolley.at <= this.most + 0.01) {
       this.rolling = Math.min(1, this.rolling + dt / 5);
       if (this.rolling === 1) [this.packs, this.rolling] = [this.wanted, 0];
     }
     const before = [this.trolley.v, this.slew.v];
     // First off the ground, then sideways.
-    const held = loading || (this.packs > 0 && this.wish.hook > 0 && this.hook.at < 0.3 && this.on);
-    const most = this.lifted > 0 || this.packs === 0 ? reach(this.packs) : FAR;
-    drive(this.trolley, held ? this.trolley.at : Math.min(this.wish.trolley, most), SPEED.trolley, START.trolley, dt);
-    const slew = held ? 0 : this.turn * SPEED.slew;
+    const held = this.hook.at < LOW - 0.05;
+    drive(this.trolley, held ? this.trolley.at : this.place, SPEED.trolley, START.trolley, dt);
+    const slew = held || loading ? 0 : this.turn * SPEED.slew;
     this.slew.v += clamp(slew - this.slew.v, -START.slew * dt, START.slew * dt);
     this.slew.at += this.slew.v * dt;
     drive(this.hook, this.goal, SPEED.hook, START.hook, dt);
