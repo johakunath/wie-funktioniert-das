@@ -15,6 +15,8 @@ const url = 'http://localhost:4199/';
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 const TABLET = { width: 1280, height: 800 };
 const PHONE = { width: 390, height: 844 };
+/** Things that only show at work what they are for: control, value, seconds before the shelf picture. */
+const AT_WORK = { heizung: ['waerme', 0.8, 50] };
 
 async function open(id, viewport, scale = 1) {
   const page = await browser.newPage({ viewport, deviceScaleFactor: scale, locale: 'de-DE' });
@@ -44,9 +46,11 @@ if (first === '--thumbs') {
   await page.close();
   for (const id of ids) {
     const p = await open(id, { width: 900, height: 700 });
-    const png = await p.evaluate(async () => {
-      const { stage, open } = window.machine;
+    const png = await p.evaluate(async (work) => {
+      const { stage, open, model } = window.machine;
       open(0.29);
+      if (work) model.input(work[0], work[1]);
+      for (let i = 0; work && i < work[2] * 60; i++) model.step(1 / 60);
       // Step back from a small inside, the shelf shows the whole thing.
       const home = window.machine.model.home;
       const close = 1 + (home.cutZoom ?? 0);
@@ -58,7 +62,7 @@ if (first === '--thumbs') {
         controls.update();
       }
       return stage.portrait();
-    });
+    }, AT_WORK[id]);
     const buffer = Buffer.from(png.split(',')[1], 'base64');
     await writeFile(`public/things/${id}.webp`, await sharp(buffer).trim({ threshold: 2 }).resize({ width: 760, height: 620, fit: 'inside' }).webp({ quality: 86, alphaQuality: 90 }).toBuffer());
     console.log(`public/things/${id}.webp`);

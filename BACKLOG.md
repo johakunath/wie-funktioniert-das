@@ -9,7 +9,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Heizung | Warum wird der Boden warm? | A gas flame heats water, a pump sends it through a long pipe in the floor | Turn it on and watch the floor get warm bit by bit | Medium |
 | Wärmepumpe | Wie macht die aus kalter Luft warmes Wasser? | It gathers warmth outside and squeezes it until it is hot. Also with a warm floor | Snow outside, warm feet inside | High |
 | Straßenbahn | Warum braucht die einen Draht? | Current comes in through the wire and goes home through the rails | The pantograph goes down and the tram rolls to a stop | High |
 | Flugzeugturbine | Wie schiebt die das Flugzeug? | Suck in, squeeze, burn, blow out. The big fan does most of the pushing | Full thrust | High |
@@ -19,7 +18,7 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 | Fotoapparat | Wie kommt das Bild da rein? | A lens draws the world upside down | See the picture upside down on the back wall | Medium |
 | Hubschrauber | Wie bleibt der in der Luft stehen? | Turning wings push air down, tilting them steers | Fly it by hand | High |
 
-The first four are the owner's ideas (25 Dec 2026), the rest are suggestions. In the order of building.
+The first three are the owner's ideas (25 Dec 2026), the rest are suggestions. In the order of building.
 
 Points from section 2 come in between only where it makes sense. New things have priority.
 
@@ -172,6 +171,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] A card to push in, and the question to the bank as light that runs along the cable
 - [ ] Put notes in: the way backwards, each note is checked
 - [ ] A slide for a sum, the machine works out which notes it needs
+
+**Heizung**
+- [ ] A second room with its own valve on the distributor
+- [ ] A radiator under the window next to the warm floor, to compare: hot and small against lukewarm and big
+- [ ] A thick carpet to lay on the floor, and see how the warmth stays below
 
 ## 3. The app
 
