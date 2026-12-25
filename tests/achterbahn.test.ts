@@ -62,6 +62,8 @@ describe('Achterbahn', () => {
         // The far rail in the station runs straight along x at z = 0.5.
         if (Math.abs(outwards.x) > 3 || Math.abs(outwards.z - 0.5) > 0.08 || Math.abs(outwards.y - M.LOW) > 0.08) continue;
         outwards.set(0, outwards.y - M.LOW, outwards.z - 0.5);
+        // Further in are the ends of the cross bars.
+        if (outwards.length() < 0.055) continue;
         if (outwards.dot(t.getNormal(inwards)) > 0) out++;
         else inn++;
       }
