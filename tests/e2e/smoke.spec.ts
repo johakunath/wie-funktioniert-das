@@ -100,3 +100,14 @@ test('the Spieluhr plays as soon as it is switched on, and falls silent again', 
   });
   await expect.poll(loud, { timeout: 20_000 }).toBeLessThan(0.001);
 });
+
+test('a slide follows the hand even while the machine is at rest', async ({ page }) => {
+  await open(page, 'Toaster');
+  await page.getByRole('button', { name: 'Anmachen' }).click();
+  const slide = page.getByRole('slider', { name: 'Hell oder dunkel' });
+  const before = Number(await slide.getAttribute('aria-valuenow'));
+  await slide.press('ArrowRight');
+  await expect(slide).toHaveAttribute('aria-valuenow', String(before + 10));
+  await slide.press('ArrowRight');
+  await expect(slide).toHaveAttribute('aria-valuenow', String(before + 20));
+});
