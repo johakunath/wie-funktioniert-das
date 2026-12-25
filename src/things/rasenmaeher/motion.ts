@@ -98,15 +98,12 @@ export class Mower {
     }
   }
 
-  /** How strongly the air is drawn up under the housing: with the square of the speed, and only if the blade has wings. */
+  /** How strongly the air is drawn up under the housing: with the square of the speed, and only if the blade has wings. A full bag lets no air through. */
   get lift(): number {
-    return this.wings ? this.speed ** 2 : 0;
+    return this.wings ? this.speed ** 2 * (1 - smooth(0.92, 1, this.full01)) : 0;
   }
   get full01(): number {
     return clamp(this.bag / ROOM);
-  }
-  get blocked(): boolean {
-    return this.bag >= ROOM * 0.97;
   }
   get calm(): boolean {
     return !this.on && this.speed === 0 && this.at === this.goal && this.height === this.wantHeight && !this.growing && !this.emptying && this.quiet && this.bits.every((b) => b.state === 0);
@@ -152,7 +149,8 @@ export class Mower {
     // The brake stops it in two seconds when the bar is let go.
     this.speed = go(this.speed, this.on ? 1 : 0, this.on ? 0.8 : 0.5);
     this.height = go(this.height, this.wantHeight, 5);
-    this.at = go(this.at, this.goal, this.wings || this.speed > 0.95 ? PUSH : 0);
+    // In the experiment nobody pushes before the blade has its speed.
+    this.at = go(this.at, this.goal, this.wings || !this.on || this.speed > 0.95 ? PUSH : 0);
     const turned = 2 * Math.PI * BLADE.turns * this.speed * dt;
     const before = this.angle;
     this.angle -= turned;
@@ -224,7 +222,7 @@ export class Mower {
 
   private release(a: number, r: number, long: number, i: number): void {
     // Without the wind it just falls down. It also does when the bag is full.
-    if (this.lift < 0.3 || this.blocked) {
+    if (this.lift < 0.3) {
       this.drop(this.at + r * Math.cos(a), r * Math.sin(a), long);
       return;
     }
