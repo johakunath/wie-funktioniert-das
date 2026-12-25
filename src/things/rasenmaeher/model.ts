@@ -531,7 +531,7 @@ export function create(kit: Kit): ThingModel {
       rested = false;
     },
     // Cut open, the camera is close and goes along with the mower.
-    around: () => ({ rise: 0, dark: 0, along: riding === null ? (state.at - WAY.from) * SCALE * phases.cut * (1 - phases.apart) : 0 }),
+    around: () => ({ rise: 0, dark: 0, along: [riding === null ? (state.at - WAY.from) * SCALE * phases.cut * (1 - phases.apart) : 0, 0, 0] }),
     pathAt: (s, target) => leafAt(clamp(s), target).multiplyScalar(SCALE).add(root.position),
     ride(s) {
       if (s === null) state = start;

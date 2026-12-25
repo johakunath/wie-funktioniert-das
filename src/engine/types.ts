@@ -108,10 +108,10 @@ export interface ThingModel {
   /** Bring the machine into the state that belongs to this place on the path; null ends the ride. */
   ride(s: number | null): void;
   /**
-   * Things that travel: how far they have left the floor and how far they have gone along x, in scene units (the camera comes along),
-   * and how dark the sky is, 0 to 1.
+   * Things that travel: how far they have left the floor (camera and light come along) and how dark the sky is, 0 to 1.
+   * `along`: how far they have driven off, in scene units. Only the camera goes with them.
    */
-  around?(): { rise: number; dark: number; along?: number };
+  around?(): { rise: number; dark: number; along?: [number, number, number] };
   /** Things that can be heard. Silent unless somebody tapped for it. */
   sound?(): Sound;
   /** Its sound is what it is for (a music box): "Anmachen" alone already lets it be heard. */

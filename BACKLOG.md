@@ -9,7 +9,17 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Achterbahn | Warum fällt der Wagen oben nicht raus? | Height becomes speed, and speed presses you into the seat | Loose teddy in the loop, and what happens when the start is too low | big |
+| Scannerkasse | Warum piept die Kasse? | White gives the light back, black swallows it: stripes become a number | Shine on the stripes yourself, and the beam draws hills and valleys | medium |
+| Fahrradklingel | Warum macht die so laut rrring? | A small push becomes many turns, and loose rings hit the bell | Hold the bell with a finger, and it only rattles | small |
+| Rauchmelder | Woher weiß der, dass es brennt? | Smoke throws light into a corner that is otherwise dark | Blow smoke in, and the eye round the corner sees it | small |
+| Bahnschranke | Woher weiß die Schranke, dass der Zug kommt? | The train itself closes the circuit with its wheels | A leaf of tin foil on the rails, and the gate believes it | medium |
+| Seifenspender | Warum kommt da Seife raus? | Two little balls let the soap go in one direction only | Take one ball away, and it only sucks air | small |
+| Zapfsäule | Woher weiß der Zapfhahn, dass der Tank voll ist? | A tiny hole at the tip breathes, and when petrol closes it, it snaps shut | Dip the tip into the petrol | medium |
+| Mähdrescher | Wie kommt das Korn aus dem Halm? | Cut, rub, shake, blow: heavy grains fall, light chaff flies | Switch the wind off, and the tank fills with chaff | big |
+| Luftpumpe | Warum wird der Reifen hart? | Air can be squeezed together, and then it pushes back | Hold the hole shut and push | small |
+| Drucker | Wie malt der das Bild? | Very many tiny dots in four colours look like a picture | Step close, and the picture falls apart into dots | medium |
+| Waage | Woher weiß die, wie schwer ich bin? | Levers and a spring turn weight into a way for the needle | Teddy, two teddies, an elephant | small |
+| Drehwürfel | Warum fällt der nicht auseinander? | The corners hold each other, and only the middle is screwed on | Take one corner out, and all the others can go | medium |
 | Mikrowelle | Warum wird der Teller nicht heiß? | Waves turn the tiny water parts to and fro, and that is warmth | Hot and cold spots, and why the plate has to turn | medium, hard to show truthfully |
 
 All of them are suggestions. In the order of building.
@@ -243,11 +253,16 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] Mulching: close the way to the bag, and the grass is cut again and again until it is tiny
 - [ ] Wet grass that clogs the way out
 
+**Achterbahn**
+- [ ] A second train, and brakes on the way that keep the two apart
+- [ ] Sit in the first car and look ahead
+- [ ] A round loop beside the real one: how hard it would press at the bottom
+
 ## 3. The app
 
 - [ ] Home screen as one big cutaway house with a street: toilet in the bathroom, lock in the front door, digger outside.
       Worth it from about six things on. The shelf stays as a second way in.
-- [ ] The shelf has over 30 things now. It needs a way to find one without reading. Show the owner a picture first.
+- [ ] The shelf has over 40 things now. It needs a way to find one without reading. Show the owner a picture first.
 - [ ] English as a second language. Texts are already in one place per thing.
 - [ ] three.js is loaded together with the shelf (190 kB). Load it with the first thing instead.
 - [ ] Better voice: recorded sentences instead of the tablet's voice.

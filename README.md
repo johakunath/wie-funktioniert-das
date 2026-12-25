@@ -1,6 +1,6 @@
 # Wie funktioniert das?
 
-Open up real things and see how they work. A tablet app for a curious small child and a parent: a digger, a toilet, a door lock, a torch, a bicycle drive, a zip, a lift, a car engine, a washing machine, a rocket, an emergency horn, a vacuum cleaner, a fridge, a pendulum clock, a piano, a steam engine, a concrete mixer, a dustcart, a fire engine, a submarine, an escalator, a music box, a canal lock, a wind turbine, a toaster, a sewing machine, a gumball machine, a cash machine, a gas heating, a heat pump, a tram, a coffee machine, a jet engine, a ballpoint pen, a tower crane, a camera, a helicopter, an umbrella, a tap, a dishwasher, a traffic light, a fire extinguisher and a lawnmower that can be turned, cut open, turned to glass, pulled apart and worked by hand. It runs in the browser, installs like an app and works offline.
+Open up real things and see how they work. A tablet app for a curious small child and a parent: a digger, a toilet, a door lock, a torch, a bicycle drive, a zip, a lift, a car engine, a washing machine, a rocket, an emergency horn, a vacuum cleaner, a fridge, a pendulum clock, a piano, a steam engine, a concrete mixer, a dustcart, a fire engine, a submarine, an escalator, a music box, a canal lock, a wind turbine, a toaster, a sewing machine, a gumball machine, a cash machine, a gas heating, a heat pump, a tram, a coffee machine, a jet engine, a ballpoint pen, a tower crane, a camera, a helicopter, an umbrella, a tap, a dishwasher, a traffic light, a fire extinguisher, a lawnmower and a roller coaster that can be turned, cut open, turned to glass, pulled apart and worked by hand. It runs in the browser, installs like an app and works offline.
 
 **[Open the app](https://johakunath.github.io/wie-funktioniert-das/)** (in German)
 
@@ -28,6 +28,8 @@ Tapping a part speaks its name and one sentence. "Mehr wissen" opens a longer te
 
 - **Digger.** The length of the three hydraulic cylinders decides where the arm is. Oil volume and piston area decide how fast.
 - **Toilet.** Litres in, litres out: the float really closes the valve, and the trap keeps its 50 mm of water.
+- **Roller coaster.** The train rolls by its weight alone, and how strongly it presses into the seat comes from the speed and the bend of the track. A loose teddy stays seated upside down and flies off at the
+  small bump, because that is what the numbers say.
 - **Lawnmower.** 4,200 leaves of grass, each with its own length and slant. The wings of the blade make the wind that stands them up, and a leaf is only cut if it stands high enough when
   a sharp end passes. Without the wings the lawn stays ragged and the bag empty.
 - **Fire extinguisher.** Pressure is calculated from the gas and the room it has: it rises when the cartridge is pierced and sinks as the powder leaves. Upside down the riser ends in the
