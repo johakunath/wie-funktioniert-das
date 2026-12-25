@@ -1,4 +1,7 @@
 import { describe, expect, it } from 'vitest';
+import type { DataTexture, Mesh, MeshPhysicalMaterial } from 'three';
+import { Kit } from '../src/engine/kit';
+import { create } from '../src/things/fotoapparat/model';
 import * as M from '../src/things/fotoapparat/motion';
 
 const duck = M.TOYS[0].at[0] - 0.7;
@@ -114,6 +117,37 @@ describe('Fotoapparat', () => {
       for (let i = 0; i < 200; i++) c.step(1 / 60);
       expect(Math.abs(M.spread(c.v, toy.at[0]))).toBeLessThan(0.2);
     }
+  });
+
+  it('shows the second photo when it follows quickly', () => {
+    const kit = new Kit();
+    const model = create(kit);
+    model.setRunning(true);
+    const run = (seconds: number): void => {
+      for (let i = 0; i < seconds * 60; i++) model.step(1 / 60);
+    };
+    // Two pictures: the wall is empty after the click, the display keeps the photo.
+    const pictures = (): Uint8Array[] => {
+      const found = new Set<Uint8Array>();
+      kit.root.traverse((o) => {
+        const map = ((o as Mesh).material as MeshPhysicalMaterial | undefined)?.emissiveMap as DataTexture | null | undefined;
+        if (map) found.add((map.image.data as Uint8Array).slice());
+      });
+      return [...found];
+    };
+    run(1);
+    model.input('klick', 1);
+    run(M.CLICK_TIME + 0.1);
+    const first = pictures();
+    model.tap!('baum');
+    // Long enough for the ring to stand still and the picture to be finished.
+    run(1.6);
+    model.input('klick', 1);
+    run(M.CLICK_TIME + 0.1);
+    const second = pictures();
+    expect(first.length).toBeGreaterThan(1);
+    // The display belongs to the second photo, and so does the wall once it is finished.
+    for (const old of first) for (const now of second) expect(now).not.toEqual(old);
   });
 
   it('is quick enough: one pass in a few hundredths of a second', () => {

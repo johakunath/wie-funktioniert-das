@@ -341,8 +341,12 @@ export function create(kit: Kit): ThingModel {
     wallSkin.emissiveIntensity = 0.92 * bright(hole) * (1 - Math.min(1, closed[0] + closed[1]) * 0.9);
   };
 
+  /** Which photo belongs on the display, 0 for what the camera sees now. */
+  const photo = (): number => (camera.shown > 0 ? camera.photos : 0);
+  let displayed = 0;
   const pictures = (): void => {
     const { data } = camera.picture;
+    displayed = photo();
     (onWall.image.data as Uint8Array).set(data);
     (onScreen.image.data as Uint8Array).set(camera.shown > 0 ? camera.photo : data);
     onWall.needsUpdate = onScreen.needsUpdate = true;
@@ -351,8 +355,8 @@ export function create(kit: Kit): ThingModel {
   const step = (dt: number): boolean => {
     if (riding !== null) return false;
     camera.step(dt);
-    if (camera.fresh || camera.shown > 0 !== seen.endsWith('photo')) pictures();
-    const now = [camera.v, camera.hole, camera.away, camera.click, camera.press, camera.on, lookedAt, camera.picture.rays, camera.shown > 0 ? 'photo' : 'live'].join('|');
+    if (camera.fresh || photo() !== displayed) pictures();
+    const now = [camera.v, camera.hole, camera.away, camera.click, camera.press, camera.on, lookedAt, camera.picture.rays, photo()].join('|');
     if (now === seen) return !camera.calm;
     seen = now;
     arrange();
