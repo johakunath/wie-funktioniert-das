@@ -82,6 +82,28 @@ describe('rasenmaeher', () => {
     expect(m.bag).toBeGreaterThan(0);
   });
 
+  it('has no wind when the bag is full', () => {
+    const m = new M.Mower();
+    m.on = true;
+    run(m, 3);
+    expect(m.lift).toBeCloseTo(1);
+    m.bag = M.ROOM;
+    expect(m.lift).toBe(0);
+    m.empty();
+    run(m, 1);
+    expect(m.lift).toBeCloseTo(1);
+  });
+
+  it('comes to rest when it is switched off in the middle of the experiment', () => {
+    const m = new M.Mower();
+    m.on = true;
+    m.trouble(true);
+    run(m, 3);
+    m.on = false;
+    run(m, 20);
+    expect(m.calm).toBe(true);
+  });
+
   it('grows again and comes to rest', () => {
     const m = mown();
     m.grow();
