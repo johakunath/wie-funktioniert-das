@@ -1,0 +1,196 @@
+{
+  "parts": {
+    "tresor": {
+      "name": "Tresor",
+      "kid": "Der untere Teil ist ein dicker Schrank aus Stahl.",
+      "adult": "Alles Geld liegt unten im Tresor, oben sind nur Bildschirm und Technik. Durch das Dach führt nur ein schmaler Schlitz, gerade breit genug für einen Schein. Der ganze Automat ist im Boden verschraubt."
+    },
+    "tuer": {
+      "name": "Tresortür",
+      "kid": "Die Tür ist sehr dick und hat ein großes Drehrad.",
+      "adult": "Durch diese Tür kommen die Leute vom Geldtransport an die Kästen. Sie tauschen leere Kästen gegen volle, Scheine werden hier nicht gezählt. Das Rad schiebt dicke Bolzen in den Rahmen."
+    },
+    "gehaeuse": {
+      "name": "Gehäuse",
+      "kid": "Vorne stehst du, hinten arbeitet die Maschine.",
+      "adult": "Das Gehäuse schützt die Technik vor Staub und Regen. Vorne sind alle Dinge auf Höhe der Hände und Augen angebracht. Viele Automaten stehen in einer Wand, dann sieht man nur diese Vorderseite."
+    },
+    "bildschirm": {
+      "name": "Bildschirm",
+      "kid": "Der Bildschirm zeigt, welche Scheine du haben kannst.",
+      "adult": "Hier leuchtet der Schein auf, der gerade geholt wird. Ein echter Automat fragt zuerst nach Karte und Geheimzahl und dann nach dem Betrag. Welche Scheine dafür nötig sind, rechnet er selbst aus."
+    },
+    "tasten": {
+      "name": "Tasten",
+      "kid": "Auf den Tasten tippt man die Geheimzahl.",
+      "adult": "Vier Ziffern beweisen, dass die Karte wirklich dir gehört. Die Tastatur verschlüsselt sie sofort, der übrige Automat bekommt sie nie zu sehen. Darum hält man beim Tippen auch die Hand darüber."
+    },
+    "karte": {
+      "name": "Kartenleser",
+      "kid": "Hier hinein kommt die Bankkarte.",
+      "adult": "In der Karte steckt ein winziger Rechner, der Chip. Über ihn fragt der Automat bei der Bank, ob genug Geld auf dem Konto ist. Erst wenn die Bank Ja sagt, beginnt unten die Mechanik zu laufen."
+    },
+    "rechner": {
+      "name": "Rechner",
+      "kid": "Der Rechner sagt allen Rädern, was sie tun sollen.",
+      "adult": "Er spricht mit der Bank, zählt jeden Schein und stellt die Weiche. Das Ergebnis des Fühlers muss er in einem Augenblick auswerten. Bis der Schein an der Weiche ist, muss sie richtig stehen."
+    },
+    "kassette": {
+      "name": "Geldkasten",
+      "kid": "In jedem Kasten liegt nur eine Sorte Scheine.",
+      "adult": "In einen Kasten passen oft über 2000 Scheine, meist hat ein Automat vier oder mehr Kästen. Weil jede Sorte ihren eigenen Kasten hat, muss die Maschine die Scheine nicht erkennen. Sie muss nur wissen, aus welchem Kasten sie zieht."
+    },
+    "schieber": {
+      "name": "Schieber mit Feder",
+      "kid": "Die Feder drückt die Scheine immer nach vorne.",
+      "adult": "So liegt der vorderste Schein immer an den Gummirollen an, egal wie voll der Kasten ist. Wird der Stapel kürzer, rückt die Platte nach. Zu viel Druck wäre schlecht, dann würden die Scheine zusammenkleben."
+    },
+    "scheine": {
+      "name": "Stapel Scheine",
+      "kid": "Hier warten ganz viele Scheine hintereinander.",
+      "adult": "Das ist Spielgeld mit eigenen Bildern: Fisch, Baum und Stern. Ein echter Schein ist nur etwa einen Zehntel Millimeter dick. Zweitausend Stück ergeben einen Stapel, der länger ist als eine Hand."
+    },
+    "rollen": {
+      "name": "Gummirollen",
+      "kid": "Die Gummirollen schieben den vordersten Schein nach oben.",
+      "adult": "Gummi haftet am Papier viel besser als Papier an Papier. Darum kommt nur der vorderste Schein mit, der nächste rutscht an ihm ab. Manche Automaten nehmen stattdessen kleine Saugnäpfe."
+    },
+    "gegenrolle": {
+      "name": "Gegenrolle",
+      "kid": "Die Gegenrolle hält den zweiten Schein zurück.",
+      "adult": "Auf der anderen Seite des Scheins sitzt eine Rolle, die fast stillsteht. Kommt doch ein zweiter Schein mit, bremst sie ihn. Nur wenn zwei richtig fest aneinander kleben, schaffen es beide."
+    },
+    "band": {
+      "name": "Bänder und Rollen",
+      "kid": "Die Bänder nehmen den Schein mit nach oben.",
+      "adult": "Der Schein ist immer zwischen einem Band und einer Rolle eingeklemmt. Alle Räder hängen am selben Motor und laufen gleich schnell. So reißt nichts, und der Rechner weiß immer, wo der Schein gerade ist."
+    },
+    "umlenkrad": {
+      "name": "Großes Rad",
+      "kid": "Auf dem großen Rad legt sich der Schein hin.",
+      "adult": "Unten läuft der Schein aufrecht, oben soll er flach auf dem Stapel liegen. Das Rad ist groß, damit der Schein nicht geknickt wird. Es treibt oben auch die Bänder an."
+    },
+    "motor": {
+      "name": "Motor",
+      "kid": "Der Motor dreht alle Räder auf einmal.",
+      "adult": "Ein kleiner Motor reicht, denn Scheine wiegen fast nichts, etwa ein Gramm. Er läuft nur, wenn Geld geholt wird. Dann hört man das typische Rattern im Automaten."
+    },
+    "fuehler": {
+      "name": "Fühler",
+      "kid": "Der Fühler merkt, wenn es zwei Scheine sind.",
+      "adult": "Eine kleine Rolle liegt auf dem Schein und wird von ihm angehoben. Der lange Zeiger macht aus dem winzigen Stück ein großes. Bei zwei Scheinen steigt er doppelt so hoch, und die orange Lampe geht an."
+    },
+    "weiche": {
+      "name": "Weiche",
+      "kid": "Die Weiche schickt den Schein nach oben oder in den Kasten.",
+      "adult": "Das ist die gleiche Idee wie bei der Eisenbahn. Steht die Klappe schräg, biegt der Schein ab und landet im Fehlkasten. Sie stellt sich in der Lücke zwischen zwei Scheinen um."
+    },
+    "fehlkasten": {
+      "name": "Fehlkasten",
+      "kid": "Hier landen Scheine, die zusammenkleben.",
+      "adult": "Der Automat versucht gar nicht erst, sie zu trennen. Er wirft beide weg und holt einfach einen neuen. Verloren sind sie nicht, die Bank zählt sie später nach."
+    },
+    "vergessen": {
+      "name": "Fach für Vergessenes",
+      "kid": "Nimmt keiner das Geld, zieht der Automat es wieder ein.",
+      "adult": "Nach einer Weile laufen die Bänder rückwärts und holen den Stapel zurück. Er kommt in ein eigenes Fach, damit man weiß, wem er gehört. So kann kein Fremder vergessenes Geld nehmen."
+    },
+    "klappe": {
+      "name": "Klappe",
+      "kid": "Die Klappe geht nur auf, wenn Geld kommt.",
+      "adult": "Sonst ist der Schlitz fest verschlossen. So kommt kein Schmutz hinein, und niemand kann hineingreifen. Erst wenn der Stapel fertig ist, gleitet sie nach unten."
+    },
+    "geld": {
+      "name": "Geldschein",
+      "kid": "Dieser Schein ist gerade unterwegs.",
+      "adult": "Schaut das Geld vorne heraus, kann man es antippen und nehmen. Hier läuft alles etwa zehnmal langsamer als in echt. Ein richtiger Automat holt mehrere Scheine in der Sekunde."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Im Kasten",
+      "text": "Du bist ein Geldschein und stehst ganz vorne in der Reihe.",
+      "view": [
+        1.0,
+        0.25,
+        -0.75
+      ]
+    },
+    {
+      "at": 0.13,
+      "title": "Die Gummirollen",
+      "text": "Die Gummirolle dreht sich und schiebt nur dich nach oben.",
+      "view": [
+        0.8,
+        0.25,
+        -0.8
+      ]
+    },
+    {
+      "at": 0.3,
+      "title": "Nach oben",
+      "text": "Ein Band nimmt dich mit. Die nächsten Scheine kommen hinterher.",
+      "view": [
+        1.0,
+        0.35,
+        -0.95
+      ]
+    },
+    {
+      "at": 0.44,
+      "title": "Der Fühler",
+      "text": "Der Fühler liegt auf dir. Er merkt: Du bist nur einer.",
+      "view": [
+        0.45,
+        0.2,
+        -0.95
+      ]
+    },
+    {
+      "at": 0.57,
+      "title": "Die Weiche",
+      "text": "Der Weg nach oben ist frei. Zwei zusammen müssten hier abbiegen.",
+      "view": [
+        0.4,
+        0.25,
+        -0.95
+      ]
+    },
+    {
+      "at": 0.76,
+      "title": "Auf dem Stapel",
+      "text": "Hier legst du dich hin und wartest auf die anderen.",
+      "view": [
+        0.5,
+        0.5,
+        -1.0
+      ]
+    },
+    {
+      "at": 0.86,
+      "title": "Alle da",
+      "text": "Jetzt sind alle da. Die Klappe geht auf.",
+      "view": [
+        0.75,
+        0.5,
+        -0.95
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Draußen",
+      "text": "Da bist du! Jemand nimmt dich mit.",
+      "view": [
+        1.1,
+        0.45,
+        -0.8
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "zwei Scheine zusammenkleben",
+    "kid": "Zwei Scheine kleben aneinander. Schau auf den orangen Zeiger! Der Automat wirft beide in einen eigenen Kasten und holt einen neuen.",
+    "adult": "Der Fühler misst jeden Schein, bevor er weiterdarf. Zwei Scheine heben die kleine Rolle doppelt so hoch wie einer. Dann klappt die Weiche um, und beide fallen in den Fehlkasten. Der Rechner merkt sich das und holt aus demselben Kasten einen neuen. Deshalb zahlt der Automat fast nie zu viel aus."
+  }
+}
