@@ -1,4 +1,7 @@
+import { Mesh, Triangle, Vector3 } from 'three';
 import { describe, expect, it } from 'vitest';
+import { Kit } from '../src/engine/kit';
+import { create } from '../src/things/achterbahn/model';
 import * as M from '../src/things/achterbahn/motion';
 
 const { at } = M.TRACK;
@@ -44,6 +47,27 @@ describe('Achterbahn', () => {
         if (points.length - k + i < 8) continue;
         expect(points[i].distanceTo(points[k]), `${i * 0.5} and ${k * 0.5} m`).toBeGreaterThan(1.3);
       }
+  });
+
+  it('has rails that show their outside', () => {
+    const [outwards, inwards] = [new Vector3(), new Vector3()];
+    let [out, inn] = [0, 0];
+    const t = new Triangle();
+    create(new Kit()).root.traverse((o) => {
+      if (!(o instanceof Mesh) || o.parent?.userData.part !== 'schiene') return;
+      const { position } = o.geometry.attributes;
+      for (let i = 0; i < position.count; i += 3) {
+        t.setFromAttributeAndIndices(position, i, i + 1, i + 2);
+        t.getMidpoint(outwards);
+        // The far rail in the station runs straight along x at z = 0.5.
+        if (Math.abs(outwards.x) > 3 || Math.abs(outwards.z - 0.5) > 0.08 || Math.abs(outwards.y - M.LOW) > 0.08) continue;
+        outwards.set(0, outwards.y - M.LOW, outwards.z - 0.5);
+        if (outwards.dot(t.getNormal(inwards)) > 0) out++;
+        else inn++;
+      }
+    });
+    expect(out).toBeGreaterThan(100);
+    expect(inn).toBeLessThan(0.1 * out);
   });
 
   it('has its highest place on the first hill, well above the loop', () => {

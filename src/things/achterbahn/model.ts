@@ -85,7 +85,7 @@ export function create(kit: Kit): ThingModel {
         return put(s, up + r * Math.sin(a), out + r * Math.cos(a), base);
       }));
     }
-    kit.loft(rows, rail, parent);
+    kit.loft(rows, rail, parent, true);
   }
   const runs: [number, number, Group, number][] = [[HILLSIDE.from, HILLSIDE.to, hill, LOW], [HILLSIDE.to, LENGTH + HILLSIDE.from, low, 0]];
   for (const [from, to, group, base] of runs) {
