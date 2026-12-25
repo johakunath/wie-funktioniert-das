@@ -1,0 +1,151 @@
+{
+  "parts": {
+    "rumpf": {
+      "name": "Kabine",
+      "kid": "Hier sitzt der Pilot. Durch das viele Glas sieht er alles.",
+      "adult": "Die Kabine hängt unter dem Rotor wie eine Schaukel. Sie ist vorne fast ganz aus Glas, weil der Pilot beim Landen auch nach unten schauen muss. Hinter der Wand sitzen Motor und Getriebe. Dieser Hubschrauber ist frei erfunden. Seine Größe und sein Gewicht entsprechen einem kleinen Hubschrauber mit vier Sitzen, etwa 1100 Kilogramm."
+    },
+    "pilot": {
+      "name": "Pilot",
+      "kid": "Er braucht beide Hände und beide Füße.",
+      "adult": "Die linke Hand hält den Hebel für hoch und runter, die rechte den Steuerknüppel für vor, zurück und zur Seite. Mit den Füßen verstellt der Pilot den Heckrotor und dreht damit die Nase. Alles hängt voneinander ab: Wer höher will, muss auch mit den Füßen nachstellen. Darum gilt Schweben als das Schwerste beim Lernen. In dieser App hilft der Hubschrauber dabei, er gleicht das selbst aus."
+    },
+    "hebel": {
+      "name": "Hebel für hoch und runter",
+      "kid": "Zieht der Pilot daran, stellen sich alle Blätter schräger.",
+      "adult": "Der Hebel neben dem Sitz heißt Kollektivhebel oder Pitch. Er hebt die ganze Taumelscheibe an, und alle Blätter bekommen denselben steileren Winkel. Der Rotor dreht sich dabei nicht schneller: Er läuft im Flug immer gleich schnell. Mehr Auftrieb kommt allein vom Winkel. Weil steilere Blätter schwerer zu drehen sind, muss der Motor gleichzeitig mehr Kraft geben."
+    },
+    "knueppel": {
+      "name": "Steuerknüppel",
+      "kid": "Dahin, wohin der Knüppel zeigt, fliegt der Hubschrauber.",
+      "adult": "Der Steuerknüppel kippt die Taumelscheibe. Dann steht jedes Blatt auf einer Seite der Runde steiler als auf der anderen, und das bei jeder Umdrehung neu. Der ganze Rotorkreis neigt sich, und der Auftrieb zieht ein wenig nach vorne oder zur Seite. Zum Anhalten neigt der Pilot den Rotor kurz nach hinten. Eine Bremse gibt es in der Luft nicht."
+    },
+    "stangen": {
+      "name": "Steuerstangen",
+      "kid": "Sie bringen den Zug vom Hebel bis zum Blatt.",
+      "adult": "Die unteren drei Stangen tragen die Taumelscheibe und bewegen sich nur, wenn der Pilot steuert. Die oberen drei drehen sich mit dem Rotor. Jede drückt an einem kleinen Arm am Blatt und dreht es um seine Längsachse. In diesem Modell ist die Verbindung unter dem Boden vereinfacht. Echte Hubschrauber mischen dort die Bewegungen von beiden Steuerhebeln."
+    },
+    "taumelscheibe": {
+      "name": "Taumelscheibe",
+      "kid": "Unten steht sie still. Oben dreht sie sich mit.",
+      "adult": "Die Taumelscheibe löst eine knifflige Aufgabe: Der Pilot sitzt still, aber die Blätter drehen sich. Sie besteht aus zwei Ringen mit einem Kugellager dazwischen. Der untere wird vom Piloten gehoben und gekippt, der obere macht jede dieser Bewegungen mit und dreht sich dabei. Steht die Scheibe schief, gehen die Stangen bei jeder Runde einmal auf und ab. Weil ein Blatt erst eine Vierteldrehung später ausweicht, wird die Scheibe entsprechend früher gekippt."
+    },
+    "nabe": {
+      "name": "Rotorkopf",
+      "kid": "Hier hängen alle drei Blätter.",
+      "adult": "Am Rotorkopf zieht jedes Blatt mit vielen Tonnen nach außen, weil es so schnell im Kreis läuft. Diese Kraft hält die dünnen Blätter gerade. Zwei Bewegungen müssen trotzdem möglich sein: Das Blatt schlägt ein wenig auf und ab, und es dreht sich um seine Längsachse. Bei großen Hubschraubern übernehmen biegsame Teile aus Faserstoff die Arbeit der Gelenke."
+    },
+    "rotorblatt": {
+      "name": "Rotorblatt",
+      "kid": "Es ist ein Flügel, der im Kreis läuft.",
+      "adult": "Jedes Blatt hat das Profil eines Flugzeugflügels. Es schiebt Luft nach unten und wird dafür selbst nach oben gedrückt. Bei 400 Umdrehungen in der Minute ist die Spitze rund 760 Kilometer pro Stunde schnell. Damit man etwas sieht, dreht sich der Rotor hier sechsmal langsamer, und die Blätter neigen sich gut doppelt so stark wie in Wirklichkeit. In der Luft stehen kann der Hubschrauber, weil seine Flügel auch dann schnell sind, wenn er selbst es nicht ist."
+    },
+    "getriebe": {
+      "name": "Getriebe",
+      "kid": "Kleines Zahnrad, großes Zahnrad. So dreht sich der Rotor langsam und stark.",
+      "adult": "Die Kegelräder lenken die Drehung um die Ecke: Die Welle liegt, der Mast steht. Das kleine Rad hat 11 Zähne, das große 57. Der Rotor dreht sich dadurch gut fünfmal langsamer als die Welle, aber mit fünfmal so viel Drehkraft. Hinten am Heck sitzt noch ein kleines Getriebe, das die Drehung zum Heckrotor lenkt."
+    },
+    "welle": {
+      "name": "Lange Welle",
+      "kid": "Sie dreht vorne den Rotor und hinten den kleinen.",
+      "adult": "Eine einzige Welle verbindet beide Rotoren. Darum laufen sie immer im selben Verhältnis: Der Heckrotor dreht sich knapp sechsmal so schnell wie der große. Das ist wichtig, denn auch ohne Motor drehen sich beide weiter. Fällt der Motor aus, treibt die Luft von unten den Rotor beim Sinken an, und der Pilot kann noch landen. Das heißt Autorotation."
+    },
+    "riemen": {
+      "name": "Riemen",
+      "kid": "Sie bringen die Kraft vom Motor nach oben.",
+      "adult": "Mehrere Keilriemen laufen vom Motor zur Welle. Beim Anlassen sind sie locker, damit der Motor erst allein anlaufen kann. Danach werden sie gespannt und nehmen den Rotor mit. Nicht jeder Hubschrauber hat Riemen. Größere haben eine Turbine, die über Zahnräder direkt mit dem Getriebe verbunden ist."
+    },
+    "motor": {
+      "name": "Motor",
+      "kid": "Er dreht alles: den großen Rotor und den kleinen.",
+      "adult": "Kleine Hubschrauber haben oft einen Kolbenmotor, der ähnlich arbeitet wie ein Automotor. Seine sechs Zylinder liegen flach, je drei auf einer Seite. Zum Schweben braucht dieses Modell rechnerisch knapp 150 Kilowatt, so viel wie ein kräftiges Auto auf der Autobahn. Der größte Teil davon steckt danach in der Luft, die nach unten strömt."
+    },
+    "tank": {
+      "name": "Tank",
+      "kid": "Hier ist das Benzin drin.",
+      "adult": "Der Tank sitzt nahe am Rotormast. Dort liegt der Schwerpunkt, und der Hubschrauber bleibt im Gleichgewicht, auch wenn der Tank leerer wird. Ein kleiner Hubschrauber verbraucht rund 50 bis 60 Liter in der Stunde. Schweben kostet mehr als ruhiges Vorwärtsfliegen."
+    },
+    "heckrotor": {
+      "name": "Heckrotor",
+      "kid": "Er hält den Hubschrauber fest, damit er sich nicht dreht.",
+      "adult": "Der Motor dreht den großen Rotor in die eine Richtung. Mit derselben Kraft wird die Kabine in die andere Richtung gedreht. Der Heckrotor drückt am langen Hebel des Hecks dagegen. Mit den Pedalen stellt der Pilot seine Blätter steiler oder flacher, und die Nase dreht sich. Weil der Heckrotor den Hubschrauber auch etwas zur Seite schiebt, hängt er beim Schweben immer leicht schief."
+    },
+    "ausleger": {
+      "name": "Heck",
+      "kid": "Es ist lang, damit der kleine Rotor viel ausrichtet.",
+      "adult": "Das Heck wirkt wie ein langer Schraubenschlüssel: Je weiter hinten der kleine Rotor sitzt, desto weniger muss er drücken. Innen läuft die Welle in mehreren Lagern. Die Flossen am Ende halten die Nase beim schnellen Fliegen gerade, wie die Federn an einem Pfeil. Manche Hubschrauber haben statt des Heckrotors einen zweiten großen Rotor, der andersherum läuft."
+    },
+    "kufen": {
+      "name": "Kufen",
+      "kid": "Darauf steht er. Räder braucht er nicht.",
+      "adult": "Kufen sind leicht und stehen auch auf einer Wiese sicher. Die gebogenen Querrohre federn die Landung ab. Weil ein Hubschrauber senkrecht startet, muss er nicht rollen. Zum Schieben auf dem Flugplatz klemmt man kleine Räder an die Kufen."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Der Hebel",
+      "text": "Der Pilot zieht am Hebel. Er will nach oben.",
+      "view": [
+        0.2,
+        0.25,
+        -1.0
+      ]
+    },
+    {
+      "at": 0.24,
+      "title": "Die Taumelscheibe",
+      "text": "Die Scheibe geht hoch. Ihr oberer Ring dreht sich mit dem Rotor.",
+      "view": [
+        0.35,
+        0.3,
+        -0.9
+      ]
+    },
+    {
+      "at": 0.42,
+      "title": "Das Blatt",
+      "text": "Die Stange drückt das Blatt vorne hoch. Jetzt steht es schräg.",
+      "view": [
+        0.35,
+        0.2,
+        -0.8
+      ]
+    },
+    {
+      "at": 0.6,
+      "title": "Die Luft",
+      "text": "Das schräge Blatt schiebt die Luft nach unten.",
+      "view": [
+        0.6,
+        0.5,
+        -2.2
+      ]
+    },
+    {
+      "at": 0.86,
+      "title": "Am Boden",
+      "text": "Unten kann die Luft nicht weiter. Sie läuft als Wind davon.",
+      "view": [
+        2.7,
+        0.42,
+        -2.5
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Er schwebt",
+      "text": "Die Luft wird nach unten gedrückt. Sie drückt den Hubschrauber nach oben.",
+      "view": [
+        5.6,
+        0.4,
+        -5.0
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "der kleine Rotor hinten fehlt",
+    "kid": "Dann dreht sich der ganze Hubschrauber im Kreis. Lande ihn lieber schnell!",
+    "adult": "Der Motor dreht den großen Rotor, und mit derselben Kraft dreht er die Kabine andersherum. Das ist dieselbe Regel wie beim Drehstuhl: Wer mit dem Oberkörper nach links schwingt, dreht die Sitzfläche nach rechts. Der Heckrotor hält dagegen. Fehlt er, dreht sich die Kabine immer schneller, bis die Luft sie bremst. Echte Piloten nehmen in diesem Fall sofort den Motor weg und landen in Autorotation. Dann treibt nur noch die Luft den Rotor an, und die Kabine wird nicht mehr mitgedreht."
+  }
+}
