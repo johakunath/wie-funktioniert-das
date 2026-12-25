@@ -46,6 +46,21 @@ describe('spuelmaschine', () => {
     expect(M.jetAt(M.ARMS[0], n, M.PUMP, 0, 0, t)[1]).toBeCloseTo(40, 3);
   });
 
+  it('cleans only where a jet really arrives', () => {
+    const arm = M.ARMS[0];
+    const slanted = { ...arm, nozzles: arm.nozzles.filter((n) => n.lean > 0.2) };
+    for (const flow of [0.4, 0.5, 0.6].map((p) => p * M.PUMP))
+      for (const n of slanted.nozzles) {
+        const top = M.reaches(arm, flow, n.lean);
+        const [x, y, z] = M.jetAt(arm, n, flow, 0, 0, M.rise(arm, n, flow));
+        expect(y).toBeCloseTo(top, 3);
+        expect(M.hits(slanted, flow, 0, 0, x, top - 0.1, z)).toBeGreaterThan(0.9);
+        // A straight jet would still get here, a slanted one does not.
+        expect(M.reaches(arm, flow)).toBeGreaterThan(top + 0.5);
+        expect(M.hits(slanted, flow, 0, 0, x, top + 0.5, z)).toBe(0);
+      }
+  });
+
   it('washes everything clean with a turning arm', () => {
     const w = new M.Washer();
     w.on = true;

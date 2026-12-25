@@ -75,7 +75,8 @@ export function rise(arm: ArmPlan, n: Nozzle, flow: number, to = arm.ceiling): n
   const rest = up * up - 2 * G * h;
   return rest <= 0 ? up / G : (up - Math.sqrt(rest)) / G;
 }
-export const reaches = (arm: ArmPlan, flow: number): number => arm.y + 1.3 + jet(flow) ** 2 / 2 / G;
+/** Highest point of a jet. One that leaves at a slant does not get as high. */
+export const reaches = (arm: ArmPlan, flow: number, lean = 0): number => arm.y + 1.3 + (jet(flow) * Math.cos(lean)) ** 2 / 2 / G;
 
 // --- dishes ----------------------------------------------------------------------------------------------------------------------------------------------------------
 export const PLATE = { r: 12, y: 37.2, lean: 0.12 };
@@ -104,6 +105,18 @@ export const CUPS: P2[] = [[17, -12], [5.5, -12], [-6, -12], [-17.5, -12], [17, 
 /** A jet cleans what is so close to it, and takes so long for it. */
 const WIDE = 3.6;
 export const QUICK = 1.1;
+
+/** How well the jets of an arm clean this place, 0 to 1. Only those count that get up there. */
+export function hits(arm: ArmPlan, flow: number, a: number, w: number, x: number, y: number, z: number): number {
+  let hit = 0;
+  for (const n of arm.nozzles) {
+    if (reaches(arm, flow, n.lean) < y) continue;
+    const [jx, , jz] = jetAt(arm, n, flow, a, w, rise(arm, n, flow, y));
+    const far = Math.hypot(jx - x, jz - z);
+    if (far < WIDE) hit = Math.max(hit, 1 - 0.5 * (far / WIDE) ** 2);
+  }
+  return hit;
+}
 
 // --- water -------------------------------------------------------------------------------------------------------------------------------------------------------------
 /** In the whole machine. A programme changes it a few times. */
@@ -206,17 +219,7 @@ export class Washer {
   private wash(dt: number): void {
     if (this.flow < 40) return;
     const strong = clamp(this.flow / PUMP);
-    const under = (arm: ArmPlan, i: number, x: number, y: number, z: number): number => {
-      const { a, w } = this.arms[i];
-      if (reaches(arm, this.flow) < y) return 0;
-      let hit = 0;
-      for (const n of arm.nozzles) {
-        const [jx, , jz] = jetAt(arm, n, this.flow, a, w, rise(arm, n, this.flow, y));
-        const far = Math.hypot(jx - x, jz - z);
-        if (far < WIDE) hit = Math.max(hit, 1 - 0.5 * (far / WIDE) ** 2);
-      }
-      return hit;
-    };
+    const under = (arm: ArmPlan, i: number, x: number, y: number, z: number): number => hits(arm, this.flow, this.arms[i].a, this.arms[i].w, x, y, z);
     SPOTS.forEach((s, i) => {
       if (this.dirt[i] > 0) this.dirt[i] = Math.max(0, this.dirt[i] - (under(ARMS[0], 0, s.x, s.y, s.z) * strong * dt) / QUICK);
     });
