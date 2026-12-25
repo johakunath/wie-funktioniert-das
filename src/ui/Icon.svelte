@@ -1,6 +1,9 @@
 <script lang="ts" module>
   /** Own drawings, 42 x 42. `fill` marks solid shapes. */
   const ICONS: Record<string, string> = {
+    pen: '<path d="M30 5l7 7-19 19-9 3 3-9z"/><path d="M26 9l7 7"/><path d="M6 38c5-3 8 2 13 0s8-2 12 0" stroke-width="2.500"/>',
+    click: '<path class="fill" d="M16 13h10v8H16z"/><path d="M11 21h20v16H11zM21 2v7M10 6l3.500 5M32 6l-3.500 5"/>',
+    page: '<path d="M10 5h16l7 7v25H10z"/><path d="M26 5v7h7"/><path d="M21 18v11M15.500 23.500h11"/>',
     shelf: '<path d="M4 20h34M4 37h34"/><path d="M8 20v-8h8v8M22 20a5.5 5.5 0 0 1 11 0M9 37l5-10 5 10M25 37v-7h8v7"/>',
     run: '<circle class="fill" cx="28" cy="9" r="5.5"/><path stroke-width="3.2" d="M25.5 14 18 31"/><path d="M7 36h28M11 36a8 8 0 0 1 16 0"/>',
     follow: '<path class="fill" d="M31 5c4 5.5 6 8.3 6 11a6 6 0 0 1-12 0c0-2.7 2-5.500 6-11z"/><path stroke-width="3" stroke-dasharray=".1 6" d="M24 22c-5 4-13-1-16 5s5 10 11 7 9-3 13 1"/>',

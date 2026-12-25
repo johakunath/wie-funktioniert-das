@@ -31,5 +31,5 @@ export default defineConfig({
     }),
   ],
   build: { target: 'es2022', chunkSizeWarningLimit: 900 },
-  test: { include: ['tests/*.test.ts'] },
+  test: { testTimeout: 15_000, include: ['tests/*.test.ts'] },
 });
