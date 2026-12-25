@@ -1,0 +1,146 @@
+{
+  "parts": {
+    "linse": {
+      "name": "Linse",
+      "kid": "Das dicke Glas knickt das Licht. So entsteht drinnen ein kleines Bild.",
+      "adult": "Von jedem Punkt der Ente geht Licht in alle Richtungen. Die Linse sammelt alles, was sie davon erwischt, wieder in einem Punkt. Aus vielen Punkten wird ein Bild. Weil sich die Strahlen in der Linse kreuzen, steht es auf dem Kopf. Echte Objektive haben fünf bis zwanzig Linsen, damit auch die Ränder scharf und die Farben sauber werden. Hier genügen zwei."
+    },
+    "blende": {
+      "name": "Blende",
+      "kid": "Sieben Blättchen machen das Loch groß oder klein.",
+      "adult": "Ein großes Loch lässt viel Licht herein, aber nur eine Entfernung wird scharf. Bei einem kleinen Loch ist fast alles scharf, dafür kommt wenig Licht an. Deshalb verschwimmt auf Porträts der Hintergrund. Auch unser Auge hat so eine Blende: Die Pupille wird im Hellen klein und im Dunkeln groß."
+    },
+    "schaerfering": {
+      "name": "Schärfering",
+      "kid": "Drehst du den Ring, wandert die Linse vor und zurück. So wird etwas anderes scharf.",
+      "adult": "Der Ring sitzt auf einem Gewinde. Für nahe Dinge muss die Linse weiter weg von der Bildwand, für ferne näher heran. Bei den meisten Kameras macht das ein kleiner Motor von selbst. Tippst du hier auf die Ente, das Haus oder den Baum, stellt sich der Ring auch von allein. Im Auge wandert die Linse nicht, sie wird dicker und dünner."
+    },
+    "objektiv": {
+      "name": "Objektiv",
+      "kid": "In diesem Rohr sitzen die Linsen und die Blende.",
+      "adult": "Das innere Rohr trägt Linsen und Blende gemeinsam. Innen sind solche Rohre schwarz, damit kein Licht an der Wand abprallt und das Bild grau macht. Bei vielen Kameras kann man das Objektiv abnehmen und ein anderes ansetzen."
+    },
+    "verschluss": {
+      "name": "Verschluss",
+      "kid": "Zwei Vorhänge gehen beim Foto kurz zu und wieder auf. Daher kommt das Klick.",
+      "adult": "Die Vorhänge bestimmen, wie lange Licht auf die Bildwand fällt, oft nur den hundertsten Teil einer Sekunde. Erst schließt der eine, damit es dunkel ist. Dann gibt er das Fenster frei, und der zweite macht es wieder zu. Hier läuft das sehr viel langsamer. Handys haben meist keine Vorhänge, dort ist das Klick nur ein Geräusch aus dem Lautsprecher."
+    },
+    "sensor": {
+      "name": "Bildwand",
+      "kid": "Hier landet das Bild. Schau genau hin: Die Ente steht auf dem Kopf!",
+      "adult": "Der Sensor besteht aus Millionen winziger Felder. Jedes misst, wie viel Licht darauf fällt, und macht daraus eine Zahl. Früher saß an dieser Stelle ein Film, den das Licht chemisch verändert hat. Das Bild hier ist Strahl für Strahl durch die beiden Linsen berechnet, darum stimmen auch die Unschärfen."
+    },
+    "prozessor": {
+      "name": "Rechner",
+      "kid": "Der kleine Rechner dreht das Bild richtig herum.",
+      "adult": "Eigentlich dreht er gar nichts. Er liest die Zahlen einfach von unten nach oben und setzt sie auf dem Display von oben nach unten zusammen. Außerdem mischt er die Farben, denn jedes Feld des Sensors sieht nur Rot, Grün oder Blau. Unser Gehirn macht es ähnlich: Auch im Auge steht das Bild auf dem Kopf."
+    },
+    "kabel": {
+      "name": "Kabel",
+      "kid": "Durch dieses flache Kabel läuft das Bild zum Display.",
+      "adult": "Das Band ist so biegsam, dass man das Display oft auf- und zuklappen kann. Darin liegen viele dünne Leitungen nebeneinander."
+    },
+    "display": {
+      "name": "Display",
+      "kid": "Hier siehst du, was die Kamera sieht. Jetzt steht die Ente wieder richtig.",
+      "adult": "Das Display zeigt das Bild vom Sensor, viele Male in der Sekunde neu. Nach einem Foto bleibt das Bild kurz stehen, du erkennst es am weißen Rahmen. Hier ist das Display zur Seite geklappt, damit man das Bild an der Wand und das Bild auf dem Display zugleich sieht."
+    },
+    "ausloeser": {
+      "name": "Auslöser",
+      "kid": "Drückst du hier, macht die Kamera ein Foto.",
+      "adult": "Bei echten Kameras hat der Knopf zwei Stufen. Halb gedrückt stellt sie scharf und misst das Licht. Ganz gedrückt macht sie das Bild."
+    },
+    "gehaeuse": {
+      "name": "Gehäuse",
+      "kid": "Die Kiste muss ganz dicht sein. Sonst kommt falsches Licht hinein.",
+      "adult": "Kamera kommt vom lateinischen Wort für Kammer. Die ersten waren wirklich dunkle Zimmer mit einem Loch in der Wand, in denen Maler das Bild von draußen abzeichneten. Bis heute ist jede Kamera innen eine dunkle Kammer."
+    },
+    "akku": {
+      "name": "Akku",
+      "kid": "Der Akku gibt dem Rechner und dem Display Strom.",
+      "adult": "Das meiste verbrauchen Display und Rechner. Eine alte Filmkamera kam ganz ohne Strom aus, weil Linse, Blende und Verschluss rein mechanisch arbeiten."
+    },
+    "speicherkarte": {
+      "name": "Speicherkarte",
+      "kid": "Auf dieser kleinen Karte bleiben alle Fotos.",
+      "adult": "Jedes Foto wird als lange Reihe von Zahlen gespeichert. Auf eine Karte passen Tausende davon."
+    },
+    "ente": {
+      "name": "Ente",
+      "kid": "Die Ente steht ganz vorne. Tippst du sie an, wird sie scharf.",
+      "adult": "Damit die nahe Ente scharf wird, fährt das Objektiv heraus. Haus und Baum verschwimmen dann, denn ihr Licht trifft sich schon vor der Bildwand. Die gelben und grünen Linien zeigen das Licht von einem oberen und einem unteren Punkt."
+    },
+    "haus": {
+      "name": "Haus",
+      "kid": "Das Haus steht in der Mitte. Tippst du es an, wird es scharf.",
+      "adult": "Das Haus ist weiter weg als die Ente, deshalb erscheint es auf der Bildwand kleiner, obwohl es größer ist. Steht das Objektiv auf Haus, ist der Baum schon fast mit scharf. Je weiter weg etwas ist, desto weniger muss man nachstellen."
+    },
+    "baum": {
+      "name": "Baum",
+      "kid": "Der Baum steht ganz hinten. Seine Krone landet auf der Bildwand unten.",
+      "adult": "Für den Baum fährt das Objektiv ganz hinein. Noch fernere Dinge bis hin zu den Sternen wären bei fast derselben Einstellung scharf."
+    },
+    "kiste": {
+      "name": "Wiese",
+      "kid": "Hier stehen die Ente, das Haus und der Baum für ihr Foto.",
+      "adult": "Kamera und Spielzeug stehen sehr nah beieinander. So sieht man gut, wie weit das Objektiv für nahe und ferne Dinge wandern muss. Bei einem Familienfoto bewegt es sich nur um etwa einen Millimeter."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Bei der Ente",
+      "text": "Wir sind das Licht! Wir springen vom Kopf der Ente weg.",
+      "view": [
+        -1.3,
+        0.6,
+        -3
+      ]
+    },
+    {
+      "at": 0.3,
+      "title": "In der Linse",
+      "text": "Das Glas gibt uns einen Knick. Hier kreuzen sich alle Wege.",
+      "view": [
+        1.7,
+        0.9,
+        -2.2
+      ]
+    },
+    {
+      "at": 0.52,
+      "title": "An der Bildwand",
+      "text": "Wir kommen von oben und landen unten. Alles steht auf dem Kopf!",
+      "view": [
+        1.8,
+        0.7,
+        -1.9
+      ]
+    },
+    {
+      "at": 0.74,
+      "title": "Im Rechner",
+      "text": "Aus Licht werden Zahlen. Der Rechner setzt sie richtig herum zusammen.",
+      "view": [
+        1,
+        0.5,
+        -2.4
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Auf dem Display",
+      "text": "Da ist der Kopf der Ente wieder. Und jetzt ist er oben!",
+      "view": [
+        0.4,
+        0.4,
+        -2.8
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "die Linse fehlt",
+    "kid": "Ohne Linse ist alles nur Nebel. Mach mal das Loch ganz klein!",
+    "adult": "Ohne Linse trifft auf jede Stelle der Wand Licht von überall, und alles vermischt sich zu Grau. Macht man das Loch winzig, kommt an jede Stelle nur noch Licht aus einer einzigen Richtung, und das Bild ist wieder da. Es ist aber dunkel und etwas weich. Das ist die Lochkamera, und sie lässt sich aus einer Schachtel, einer Nadel und Butterbrotpapier leicht nachbauen. Die Linse schafft beides zugleich: viel Licht und ein scharfes Bild."
+  }
+}

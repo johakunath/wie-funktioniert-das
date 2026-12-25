@@ -9,7 +9,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Fotoapparat | Wie kommt das Bild da rein? | A lens draws the world upside down | See the picture upside down on the back wall | Medium |
 | Hubschrauber | Wie bleibt der in der Luft stehen? | Turning wings push air down, tilting them steers | Fly it by hand | High |
 
 All of them are suggestions. In the order of building.
@@ -200,6 +199,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] A house that grows by the bricks the child sets down
 - [ ] The crane makes itself taller: it lifts its top and pushes in a piece of mast
 - [ ] A small seesaw beside it, to feel weight times distance
+
+**Fotoapparat**
+- [ ] Move the duck with the finger and see its picture wander the other way
+- [ ] The photos taken stay beside the camera as small prints
+- [ ] The eye beside it: the same picture on the retina
 
 ## 3. The app
 
