@@ -9,7 +9,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Kran | Warum kippt der nicht um? | A heavy weight on the other side | Lift too much and see it lean | Medium |
 | Fotoapparat | Wie kommt das Bild da rein? | A lens draws the world upside down | See the picture upside down on the back wall | Medium |
 | Hubschrauber | Wie bleibt der in der Luft stehen? | Turning wings push air down, tilting them steers | Fly it by hand | High |
 
@@ -195,6 +194,12 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] Write with the finger or the pen of the tablet on the paper itself
 - [ ] A second ball point that rolls over greasy paper and skips
 - [ ] Press harder: the ball sinks in and the line gets wider
+
+**Kran**
+- [ ] Wind: the jib turns like a weathercock when the brake is open
+- [ ] A house that grows by the bricks the child sets down
+- [ ] The crane makes itself taller: it lifts its top and pushes in a piece of mast
+- [ ] A small seesaw beside it, to feel weight times distance
 
 ## 3. The app
 
