@@ -1,0 +1,176 @@
+{
+  "parts": {
+    "wind": {
+      "name": "Wind",
+      "kid": "Der Wind schiebt die Flügel an und dreht sie im Kreis.",
+      "adult": "Hinter dem Rad weht der Wind langsamer, denn er hat einen Teil seiner Kraft abgegeben. Doppelt so viel Wind bringt achtmal so viel Strom. Alles kann man ihm nicht nehmen: Mehr als 59 Prozent sind unmöglich, gute Anlagen schaffen gut 40."
+    },
+    "fluegel": {
+      "name": "Flügel",
+      "kid": "Der Flügel ist rund und glatt wie bei einem Flugzeug.",
+      "adult": "Die Luft strömt um ihn herum und zieht ihn zur Seite, so wie sie ein Flugzeug nach oben zieht. Zur Mitte hin ist er stärker verdreht, weil er dort langsamer läuft. In echt gehören zu so einem Kopf Flügel von 40 Metern Länge, hier sind sie viel zu kurz. Ihre Spitzen erreichen gut 250 Kilometer in der Stunde."
+    },
+    "nabe": {
+      "name": "Nabe",
+      "kid": "Hier sitzen alle drei Flügel fest.",
+      "adult": "In der Nabe stecken drei kleine Motoren. Sie drehen jeden Flügel um seine eigene Achse. Bei zu viel Wind stehen die Flügel dann schräger und nehmen weniger Kraft auf. Bei Sturm drehen sie sich ganz schmal in den Wind, und das Rad bleibt stehen."
+    },
+    "welle": {
+      "name": "Dicke Welle",
+      "kid": "Die dicke Stange dreht sich langsam, aber mit riesiger Kraft.",
+      "adult": "Bei vollem Wind macht sie nur 17 Umdrehungen in der Minute. Für viel Leistung bei so wenig Umdrehungen braucht es sehr viel Kraft, darum ist sie so dick."
+    },
+    "lager": {
+      "name": "Lager",
+      "kid": "In diesem Ring rollt die dicke Stange ganz leicht.",
+      "adult": "Lauter Rollen aus Stahl tragen das ganze Gewicht des Rades. Bei Anlagen dieser Größe wiegen Nabe und Flügel zusammen mehrere zehn Tonnen."
+    },
+    "getriebe": {
+      "name": "Getriebe",
+      "kid": "Im Getriebe wird aus langsam ganz schnell.",
+      "adult": "Der große Zahnring steht still. Innen laufen drei Räder im Kreis und treiben das kleine Rad in der Mitte an, fünfmal so schnell. Danach folgen noch ein großes und ein kleines Rad, das macht noch einmal viermal so schnell. Viele Anlagen übersetzen sogar etwa hundertfach, andere kommen ganz ohne Getriebe aus."
+    },
+    "planet": {
+      "name": "Planetenrad",
+      "kid": "Drei Räder laufen um das kleine Rad in der Mitte herum.",
+      "adult": "Sie heißen Planetenräder, weil sie das Rad in der Mitte umkreisen wie Planeten die Sonne. Drei Räder teilen sich die Kraft. Darum bleibt das Getriebe klein und hält trotzdem viel aus."
+    },
+    "sonne": {
+      "name": "Sonnenrad",
+      "kid": "Das kleine Rad in der Mitte dreht sich fünfmal so schnell.",
+      "adult": "Es hat 12 Zähne, der stehende Ring hat 48. Daraus folgt genau das Fünffache: eins plus 48 geteilt durch 12. Auf derselben Welle sitzt das große Messingrad der zweiten Stufe."
+    },
+    "bremse": {
+      "name": "Schnelle Welle",
+      "kid": "Diese dünne Stange saust zwanzigmal so schnell wie die Flügel.",
+      "adult": "An der Scheibe sitzt eine Bremse, ähnlich wie beim Auto. Sie hält das Rad fest, wenn jemand darin arbeitet. Zum Anhalten bei Sturm dreht man zuerst die Flügel aus dem Wind."
+    },
+    "generator": {
+      "name": "Spulen",
+      "kid": "Hier entsteht der Strom, ganz ohne Feuer und Rauch.",
+      "adult": "Rundherum liegen Spulen aus Kupferdraht. Wenn ein Magnet vorbeisaust, schiebt er im Draht die Elektronen an. Je schneller er ist, desto stärker schiebt er. Ein Fahrraddynamo arbeitet genauso."
+    },
+    "magnet": {
+      "name": "Magnete",
+      "kid": "Die Magnete sausen im Kreis und schieben den Strom an.",
+      "adult": "Hier wechseln sich Nordpole und Südpole ab, hell und dunkel. Darum fließt der Strom immer abwechselnd hin und her. Man nennt ihn Wechselstrom."
+    },
+    "kopf": {
+      "name": "Kopf",
+      "kid": "In diesem Kopf steckt die ganze Maschine.",
+      "adult": "Er heißt Gondel. In echt ist er so groß wie ein Bus und sitzt achtzig Meter oder höher über dem Boden. Damit man innen etwas erkennt, sind Turm und Flügel hier viel zu kurz."
+    },
+    "rahmen": {
+      "name": "Träger",
+      "kid": "Auf diesen dicken Balken steht die ganze Maschine.",
+      "adult": "Der Träger leitet den Druck des Windes in den Turm weiter. Er darf sich kaum verbiegen, sonst würden die Zahnräder nicht mehr genau ineinandergreifen."
+    },
+    "drehkranz": {
+      "name": "Drehkranz",
+      "kid": "Auf diesem Zahnrad dreht sich der ganze Kopf.",
+      "adult": "Es ist fest mit dem Turm verbunden. Die kleinen Zahnräder am Kopf laufen daran entlang und nehmen ihn mit."
+    },
+    "drehmotor": {
+      "name": "Drehmotor",
+      "kid": "Vier Motoren drehen den Kopf in den Wind.",
+      "adult": "In echt geht das von allein: Ein Messgerät auf dem Dach meldet, woher der Wind kommt. Der Kopf dreht sich viel langsamer als hier, für eine halbe Runde braucht er mehrere Minuten."
+    },
+    "fahne": {
+      "name": "Windfahne",
+      "kid": "Die Fahne zeigt immer, woher der Wind kommt.",
+      "adult": "Ihre Spitze zeigt in den Wind. Schaut der Kopf in dieselbe Richtung, bekommt das Rad am meisten ab. Neben der Fahne sitzt in echt noch ein Messgerät für die Windstärke."
+    },
+    "turm": {
+      "name": "Turm",
+      "kid": "Der Turm hält das Rad hoch oben in den starken Wind.",
+      "adult": "Oben weht es stärker und gleichmäßiger, weil Häuser und Bäume den Wind unten bremsen. Zu diesem Kopf gehört in echt ein Turm von etwa 80 Metern, hier ist er achtmal zu kurz. Innen führt eine Leiter hinauf, in großen Türmen auch ein kleiner Aufzug."
+    },
+    "kabel": {
+      "name": "Kabel",
+      "kid": "Durch dieses Kabel fließt der Strom hinunter zu den Häusern.",
+      "adult": "Dreht sich der Kopf immer in dieselbe Richtung, verdrillt sich das Kabel im Turm. Darum zählt die Anlage mit und dreht sich rechtzeitig wieder zurück. Draußen liegt das Kabel in echt unter der Erde."
+    },
+    "trafo": {
+      "name": "Trafo",
+      "kid": "Dieser Kasten macht den Strom fertig für die weite Reise.",
+      "adult": "Er erhöht die Spannung. Dann geht auf dem langen Weg zu den Häusern weniger verloren. Vor den Häusern wird die Spannung wieder kleiner gemacht."
+    },
+    "haus": {
+      "name": "Haus",
+      "kid": "Weht viel Wind, leuchten viele Lampen.",
+      "adult": "Jedes Haus hier steht für ein ganzes Dorfviertel. Eine Anlage mit 2000 Kilowatt versorgt über das Jahr gerechnet weit mehr als tausend Haushalte. Bei Flaute kommt der Strom von woanders."
+    },
+    "wiese": {
+      "name": "Wiese",
+      "kid": "Das Rad braucht viel Platz und freien Wind.",
+      "adult": "Am besten steht es dort, wo nichts den Wind bremst: auf dem Hügel, auf dem flachen Land oder im Meer. Unter dem Turm liegt ein schweres Fundament aus Beton, damit er nicht umkippt."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Im Wind",
+      "text": "Ich fliege mit dem Wind auf das große Rad zu.",
+      "view": [
+        1.3,
+        0.5,
+        -3.0
+      ]
+    },
+    {
+      "at": 0.16,
+      "title": "Am Flügel",
+      "text": "Hier schiebe ich den Flügel an. Das Rad dreht sich.",
+      "view": [
+        1.5,
+        0.4,
+        -2.6
+      ]
+    },
+    {
+      "at": 0.33,
+      "title": "Im Getriebe",
+      "text": "Jetzt wird es schnell. Ein großes Rad treibt ein kleines an.",
+      "view": [
+        0.8,
+        0.3,
+        -1.5
+      ]
+    },
+    {
+      "at": 0.52,
+      "title": "Bei den Magneten",
+      "text": "Die Magnete sausen vorbei und schieben den Strom an.",
+      "view": [
+        0.6,
+        0.4,
+        -1.5
+      ]
+    },
+    {
+      "at": 0.7,
+      "title": "Im Turm",
+      "text": "Als Strom sause ich durch das Kabel nach unten.",
+      "view": [
+        0.7,
+        0.3,
+        -2.0
+      ]
+    },
+    {
+      "at": 1,
+      "title": "In der Lampe",
+      "text": "Ich bin da. Der Wind macht das Licht an.",
+      "view": [
+        0.3,
+        0.5,
+        -1.6
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "die Magnete fehlen",
+    "kid": "Dann dreht sich das Rad weiter, aber alle Lampen bleiben dunkel.",
+    "adult": "Drehen allein macht noch keinen Strom. Erst ein Magnet, der sich an einem Draht vorbeibewegt, schiebt die Elektronen an. Ohne Magnete läuft das Rad ganz leicht, weil es nichts mehr antreiben muss. Darum müssen sich die Flügel schräger stellen, sonst würde es viel zu schnell. Auch ein starker Wind hilft dann nichts."
+  }
+}

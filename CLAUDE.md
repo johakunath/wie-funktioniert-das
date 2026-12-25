@@ -99,6 +99,7 @@ The engine must never import from `src/things/`, and things never import from ea
   forwards and backwards, because the drop can be dragged.
 - **Leaving the floor.** A thing that flies returns `around()`: how far it has risen (camera and light come along) and how dark
   the sky is. The Rakete is the only one so far.
+- **Big thing, small inside.** `home.cutZoom` and `cutShift` let the camera step closer when the thing is cut open (Windrad).
 - **Sound.** A thing that can be heard returns `sound()`: tones with their pitch and strength. It must be silent until somebody
   taps a control, stop by itself, and stay silent on the ride. The mute button on the shelf covers it. So far: Martinshorn, Pendeluhr (`knock`: something hard that is hit),
   Klavier (`strings`: struck strings with dampers), Spieluhr (`tongues`: plucked steel; `musical: true`, so "Anmachen" alone lets it be heard).

@@ -68,6 +68,9 @@ export interface HomeView {
   apartZoom: number;
   /** Where the middle of the picture moves to when the pieces are apart. */
   apartShift: [number, number, number];
+  /** For a big thing with a small inside: the same for the cut and glass views. Negative goes closer. */
+  cutZoom?: number;
+  cutShift?: [number, number, number];
 }
 
 /** What a thing can be heard doing right now. Strengths run from 0 to 1. */

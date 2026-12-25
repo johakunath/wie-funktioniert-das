@@ -53,6 +53,8 @@
     bin: '<path class="fill" d="M10 14h20l-2 22H12z"/><path d="M8 9l24-3"/><path d="M16 5l6-1"/><path d="M35 14c3 5 3 11 0 16m-3-3l3 3 3-3"/>',
     press: '<path class="fill" d="M9 6h7v30H9z"/><path d="M20 21h12m-5-5l5 5-5 5"/><path d="M36 8v26"/>',
     dump: '<path class="fill" d="M5 20h17v12H5z"/><path d="M22 18L34 7M26 26h12m-4-4l4 4-4 4"/>',
+    gust: '<path d="M5 17h20a5 5 0 1 0-5-5M5 25h12"/><path d="M37 21a12 12 0 0 1-16 11"/><path d="M26 27l-6 5 6 5"/>',
+    yaw: '<path d="M21 4v34" stroke-width="3"/><path class="fill" d="M15 15h12v13a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4z"/><path d="M7 10h28" stroke-width="3"/>',
     sluice: '<path d="M21 4v14M13 11l8-7 8 7"/><path class="fill" d="M12 18h18v8H12z"/><path d="M4 33c4-4 7-4 11 0s7 4 11 0 7-4 12 0"/>',
     gate: '<path d="M5 6v30M37 6v30" stroke-width="3"/><path class="fill" d="M8 10l11 4v20L8 30zM34 10l-11 4v20l11-4z"/>',
     boat: '<path class="fill" d="M4 22h34l-5 10H9z"/><path d="M11 22v-9h12v9M23 17h7v5"/><path d="M4 37c4-3 7-3 11 0s7 3 11 0 7-3 12 0"/>',
