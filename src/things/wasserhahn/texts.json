@@ -1,0 +1,136 @@
+{
+  "parts": {
+    "hebel": {
+      "name": "Hebel",
+      "kid": "Hoch und runter macht viel oder wenig. Hin und her macht warm oder kalt.",
+      "adult": "Der Hebel kippt um einen Stift. Sein unteres Ende schaut als kleine Kugel aus dem Gelenk und schiebt die obere Scheibe: Hebt man den Hebel, rutscht sie nach vorne. Dreht man ihn zur Seite, dreht sie sich mit. Eine einzige Bewegung der Hand stellt so zwei Dinge ein. Links ist nach alter Gewohnheit warm, rechts kalt."
+    },
+    "obere_scheibe": {
+      "name": "Obere Scheibe",
+      "kid": "Unten hat sie eine Mulde. Darin treffen sich warmes und kaltes Wasser.",
+      "adult": "Die obere Scheibe hat kein Loch, das ganz hindurchgeht, sondern eine Mulde an der Unterseite. Zum Öffnen rutscht die Mulde über die Löcher der unteren Scheibe. Dann kann das Wasser aus den Löchern in die Mulde und von dort durch das mittlere Loch wieder hinaus. Hier wird die Scheibe durchsichtig, sobald man den Hahn aufmacht. In echt ist sie aus Keramik."
+    },
+    "untere_scheibe": {
+      "name": "Untere Scheibe",
+      "kid": "Sie hat drei Löcher: kalt, warm und in der Mitte hinaus.",
+      "adult": "Die untere Scheibe steht still. Zwei gebogene Löcher bringen kaltes und warmes Wasser, das runde in der Mitte führt das gemischte weg. Beide Scheiben sind so glatt geschliffen, dass zwischen ihnen kein Wasser hindurchkommt. Dafür braucht es keine Gummidichtung, die sich abnutzt. Die Keramik ist sehr hart, nur Sandkörner und Kalk können sie zerkratzen."
+    },
+    "kartusche": {
+      "name": "Kartusche",
+      "kid": "Das ist die Dose, in der die beiden Scheiben stecken.",
+      "adult": "Scheiben, Dichtungen und Gelenk sitzen zusammen in einer Dose aus Kunststoff, der Kartusche. Wird ein Wasserhahn undicht, tauscht man meistens die ganze Kartusche aus. Vorher muss man das Wasser an den kleinen Ventilen unter dem Becken abdrehen. Wie die Löcher genau liegen, ist bei jedem Hersteller etwas anders."
+    },
+    "kalt": {
+      "name": "Kaltes Wasser",
+      "kid": "Es wartet schon im Rohr und drückt gegen die Scheibe.",
+      "adult": "Im Rohr steht das Wasser immer unter Druck, auch wenn niemand den Hahn benutzt. In vielen Häusern sind es etwa drei bis fünf Bar. Der Wasserhahn pumpt also nichts, er macht nur den Weg frei. Der biegsame Schlauch unter dem Becken hat ein Geflecht aus Metall, damit er den Druck aushält."
+    },
+    "warm": {
+      "name": "Warmes Wasser",
+      "kid": "Es kommt aus der Heizung und drückt genauso.",
+      "adult": "Das warme Wasser hat eine eigene Leitung. Sie kommt vom Warmwasserspeicher oder von einem Durchlauferhitzer. Dass es am Anfang kalt aus dem Hahn kommt, liegt an der langen Leitung: Das Wasser darin ist seit dem letzten Mal abgekühlt. Hier rechnet die App mit 55 Grad, und an so heißem Wasser kann man sich verbrühen. Darum bei Kindern den Hebel lieber zuerst auf kalt stellen."
+    },
+    "koerper": {
+      "name": "Körper",
+      "kid": "Innen ist er hohl. Dort sammelt sich das gemischte Wasser.",
+      "adult": "Der Körper ist meist aus Messing und außen verchromt. Durch ihn laufen die beiden Zuleitungen nach oben zur Kartusche. Das gemischte Wasser kommt von dort zurück, fließt um die Rohre herum und dann in den Auslauf. In vielen Hähnen sind die Wege eigene Kanäle im Metall. Der Hohlraum hier ist einfacher gebaut, damit man das Wasser gut sieht."
+    },
+    "strahlregler": {
+      "name": "Strahlregler",
+      "kid": "Er mischt Luft in das Wasser. Dann spritzt es nicht so.",
+      "adult": "Am Ende sitzt ein kleines Sieb, der Strahlregler oder Perlator. Das Wasser schießt durch enge Löcher und reißt Luft mit. Der Strahl fühlt sich dadurch voll und weich an, obwohl weniger Wasser fließt. Wird der Strahl schief oder dünn, ist das Sieb meistens verkalkt. Man kann es abschrauben und in Essig legen."
+    },
+    "strahl": {
+      "name": "Wasserstrahl",
+      "kid": "Oben ist er dick, unten wird er dünner.",
+      "adult": "Das Wasser fällt und wird dabei immer schneller. Weil unten in jeder Sekunde genauso viel ankommt wie oben losläuft, muss der Strahl schmaler werden. An einem echten Hahn sieht man das gut, wenn das Wasser nur schwach läuft. Wird der Strahl zu dünn, zerfällt er in Tropfen."
+    },
+    "glas": {
+      "name": "Glas",
+      "kid": "Hier sammelt sich das Wasser. Ist es voll, läuft es über.",
+      "adult": "Das Glas fasst knapp 120 Milliliter und ist bei voll geöffnetem Hahn in einer Sekunde voll. Aus einem Hahn am Waschbecken kommen je nach Sieb etwa fünf bis zehn Liter in der Minute. Die Farbe zeigt, wie warm das Wasser ist: Blau ist kalt, orange ist warm, und lauwarmes hat fast keine Farbe. Echtes Wasser sieht natürlich immer gleich aus."
+    },
+    "waschbecken": {
+      "name": "Waschbecken",
+      "kid": "Es fängt das Wasser auf, damit nichts daneben läuft.",
+      "adult": "Das Becken ist aus Keramik mit einer glatten Glasur, darum bleibt kaum Schmutz haften. Die meisten Becken haben oben noch ein kleines Überlaufloch, falls jemand den Abfluss zumacht und den Hahn vergisst. Es ist hier weggelassen. Das Becken in diesem Modell ist klein, wie im Gäste-WC."
+    },
+    "abfluss": {
+      "name": "Abfluss",
+      "kid": "Hier läuft das Wasser wieder weg.",
+      "adult": "Unter dem Abfluss kommt sonst ein gebogenes Rohr, der Siphon. In seinem Bogen bleibt immer etwas Wasser stehen, damit kein Geruch aus dem Kanal nach oben kommt. Genauso ist es bei der Klospülung. Hier ist nur der Anfang des Rohrs gezeigt."
+    },
+    "sandkorn": {
+      "name": "Sandkorn",
+      "kid": "Es klemmt zwischen den Scheiben. Darum tropft der Hahn.",
+      "adult": "Schon ein winziges Korn oder ein Kratzer reicht, und die beiden glatten Scheiben liegen nicht mehr dicht aufeinander. Darum haben viele Hähne in der Zuleitung ein feines Sieb. Das Korn ist hier viel größer gezeichnet, als es in echt sein müsste."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Im Schlauch",
+      "text": "Das Wasser drückt schon im Rohr. Es will hinaus.",
+      "view": [
+        1.3,
+        0.35,
+        -1.7
+      ]
+    },
+    {
+      "at": 0.26,
+      "title": "Im Rohr",
+      "text": "Hier steigt das kalte Wasser hoch. Daneben kommt das warme.",
+      "view": [
+        0.45,
+        0.35,
+        -1.2
+      ]
+    },
+    {
+      "at": 0.42,
+      "title": "In der Mulde",
+      "text": "Der Hebel hat die Mulde über die Löcher geschoben. Kalt trifft warm!",
+      "view": [
+        0.2,
+        0.55,
+        -0.5
+      ]
+    },
+    {
+      "at": 0.6,
+      "title": "Im Bauch",
+      "text": "Zusammen laufen sie nach unten und in den langen Auslauf.",
+      "view": [
+        0.35,
+        0.35,
+        -1.6
+      ]
+    },
+    {
+      "at": 0.84,
+      "title": "Das Sieb",
+      "text": "Durch das kleine Sieb kommt Luft dazu. Jetzt ist der Strahl weich.",
+      "view": [
+        0.35,
+        -0.12,
+        -0.95
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Im Glas",
+      "text": "Unten kommt lauwarmes Wasser an. Genau richtig zum Händewaschen.",
+      "view": [
+        1.1,
+        0.7,
+        -2.4
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "ein Sandkorn dazwischen klemmt",
+    "kid": "Dann wird der Hahn nicht mehr dicht. Es tropft und tropft!",
+    "adult": "Das Korn hebt die obere Scheibe ein winziges Stück an, und durch den Spalt kommt immer etwas Wasser. Hier fällt jede Sekunde ein Tropfen. Zwanzig Tropfen sind ungefähr ein Milliliter, das macht am Tag gut vier Liter und im Jahr mehr als anderthalbtausend. Damit man das sieht, füllt sich das Glas sechzigmal schneller als in echt: Eine Minute hier steht für eine Stunde. In einer Nacht wäre es längst übergelaufen."
+  }
+}
