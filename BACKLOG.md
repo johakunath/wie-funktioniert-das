@@ -9,7 +9,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Hubschrauber | Wie bleibt der in der Luft stehen? | Turning wings push air down, tilting them steers | Fly it by hand | High |
 
 All of them are suggestions. In the order of building.
 
@@ -204,6 +203,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] Move the duck with the finger and see its picture wander the other way
 - [ ] The photos taken stay beside the camera as small prints
 - [ ] The eye beside it: the same picture on the retina
+
+**Hubschrauber**
+- [ ] The sound: every blade that comes past is one beat
+- [ ] Autorotation: the engine stops, and the air turns the rotor while it sinks
+- [ ] A small flag on the ground that shows how strong the wind below is
 
 ## 3. The app
 
