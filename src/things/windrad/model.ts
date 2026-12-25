@@ -3,7 +3,7 @@ import { shape, Track, type Corner, type Kit, type P2, type P3 } from '../../eng
 import { Specks } from '../../engine/light';
 import { clamp, mix, smooth } from '../../engine/opening';
 import type { Phases, ThingModel } from '../../engine/types';
-import { DIRECTIONS, HOUSES, POLES, RATED, SECOND, TEETH, TURN, calm, drive, fresh, lamp, power, slideAt, step as advance, train, wake, windAt, wish, type Mill, type Wish } from './motion';
+import { DIRECTIONS, HOUSES, POLES, RATED, SECOND, TALL, TEETH, TURN, calm, drive, fresh, lamp, power, radius, rim, slideAt, step as advance, train, wake, windAt, wish, type Mill, type Wish } from './motion';
 
 const SCALE = 0.2; // one metre of the head
 const HUB = 10.4; // height of the big shaft. Tower and blades are far too short, so that the inside can be seen
@@ -11,7 +11,6 @@ const BLADE = 8.2;
 const NOSE = 4.7; // the rotor sits in front of the head
 const FAST = 0.8; // the quick shaft runs this much higher
 const FOOT = -1.95; // the head stands here on the tower
-const MODULE = 0.048;
 
 export function create(kit: Kit): ThingModel {
   const { palette, root } = kit;
@@ -44,17 +43,16 @@ export function create(kit: Kit): ThingModel {
     const a = from + (i / (to - from > 6.28 ? n : n - 1)) * (to - from);
     return [r * Math.cos(a), r * Math.sin(a)];
   });
-  /** A toothed outline with a tooth at angle 0. */
+  /** A toothed outline with a tooth at angle 0. For a ring with inner teeth `tall` is negative. */
   const teeth = (n: number, r: number, tall: number, from = 0, to = 2 * Math.PI): Corner[] => {
     const count = Math.round(((to - from) / (2 * Math.PI)) * n * 6);
     return Array.from({ length: count + (to - from > 6.28 ? 0 : 1) }, (_, i): Corner => {
       const a = from + (i / count) * (to - from);
-      const q = r + tall * (smooth(0.15, 0.85, 0.5 + 0.5 * Math.cos(n * a)) * 2 - 1);
+      const q = rim(n, r, tall, a);
       return [q * Math.cos(a), q * Math.sin(a)];
     });
   };
   const holes = (n: number, at: number, r: number): Corner[][] => Array.from({ length: n }, (_, i) => arc(r, 16).map(([x, y]): Corner => [x + at * Math.cos((i / n) * 2 * Math.PI), y + at * Math.sin((i / n) * 2 * Math.PI)]).reverse());
-  const radius = (n: number): number => (n * MODULE) / 2;
 
   // --- meadow, houses, cable ----------------------------------------------------------------------------------------------------------------------
   const ground = kit.piece('wiese');
@@ -242,12 +240,11 @@ export function create(kit: Kit): ThingModel {
 
   // --- gearbox -------------------------------------------------------------------------------------------------------------------------------------------------------------
   const DEEP = 0.5;
-  const TALL = 0.036;
   const RING = radius(TEETH.ring);
   const [box, boxNear] = [kit.piece('getriebe', [0.2, 0, 0.9], head), kit.piece('getriebe', [0.2, 0, -2.4], head)];
   for (const [g, from] of [[box, -Math.PI / 2], [boxNear, Math.PI / 2]] as const) {
     // The ring stands still, its teeth look inwards.
-    across([...arc(RING + 0.17, 40, from, from + Math.PI), ...teeth(TEETH.ring, RING, TALL, from, from + Math.PI).reverse()], DEEP, steel, g, [SUN_X, 0, 0]);
+    across([...arc(RING + 0.17, 40, from, from + Math.PI), ...teeth(TEETH.ring, RING, -TALL, from, from + Math.PI).reverse()], DEEP, steel, g, [SUN_X, 0, 0]);
   }
   for (const s of [-1, 1]) kit.face(shape([[SUN_X - DEEP / 2, s * (RING + 0.05)], [SUN_X + DEEP / 2, s * (RING + 0.05)], [SUN_X + DEEP / 2, s * (RING + 0.17)], [SUN_X - DEEP / 2, s * (RING + 0.17)]]), cut, box, -0.012);
   kit.halves([[-0.9, RING + 0.3], [1, RING + 0.3], [1, RING + 0.17], [-0.9, RING + 0.17]], green, box, boxNear, cut, 48);

@@ -21,6 +21,12 @@ export const slideAt = (wind: number): number => (wind / WIND.most) ** (1 / 1.5)
 
 /** Teeth. The rotor turns the arm with the three planets, the ring stands still, the sun runs away. */
 export const TEETH = { ring: 48, planet: 18, sun: 12, wheel: 40, pinion: 10, crown: 60, drive: 12 };
+/** Size of the teeth in the planetary stage: diameter for each tooth, and how far they stand out of the middle circle. */
+const MODULE = 0.048;
+export const TALL = 0.036;
+export const radius = (n: number): number => (n * MODULE) / 2;
+/** Radius of a toothed outline at angle `a`, with a tooth at angle 0. For teeth that look inwards `tall` is negative. */
+export const rim = (n: number, r: number, tall: number, a: number): number => r + tall * (smooth(0.15, 0.85, 0.5 + 0.5 * Math.cos(n * a)) * 2 - 1);
 export const FIRST = 1 + TEETH.ring / TEETH.sun;
 export const SECOND = TEETH.wheel / TEETH.pinion;
 export const RATIO = FIRST * SECOND;

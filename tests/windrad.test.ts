@@ -110,6 +110,24 @@ describe('Windrad: gears', () => {
       expect(off(wheel * (M.UP - t.sun) + pinion * (M.UP + Math.PI - t.pinion))).toBeLessThan(1e-6);
     }
   });
+  it('never cut into each other: the real outlines of planets, ring and sun', () => {
+    const orbit = M.radius(sun) + M.radius(planet);
+    let deepest = 0;
+    for (let a = 0; a < 0.6; a += 0.011) {
+      const t = M.train(a);
+      for (const { at, turn } of t.planets) {
+        for (let i = 0; i < 720; i++) {
+          const b = (i / 720) * 2 * Math.PI;
+          const q = M.rim(planet, M.radius(planet), M.TALL, b);
+          const [x, y] = [orbit * Math.cos(at) + q * Math.cos(b + turn), orbit * Math.sin(at) + q * Math.sin(b + turn)];
+          const [far, angle] = [Math.hypot(x, y), Math.atan2(y, x)];
+          deepest = Math.max(deepest, far - M.rim(ring, M.radius(ring), -M.TALL, angle), M.rim(sun, M.radius(sun), M.TALL, angle - t.sun) - far);
+        }
+      }
+    }
+    // Less than a sixth of a tooth, too little to be seen.
+    expect(deepest).toBeLessThan(M.TALL / 3);
+  });
   it('turn at the right speeds and ways: the quick shaft twenty times as fast, the other way round', () => {
     const [a, b] = [M.train(1), M.train(1.01)];
     expect((b.sun - a.sun) / 0.01).toBeCloseTo(5, 6);
