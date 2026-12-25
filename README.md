@@ -1,6 +1,6 @@
 # Wie funktioniert das?
 
-Open up real things and see how they work. A tablet app for a curious small child and a parent: a digger, a toilet, a door lock, a torch, a bicycle drive, a zip, a lift, a car engine, a washing machine, a rocket, an emergency horn, a vacuum cleaner, a fridge, a pendulum clock, a piano, a steam engine, a concrete mixer, a dustcart, a fire engine, a submarine, an escalator, a music box, a canal lock, a wind turbine, a toaster, a sewing machine, a gumball machine, a cash machine, a gas heating and a heat pump that can be turned, cut open, turned to glass, pulled apart and worked by hand. It runs in the browser, installs like an app and works offline.
+Open up real things and see how they work. A tablet app for a curious small child and a parent: a digger, a toilet, a door lock, a torch, a bicycle drive, a zip, a lift, a car engine, a washing machine, a rocket, an emergency horn, a vacuum cleaner, a fridge, a pendulum clock, a piano, a steam engine, a concrete mixer, a dustcart, a fire engine, a submarine, an escalator, a music box, a canal lock, a wind turbine, a toaster, a sewing machine, a gumball machine, a cash machine, a gas heating, a heat pump and a tram that can be turned, cut open, turned to glass, pulled apart and worked by hand. It runs in the browser, installs like an app and works offline.
 
 **[Open the app](https://johakunath.github.io/wie-funktioniert-das/)** (in German)
 
@@ -28,6 +28,8 @@ Tapping a part speaks its name and one sentence. "Mehr wissen" opens a longer te
 
 - **Digger.** The length of the three hydraulic cylinders decides where the arm is. Oil volume and piston area decide how fast.
 - **Toilet.** Litres in, litres out: the float really closes the valve, and the trap keeps its 50 mm of water.
+- **Tram.** The current goes in one closed way: wire, pantograph, motor, wheel, rail and back. Open it anywhere and nothing moves. When the motor brakes,
+  the current runs backwards into the wire. The two arms and the thin rod of the pantograph keep their lengths, so its head rises nearly straight.
 - **Heat pump.** Two spirals squeeze the gas; how far one circles in the other follows from their shape. Electricity plus the warmth of the winter air is
   always what arrives in the floor. The colder it is outside, the more electricity it takes.
 - **Heating.** Every bit of water has its own temperature and carries it from the flame into the radiator. The thermostat has no electricity: a liquid

@@ -9,7 +9,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Straßenbahn | Warum braucht die einen Draht? | Current comes in through the wire and goes home through the rails | The pantograph goes down and the tram rolls to a stop | High |
 | Flugzeugturbine | Wie schiebt die das Flugzeug? | Suck in, squeeze, burn, blow out. The big fan does most of the pushing | Full thrust | High |
 | Kaffeemaschine | Wie klettert das Wasser hoch? | Steam bubbles push the water up a thin pipe | The filter bubbles and drips | Low |
 | Kran | Warum kippt der nicht um? | A heavy weight on the other side | Lift too much and see it lean | Medium |
@@ -17,7 +16,7 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 | Fotoapparat | Wie kommt das Bild da rein? | A lens draws the world upside down | See the picture upside down on the back wall | Medium |
 | Hubschrauber | Wie bleibt der in der Luft stehen? | Turning wings push air down, tilting them steers | Fly it by hand | High |
 
-The first two are the owner's ideas (25 Dec 2026), the rest are suggestions. In the order of building.
+The first one is the owner's idea (25 Dec 2026), the rest are suggestions. In the order of building.
 
 Points from section 2 come in between only where it makes sense. New things have priority.
 
@@ -180,11 +179,16 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] Defrosting: the machine runs backwards for a moment, the ice melts and it steams
 - [ ] A button that turns it round for the summer: it cools the floor and warms the garden
 
+**Straßenbahn**
+- [ ] A stop where people get on and off, with the bell before it leaves
+- [ ] Hum of the motor that rises with the speed
+- [ ] A second tram that uses the current the first one gives back
+
 ## 3. The app
 
 - [ ] Home screen as one big cutaway house with a street: toilet in the bathroom, lock in the front door, digger outside.
       Worth it from about six things on. The shelf stays as a second way in.
-- [ ] Search and filter are NOT needed before about 20 things.
+- [ ] The shelf has over 30 things now. It needs a way to find one without reading. Show the owner a picture first.
 - [ ] English as a second language. Texts are already in one place per thing.
 - [ ] three.js is loaded together with the shelf (190 kB). Load it with the first thing instead.
 - [ ] Better voice: recorded sentences instead of the tablet's voice.

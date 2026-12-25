@@ -1,0 +1,221 @@
+{
+  "parts": {
+    "draht": {
+      "name": "Fahrdraht",
+      "kid": "In diesem Draht ist Strom. Er ist hoch oben, damit ihn keiner anfasst.",
+      "adult": "Der Draht ist aus Kupfer und etwa so dick wie ein Finger. Auf ihm liegen je nach Stadt meist 600 bis 750 Volt Gleichspannung, das ist lebensgefährlich. Er hängt nicht gerade, sondern im Zickzack von Mast zu Mast. So reibt er nicht immer an derselben Stelle des Schleifstücks und nutzt es gleichmäßig ab."
+    },
+    "schleifstueck": {
+      "name": "Schleifstück",
+      "kid": "Das hier reibt am Draht entlang. So kommt der Strom herein.",
+      "adult": "Die beiden dunklen Leisten sind aus Kohle. Kohle leitet Strom, schmiert sich selbst und ist weicher als der Draht. Darum nutzt sich die billige Leiste ab und nicht der teure Draht. An den Enden sind Hörner, damit der Draht in Kurven nicht darunter rutscht. Beim Anlegen und Abheben kann es blitzen, das siehst du auch hier."
+    },
+    "buegel": {
+      "name": "Bügel",
+      "kid": "Der Bügel hält sich am Draht fest. Federn drücken ihn nach oben.",
+      "adult": "Fachleute sagen Stromabnehmer. Die dünne Stange unten ist genau so lang, dass der obere Arm immer passend mitgeht und das Schleifstück fast senkrecht steigt. Federn drücken nach oben, ein kleiner Motor holt den Bügel wieder herunter. Der Draht hängt zwischen den Masten etwas durch, deshalb geht der Bügel beim Fahren ständig ein wenig auf und ab."
+    },
+    "mast": {
+      "name": "Mast",
+      "kid": "Der Mast hält den Draht hoch. Die braunen Teller lassen keinen Strom durch.",
+      "adult": "Die braunen Teller sind Isolatoren, zum Beispiel aus Keramik. Ohne sie würde der Strom über den Mast in den Boden fließen. Die Rippen machen den Weg über die Oberfläche länger, damit auch bei Regen nichts hinüberkriecht. In der Stadt hängt der Draht oft auch an Seilen zwischen den Häusern."
+    },
+    "haus": {
+      "name": "Stromhaus",
+      "kid": "Aus diesem Haus kommt der Strom. Und hierher kommt er wieder zurück.",
+      "adult": "Fachleute sagen Unterwerk. Es macht aus dem Wechselstrom der Stadt Gleichstrom mit der passenden Spannung für die Bahn. Entlang der Strecke stehen mehrere davon, meist unauffällig neben den Gleisen. In diesem Modell stehen sie viel dichter als in Wirklichkeit, damit du beide Kabel sehen kannst."
+    },
+    "kabelhaus": {
+      "name": "Kabel vom Stromhaus",
+      "kid": "Ein Kabel bringt den Strom zum Draht. Das andere holt ihn von der Schiene ab.",
+      "adult": "Strom fließt nur, wenn der Weg ein Kreis ist. Vom Stromhaus geht er hinauf zum Fahrdraht, durch die Bahn hindurch und über die Schienen wieder zurück. Das untere Kabel liegt unter der Straße. Du siehst es, wenn alles aus Glas ist."
+    },
+    "schiene": {
+      "name": "Schiene",
+      "kid": "Auf der Schiene rollt die Bahn. Und durch sie fließt der Strom nach Hause.",
+      "adult": "Die Schiene hat zwei Aufgaben: Sie führt die Räder, und sie ist das Rückkabel. Man kann sie trotzdem berühren, denn sie hat fast die gleiche Spannung wie der Boden. In der Straße liegen Rillenschienen: In der Rille läuft der Rand des Rades. Weil Stahl auf Stahl so leicht rollt, braucht eine Bahn wenig Kraft."
+    },
+    "strasse": {
+      "name": "Straße",
+      "kid": "Hier fahren auch Autos. Die Schienen liegen glatt in der Straße.",
+      "adult": "Eine Straßenbahn fährt oft mitten im Verkehr. Sie kann nicht ausweichen und hat einen viel längeren Bremsweg als ein Auto. Darum hat sie meistens Vorrang, und darum klingelt sie."
+    },
+    "baum": {
+      "name": "Baum",
+      "kid": "Der Baum bleibt stehen. Die Bahn fährt an ihm vorbei.",
+      "adult": "Die Bahn bleibt in diesem Modell in der Mitte, und die Straße zieht vorbei. Das ist so, als würdest du nebenher fahren. Am Baum, an den Masten und an den Fugen im Gehweg siehst du, wie schnell es geht."
+    },
+    "wagen": {
+      "name": "Wagen",
+      "kid": "Hier sitzen die Leute. Der Wagen steht auf vier Rädern aus Stahl.",
+      "adult": "Das ist ein kurzer Wagen mit zwei Achsen, wie er früher überall fuhr. Heutige Bahnen sind länger, haben Gelenke und mehrere Drehgestelle, der Weg des Stroms ist aber derselbe. Unser Wagen wiegt etwa 12 Tonnen, so viel wie acht bis zehn Autos. Einen großen Tank braucht er nicht, denn der Strom kommt unterwegs."
+    },
+    "sitz": {
+      "name": "Sitz",
+      "kid": "Hier setzt du dich hin. Dann schaust du aus dem Fenster.",
+      "adult": "Neben den Sitzen sind Stangen und Schlaufen für alle, die stehen. Eine Bahn bremst manchmal sehr plötzlich, darum sollte man sich immer festhalten. In echten Wagen stehen Sitze auf beiden Seiten. Hier fehlen die vorderen, damit du hineinsehen kannst."
+    },
+    "pult": {
+      "name": "Fahrerplatz",
+      "kid": "Hier sitzt der Mensch, der die Bahn fährt. Ein Lenkrad gibt es nicht.",
+      "adult": "Lenken muss niemand, das machen die Schienen. Es gibt einen Hebel für Fahren und Bremsen, dazu Knöpfe für Türen, Klingel, Licht und Blinker. Weichen stellt der Fahrer oft von seinem Platz aus."
+    },
+    "hebel": {
+      "name": "Fahrhebel",
+      "kid": "Nach vorn heißt fahren. Nach hinten heißt bremsen.",
+      "adult": "Mit dem Hebel sagt der Fahrer nur, wie viel Kraft er möchte. Den großen Strom schaltet der Steuerkasten. In vielen Bahnen muss der Fahrer dabei immer wieder einen Knopf oder ein Pedal drücken. Tut er das nicht, hält die Bahn von selbst an."
+    },
+    "tuer": {
+      "name": "Tür",
+      "kid": "Tippe auf die Tür, dann geht sie auf. Das geht nur, wenn die Bahn steht.",
+      "adult": "Die Tür ist auf der rechten Seite, wo der Gehweg ist. Erst wenn die Bahn steht, lässt sie sich öffnen. Und solange sie offen ist, bekommt der Motor keinen Strom. Beides ist in echten Bahnen auch so gesichert."
+    },
+    "lampe": {
+      "name": "Lampe",
+      "kid": "Vorne leuchten weiße Lampen. So sieht man die Bahn von weitem.",
+      "adult": "Licht, Heizung und Türen bekommen ihren Strom auch vom Fahrdraht. Damit nicht alles dunkel wird, wenn der Bügel unten ist, hat eine Bahn zusätzlich eine Batterie. Deshalb bleiben die Lampen auch in diesem Modell an."
+    },
+    "kasten": {
+      "name": "Steuerkasten",
+      "kid": "Hier wird der Strom eingeteilt. Viel Strom macht die Bahn stark.",
+      "adult": "Der Motor darf nicht auf einmal den ganzen Strom bekommen, sonst gäbe es einen Ruck. Der Kasten gibt ihm genau so viel, wie der Hebel verlangt. Früher machten das große Schalter und Widerstände, heute schnelle Schalter ohne bewegte Teile. Beim Bremsen lässt er den Strom in die andere Richtung durch."
+    },
+    "kabel": {
+      "name": "Kabel im Wagen",
+      "kid": "In diesem Kabel fließt der Strom nach unten zum Motor.",
+      "adult": "Das Kabel ist im echten Wagen hinter einer Verkleidung versteckt. Hier ist es aus Glas, damit du die Körnchen siehst. Beim Losfahren fließen in unserem Wagen über 100 Ampere. Eine Steckdose zu Hause liefert höchstens 16."
+    },
+    "motor": {
+      "name": "Motor",
+      "kid": "Der Motor dreht sich, wenn Strom hindurchfließt. Er bewegt die ganze Bahn.",
+      "adult": "Der Motor sitzt unter dem Boden, quer zur Fahrtrichtung. Außen stehen feste Spulen, innen dreht sich der Läufer. Beim Bremsen wird es umgekehrt: Dann drehen die Räder den Motor, und er macht selbst Strom. Der fließt zurück in den Draht, und eine andere Bahn kann ihn brauchen. Ist keine da, wird er in Widerständen zu Wärme."
+    },
+    "spule": {
+      "name": "Spulen",
+      "kid": "Durch die Spulen fließt Strom. Dann werden sie zu Magneten.",
+      "adult": "Eine Spule ist ein aufgewickelter Draht. Fließt Strom hindurch, wird sie zum Magneten, und ohne Strom hört das sofort auf. Die Magnete außen ziehen und schieben den Läufer innen im Kreis herum. Hier siehst du sechs Spulen, den echten Aufbau haben wir vereinfacht."
+    },
+    "laeufer": {
+      "name": "Läufer",
+      "kid": "Der Läufer dreht sich mitten im Motor. Vorne sitzt ein kleines Zahnrad.",
+      "adult": "Läufer und Zahnrad sitzen auf derselben Welle. In diesem Modell hat das kleine Zahnrad 12 Zähne und das große 60. Der Motor dreht sich also fünfmal, wenn das Rad sich einmal dreht. So darf er klein und schnell sein und schiebt trotzdem kräftig an."
+    },
+    "zahnrad": {
+      "name": "Großes Zahnrad",
+      "kid": "Das große Zahnrad sitzt an der Achse. Es dreht sich langsam und stark.",
+      "adult": "Aus schnell und schwach wird langsam und stark, wie im leichten Gang beim Fahrrad. Das große Rad ist fest auf der Achse, darum drehen sich beide Räder mit. In echten Bahnen läuft es in einem geschlossenen Kasten mit Öl. Den haben wir weggelassen."
+    },
+    "rad": {
+      "name": "Rad",
+      "kid": "Das Rad ist aus Stahl. Sein Rand hält die Bahn auf der Schiene.",
+      "adult": "Der hohe Rand innen heißt Spurkranz. Der Strom geht aus dem Motor über die Achse und das Rad in die Schiene. Dafür muss Metall auf Metall stehen. In Wirklichkeit fließt er durch alle Räder, wir zeigen nur eines."
+    },
+    "magnet": {
+      "name": "Magnetbremse",
+      "kid": "Für den Notfall: Dieser Magnet klebt sich an die Schiene. Dann steht die Bahn schnell.",
+      "adult": "Zieh den Hebel ganz nach unten, dann fällt die Bremse auf die Schiene. Strom macht sie zu einem starken Magneten, der sich an die Schiene zieht. Diese Bremse braucht die Räder nicht und hilft deshalb auch bei nassem Laub. Halten kann sie die Bahn nur, solange sie Strom hat, dafür gibt es eine Batterie."
+    },
+    "rahmen": {
+      "name": "Rahmen",
+      "kid": "Der Rahmen trägt den Wagen. Federn machen die Fahrt weich.",
+      "adult": "Auf dem Rahmen steht der Wagenkasten, darunter hängen Achsen, Motor und Bremsen. Zwischen Rahmen und Achsen sitzen Federn. Sie sorgen dafür, dass alle vier Räder auf der Schiene bleiben, auch wenn sie nicht ganz eben ist. Bei heutigen Bahnen gibt es dafür mehrere Stufen, oft aus Gummi."
+    },
+    "glocke": {
+      "name": "Glocke",
+      "kid": "Tippe auf die Glocke! Sie sagt: Achtung, ich komme.",
+      "adult": "Eine Straßenbahn kann nicht ausweichen. Darum warnt sie mit der Glocke, wenn jemand zu nah an den Schienen ist. Früher trat der Fahrer dafür auf einen Knopf im Boden. Der Ton in dieser App ist ausgedacht, er ist nicht von einer echten Bahn aufgenommen."
+    },
+    "strom": {
+      "name": "Strom",
+      "kid": "Die gelben Kugeln zeigen den Strom. Er läuft immer im Kreis.",
+      "adult": "Echten Strom sieht man nicht. Die Kugeln zeigen, wo er fließt und wie viel es gerade ist. Beim Anfahren laufen sie schnell, beim Rollen stehen sie still, beim Bremsen laufen sie rückwärts. Die Richtung ist die, die Techniker benutzen, also von Plus nach Minus. Die winzigen Elektronen im Draht wandern andersherum."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Stromhaus",
+      "text": "Hier im Stromhaus fängt der Weg an. Es geht hinauf zum Draht.",
+      "view": [
+        -3.2,
+        1.5,
+        -1.15
+      ]
+    },
+    {
+      "at": 0.2,
+      "title": "Fahrdraht",
+      "text": "Jetzt sind wir im Draht. Er bringt den Strom zur Bahn.",
+      "view": [
+        1.1,
+        0.1,
+        -3.4
+      ]
+    },
+    {
+      "at": 0.28,
+      "title": "Bügel",
+      "text": "Der Bügel berührt den Draht. Hier steigt der Strom ein.",
+      "view": [
+        0.9,
+        0.35,
+        -2.0
+      ]
+    },
+    {
+      "at": 0.4,
+      "title": "Steuerkasten",
+      "text": "Der Kasten teilt den Strom ein. So viel, wie der Fahrer möchte.",
+      "view": [
+        0.7,
+        0.6,
+        -1.9
+      ]
+    },
+    {
+      "at": 0.62,
+      "title": "Motor",
+      "text": "Der Strom läuft durch den Motor. Der Motor dreht sich, und die Bahn fährt los.",
+      "view": [
+        -0.9,
+        0.35,
+        -1.4
+      ]
+    },
+    {
+      "at": 0.82,
+      "title": "Rad",
+      "text": "Durch das Rad geht es hinunter in die Schiene.",
+      "view": [
+        0.55,
+        0.35,
+        -1.75
+      ]
+    },
+    {
+      "at": 0.9,
+      "title": "Schiene",
+      "text": "Die Schiene ist der Weg nach Hause.",
+      "view": [
+        0.8,
+        1.0,
+        -2.6
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Wieder im Stromhaus",
+      "text": "Der Strom ist wieder da, wo er herkam. Einmal im Kreis!",
+      "view": [
+        -2.9,
+        1.2,
+        -1.2
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "die Räder aus Gummi sind",
+    "kid": "Der Bügel ist am Draht, aber die Bahn fährt nicht. Durch Gummi kommt kein Strom.",
+    "adult": "Der Strom kommt herein, aber er kann nicht wieder hinaus. Gummi leitet ihn nicht zur Schiene, der Kreis ist offen, und dann fließt nirgends Strom, auch oben im Draht nicht. Zieh ruhig am Hebel: Es passiert nichts. Genau deshalb hat ein Bus mit Oberleitung zwei Drähte und zwei Stangen, einen Draht für hin und einen für zurück."
+  }
+}

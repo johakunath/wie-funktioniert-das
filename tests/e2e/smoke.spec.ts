@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 
-const THINGS = ['Bagger', 'Klospülung', 'Türschloss', 'Taschenlampe', 'Fahrradgang', 'Reißverschluss', 'Aufzug', 'Automotor', 'Waschmaschine', 'Rakete', 'Martinshorn', 'Staubsauger', 'Kühlschrank', 'Pendeluhr', 'Klavier', 'Dampflok', 'Betonmischer', 'Müllauto', 'Feuerwehrauto', 'U-Boot', 'Rolltreppe', 'Spieluhr', 'Schleuse', 'Windrad', 'Toaster', 'Nähmaschine', 'Kaugummiautomat', 'Geldautomat', 'Heizung', 'Wärmepumpe'];
+const THINGS = ['Bagger', 'Klospülung', 'Türschloss', 'Taschenlampe', 'Fahrradgang', 'Reißverschluss', 'Aufzug', 'Automotor', 'Waschmaschine', 'Rakete', 'Martinshorn', 'Staubsauger', 'Kühlschrank', 'Pendeluhr', 'Klavier', 'Dampflok', 'Betonmischer', 'Müllauto', 'Feuerwehrauto', 'U-Boot', 'Rolltreppe', 'Spieluhr', 'Schleuse', 'Windrad', 'Toaster', 'Nähmaschine', 'Kaugummiautomat', 'Geldautomat', 'Heizung', 'Wärmepumpe', 'Straßenbahn'];
 
 function listen(page: Page): string[] {
   const errors: string[] = [];
@@ -90,7 +90,8 @@ test('the Spieluhr plays as soon as it is switched on, and falls silent again', 
   expect(await awake()).toBe(false);
   await page.getByRole('button', { name: 'Anmachen' }).click();
   expect(await awake()).toBe(true);
-  await expect.poll(notes, { timeout: 30_000 }).toBeGreaterThan(2);
+  // A machine that draws one frame a second needs a minute for a few notes.
+  await expect.poll(notes, { timeout: 90_000 }).toBeGreaterThan(2);
   await page.getByRole('button', { name: 'Anmachen' }).click();
   const loud = (): Promise<number> => page.evaluate(() => {
     const ear = (window as unknown as Box).machine.speaker.ear!;

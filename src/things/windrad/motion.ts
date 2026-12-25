@@ -1,4 +1,5 @@
 import { clamp, mix, smooth } from '../../engine/opening';
+import { meshed } from '../../engine/teeth';
 
 /** Wind turbine. Seconds, radians and kilowatts. The rotor is calculated with its real radius, only the drawing is shorter. */
 export const RADIUS = 40;
@@ -25,8 +26,6 @@ export const TEETH = { ring: 48, planet: 18, sun: 12, wheel: 40, pinion: 10, cro
 const MODULE = 0.048;
 export const TALL = 0.036;
 export const radius = (n: number): number => (n * MODULE) / 2;
-/** Radius of a toothed outline at angle `a`, with a tooth at angle 0. For teeth that look inwards `tall` is negative. */
-export const rim = (n: number, r: number, tall: number, a: number): number => r + tall * (smooth(0.15, 0.85, 0.5 + 0.5 * Math.cos(n * a)) * 2 - 1);
 export const FIRST = 1 + TEETH.ring / TEETH.sun;
 export const SECOND = TEETH.wheel / TEETH.pinion;
 export const RATIO = FIRST * SECOND;
@@ -116,7 +115,6 @@ export function train(angle: number): Train {
   const arm = angle;
   const sun = angle * FIRST;
   const { planet, sun: s, wheel, pinion } = TEETH;
-  const meshed = (a: number, z: number, turn: number, own: number): number => a + Math.PI - (Math.PI - z * (a - turn)) / own;
   return {
     arm, sun,
     planets: [0, 1, 2].map((k) => {
