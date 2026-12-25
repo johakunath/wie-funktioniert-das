@@ -1,0 +1,136 @@
+{
+  "parts": {
+    "behaelter": {
+      "name": "Behälter",
+      "kid": "Eine dicke Flasche aus Stahl. Darin wartet das Pulver.",
+      "adult": "In diesen Behälter passen gut sieben Liter. Drin sind sechs Kilogramm Pulver, darüber bleibt Platz für das Gas. Solange niemand auf den Knopf schlägt, steht er nicht unter Druck. Danach drückt das Gas mit etwa zehn bar von innen, das ist vier bis fünf Mal so viel wie in einem Autoreifen. Darum ist die Wand aus Stahl und innen rund."
+    },
+    "pulver": {
+      "name": "Löschpulver",
+      "kid": "Feines Pulver. Es legt sich auf das Feuer und erstickt es.",
+      "adult": "Das Pulver besteht vor allem aus Salzen. In der Flamme stört es die Verbrennung, auf der Glut schmilzt es zu einer Kruste, und die hält die Luft fern. Es ist ungiftig, reizt aber Augen und Lunge und kriecht in jede Ritze. In der Wohnung nimmt man deshalb lieber einen Schaumlöscher."
+    },
+    "patrone": {
+      "name": "Gasflasche",
+      "kid": "Hier drin ist Gas ganz eng zusammengedrückt. Es will unbedingt raus!",
+      "adult": "In der kleinen Flasche steckt Kohlendioxid, dasselbe Gas wie im Sprudelwasser. Es ist so stark zusammengedrückt, dass es flüssig ist. Beim Schlag auf den Knopf wird sie aufgestochen, das Gas strömt in den großen Behälter und setzt ihn unter Druck. Andere Feuerlöscher haben keine Gasflasche, sie stehen immer unter Druck und haben dafür einen kleinen Zeiger."
+    },
+    "gas": {
+      "name": "Gas",
+      "kid": "Das Gas drückt von oben auf das Pulver. Das Pulver muss weg.",
+      "adult": "Die blauen Punkte zeigen das Gas, in echt ist es unsichtbar. Je mehr Punkte, desto höher der Druck. Mit jedem Stoß Pulver bekommt das Gas mehr Platz, darum wird der Strahl gegen Ende schwächer."
+    },
+    "blasrohr": {
+      "name": "Blasrohr",
+      "kid": "Hier saust das Gas nach unten und wirbelt das Pulver auf.",
+      "adult": "Pulver, das lange steht, setzt sich fest. Deshalb bläst das Gas nicht von oben hinein, sondern ganz unten. So wird das Pulver locker und fließt fast wie Wasser."
+    },
+    "steigrohr": {
+      "name": "Steigrohr",
+      "kid": "Durch dieses Rohr muss das Pulver nach oben. Einen anderen Weg gibt es nicht.",
+      "adult": "Das Rohr reicht fast bis zum Boden. Das Gas drückt auf das Pulver, und der einzige Ausweg beginnt unten an der Rohröffnung. So kommt fast alles heraus. Dasselbe Rohr steckt in jeder Sprühflasche."
+    },
+    "kopf": {
+      "name": "Deckel",
+      "kid": "Der Deckel hält alles fest zu.",
+      "adult": "Im Deckel sitzen der Schlagknopf, die kleine Gasflasche und die beiden Rohre. Zum Prüfen wird er abgeschraubt. Das macht alle zwei Jahre eine Fachfirma. Zu Hause darf man ihn nie öffnen."
+    },
+    "knopf": {
+      "name": "Schlagknopf",
+      "kid": "Hau drauf! Dann sticht eine Spitze die Gasflasche auf.",
+      "adult": "Unter dem Knopf sitzt ein Stift mit einer Spitze. Ein Schlag genügt, und das Gas strömt aus. Danach wartet man ein paar Sekunden, bis der Druck da ist. Zurück geht es nicht: Nach jedem Schlag muss der Feuerlöscher neu gefüllt werden, auch wenn er nur kurz gespritzt hat."
+    },
+    "stift": {
+      "name": "Sicherungsstift",
+      "kid": "Er passt auf, dass niemand aus Versehen draufhaut. Zieh ihn heraus!",
+      "adult": "Solange der Stift steckt, lässt sich der Knopf nicht drücken. Bei echten Feuerlöschern hält ihn zusätzlich eine Plombe. Ist sie gerissen, hat vielleicht schon jemand daran gezogen, dann sollte er geprüft werden."
+    },
+    "schlauch": {
+      "name": "Schlauch",
+      "kid": "Hier saust das Pulver vom Behälter zur Pistole.",
+      "adult": "Mit dem Schlauch kann man zielen, ohne den schweren Behälter zu heben. Der ganze Feuerlöscher wiegt voll etwa zehn Kilogramm."
+    },
+    "pistole": {
+      "name": "Löschpistole",
+      "kid": "Drückst du den Hebel, geht der Weg auf. Lässt du los, geht er zu.",
+      "adult": "Man löscht in kurzen Stößen und nicht alles auf einmal. Die Düse vorne macht aus dem Strahl eine Wolke. Man zielt von vorne nach hinten und von unten nach oben, immer mit dem Wind im Rücken."
+    },
+    "feuer": {
+      "name": "Feuer",
+      "kid": "Es braucht Holz, Hitze und Luft. Fehlt eins davon, geht es aus.",
+      "adult": "Das Pulver nimmt dem Feuer die Luft und bremst die Flammen. Ein kurzer Stoß reicht hier nicht, dann wächst das Feuer wieder. So ist es auch in echt: Glut kann noch lange neu aufflammen. Bei jedem Brand gilt: zuerst alle raus und 112 rufen. Löschen nur, solange das Feuer klein und der Weg hinaus frei ist."
+    },
+    "staender": {
+      "name": "Halter",
+      "kid": "Er hält den Feuerlöscher fest.",
+      "adult": "Damit man alles in Ruhe ansehen kann, hängt er hier in einem Gestell und kann sich drehen. Sonst hängt er an der Wand, der Griff nicht höher als Erwachsene gut greifen können."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "In der Gasflasche",
+      "text": "Das Gas ist ganz eng zusammengedrückt. Jetzt darf es raus!",
+      "view": [
+        0.5,
+        0.25,
+        -1.3
+      ]
+    },
+    {
+      "at": 0.36,
+      "title": "Ganz unten",
+      "text": "Das Gas saust nach unten und wirbelt das Pulver auf.",
+      "view": [
+        0.5,
+        0.35,
+        -1.3
+      ]
+    },
+    {
+      "at": 0.54,
+      "title": "Im Steigrohr",
+      "text": "Das Gas drückt. Das Pulver kann nur hier hinauf.",
+      "view": [
+        0.6,
+        0.25,
+        -1.3
+      ]
+    },
+    {
+      "at": 0.74,
+      "title": "Im Schlauch",
+      "text": "Mit viel Schwung geht es durch den Schlauch.",
+      "view": [
+        0.35,
+        0.4,
+        -1.6
+      ]
+    },
+    {
+      "at": 0.84,
+      "title": "Raus!",
+      "text": "Vorne wird aus dem Strahl eine große Wolke.",
+      "view": [
+        -0.7,
+        0.45,
+        -1.5
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Am Feuer",
+      "text": "Das Pulver deckt das Feuer zu. Ohne Luft geht es aus.",
+      "view": [
+        -0.5,
+        0.55,
+        -1.7
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "er auf dem Kopf steht",
+    "kid": "Das Pulver rutscht vom Rohr weg. Nur Gas zischt heraus, das Feuer brennt weiter!",
+    "adult": "Das Steigrohr reicht bis zum Boden des Behälters. Steht er auf dem Kopf, liegt das Pulver am Deckel, und die Rohröffnung ragt ins Gas. Also strömt nur Gas aus, der Druck ist nach wenigen Sekunden weg, und das Pulver bleibt drin. Deshalb hält man einen Feuerlöscher beim Löschen immer aufrecht. Schließ das Experiment, dann steht wieder ein voller Feuerlöscher da."
+  }
+}
