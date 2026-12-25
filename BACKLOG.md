@@ -9,7 +9,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Spülmaschine | Wer spült da drin? | Water that shoots out sideways turns the arm by itself | The arm spins, and the same few litres go round and round | medium |
 | Ampel | Woher weiß die, wann Grün kommt? | Never green for both: one switch asks the other | Press the button for walkers, and the cars get yellow and red | small |
 | Feuerlöscher | Warum schießt das so raus? | Squeezed gas pushes everything out as soon as there is a way | The cartridge opens, the powder is whirled up and flies | small |
 | Achterbahn | Warum fällt der Wagen oben nicht raus? | Height becomes speed, and speed presses you into the seat | Loose teddy in the loop, and what happens when the start is too low | big |
@@ -224,6 +223,12 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] Take the lever itself with the finger: up, down and to the sides
 - [ ] The sound of running water, only after a tap
 - [ ] Hands under the stream instead of the glass, that say whether it is too hot
+
+**Spülmaschine**
+- [ ] A whole programme in fast motion: fill, wash, empty, rinse, dry with steam on the walls
+- [ ] Turn the arm with the finger when the door is open
+- [ ] The swish of the jets, only after a tap
+- [ ] A lid or a big pot that keeps the water from the plate behind it
 
 ## 3. The app
 
