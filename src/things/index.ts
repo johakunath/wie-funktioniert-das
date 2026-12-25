@@ -11,6 +11,7 @@ import kaffeemaschine from './kaffeemaschine';
 import kaugummiautomat from './kaugummiautomat';
 import klavier from './klavier';
 import klospuelung from './klospuelung';
+import kugelschreiber from './kugelschreiber';
 import kuehlschrank from './kuehlschrank';
 import martinshorn from './martinshorn';
 import muellauto from './muellauto';
@@ -34,4 +35,4 @@ import waschmaschine from './waschmaschine';
 import windrad from './windrad';
 
 /** The shelf, in order. A new thing is one folder plus one line here. */
-export const THINGS: Thing[] = [bagger, klospuelung, tuerschloss, taschenlampe, fahrradgang, reissverschluss, aufzug, automotor, waschmaschine, rakete, martinshorn, staubsauger, kuehlschrank, pendeluhr, klavier, dampflok, betonmischer, muellauto, feuerwehrauto, uboot, rolltreppe, spieluhr, schleuse, windrad, toaster, naehmaschine, kaugummiautomat, geldautomat, heizung, waermepumpe, strassenbahn, kaffeemaschine, triebwerk];
+export const THINGS: Thing[] = [bagger, klospuelung, tuerschloss, taschenlampe, fahrradgang, reissverschluss, aufzug, automotor, waschmaschine, rakete, martinshorn, staubsauger, kuehlschrank, pendeluhr, klavier, dampflok, betonmischer, muellauto, feuerwehrauto, uboot, rolltreppe, spieluhr, schleuse, windrad, toaster, naehmaschine, kaugummiautomat, geldautomat, heizung, waermepumpe, strassenbahn, kaffeemaschine, triebwerk, kugelschreiber];

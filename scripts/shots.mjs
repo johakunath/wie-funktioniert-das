@@ -16,7 +16,7 @@ const browser = await chromium.launch({ executablePath: process.env.CHROMIUM, ar
 const TABLET = { width: 1280, height: 800 };
 const PHONE = { width: 390, height: 844 };
 /** Things that only show at work what they are for: control, value, seconds before the shelf picture. */
-const AT_WORK = { heizung: ['waerme', 0.8, 50], waermepumpe: ['waerme', 0.8, 50], strassenbahn: ['on', 1, 5], kaffeemaschine: ['on', 1, 30], triebwerk: ['on', 1, 22] };
+const AT_WORK = { heizung: ['waerme', 0.8, 50], waermepumpe: ['waerme', 0.8, 50], strassenbahn: ['on', 1, 5], kaffeemaschine: ['on', 1, 30], triebwerk: ['on', 1, 22], kugelschreiber: ['schreiben', 0.86, 14] };
 
 async function open(id, viewport, scale = 1) {
   const page = await browser.newPage({ viewport, deviceScaleFactor: scale, locale: 'de-DE' });
@@ -49,8 +49,8 @@ if (first === '--thumbs') {
     const png = await p.evaluate(async (work) => {
       const { stage, open, model } = window.machine;
       open(0.29);
-      if (work?.[0] === 'on') model.setRunning(true);
-      else if (work) model.input(work[0], work[1]);
+      if (work) model.setRunning(true);
+      if (work && work[0] !== 'on') model.input(work[0], work[1]);
       for (let i = 0; work && i < work[2] * 60; i++) model.step(1 / 60);
       // Step back from a small inside, the shelf shows the whole thing.
       const home = window.machine.model.home;

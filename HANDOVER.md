@@ -4,10 +4,10 @@ For the owner and for the next AI session. Plain language, newest state only.
 
 ## Where we are (24 December 2026)
 
-Thirty-three things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
+Thirty-four things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
 Reißverschluss, Aufzug, Automotor, Waschmaschine, Rakete,
 Martinshorn, Staubsauger, Kühlschrank, Pendeluhr, Klavier, Dampflok, Betonmischer, Müllauto, Feuerwehrauto, U-Boot, Rolltreppe, Spieluhr, Schleuse, Windrad, Toaster, Nähmaschine,
-Kaugummiautomat, Geldautomat, Heizung, Wärmepumpe, Straßenbahn, Kaffeemaschine, Triebwerk**.
+Kaugummiautomat, Geldautomat, Heizung, Wärmepumpe, Straßenbahn, Kaffeemaschine, Triebwerk, Kugelschreiber**.
 The app runs in the browser, can be installed on the tablet and then works without internet.
 
 The look was chosen from three proposals: a museum model (A), which turns to glass in the middle of the slider (B).
@@ -85,6 +85,8 @@ The look was chosen from three proposals: a museum model (A), which turns to gla
     Pull the jug away: the filter fills up. Brew twice with the same powder and the coffee gets thin. Without the ball it only bubbles in the tank.
 37. **Triebwerk**: switch it on, cut it open and wait until the fire burns. Push "Schub" to the right and look at the dial. Then "Umkehr": the cowl slides
     back and the wind blows forwards. Pull it apart: everything amber belongs together, everything copper too. Then the experiment without fire.
+38. **Kugelschreiber**: switch it on, cut it open and push "Schreiben" to the right. Watch the big ball in the magnifier: blue on the way down, pale on the
+    way up. Tap "Klick" with "Langsam" on and watch the yellow star turn. "Neues Blatt" pulls the sheet away. Then the experiment with the stuck ball.
 
 To install it: in Chrome open the menu, then "Zum Startbildschirm hinzufügen".
 
@@ -92,7 +94,7 @@ A playtest with the child comes later. The questions for it wait in section 5 of
 
 ## What is certain and what is not
 
-Checked: 659 tests for the mechanics and the rules, 39 tests in a real browser, and pictures of every state.
+Checked: 675 tests for the mechanics and the rules, 40 tests in a real browser, and pictures of every state.
 
 Not checked: **speed, touch, the voice and the horn's sound on the Tab S9**. They are open points for the later playtest.
 The machines are light enough on paper (Bagger: 212,000 triangles, about 300 draw calls).
