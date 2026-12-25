@@ -1,6 +1,6 @@
 # Wie funktioniert das?
 
-Open up real things and see how they work. A tablet app for a curious small child and a parent: a digger, a toilet, a door lock, a torch, a bicycle drive, a zip, a lift, a car engine, a washing machine, a rocket, an emergency horn, a vacuum cleaner, a fridge, a pendulum clock, a piano, a steam engine, a concrete mixer, a dustcart, a fire engine, a submarine, an escalator, a music box, a canal lock, a wind turbine, a toaster, a sewing machine, a gumball machine, a cash machine, a gas heating, a heat pump, a tram, a coffee machine, a jet engine, a ballpoint pen, a tower crane, a camera and a helicopter that can be turned, cut open, turned to glass, pulled apart and worked by hand. It runs in the browser, installs like an app and works offline.
+Open up real things and see how they work. A tablet app for a curious small child and a parent: a digger, a toilet, a door lock, a torch, a bicycle drive, a zip, a lift, a car engine, a washing machine, a rocket, an emergency horn, a vacuum cleaner, a fridge, a pendulum clock, a piano, a steam engine, a concrete mixer, a dustcart, a fire engine, a submarine, an escalator, a music box, a canal lock, a wind turbine, a toaster, a sewing machine, a gumball machine, a cash machine, a gas heating, a heat pump, a tram, a coffee machine, a jet engine, a ballpoint pen, a tower crane, a camera, a helicopter and an umbrella that can be turned, cut open, turned to glass, pulled apart and worked by hand. It runs in the browser, installs like an app and works offline.
 
 **[Open the app](https://johakunath.github.io/wie-funktioniert-das/)** (in German)
 
@@ -28,6 +28,8 @@ Tapping a part speaks its name and one sentence. "Mehr wissen" opens a longer te
 
 - **Digger.** The length of the three hydraulic cylinders decides where the arm is. Oil volume and piston area decide how fast.
 - **Toilet.** Litres in, litres out: the float really closes the valve, and the trap keeps its 50 mm of water.
+- **Umbrella.** The slider, eight struts and eight ribs move by their lengths. The cloth is cut so that it is just tight when open, so the ribs have to bend at the end,
+  and the spare cloth hangs in folds of the right depth when it closes. Wind from below lifts the ribs over their hardest shape, and they jump to the other side.
 - **Helicopter.** Lift comes from the air it pushes down, and the angle of every blade from the height of the swash plate below its rod. Take the tail rotor away, and the
   same torque that turns the rotor spins the cabin.
 - **Camera.** The picture on the wall is traced ray by ray through two lenses and the hole between them, from the same shapes that stand in front of it. That it is

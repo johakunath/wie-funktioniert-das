@@ -4,10 +4,10 @@ For the owner and for the next AI session. Plain language, newest state only.
 
 ## Where we are (24 December 2026)
 
-Thirty-seven things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
+Thirty-eight things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
 Reißverschluss, Aufzug, Automotor, Waschmaschine, Rakete,
 Martinshorn, Staubsauger, Kühlschrank, Pendeluhr, Klavier, Dampflok, Betonmischer, Müllauto, Feuerwehrauto, U-Boot, Rolltreppe, Spieluhr, Schleuse, Windrad, Toaster, Nähmaschine,
-Kaugummiautomat, Geldautomat, Heizung, Wärmepumpe, Straßenbahn, Kaffeemaschine, Triebwerk, Kugelschreiber, Kran, Fotoapparat, Hubschrauber**.
+Kaugummiautomat, Geldautomat, Heizung, Wärmepumpe, Straßenbahn, Kaffeemaschine, Triebwerk, Kugelschreiber, Kran, Fotoapparat, Hubschrauber, Regenschirm**.
 The app runs in the browser, can be installed on the tablet and then works without internet.
 
 The look was chosen from three proposals: a museum model (A), which turns to glass in the middle of the slider (B).
@@ -94,6 +94,8 @@ The look was chosen from three proposals: a museum model (A), which turns to gla
     the ring turns and they get sharp. Take a photo. Then the experiment: without the lens there is only fog, until the hole is tiny.
 41. **Hubschrauber**: switch it on, it takes off and stands in the air. Fly it with the three levers and watch the yellow plate below the rotor: it goes up, and all
     blades get steeper. It leans, and the helicopter leans too. Then the experiment: without the small rotor the whole cabin spins. Land it.
+42. **Regenschirm**: close it with the slide, let it rain, and watch the teddy get wet. Then press the button. Cut it open: the hook lets go, the spring pulls the
+    slider up, and the ribs bend at the end. Then the experiment: the wind from below turns it inside out, rib after rib.
 
 To install it: in Chrome open the menu, then "Zum Startbildschirm hinzufügen".
 
@@ -101,7 +103,7 @@ A playtest with the child comes later. The questions for it wait in section 5 of
 
 ## What is certain and what is not
 
-Checked: 727 tests for the mechanics and the rules, 43 tests in a real browser, and pictures of every state.
+Checked: 743 tests for the mechanics and the rules, 44 tests in a real browser, and pictures of every state.
 
 Not checked: **speed, touch, the voice and the horn's sound on the Tab S9**. They are open points for the later playtest.
 The machines are light enough on paper (Bagger: 212,000 triangles, about 300 draw calls).
