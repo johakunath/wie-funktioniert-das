@@ -9,6 +9,13 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
+| Wasserhahn | Wo kommt das Wasser her, und wie mischt der warm und kalt? | Two holes in two discs: turn one, and the way opens | Two discs of ceramic slide over each other, red and blue water meet | small |
+| Spülmaschine | Wer spült da drin? | Water that shoots out sideways turns the arm by itself | The arm spins, and the same few litres go round and round | medium |
+| Ampel | Woher weiß die, wann Grün kommt? | Never green for both: one switch asks the other | Press the button for walkers, and the cars get yellow and red | small |
+| Feuerlöscher | Warum schießt das so raus? | Squeezed gas pushes everything out as soon as there is a way | The cartridge opens, the powder is whirled up and flies | small |
+| Achterbahn | Warum fällt der Wagen oben nicht raus? | Height becomes speed, and speed presses you into the seat | Loose teddy in the loop, and what happens when the start is too low | big |
+| Rasenmäher | Wie schneidet der so schnell? | The blade is also a fan: it stands the grass up, cuts it and blows it into the bag | Tall grass becomes a lawn, seen from below | medium |
+| Mikrowelle | Warum wird der Teller nicht heiß? | Waves turn the tiny water parts to and fro, and that is warmth | Hot and cold spots, and why the plate has to turn | medium, hard to show truthfully |
 
 All of them are suggestions. In the order of building.
 
@@ -208,6 +215,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] The sound: every blade that comes past is one beat
 - [ ] Autorotation: the engine stops, and the air turns the rotor while it sinks
 - [ ] A small flag on the ground that shows how strong the wind below is
+
+**Regenschirm**
+- [ ] Pull the cloth with the finger instead of using the slide
+- [ ] A folding umbrella beside it: the same ribs, folded twice
+- [ ] The sound of rain on the cloth, only while it rains and only after a tap
 
 ## 3. The app
 

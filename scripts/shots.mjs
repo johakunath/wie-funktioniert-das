@@ -16,7 +16,7 @@ const browser = await chromium.launch({ executablePath: process.env.CHROMIUM, ar
 const TABLET = { width: 1280, height: 800 };
 const PHONE = { width: 390, height: 844 };
 /** Things that only show at work what they are for: control, value, seconds before the shelf picture. */
-const AT_WORK = { heizung: ['waerme', 0.8, 50], waermepumpe: ['waerme', 0.8, 50], strassenbahn: ['on', 1, 5], kaffeemaschine: ['on', 1, 30], triebwerk: ['on', 1, 22], kugelschreiber: ['schreiben', 0.86, 14], kran: ['on', 1, 12], fotoapparat: ['on', 1, 3], hubschrauber: ['on', 1, 9] };
+const AT_WORK = { heizung: ['waerme', 0.8, 50], waermepumpe: ['waerme', 0.8, 50], strassenbahn: ['on', 1, 5], kaffeemaschine: ['on', 1, 30], triebwerk: ['on', 1, 22], kugelschreiber: ['schreiben', 0.86, 14], kran: ['on', 1, 12], fotoapparat: ['on', 1, 3], hubschrauber: ['on', 1, 9], regenschirm: ['on', 1, 4] };
 
 async function open(id, viewport, scale = 1) {
   const page = await browser.newPage({ viewport, deviceScaleFactor: scale, locale: 'de-DE' });

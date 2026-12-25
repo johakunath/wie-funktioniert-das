@@ -1,0 +1,131 @@
+{
+  "parts": {
+    "tuch": {
+      "name": "Tuch",
+      "kid": "Darauf prasselt der Regen. Innen bleibt es trocken.",
+      "adult": "Das Tuch besteht aus acht dreieckigen Bahnen, die zusammengenäht sind. Es ist mehr als ein Dach: Es hält die Schienen zusammen, denn ohne Tuch würden sie auseinanderfedern. Erst wenn es straff gespannt ist, wird der Schirm steif. Meist ist es dünner Kunststoff, der so dicht gewebt und beschichtet ist, dass Tropfen darauf liegen bleiben und abrollen."
+    },
+    "schiene": {
+      "name": "Schienen",
+      "kid": "Sie biegen sich und spannen das Tuch.",
+      "adult": "Die acht langen Schienen sind mit Absicht biegsam. Beim Öffnen sind sie erst gerade. Auf dem letzten Stück ist das Tuch schon straff, und die Schienen müssen sich krümmen. Daher kommt die runde Form, und daher kommt die Spannung im Tuch. Gute Schirme haben Schienen aus Glasfaser, weil sie sich weit biegen lassen, ohne zu knicken."
+    },
+    "strebe": {
+      "name": "Streben",
+      "kid": "Sie drücken die Schienen nach außen.",
+      "adult": "Jede Strebe hat zwei Gelenke: eines am Schieber und eines an der Schiene. Geht der Schieber nach oben, bleibt der Strebe nur der Weg nach außen. Der Schieber wandert knapp 30 Zentimeter, die Spitze der Schiene dagegen einen halben Meter weit hinaus. Die Gelenke an den Streben gehen bei einem Regenschirm besonders oft kaputt."
+    },
+    "schieber": {
+      "name": "Schieber",
+      "kid": "Er rutscht am Stock hoch und nimmt alle Streben mit.",
+      "adult": "Der Schieber ist das Herz des Schirms. Alle acht Streben hängen an ihm, darum gehen alle Schienen gleichzeitig auf. Innen sitzt ein Stift. Er reicht durch einen Schlitz in den hohlen Stock und verbindet den Schieber mit der Feder. Zugeschoben steckt der Schieber oben im Griff, wo ihn der Haken festhält."
+    },
+    "feder": {
+      "name": "Feder",
+      "kid": "Sie zieht den Schieber nach oben.",
+      "adult": "Die Feder sitzt unsichtbar im hohlen Stock. Oben ist sie fest, unten hängt der Schieber an ihr. Wer den Schirm zumacht, zieht die Feder lang. Diese Kraft bleibt gespeichert, bis jemand auf den Knopf drückt. Der Schirm geht also mit der Kraft auf, die beim letzten Zumachen hineingesteckt wurde. In der App dauert das Aufspringen dreimal so lang wie in unserer Rechnung."
+    },
+    "knopf": {
+      "name": "Knopf",
+      "kid": "Drück ihn, dann springt der Schirm auf!",
+      "adult": "Der Knopf öffnet den Schirm nicht selbst. Er schiebt nur den kleinen Haken zur Seite. Darum reicht ein ganz leichter Druck, obwohl die Feder kräftig zieht. Zumachen kann der Knopf an diesem Schirm nicht, das macht die Hand. Es gibt auch Schirme, die auf Knopfdruck auf- und zugehen. Sie brauchen dafür eine zweite Feder."
+    },
+    "haken": {
+      "name": "Haken",
+      "kid": "Er hält den Schieber fest, bis du drückst.",
+      "adult": "Der kleine Haken sitzt im Griff und kippt um eine Achse. Kommt der Schieber beim Zumachen herunter, rastet er mit einem Klick ein. Der Haken hält die gespannte Feder zurück. Ein kurzer Druck am unteren Ende kippt ihn weg, und der Schieber ist frei. Eine kleine Feder drückt den Haken in echt zurück, sie ist hier nicht gezeigt."
+    },
+    "stock": {
+      "name": "Stock",
+      "kid": "Er ist hohl. Innen wartet die Feder.",
+      "adult": "Der Stock ist ein dünnes Rohr aus Stahl oder Aluminium. Er führt den Schieber und trägt oben die Krone. Links und rechts hat er einen langen Schlitz, durch den der Stift des Schiebers nach innen reicht. In diesem Modell ist der Stock gut doppelt so dick wie üblich, damit man die Feder gut sieht."
+    },
+    "krone": {
+      "name": "Krone",
+      "kid": "Hier oben sind alle acht Schienen festgemacht.",
+      "adult": "In der Krone sitzt für jede Schiene ein kleines Gelenk. Die Schienen können darin auf- und zuklappen, aber nicht wegrutschen. Darüber wird das Tuch mit einer Kappe festgeklemmt, damit an der Spitze kein Wasser eindringt. Die lange Spitze schützt das Tuch, wenn der nasse Schirm in der Ecke steht."
+    },
+    "griff": {
+      "name": "Griff",
+      "kid": "Hier hältst du den Schirm fest.",
+      "adult": "Im Griff stecken Knopf und Haken. Oben hat er eine Vertiefung, in die der Schieber beim Zumachen hineinfährt. Viele Stockschirme haben unten einen gebogenen Griff zum Aufhängen. Der gerade Griff steht hier, weil er in den Ständer passt und weil man so besser hineinschauen kann."
+    },
+    "staender": {
+      "name": "Ständer",
+      "kid": "Er hält den Schirm, damit du beide Hände frei hast.",
+      "adult": "Ein Regenschirm steht nicht von allein. Der schwere Fuß gehört nur zu diesem Modell, wie bei einem Sonnenschirm. Je größer das Dach, desto schwerer muss so ein Fuß sein, denn der Wind drückt am langen Hebel."
+    },
+    "teddy": {
+      "name": "Teddy",
+      "kid": "Er sitzt unter dem Schirm und bleibt trocken.",
+      "adult": "Der Teddy zeigt, ob das Dach dicht ist. Trifft ihn ein Tropfen, wird sein Fell dunkler. Hört der Regen auf, trocknet er schnell wieder, viel schneller als ein echter."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Der Knopf",
+      "text": "Ein Finger drückt auf den Knopf. Mehr braucht es nicht.",
+      "view": [
+        0.75,
+        0.25,
+        -1.35
+      ]
+    },
+    {
+      "at": 0.12,
+      "title": "Der Haken",
+      "text": "Der Knopf kippt den kleinen Haken weg. Der Schieber ist frei.",
+      "view": [
+        0.45,
+        0.2,
+        -1.2
+      ]
+    },
+    {
+      "at": 0.34,
+      "title": "Die Feder",
+      "text": "Die Feder im Stock zieht sich zusammen. Sie reißt den Schieber nach oben.",
+      "view": [
+        0.5,
+        0.15,
+        -2.3
+      ]
+    },
+    {
+      "at": 0.56,
+      "title": "Die Strebe",
+      "text": "Der Schieber nimmt die Strebe mit. Sie drückt die Schiene nach außen.",
+      "view": [
+        0.9,
+        -0.35,
+        -2.2
+      ]
+    },
+    {
+      "at": 0.8,
+      "title": "Die Schiene",
+      "text": "Jetzt ist das Tuch straff. Die Schiene muss sich biegen.",
+      "view": [
+        1.3,
+        -0.5,
+        -2.6
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Das Dach",
+      "text": "Aus dem dünnen Stock ist ein großes Dach geworden.",
+      "view": [
+        3.2,
+        0.5,
+        -6.2
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "der Wind von unten bläst",
+    "kid": "Dann klappt das Dach um. Alle Schienen zeigen nach oben!",
+    "adult": "Von oben ist ein Schirm stark, denn Regen und Wind drücken die Schienen nur gegen die Streben. Von unten hält sie nichts außer ihrer eigenen Steifheit und dem Tuch. Ist der Wind kräftig genug, springt eine Schiene nach der anderen über ihre höchste Stelle und bleibt auf der anderen Seite. Das ist wie bei einem Knackfrosch aus Blech. Meistens ist dabei nichts kaputt: Wer den Schirm zumacht, holt die Schienen mit den Streben wieder zurück. Manche Schirme haben eine Öffnung im Tuch, durch die der Wind entweichen kann. Ab welcher Windstärke es passiert, ist je nach Schirm verschieden."
+  }
+}
