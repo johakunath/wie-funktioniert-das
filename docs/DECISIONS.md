@@ -4,6 +4,7 @@ Short, newest first. Add a line when something is decided that a later session m
 
 | Date | Decision | Why |
 | --- | --- | --- |
+| 2026-12-24 | Music box: "Anmachen" alone lets it be heard (`musical: true`), every other thing waits for a tap on a control | A music box that plays in silence would make no sense, and switching it on is the tap |
 | 2026-12-24 | Fire engine: red lorry, yellow cut edges, only in this thing | Red edges cannot be seen on red. A white and yellow lorry would keep the rule, but nobody would call it a fire engine. Chosen without the owner, who left such choices open; one line in its `model.ts` changes it |
 | 2026-12-24 | Lift: without the counterweight the ropes slip and the clamps catch the car | The backlog said "the motor struggles". That would be wrong: the ropes only hold by friction. It also answers "Fällt der runter?" |
 | 2026-12-24 | Content first: build many things now, playtest later | The owner's choice. Replaces the first rule "no second thing before the first is really good". The quality bar per thing stays |
