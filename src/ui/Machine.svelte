@@ -171,6 +171,9 @@
   function work(control: string, value: number): void {
     if (model?.sound) speaker.wake();
     model?.input(control, value);
+    // A machine at rest reports nothing, but its knob has moved.
+    keep();
+    stage?.touchModel();
   }
 
   function drawPointer(): void {
