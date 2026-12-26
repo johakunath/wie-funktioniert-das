@@ -189,3 +189,40 @@ test.describe('an old page after an update', () => {
     expect(loads).toBe(1);
   });
 });
+
+for (const [held, width, height] of [['upright', 390, 780], ['upright, small', 360, 600], ['sideways', 844, 390], ['sideways, small', 667, 320]] as const) {
+  test.describe(`on a phone held ${held}`, () => {
+    test.use({ viewport: { width, height } });
+
+    test('no control covers another, and one button leaves only the picture', async ({ page }) => {
+      const errors = listen(page);
+      for (const name of ['Bagger', 'Kran', 'Ampel']) {
+        await open(page, name);
+        await page.getByRole('button', { name: 'Anmachen' }).click();
+        await expect(page.getByRole('button', { name: 'Langsam' })).toBeVisible();
+        const covered = (): Promise<string[]> => page.evaluate(() => {
+          const boxes = [...document.querySelectorAll('.machine button, .machine [role=slider]')]
+            .filter((e) => !e.closest('.card') && !e.parentElement!.closest('.bar'))
+            .concat([...document.querySelectorAll('.bar')])
+            .map((e) => ({ name: e.getAttribute('aria-label') ?? e.textContent ?? '', box: e.getBoundingClientRect() }))
+            .filter(({ box }) => box.width);
+          return boxes.flatMap((a, i) => [
+            ...(a.box.left < 0 || a.box.top < 0 || a.box.right > innerWidth || a.box.bottom > innerHeight ? [`${a.name} is cut off`] : []),
+            ...boxes.slice(i + 1).filter((b) => a.box.left < b.box.right - 1 && b.box.left < a.box.right - 1 && a.box.top < b.box.bottom - 1 && b.box.top < a.box.bottom - 1).map((b) => `${a.name} and ${b.name}`),
+          ]);
+        });
+        await expect.poll(covered, { message: name }).toEqual([]);
+      }
+
+      await page.getByRole('button', { name: 'Nur das Bild' }).click();
+      await expect(page.getByRole('slider', { name: 'Aufmachen' })).toBeHidden();
+      await expect(page.getByRole('button', { name: 'Regal' })).toBeHidden();
+      // What one plays with stays.
+      await expect(page.getByRole('slider', { name: 'Walze drehen' })).toBeVisible();
+      await page.getByRole('button', { name: 'Knöpfe zeigen' }).click();
+      await expect(page.getByRole('slider', { name: 'Aufmachen' })).toBeVisible();
+      await expect(page.getByRole('button', { name: 'Regal' })).toBeVisible();
+      expect(errors).toEqual([]);
+    });
+  });
+}

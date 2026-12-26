@@ -127,22 +127,33 @@
   }
   @media (max-height: 640px), (max-width: 760px) {
     .bar {
-      height: 64px;
+      gap: 8px;
+      height: 48px;
+      padding: 0 8px;
+    }
+    .mark {
+      width: 44px;
+      height: 48px;
+    }
+    .mark svg {
+      width: 32px;
+      height: 27px;
     }
     .rail {
-      height: 60px;
+      height: 48px;
     }
     .groove {
-      inset: 25px 0;
+      inset: 20px 0;
     }
     .tick {
-      top: 16px;
+      top: 12px;
+      height: 24px;
     }
     .knob {
-      top: 6px;
-      width: 48px;
-      height: 48px;
-      margin-left: -24px;
+      top: 4px;
+      width: 40px;
+      height: 40px;
+      margin-left: -20px;
     }
   }
 </style>

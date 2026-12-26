@@ -110,15 +110,24 @@
   }
   @media (max-height: 640px), (max-width: 760px) {
     .lever {
-      font-size: 13px;
+      gap: 3px;
+      font-size: 12px;
     }
     .slot {
-      width: 62px;
-      height: 158px;
+      width: 54px;
+      height: 130px;
+    }
+    .arrow {
+      width: 22px;
+      margin-left: -11px;
     }
     .knob {
-      width: 50px;
-      height: 50px;
+      width: 44px;
+      height: 44px;
+    }
+    .knob :global(svg) {
+      width: 28px;
+      height: 28px;
     }
   }
 </style>

@@ -144,17 +144,26 @@
     pointer-events: none;
   }
   @media (max-height: 640px), (max-width: 760px) {
+    .turn {
+      gap: 3px;
+      font-size: 12px;
+    }
     .disc {
-      width: 126px;
-      height: 126px;
+      width: 108px;
+      height: 108px;
     }
     .disc::after {
-      inset: 48px;
+      inset: 42px;
     }
     .knob {
-      width: 46px;
-      height: 46px;
-      margin-left: -23px;
+      top: 4px;
+      width: 42px;
+      height: 42px;
+      margin-left: -21px;
+    }
+    .knob :global(svg) {
+      width: 26px;
+      height: 26px;
     }
   }
 </style>

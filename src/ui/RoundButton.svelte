@@ -46,16 +46,23 @@
   }
   @media (max-height: 640px), (max-width: 760px) {
     .button {
-      width: 84px;
-      font-size: 13px;
+      width: 48px;
     }
     .disc {
-      width: 60px;
-      height: 60px;
+      width: 48px;
+      height: 48px;
     }
     .disc :global(svg) {
-      width: 34px;
-      height: 34px;
+      width: 28px;
+      height: 28px;
+    }
+    /* No room for words. They are still read out by a screen reader. */
+    .label {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
     }
   }
 </style>

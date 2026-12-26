@@ -91,4 +91,28 @@
     box-shadow: 0 3px 9px rgba(0, 0, 0, 0.3);
     pointer-events: none;
   }
+  @media (max-height: 640px), (max-width: 760px) {
+    .slide {
+      gap: 3px;
+      font-size: 12px;
+    }
+    .rail {
+      width: var(--rail, 154px);
+      height: 54px;
+    }
+    .arrow {
+      top: 15px;
+      height: 24px;
+    }
+    .knob {
+      top: 4px;
+      width: 44px;
+      height: 44px;
+      margin-left: -22px;
+    }
+    .knob :global(svg) {
+      width: 28px;
+      height: 28px;
+    }
+  }
 </style>

@@ -32,9 +32,19 @@
     transform: scale(0.93);
   }
   @media (max-height: 640px), (max-width: 760px) {
+    .push {
+      gap: 7px;
+      min-width: 76px;
+      font-size: 12px;
+    }
     .cap {
-      width: 100px;
-      height: 100px;
+      width: 66px;
+      height: 66px;
+      box-shadow: 0 0 0 4px var(--face), 0 6px 14px rgba(0, 0, 0, 0.22);
+    }
+    .cap :global(svg) {
+      width: 38px;
+      height: 38px;
     }
   }
 </style>

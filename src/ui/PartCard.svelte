@@ -85,4 +85,40 @@
     text-decoration: underline;
     text-underline-offset: 4px;
   }
+  @media (max-height: 640px), (max-width: 760px) {
+    .card {
+      width: 290px;
+      padding: 8px 8px 4px 14px;
+      border-radius: 16px;
+    }
+    header {
+      gap: 2px;
+      margin-bottom: 2px;
+    }
+    h1 {
+      font-size: 19px;
+    }
+    .long {
+      font-size: 16px;
+    }
+    p {
+      font-size: 15px;
+      line-height: 1.3;
+    }
+    .adult {
+      font-size: 14px;
+    }
+    .round {
+      width: 40px;
+      height: 40px;
+    }
+    .round :global(svg) {
+      width: 22px;
+      height: 22px;
+    }
+    .more {
+      height: 36px;
+      font-size: 14px;
+    }
+  }
 </style>
