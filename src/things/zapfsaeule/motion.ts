@@ -59,6 +59,8 @@ export class Station {
   /** Petrol in the spout: how far its beginning and its end have come, 0 to 1. */
   head = 0;
   tail = 0;
+  /** Litres that are in the spout and on their way down. */
+  spout = 0;
   /** Air drawn in through the hole, and how often it has clicked. */
   air = 0;
   clicks = 0;
@@ -82,6 +84,11 @@ export class Station {
     for (let i = 0; i < n; i++) this.small(dt / n);
   }
 
+  private pour(v: number): void {
+    this.spout -= v;
+    this.tank = Math.min(TANK.brim, this.tank + v);
+  }
+
   private small(dt: number): void {
     // The pump runs up to speed before anything comes.
     this.linger = this.hand > 0.05 && this.held ? 3 : Math.max(0, this.linger - dt);
@@ -95,10 +102,15 @@ export class Station {
     // Spout: fills from above, runs empty from above.
     const pace = dt / 0.18;
     if (this.flow > 0) {
-      if (this.tail > 0) this.head = this.tail = 0;
+      if (this.tail > 0) {
+        this.pour(this.spout);
+        this.head = this.tail = 0;
+      }
+      this.spout += v;
+      if (this.head === 1) this.pour(v);
       this.head = Math.min(1, this.head + pace);
-      if (this.head === 1) this.tank = Math.min(TANK.brim, this.tank + v);
     } else if (this.head > 0) {
+      this.pour(this.spout * Math.min(1, pace / (1 - this.tail)));
       this.tail = Math.min(1, this.tail + pace);
       this.head = Math.min(1, this.head + pace);
       if (this.tail === 1) this.head = this.tail = 0;

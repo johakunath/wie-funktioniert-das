@@ -59,11 +59,18 @@ describe('Zapfsäule: the nozzle feels when the tank is full', () => {
     const s = new M.Station();
     s.tank = 5;
     s.hand = 1;
-    run(s, 20);
-    s.hand = 0;
+    run(s, 20, () => expect(s.tank + s.spout - 5).toBeCloseTo(s.litres, 6));
+    // Short tugs at the lever count too.
+    for (let i = 0; i < 20; i++) {
+      s.hand = 1;
+      run(s, 0.12);
+      s.hand = 0;
+      run(s, i % 2 ? 0.06 : 0.3);
+      expect(s.tank + s.spout - 5).toBeCloseTo(s.litres, 6);
+    }
     run(s, 1);
-    expect(s.tank - 5).toBeCloseTo(s.litres, 0);
-    expect(s.tank - 5).toBeLessThanOrEqual(s.litres);
+    expect(s.spout).toBeCloseTo(0, 9);
+    expect(s.tank - 5).toBeCloseTo(s.litres, 6);
     expect(M.reading(1.239)).toBe(' 1.23');
     expect(M.reading(41.5)).toBe('41.50');
     expect(M.PER_TURN / M.SLITS).toBeCloseTo(0.01, 9);
