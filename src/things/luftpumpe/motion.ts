@@ -27,6 +27,16 @@ export const sinkAt = (over: number): number => {
   return Math.min(WHEEL.sink, patch / (2 * Math.PI * Math.sqrt(WHEEL.outer * WHEEL.tube)));
 };
 
+/** One slow stroke, looked at in any moment: the piston stands at `s`, the tyre held `before` litres when it began. No air gets lost on the way. */
+export function stroke(s: number, down: boolean, before: number): { air: number; tyre: number } {
+  const v = volume(s);
+  if (!down) return { air: v, tyre: before };
+  const air = volume(1);
+  if (air / v <= before / TYRE) return { air, tyre: before };
+  const both = (air + before) / (v + TYRE);
+  return { air: both * v, tyre: both * TYRE };
+}
+
 export class Pump {
   /** Piston: 0 down, 1 up. Its speed downwards, in strokes a second. */
   s = 0;

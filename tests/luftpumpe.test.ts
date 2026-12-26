@@ -1,4 +1,7 @@
 import { describe, expect, it } from 'vitest';
+import { Vector3 } from 'three';
+import { Kit } from '../src/engine/kit';
+import { create } from '../src/things/luftpumpe/model';
 import * as M from '../src/things/luftpumpe/motion';
 
 const run = (p: M.Pump, seconds: number, each?: () => void, dt = 1 / 60): void => {
@@ -83,5 +86,34 @@ describe('Luftpumpe: air can be squeezed', () => {
       return end;
     });
     expect(ends[0]).toBeCloseTo(ends[1], 2);
+  });
+});
+
+describe('Luftpumpe: the ride', () => {
+  it('moves the air from the cylinder into the tyre and loses none, forwards and backwards', () => {
+    const all = M.volume(1) + 1.8;
+    let last = 1.8;
+    for (let i = 0; i <= 200; i++) {
+      const now = M.stroke(1 - i / 200, true, 1.8);
+      expect(now.air + now.tyre).toBeCloseTo(all, 9);
+      expect(now.tyre).toBeGreaterThanOrEqual(last - 1e-9);
+      last = now.tyre;
+    }
+    expect(last).toBeGreaterThan(2.1);
+  });
+  it('ends where the real strokes end', () => {
+    const p = new M.Pump();
+    p.tyre = 1.8;
+    p.auto = 'up';
+    run(p, 9);
+    expect(p.tyre).toBeCloseTo(M.stroke(p.s, true, 1.8).tyre, 1);
+  });
+  it('has no jump on the way, also where the hose meets the valve of a tyre that has sunk in', () => {
+    const model = create(new Kit());
+    const at = (s: number): Vector3 => {
+      model.ride!(s);
+      return model.pathAt(s, new Vector3());
+    };
+    for (const s of [0.56, 0.66, 0.86]) expect(at(s - 1e-4).distanceTo(at(s + 1e-4)), String(s)).toBeLessThan(0.12);
   });
 });
