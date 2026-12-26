@@ -16,7 +16,7 @@ const browser = await chromium.launch({ executablePath: process.env.CHROMIUM, ar
 const TABLET = { width: 1280, height: 800 };
 const PHONE = { width: 390, height: 844 };
 /** Things that only show at work what they are for: control, value, seconds before the shelf picture. */
-const AT_WORK = { heizung: ['waerme', 0.8, 50], waermepumpe: ['waerme', 0.8, 50], strassenbahn: ['on', 1, 5] };
+const AT_WORK = { heizung: ['waerme', 0.8, 50], waermepumpe: ['waerme', 0.8, 50], strassenbahn: ['on', 1, 5], kaffeemaschine: ['on', 1, 30], triebwerk: ['on', 1, 22], kugelschreiber: ['schreiben', 0.86, 14], kran: ['on', 1, 12], fotoapparat: ['on', 1, 3], hubschrauber: ['on', 1, 9], regenschirm: ['on', 1, 4], wasserhahn: ['on', 1, 1.4], spuelmaschine: ['on', 1, 4], ampel: ['on', 1, 4], feuerloescher: ['on', 1, 5], rasenmaeher: ['schieben', 0.7, 4], achterbahn: ['los', 1, 15.75], fahrradklingel: ['on', 1, 7], scannerkasse: ['ware', 0.5, 4.2], rauchmelder: ['rauch', 1, 5.5], bahnschranke: ['zug', 0.42, 6], seifenspender: ['pumpen', 1, 0.32] };
 
 async function open(id, viewport, scale = 1) {
   const page = await browser.newPage({ viewport, deviceScaleFactor: scale, locale: 'de-DE' });
@@ -49,8 +49,8 @@ if (first === '--thumbs') {
     const png = await p.evaluate(async (work) => {
       const { stage, open, model } = window.machine;
       open(0.29);
-      if (work?.[0] === 'on') model.setRunning(true);
-      else if (work) model.input(work[0], work[1]);
+      if (work) model.setRunning(true);
+      if (work && work[0] !== 'on') model.input(work[0], work[1]);
       for (let i = 0; work && i < work[2] * 60; i++) model.step(1 / 60);
       // Step back from a small inside, the shelf shows the whole thing.
       const home = window.machine.model.home;
@@ -58,8 +58,10 @@ if (first === '--thumbs') {
       if (close !== 1) {
         const { camera, controls } = stage;
         const [x, y, z] = home.cutShift ?? [0, 0, 0];
-        camera.position.sub(controls.target).multiplyScalar(1 / close).add(controls.target);
-        for (const v of [camera.position, controls.target]) v.set(v.x - x, v.y - y, v.z - z);
+        // The camera would go along with a thing that drives. Here it stays.
+        const [ax, ay, az] = model.around?.().along ?? [0, 0, 0];
+        camera.position.sub(controls.target).multiplyScalar(1.06 / close).add(controls.target);
+        for (const v of [camera.position, controls.target]) v.set(v.x - x - ax, v.y - y - ay, v.z - z - az);
         controls.update();
       }
       return stage.portrait();

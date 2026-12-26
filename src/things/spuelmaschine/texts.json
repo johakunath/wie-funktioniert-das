@@ -1,0 +1,181 @@
+{
+  "parts": {
+    "gehaeuse": {
+      "name": "Gehäuse",
+      "kid": "Das ist der Kasten, in dem alles steckt.",
+      "adult": "Der Kasten ist 60 Zentimeter breit und passt so zwischen die Küchenschränke. Zwischen dem Blech außen und dem Stahl innen sitzt Dämmung. Sie hält die Wärme drinnen und macht die Maschine leiser."
+    },
+    "kammer": {
+      "name": "Spülraum",
+      "kid": "Die Wände sind aus Stahl. Hier kann es spritzen, wie es will.",
+      "adult": "Der Spülraum ist aus Edelstahl, weil es darin heiß und nass wird. Beim Trocknen helfen die Wände mit: Sie kühlen schneller ab als das heiße Geschirr. Der Wasserdampf schlägt sich an ihnen nieder und läuft nach unten ab. Darum bleibt Plastik oft nass, es speichert zu wenig Wärme."
+    },
+    "tuer": {
+      "name": "Tür",
+      "kid": "Tippst du auf die Tür, geht sie auf. Dann hört das Spritzen sofort auf.",
+      "adult": "Die Tür klappt nach vorne herunter. Ein Schalter im Schloss hält die Pumpe an, sobald jemand sie öffnet. Rundherum sitzt eine Gummidichtung. Auf der Innenseite ist das Fach für das Spülmittel."
+    },
+    "spuelmittel": {
+      "name": "Spülmittelfach",
+      "kid": "Hier liegt der Tab. Er löst sich im Wasser auf und löst das Fett.",
+      "adult": "Das Fach springt erst auf, wenn die Maschine vorgespült hat und das richtige Spülen beginnt. Spülmaschinenmittel ist viel stärker als Spüli und schäumt fast gar nicht. Schaum würde die Pumpe stören. Daneben sitzt der Klarspüler für das letzte Wasser. Hier in der App bleibt das Fach zu."
+    },
+    "boden": {
+      "name": "Boden",
+      "kid": "Er ist schräg. Darum läuft alles Wasser zum Loch.",
+      "adult": "Alles, was von Tellern und Wänden tropft, läuft auf dem schrägen Boden zum Sammeltopf zurück. So reicht wenig Wasser, denn es wird immer wieder benutzt."
+    },
+    "sumpf": {
+      "name": "Sammeltopf",
+      "kid": "Hier sammelt sich das Wasser wieder. Dann saugt die Pumpe es an.",
+      "adult": "Der Topf am tiefsten Punkt heißt beim Techniker Pumpensumpf. Aus ihm saugt die Pumpe das Wasser an. Nach jedem Abschnitt pumpt eine zweite, kleine Pumpe das schmutzige Wasser ab, und frisches läuft ein. Diese zweite Pumpe ist hier weggelassen."
+    },
+    "sieb": {
+      "name": "Sieb",
+      "kid": "Es fängt die Essensreste. Das Wasser läuft durch.",
+      "adult": "Ein grobes und ein feines Sieb halten die Reste zurück, damit sie nicht wieder in die Düsen kommen. Man sollte das Sieb ab und zu herausnehmen und unter dem Hahn ausspülen. Große Reste gehören vorher in den Müll."
+    },
+    "pumpe": {
+      "name": "Pumpe",
+      "kid": "Sie saugt das Wasser an und drückt es in die Rohre.",
+      "adult": "Das ist die Umwälzpumpe. Das Rad darin schleudert das Wasser nach außen, dadurch entsteht Druck. In einer Minute drückt sie viel mehr Wasser durch die Rohre, als überhaupt in der Maschine ist. Jeder Tropfen kommt also immer wieder vorbei."
+    },
+    "laufrad": {
+      "name": "Pumpenrad",
+      "kid": "Es dreht sich schnell und schleudert das Wasser nach außen.",
+      "adult": "Das Wasser kommt in der Mitte an und wird von den gebogenen Schaufeln nach außen geschleudert. Genauso arbeitet die Pumpe im Feuerwehrauto. In Wirklichkeit dreht sich das Rad viel schneller, als es hier zu sehen ist."
+    },
+    "motor": {
+      "name": "Motor",
+      "kid": "Er dreht das Pumpenrad. Die Arme dreht er nicht!",
+      "adult": "Der Motor treibt nur die Pumpe an. Zu den Sprüharmen führt keine Welle und kein Zahnrad, sie werden allein vom Wasser gedreht."
+    },
+    "heizung": {
+      "name": "Heizung",
+      "kid": "Sie macht das Wasser heiß. Heißes Wasser löst Fett viel besser.",
+      "adult": "Bei vielen neuen Maschinen sitzt die Heizung direkt in der Pumpe, und das Wasser wird beim Vorbeifließen warm. Je nach Programm sind es ungefähr 45 bis 70 Grad. Das Erhitzen braucht den meisten Strom. Darum sind lange Sparprogramme sparsam: Sie spülen kühler und dafür länger."
+    },
+    "rohr": {
+      "name": "Rohr",
+      "kid": "Durch das Rohr kommt das Wasser zu beiden Armen.",
+      "adult": "Ein kurzes Stück führt zum unteren Arm, ein langes an der Rückwand hinauf zum oberen. Manche Maschinen schicken das Wasser abwechselnd nach unten und nach oben, dann genügt noch weniger davon."
+    },
+    "arm_unten": {
+      "name": "Unterer Sprüharm",
+      "kid": "Das Wasser spritzt schräg heraus und schiebt den Arm an. So dreht er sich!",
+      "adult": "Der Arm ist hohl und hat keinen Motor. Einige Düsen stehen schräg. Sie werfen das Wasser nach hinten, und der Rückstoß schiebt den Arm nach vorne. Bei einer Rakete und bei manchen Rasensprengern ist es genauso. Hier sind es gut zwanzig Umdrehungen in der Minute."
+    },
+    "arm_oben": {
+      "name": "Oberer Sprüharm",
+      "kid": "Er hängt unter dem oberen Korb und spritzt in die Gläser.",
+      "adult": "Auch er dreht sich nur durch den Rückstoß. Gläser und Tassen stehen mit der Öffnung nach unten, damit das Wasser von unten hineinspritzen und gleich wieder herauslaufen kann."
+    },
+    "strahlen": {
+      "name": "Wasserstrahlen",
+      "kid": "Sie treffen das Geschirr und spülen den Schmutz weg.",
+      "adult": "Heißes Wasser, Spülmittel und die Kraft der Strahlen lösen den Schmutz gemeinsam. Weil sich die Arme drehen, wird jede Stelle immer wieder getroffen. Echte Düsen sprühen feiner, und in der Maschine sieht man vor lauter Nebel fast nichts."
+    },
+    "wasser": {
+      "name": "Wasser",
+      "kid": "Es ist nur wenig Wasser. Es fährt immer im Kreis.",
+      "adult": "Für einen ganzen Spülgang brauchen neue Maschinen ungefähr zehn Liter, verteilt auf mehrere Füllungen. Hier sind knapp drei Liter darin. Läuft die Pumpe, sinkt das Wasser im Topf, denn ein Teil ist gerade in den Rohren und in der Luft unterwegs."
+    },
+    "korb_unten": {
+      "name": "Unterer Korb",
+      "kid": "Hier stehen Teller und Töpfe. Unten spritzt es am stärksten.",
+      "adult": "Der Korb ist aus Draht, damit das Wasser fast überall durchkommt. Die Teller stehen mit Abstand. Lehnen sie aneinander, bleibt dazwischen der Schmutz kleben."
+    },
+    "korb_oben": {
+      "name": "Oberer Korb",
+      "kid": "Hier stehen Gläser und Tassen auf dem Kopf.",
+      "adult": "Der obere Korb läuft auf Schienen. Oben ist der Strahl sanfter und das Wasser etwas kühler, das ist gut für Gläser und Plastikdosen."
+    },
+    "teller": {
+      "name": "Teller",
+      "kid": "Siehst du die Flecken? Sie verschwinden, wo das Wasser hinkommt.",
+      "adult": "Jeder Fleck wird hier kleiner, solange ihn ein Strahl trifft. Nach etwa einer halben Minute ist alles sauber. In Wirklichkeit dauert das viel länger, weil angetrocknetes Essen erst einweichen muss."
+    },
+    "glaeser": {
+      "name": "Gläser",
+      "kid": "Sie stehen auf dem Kopf. So kommt das Wasser hinein und wieder heraus.",
+      "adult": "Stünden sie richtig herum, würden sie nur mit schmutzigem Wasser volllaufen. In den Gläsern klebt hier noch Kakao. Der obere Arm spült ihn heraus."
+    },
+    "besteck": {
+      "name": "Besteckkorb",
+      "kid": "Hier stehen Gabeln und Löffel, damit sie nicht herumfliegen.",
+      "adult": "Das Besteck steht am besten durcheinander, damit nicht Löffel an Löffel klebt. Spitze Messer gehören mit der Spitze nach unten hinein. Viele Maschinen haben statt des Korbs eine flache Schublade ganz oben."
+    },
+    "loeffel": {
+      "name": "Löffel",
+      "kid": "Wenn er durch den Korb rutscht, bleibt der Arm an ihm hängen.",
+      "adult": "Ein Löffelstiel, ein Holzbrett oder ein großer Topf genügt, und der Sprüharm steht still. Darum lohnt es sich, den Arm vor dem Start einmal mit der Hand zu drehen."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Im Sammeltopf",
+      "text": "Hier unten sammelt sich das Wasser. Die Pumpe saugt schon.",
+      "view": [
+        0.5,
+        0.75,
+        -1.7
+      ]
+    },
+    {
+      "at": 0.2,
+      "title": "In der Pumpe",
+      "text": "Das Rad schleudert das Wasser nach außen. Jetzt hat es Kraft!",
+      "view": [
+        0.35,
+        0.4,
+        -1.3
+      ]
+    },
+    {
+      "at": 0.36,
+      "title": "In den Arm",
+      "text": "Von unten geht es in den hohlen Arm.",
+      "view": [
+        0.4,
+        0.7,
+        -1.8
+      ]
+    },
+    {
+      "at": 0.54,
+      "title": "Die Düse",
+      "text": "Das Wasser spritzt schräg heraus. So schiebt es den Arm an.",
+      "view": [
+        0.5,
+        0.5,
+        -1.3
+      ]
+    },
+    {
+      "at": 0.7,
+      "title": "Am Teller",
+      "text": "Platsch! Der Schmutz wird weggespült.",
+      "view": [
+        0.4,
+        0.35,
+        -1.5
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Durch das Sieb",
+      "text": "Unten bleibt der Schmutz im Sieb. Das Wasser fährt noch einmal los.",
+      "view": [
+        0.45,
+        0.9,
+        -1.7
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "ein Löffel im Weg steht",
+    "kid": "Der untere Arm bleibt hängen. Schau, wie viele Teller schmutzig bleiben!",
+    "adult": "Der Löffel ist durch den Korb gerutscht und hält den unteren Arm fest. Das Wasser spritzt weiter, aber immer an dieselben Stellen. Nur dort wird es sauber. Der obere Arm ist frei und spült die Gläser wie immer. Schließ das Experiment, dann steht der Löffel wieder im Besteckkorb, und nach kurzer Zeit ist alles sauber."
+  }
+}

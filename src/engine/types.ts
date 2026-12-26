@@ -85,6 +85,8 @@ export interface Sound {
   strings?: { hz: number; count: number; power: number; level: number }[];
   /** Steel tongues of a music box, plucked in the same way. Known by their place in the list, two may have the same pitch. */
   tongues?: { hz: number; count: number; power: number; level: number }[];
+  /** Bells of thin metal: a blow adds to what still sounds, `power` is how loud it is after it. `level` 0: somebody holds it. */
+  bells?: { hz: number; count: number; power: number; level: number }[];
 }
 
 /** The 3D machine behind one thing. The engine knows nothing else about it. */
@@ -107,8 +109,11 @@ export interface ThingModel {
   pathAt(s: number, out: Vector3): Vector3;
   /** Bring the machine into the state that belongs to this place on the path; null ends the ride. */
   ride(s: number | null): void;
-  /** Things that fly: how far they have left the floor, in scene units (the camera comes along), and how dark the sky is, 0 to 1. */
-  around?(): { rise: number; dark: number };
+  /**
+   * Things that travel: how far they have left the floor (camera and light come along) and how dark the sky is, 0 to 1.
+   * `along`: how far they have driven off, in scene units. Only the camera goes with them.
+   */
+  around?(): { rise: number; dark: number; along?: [number, number, number] };
   /** Things that can be heard. Silent unless somebody tapped for it. */
   sound?(): Sound;
   /** Its sound is what it is for (a music box): "Anmachen" alone already lets it be heard. */

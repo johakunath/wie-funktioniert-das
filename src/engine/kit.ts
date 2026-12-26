@@ -96,6 +96,13 @@ export function freshBounds(root: Object3D): void {
   });
 }
 
+/** Which way round an outline runs: twice its area, with a sign. */
+const turn = (profile: P2[]): number =>
+  profile.reduce((sum, [a, r], i) => {
+    const [b, q] = profile[(i + 1) % profile.length];
+    return sum + a * q - b * r;
+  }, 0);
+
 /** Workshop for building machines in code: solid shapes, pieces that come apart, lids that come off. */
 export class Kit {
   readonly palette = new Palette();
@@ -209,8 +216,8 @@ export class Kit {
     return this.add(g, material, parent, at);
   }
 
-  ball(r: number, material: MeshPhysicalMaterial, parent: Object3D, at: P3 = [0, 0, 0], squash: P3 = [1, 1, 1]): Mesh {
-    return this.add(new SphereGeometry(r, 32, 20).scale(...squash), material, parent, at);
+  ball(r: number, material: MeshPhysicalMaterial, parent: Object3D, at: P3 = [0, 0, 0], squash: P3 = [1, 1, 1], segments = 32): Mesh {
+    return this.add(new SphereGeometry(r, segments, Math.round(segments * 0.625)).scale(...squash), material, parent, at);
   }
 
   /** Plate cut from an outline in the x-y plane, centred on z. */
@@ -233,9 +240,15 @@ export class Kit {
     return this.add(new ShapeGeometry(outlineShape, 24), material, parent, [0, 0, z]);
   }
 
-  /** Turned part: profile points are [position on the axis, radius]. */
+  /**
+   * Turned part: profile points are [position on the axis, radius]. A closed outline, or one from axis to axis, always shows its outside, whichever way it runs.
+   * An open one shows the side that its direction asks for: upwards the outside, downwards the inside.
+   */
   turned(axis: 'x' | 'y' | 'z', profile: P2[], material: MeshPhysicalMaterial, parent: Object3D, at: P3 = [0, 0, 0], segments = 40, start = 0, length = Math.PI * 2): Mesh {
-    const g = new LatheGeometry(profile.map(([a, r]) => new Vector2(r, a)), segments, start, length);
+    const [first, last] = [profile[0], profile[profile.length - 1]];
+    const solid = Math.hypot(first[0] - last[0], first[1] - last[1]) < 1e-9 || (first[1] < 1e-6 && last[1] < 1e-6);
+    const round = solid && turn(profile) > 0 ? [...profile].reverse() : profile;
+    const g = new LatheGeometry(round.map(([a, r]) => new Vector2(r, a)), segments, start, length);
     if (axis === 'x') g.rotateZ(-Math.PI / 2);
     if (axis === 'z') g.rotateX(Math.PI / 2);
     return this.add(g, material, parent, at);
@@ -256,11 +269,7 @@ export class Kit {
    * faces yourself, for example around a slot.
    */
   halves(profile: P2[], material: MeshPhysicalMaterial, far: Object3D, near: Object3D | null, face: MeshPhysicalMaterial | null = this.palette.cut, segments = 30, axis: 'x' | 'y' = 'x'): void {
-    const area = profile.reduce((sum, [a, r], i) => {
-      const [b, q] = profile[(i + 1) % profile.length];
-      return sum + a * q - b * r;
-    }, 0);
-    const round = area < 0 ? profile : [...profile].reverse();
+    const round = turn(profile) < 0 ? profile : [...profile].reverse();
     // A corner needs two points, or its light runs softly around the edge.
     const points: P2[] = [];
     round.forEach((p, i) => {

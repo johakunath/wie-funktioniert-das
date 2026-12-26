@@ -1,0 +1,181 @@
+{
+  "parts": {
+    "decke": {
+      "name": "Zimmerdecke",
+      "kid": "Der Rauch ist warm und steigt nach oben. Darum hängt der Melder an der Decke.",
+      "adult": "Am besten hängt er in der Mitte des Zimmers, mindestens einen halben Meter von Wand und Lampe entfernt. In den Ecken bewegt sich die Luft kaum. In echt ist die Decke viel höher und der Melder nur etwa so groß wie eine Untertasse. Hier ist er größer und hängt ganz tief."
+    },
+    "gehaeuse": {
+      "name": "Gehäuse",
+      "kid": "Rundherum sind Schlitze. Da kommt der Rauch hinein.",
+      "adult": "Die Schlitze zeigen in alle Richtungen, weil niemand weiß, woher der Rauch kommt. Dahinter steckt meistens noch ein feines Gitter gegen Insekten, das hier fehlt."
+    },
+    "labyrinth": {
+      "name": "Dunkle Kammer",
+      "kid": "Rauch kann um die Ecken herum. Tageslicht nicht. Darum ist es drinnen dunkel.",
+      "adult": "Die schrägen schwarzen Wände stehen so, dass man nirgends gerade hindurchschauen kann. Schwarz verschluckt außerdem fast alles Licht. Nur wenn es drinnen dunkel ist, fällt das bisschen Licht vom Rauch auf."
+    },
+    "wand": {
+      "name": "Trennwand",
+      "kid": "Sie steht im Weg. So sieht das Auge die Lampe nicht.",
+      "adult": "Ohne sie würde immer etwas Licht direkt von der Lampe ins Lichtauge fallen, und der Melder könnte sauber und verraucht nicht unterscheiden."
+    },
+    "lampe": {
+      "name": "Lämpchen",
+      "kid": "Es blitzt immer wieder kurz auf und schaut nach, ob Rauch da ist.",
+      "adult": "In echt ist es meistens Infrarotlicht, das wir nicht sehen können. Hier ist es gelb gezeichnet. Die Lampe blitzt nur ganz kurz und macht danach eine Pause, hier geht es zum Zuschauen schneller. So reicht eine Batterie viele Jahre."
+    },
+    "auge": {
+      "name": "Lichtauge",
+      "kid": "Es sitzt um die Ecke. Ist die Luft sauber, sieht es nichts.",
+      "adult": "Das Plättchen lässt ein wenig Strom fließen, wenn Licht darauf fällt. Erst wenn der Melder zweimal hintereinander zu viel Licht misst, schlägt er Alarm. So weckt ein einzelnes Staubkorn nicht das ganze Haus."
+    },
+    "strahl": {
+      "name": "Lichtstrahl",
+      "kid": "Er geht am Auge vorbei und verschwindet unten im Schwarzen.",
+      "adult": "Von der Seite kann man einen Lichtstrahl nur sehen, wenn ihm etwas in den Weg kommt, zum Beispiel Rauch, Staub oder Nebel. Genau das nutzt der Melder. Hier ist der Strahl auch ohne Rauch gezeichnet, damit ihr ihn findet."
+    },
+    "streulicht": {
+      "name": "Licht vom Rauch",
+      "kid": "Der Rauch wirft das Licht zur Seite. Jetzt sieht es das Auge!",
+      "adult": "Das nennt man Streulicht. Ihr könnt es selbst sehen: Wenn die Sonne ins Zimmer scheint, leuchten Staubkörnchen im Strahl. Ohne Staub bliebe der Strahl unsichtbar."
+    },
+    "rauch": {
+      "name": "Rauch",
+      "kid": "Das sind winzige Krümel, so leicht, dass sie in der Luft schweben.",
+      "adult": "Rauch besteht aus Ruß und winzigen Tröpfchen. Er ist bei einem Brand gefährlicher als die Flammen, weil man ihn einatmet, und im Schlaf riecht man ihn nicht. Darum braucht man einen Wecker."
+    },
+    "rechner": {
+      "name": "Elektronik",
+      "kid": "Sie passt auf: Wie viel Licht sieht das Auge?",
+      "adult": "Sie lässt die Lampe blitzen, misst den Strom aus dem Lichtauge und schaltet die Hupe ein. Dazwischen schläft sie, um Strom zu sparen."
+    },
+    "batterie": {
+      "name": "Batterie",
+      "kid": "Mit ihr passt der Melder auch auf, wenn alle schlafen.",
+      "adult": "In vielen Meldern ist eine Batterie fest eingebaut, die etwa zehn Jahre hält. Wird sie schwach, piept der Melder ab und zu ganz kurz. Dann muss er getauscht werden."
+    },
+    "kabel": {
+      "name": "Kabel",
+      "kid": "Hier läuft der Strom zur Hupe und zum Knopf.",
+      "adult": "Zwei Drähte versorgen die Hupe, einer meldet, wenn jemand den Prüfknopf drückt."
+    },
+    "hupe": {
+      "name": "Hupe",
+      "kid": "Ein dünnes Blech zittert ganz schnell. Das piept sehr laut!",
+      "adult": "Auf dem Blech klebt eine Scheibe aus einem besonderen Stoff, die sich verbiegt, wenn Strom anliegt. In drei Metern Abstand sind es noch etwa 85 Dezibel, damit auch Schlafende aufwachen. Ertönt sie wirklich: Alle gehen hinaus und rufen die 112."
+    },
+    "knopf": {
+      "name": "Prüfknopf",
+      "kid": "Drück ihn. Piept es, dann ist der Melder wach.",
+      "adult": "Man sollte den Melder mindestens einmal im Jahr prüfen. Am besten sagt man vorher allen Bescheid, denn es ist wirklich laut."
+    },
+    "pfanne": {
+      "name": "Pfanne",
+      "kid": "Hier wurde ein Pfannkuchen vergessen.",
+      "adult": "In der Küche piept ein Rauchmelder oft umsonst, weil es beim Kochen raucht und dampft. Darum hängt er besser im Flur, im Schlafzimmer und im Kinderzimmer."
+    },
+    "pfannkuchen": {
+      "name": "Pfannkuchen",
+      "kid": "Oje, er ist schwarz! Verbranntes macht viel Rauch.",
+      "adult": "Angebranntes Essen auf dem Herd ist einer der häufigsten Gründe für falschen Alarm."
+    },
+    "wasser": {
+      "name": "Kochendes Wasser",
+      "kid": "Es brodelt und dampft. Hier brennt gar nichts!",
+      "adult": "Über dem Topf wird aus dem unsichtbaren Wasserdampf eine Wolke aus feinen Tröpfchen. Für den Lichtstrahl ist das fast dasselbe wie Rauch."
+    },
+    "herd": {
+      "name": "Kochplatte",
+      "kid": "Sie macht die Pfanne heiß. Allein darfst du sie nie anfassen.",
+      "adult": "Eine Platte, die man vergisst, ist ein häufiger Grund für Brände in der Wohnung."
+    },
+    "faecher": {
+      "name": "Fächer",
+      "kid": "Ein Stück Pappe. Damit wedelst du den Rauch weg.",
+      "adult": "Ist der Rauch aus der Kammer heraus, hört der Alarm von selbst auf. Bei falschem Alarm hilft deshalb Fenster auf und wedeln. Bei einem echten Feuer wedelt man nicht, da geht man hinaus."
+    },
+    "gestell": {
+      "name": "Gestell",
+      "kid": "Es hält das Stück Decke fest. So kannst du gut hineinschauen.",
+      "adult": "Gebaut wie in einem Museum: ein kleines Stück Zimmerdecke auf zwei Pfosten."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "In der Pfanne",
+      "text": "Der Pfannkuchen brennt an. Es raucht!",
+      "view": [
+        0.3,
+        0.35,
+        -2.4
+      ]
+    },
+    {
+      "at": 0.22,
+      "title": "Nach oben",
+      "text": "Warmer Rauch steigt hoch bis zur Decke.",
+      "view": [
+        -0.3,
+        0.05,
+        -3.2
+      ]
+    },
+    {
+      "at": 0.4,
+      "title": "Um die Ecken",
+      "text": "Der Rauch schlüpft zwischen den schwarzen Wänden hindurch.",
+      "view": [
+        -0.2,
+        0.2,
+        -1.9
+      ]
+    },
+    {
+      "at": 0.59,
+      "title": "Im Licht",
+      "text": "Das Licht trifft auf den Rauch. Ein Teil springt zur Seite.",
+      "view": [
+        0,
+        0.12,
+        -1.7
+      ]
+    },
+    {
+      "at": 0.72,
+      "title": "Das Lichtauge",
+      "text": "Das Auge sieht plötzlich Licht. Da stimmt etwas nicht!",
+      "view": [
+        0.15,
+        0.1,
+        -1.6
+      ]
+    },
+    {
+      "at": 0.86,
+      "title": "Die Elektronik",
+      "text": "Zu viel Licht! Sie schaltet die Hupe ein.",
+      "view": [
+        0.1,
+        0.35,
+        -1.7
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Die Hupe",
+      "text": "Das Blech zittert: Piep! Piep! Alle wachen auf.",
+      "view": [
+        0.2,
+        -0.05,
+        -1.9
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "in der Pfanne nur Wasser kocht",
+    "kid": "Dann piept er trotzdem! Dampf wirft das Licht genauso zur Seite wie Rauch.",
+    "adult": "Der Melder kann nicht riechen. Er merkt nur, dass etwas in der Luft das Licht zur Seite wirft. Feine Wassertröpfchen tun das genauso wie Rauch, dichter Staub auch. Darum gehört so ein Melder nicht direkt neben die Dusche oder über den Herd. Manche Melder messen zusätzlich die Wärme, um Dampf besser zu erkennen."
+  }
+}

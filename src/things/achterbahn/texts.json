@@ -1,0 +1,191 @@
+{
+  "parts": {
+    "wagen": {
+      "name": "Wagen",
+      "kid": "In jedem Wagen sitzt einer. Er hat keinen Motor!",
+      "adult": "Unterwegs treibt nichts den Zug an. Die Kette zieht ihn einmal hoch, danach rollt er von allein bis zur Bremse. Der erste Berg ist deshalb immer der höchste. Dieser Zug hat drei Wagen, echte haben meist mehr."
+    },
+    "laufrad": {
+      "name": "Laufrad",
+      "kid": "Auf diesen Rädern rollt der Wagen. Sie tragen ihn.",
+      "adult": "Die Räder haben außen Kunststoff statt Stahl. So rollen sie leise und ruckeln weniger. Trotzdem geht bei jedem Meter ein wenig Schwung verloren."
+    },
+    "seitenrad": {
+      "name": "Seitenrad",
+      "kid": "Es drückt von der Seite gegen die Schiene. So bleibt der Wagen in der Spur.",
+      "adult": "In der Kurve will der Zug geradeaus weiter. Die Seitenräder halten ihn auf der Schiene. Eine Eisenbahn hat dafür einen Rand am Rad."
+    },
+    "unterrad": {
+      "name": "Rad unter der Schiene",
+      "kid": "Dieses Rad ist unter der Schiene. Darum kann der Wagen nicht herunterfallen.",
+      "adult": "Räder oben, Räder an der Seite, Räder unten: Zusammen umgreifen sie das Rohr. Selbst wenn der Zug kopfüber stehen bleibt, hängt er sicher an der Schiene. Im Looping werden diese Räder aber fast nie gebraucht, dort drückt der Schwung den Wagen gegen die Schiene. Wichtig sind sie auf dem Buckel."
+    },
+    "fahrgestell": {
+      "name": "Fahrgestell",
+      "kid": "Es hält alle Räder fest. Unten hängt ein glattes Blech für die Bremse.",
+      "adult": "Die Arme greifen außen um die Schiene herum. Das Blech in der Mitte läuft am Ende zwischen den Bremsbacken hindurch."
+    },
+    "sitz": {
+      "name": "Sitz",
+      "kid": "Wenn es wild wird, drückt es dich hier hinein.",
+      "adult": "Unten im Looping ist man für einen Moment ungefähr viermal so schwer wie sonst. Schau auf den Pfeil über dem Teddy, wenn der Wagen aufgeschnitten ist: Er zeigt, wie stark es gerade drückt."
+    },
+    "buegel": {
+      "name": "Bügel",
+      "kid": "Er hält dich fest. Zu geht er, bevor der Zug losfährt.",
+      "adult": "Im Looping bräuchte man ihn gar nicht, wenn der Zug schnell genug ist. Er ist für die Buckel da, und falls der Zug einmal langsam wird. Echte Bügel sind doppelt gesichert und lassen sich nur im Bahnhof öffnen."
+    },
+    "teddy": {
+      "name": "Teddy",
+      "kid": "Er sitzt ganz vorne und hat keine Angst.",
+      "adult": "Schau, wie er im Looping zusammengedrückt wird und auf dem Buckel länger wird. Das ist etwas übertrieben, damit man es sieht. Echte Achterbahnen haben eine Mindestgröße, und die Fahrgäste stützen ihren Kopf an."
+    },
+    "figur": {
+      "name": "Holzfigur",
+      "kid": "Sie fährt auch mit und ist gut angeschnallt.",
+      "adult": "In den hinteren Wagen fühlt sich die Fahrt anders an. Der letzte Wagen wird über den Berg gezogen, der erste hängt dort erst einmal langsam über der Kante."
+    },
+    "kraft": {
+      "name": "Pfeil",
+      "kid": "Zeigt er nach unten, drückt es den Teddy in den Sitz.",
+      "adult": "Ein langer Pfeil heißt starker Druck. Zeigt er nach oben, hebt es den Teddy aus dem Sitz. Im Stehen ist der Pfeil so lang wie das eigene Gewicht."
+    },
+    "schiene": {
+      "name": "Schiene",
+      "kid": "Zwei dicke Rohre. Die Räder halten sich daran fest.",
+      "adult": "Der Looping ist kein Kreis. Unten ist er weit, oben eng. Unten ist der Zug schnell, da würde ein enger Bogen zu stark drücken. Oben ist er langsam, da braucht es den engen Bogen, damit es noch in den Sitz drückt."
+    },
+    "stuetze": {
+      "name": "Stütze",
+      "kid": "Sie hält die Schiene hoch in der Luft.",
+      "adult": "Wenn der Zug durch den Looping fährt, ziehen und drücken große Kräfte an den Stützen. Deshalb stehen sie schräg oder zu zweit."
+    },
+    "kette": {
+      "name": "Kette",
+      "kid": "Die Kette zieht den Zug den Berg hinauf. Oben lässt sie ihn los.",
+      "adult": "Unter dem ersten Wagen sitzt ein Haken, der in die Kette greift. Oben wird der Zug schneller als die Kette, und der Haken löst sich von allein."
+    },
+    "sperre": {
+      "name": "Sperrklinke",
+      "kid": "Klack, klack, klack! Sie fällt von Zahn zu Zahn. Zurück geht es nicht.",
+      "adult": "Reißt die Kette, hakt sich die Klinke am nächsten Zahn ein, und der Zug bleibt stehen. Daher kommt das Klackern, das man auf jeder Achterbahn beim Hochfahren hört."
+    },
+    "motor": {
+      "name": "Motor",
+      "kid": "Er dreht die Kette. Er ist der stärkste Helfer der ganzen Bahn.",
+      "adult": "Alle Energie für die Fahrt kommt von hier. Der Motor braucht sie nur, solange der Zug hinaufgezogen wird."
+    },
+    "antrieb": {
+      "name": "Antriebsrad",
+      "kid": "Kleine Räder schieben den Zug durch den Bahnhof.",
+      "adult": "Hinter der Bremse hat der Zug keinen Schwung mehr. Reifen mit eigenem Motor schieben ihn langsam an seinen Platz und später zur Kette."
+    },
+    "bremse": {
+      "name": "Bremse",
+      "kid": "Die Backen zwicken das Blech unter dem Wagen. Dann wird der Zug langsam.",
+      "adult": "Die Bremse sitzt an der Strecke und nicht am Zug. So kann sie jeden Zug anhalten, auch wenn an ihm etwas kaputt ist. Viele neue Bahnen bremsen mit starken Magneten, ganz ohne Berührung."
+    },
+    "bahnsteig": {
+      "name": "Bahnsteig",
+      "kid": "Hier steigt man ein und aus.",
+      "adult": "Auf dem Bahnsteig wird jeder Bügel von Hand geprüft. Erst dann gibt jemand die Fahrt frei."
+    },
+    "hoehe": {
+      "name": "Höhe",
+      "kid": "Diese Säule zeigt, wie hoch der Zug ist. Oben auf dem Berg ist sie voll.",
+      "adult": "Höhe ist gespeicherte Energie, so wie in einem gespannten Bogen. Fährt der Zug hinunter, wird aus Höhe Schwung. Im Looping wird aus einem Teil des Schwungs wieder Höhe. Beide Säulen zusammen werden langsam weniger, weil Räder und Luft bremsen."
+    },
+    "schwung": {
+      "name": "Schwung",
+      "kid": "Diese Säule zeigt den Schwung. Unten im Tal ist sie voll.",
+      "adult": "Vergleiche sie mit der Säule daneben: Wird die eine voller, wird die andere leerer. Für das doppelte Tempo bräuchte der Zug einen viermal so hohen Berg. In der Bremse wird der ganze Rest zu Wärme."
+    },
+    "heu": {
+      "name": "Heuhaufen",
+      "kid": "Hier landet man weich.",
+      "adult": "Er liegt genau dort, wo der Teddy hinfliegt, wenn er nicht angeschnallt ist und der Berg ganz hoch ist."
+    },
+    "wiese": {
+      "name": "Wiese",
+      "kid": "Hier steht die Achterbahn.",
+      "adult": "Diese Bahn ist etwa so lang wie drei Busse und so hoch wie ein Haus mit drei Stockwerken. Echte Achterbahnen mit Looping sind meist viel höher."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Einsteigen",
+      "text": "Der Teddy sitzt vorne. Der Bügel geht zu. Gleich geht es los!",
+      "view": [
+        -0.7,
+        0.3,
+        -1.5
+      ]
+    },
+    {
+      "at": 0.16,
+      "title": "Die Kette",
+      "text": "Sie zieht den Zug hinauf. Klack, klack, klack!",
+      "view": [
+        -0.5,
+        0.2,
+        -1.6
+      ]
+    },
+    {
+      "at": 0.34,
+      "title": "Ganz oben",
+      "text": "Die Kette lässt los. Ab jetzt rollt der Zug von allein.",
+      "view": [
+        -0.9,
+        0.5,
+        -1.6
+      ]
+    },
+    {
+      "at": 0.5,
+      "title": "Hinunter",
+      "text": "Huiii! Aus der Höhe wird Tempo.",
+      "view": [
+        0.5,
+        0.3,
+        -1.7
+      ]
+    },
+    {
+      "at": 0.7,
+      "title": "Kopfüber",
+      "text": "Der Schwung drückt den Teddy in den Sitz. Er fällt nicht raus!",
+      "view": [
+        0.3,
+        0.2,
+        -1.8
+      ]
+    },
+    {
+      "at": 0.86,
+      "title": "Der Buckel",
+      "text": "Hier hebt es ihn hoch. Zum Glück hält ihn der Bügel fest.",
+      "view": [
+        0.5,
+        0.3,
+        -1.6
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Die Bremse",
+      "text": "Zwei Backen zwicken das Blech unter dem Wagen. Geschafft!",
+      "view": [
+        0.6,
+        0.2,
+        -1.5
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "der Teddy nicht angeschnallt ist",
+    "kid": "Im Looping bleibt er sitzen! Aber auf dem kleinen Buckel fliegt er hinaus.",
+    "adult": "Kopfüber drückt ihn der Schwung in den Sitz, dort passiert nichts. Auf dem Buckel fährt der Wagen schneller nach unten, als der Teddy fallen kann. Er fliegt einfach geradeaus weiter und landet im Heu. Mach danach den Berg niedriger: Bei einem mittleren Berg hebt er nur kurz ab. Bei einem niedrigen ist der Zug im Looping zu langsam, dann fällt er dort hinaus. Und bei einem ganz niedrigen kommt der Zug gar nicht herum. Er selbst fällt nie herunter, denn seine Räder halten sich an der Schiene fest."
+  }
+}

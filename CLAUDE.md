@@ -28,7 +28,9 @@ A tap on any part names it and speaks one sentence. "Mehr wissen" is the text fo
   teeth), never keyframed. If something is simplified, it goes into that thing's `SOURCES.md`, and into the adult
   text if a parent would otherwise learn something wrong. Check facts against a source; mark what is unchecked.
 - **Red (`CUT_RED`) means "cut open" and nothing else.** Blue marks the tapped part. Both are taken.
-  One exception: the red Feuerwehrauto has yellow cut edges (`palette.cut.color.set(...)` in its `model.ts`).
+  One exception: the red Feuerwehrauto and the red Feuerlöscher have yellow cut edges (`palette.cut.color.set(...)` in their `model.ts`).
+  The red light of the Ampel is red because it has to be; the discs that belong to it wear a softer red.
+  The laser of the Scannerkasse is a pale orange red. The barriers of the Bahnschranke wear the softer red of the Ampel.
 - Look: a cutaway model from a technology museum. Real materials, soft light, crisp small parts.
   No cartoon look, no emoji, no gradients for decoration, no brand names or logos.
 - No quiz, points, stars, timers, streaks, "next" prompts. No sound that nobody tapped for.
@@ -71,6 +73,7 @@ finished work, not every step, to save Actions minutes.
 | Things that shine or float: glow, beam of light, flame (`plume`), smoke, clouds and stars (`Specks`) | `src/engine/light.ts` |
 | Materials, glass effect, wedge cut, liquids | `src/engine/materials.ts` |
 | Wheels with teeth that fit into each other | `src/engine/teeth.ts` |
+| The teddy, who sits in more than one thing | `src/engine/teddy.ts` |
 | Water that carries warmth round in a pipe, and a heated floor, for all heatings | `src/engine/warmfloor.ts` |
 | The room of a heating: floor in layers, thermometer, knob, pump, slippers | `src/engine/warmroom.ts` |
 | What the slider positions mean | `src/engine/opening.ts` |
@@ -101,11 +104,12 @@ The engine must never import from `src/things/`, and things never import from ea
 - **Ride.** `ride(s)` puts the machine into the state that belongs to that point of the path. It must work
   forwards and backwards, because the drop can be dragged.
 - **Leaving the floor.** A thing that flies returns `around()`: how far it has risen (camera and light come along) and how dark
-  the sky is. The Rakete is the only one so far.
+  the sky is. The Rakete is the only one so far. A thing that drives off returns `along` (Rasenmäher, and the Achterbahn while it is cut open).
 - **Big thing, small inside.** `home.cutZoom` and `cutShift` let the camera step closer when the thing is cut open (Windrad).
 - **Sound.** A thing that can be heard returns `sound()`: tones with their pitch and strength. It must be silent until somebody
   taps a control, stop by itself, and stay silent on the ride. The mute button on the shelf covers it. So far: Martinshorn, Pendeluhr (`knock`: something hard that is hit),
-  Klavier (`strings`: struck strings with dampers), Spieluhr (`tongues`: plucked steel; `musical: true`, so "Anmachen" alone lets it be heard).
+  Klavier (`strings`: struck strings with dampers), Spieluhr (`tongues`: plucked steel; `musical: true`, so "Anmachen" alone lets it be heard),
+  Fahrradklingel (`bells`: thin metal, each blow adds to what still sounds).
 - **Rows of equal parts** (keys, hammers) are one `InstancedMesh` each, added after `bake()`. `tap(part, object, index)` says which one was touched.
 - **Round parts that turn** and stay cut open: `palette.wedge(material, { angle, turn })`. `turn` is the part's own angle, so the gap keeps facing
   the viewer (Betonmischer).
@@ -117,6 +121,7 @@ The engine must never import from `src/things/`, and things never import from ea
 ## Traps that already cost time
 
 - A surface wound inside out does not vanish, it turns grey: the clear coat swallows the colour. Flip the winding.
+  `tests/surfaces.test.ts` finds it in every thing. `kit.turned()` turns closed outlines the right way by itself.
 - `lid()` copies materials. To change one later (let it shine), collect the copies from the lid group.
 - A piece that moves and has a lid: call `kit.setPhases()` after `kit.put()`, or the lid loses its offset.
 - `bake()` forgets `castShadow = false` and `receiveShadow = false`. Set `userData.moves = true` on such a mesh to keep it out.

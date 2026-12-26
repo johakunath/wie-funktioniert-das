@@ -1,0 +1,141 @@
+{
+  "parts": {
+    "kugel": {
+      "name": "Kugel",
+      "kid": "Die Kugel rollt über das Papier. Oben holt sie Farbe, unten gibt sie sie ab.",
+      "adult": "In echt ist die Kugel nur etwa einen Millimeter dick und oft aus Wolframcarbid, einem sehr harten Metall. Auf einem Meter Strich dreht sie sich etwa 320 Mal. Sie braucht Reibung: Auf glattem oder fettigem Papier rutscht sie, und der Strich setzt aus. Die kleine Kugel im Stift ist hier fast dreimal so dick gezeichnet, wie sie sein dürfte."
+    },
+    "fassung": {
+      "name": "Kugelfassung",
+      "kid": "Das Metall hält die Kugel fest. Aber drehen darf sie sich!",
+      "adult": "Der Rand der Fassung greift unten etwas um die Kugel herum, darum fällt sie nicht heraus. Zwischen Kugel und Metall bleiben nur wenige Tausendstel Millimeter. Durch diesen Spalt kommt gerade so viel Farbe, wie für den Strich nötig ist. Hier ist der Spalt viel breiter gezeichnet, sonst wäre er nicht zu sehen."
+    },
+    "farbe": {
+      "name": "Farbpaste",
+      "kid": "Die Farbe ist dick wie Honig. Sie wartet oben auf der Kugel.",
+      "adult": "Die Farbe im Kugelschreiber ist keine wässrige Tinte, sondern eine zähe Paste. Unter der rollenden Kugel wird sie dünner und lässt sich verstreichen. Danach ist sie wieder zäh und verläuft nicht im Papier. Sie rutscht durch ihr Gewicht nach, deshalb streikt ein gewöhnlicher Kugelschreiber, wenn man länger über Kopf schreibt."
+    },
+    "mine": {
+      "name": "Mine",
+      "kid": "In diesem Röhrchen steckt die Farbe. Die Kugel sitzt ganz unten.",
+      "adult": "Eine Mine enthält weniger als ein halbes Gramm Farbe und reicht trotzdem für einen Strich von rund zwei Kilometern. Oben ist sie offen, damit Luft nachkommt. Sonst entstünde ein Unterdruck, und die Farbe bliebe hängen. Hier wird die Mine beim Schreiben nicht sichtbar leerer, das würde viel zu lange dauern."
+    },
+    "feder": {
+      "name": "Feder",
+      "kid": "Die Feder drückt die Mine wieder nach oben. Klick!",
+      "adult": "Die Feder steht unten auf einer Stufe in der Metallspitze und drückt gegen einen Kragen an der Mine. Beim Klicken wird sie zusammengedrückt. Sie hält die Mine auch beim Schreiben fest am Stern, sonst würde die Spitze bei jedem Strich ein Stück zurückweichen. Ohne Feder bleibt die Mine einfach unten liegen."
+    },
+    "stern": {
+      "name": "Stern",
+      "kid": "Bei jedem Klick dreht sich der Stern ein kleines Stück. Schau genau hin!",
+      "adult": "Der Stern hat vier schräge Rippen. Drückt man den Knopf, schiebt er den Stern unter die Zähne der Hülse. Dort rutscht er an den Schrägen zur Seite, und beim Loslassen noch ein Stück weiter. Nach jedem Klick ist er eine Achteldrehung weiter: Mal hängt er an den Zähnen fest, mal findet er den tiefen Schlitz. So merkt sich der Stift, ob er offen oder zu ist, ganz ohne Strom."
+    },
+    "huelse": {
+      "name": "Zahnhülse",
+      "kid": "An diesen Zähnen hängt sich der Stern fest. Oder er rutscht in den Schlitz.",
+      "adult": "Die Hülse sitzt fest im Stift. Sie hat acht schräge Zähne, und zwischen jedem zweiten Paar ist ein tiefer Schlitz. Liegt eine Rippe des Sterns auf dem Zahn, bleibt die Spitze draußen. Liegt sie vor dem Schlitz, drückt die Feder alles nach oben. Die Bauart ist von Stift zu Stift verschieden, das Prinzip ist immer ähnlich."
+    },
+    "knopf": {
+      "name": "Knopf",
+      "kid": "Drück mich! Einmal kommt die Spitze heraus, beim nächsten Mal geht sie zurück.",
+      "adult": "Auch der Knopf hat unten schräge Zähne. Sie schieben den Stern nach unten und zugleich ein wenig zur Seite. Zum Schreiben muss man den Knopf nicht festhalten, das übernimmt der Stern. Man hört zwei Klicks: einen beim Drücken und einen beim Loslassen."
+    },
+    "huelle": {
+      "name": "Hülle",
+      "kid": "Die Hülle hältst du in der Hand. Innen ist viel Platz für die Mechanik.",
+      "adult": "Unten ist ein weicher Griff aus Gummi, damit die Finger nicht rutschen. Hier ist der Stift etwas dicker gezeichnet als in echt, damit die Teile im Inneren gut zu sehen sind. Im echten Stift berühren sie sich fast."
+    },
+    "spitze": {
+      "name": "Metallspitze",
+      "kid": "Aus diesem kleinen Loch schaut die Mine heraus.",
+      "adult": "Die Spitze ist angeschraubt. Dreht man sie ab, kann man die Mine wechseln. Aufgepasst: Die Feder springt gern heraus. Das Loch ist nur wenig größer als die Mine, damit sie beim Schreiben nicht wackelt."
+    },
+    "clip": {
+      "name": "Clip",
+      "kid": "Damit klemmst du den Stift an die Tasche.",
+      "adult": "Der Clip ist aus federndem Metall. Er verhindert auch, dass der Stift vom Tisch rollt."
+    },
+    "lupe": {
+      "name": "Lupe",
+      "kid": "Die Lupe zeigt die Kugel ganz groß. Unten siehst du das Papier.",
+      "adult": "Alles in der Lupe ist gut zwölfmal so groß wie am Stift daneben. Beide zeigen immer genau dasselbe: Rollt die kleine Kugel, rollt auch die große. Eine echte Lupe kann natürlich nicht in das Metall hineinschauen."
+    },
+    "papier": {
+      "name": "Papier",
+      "kid": "Papier ist ein bisschen rau. Daran hält sich die Kugel fest und rollt.",
+      "adult": "Papier besteht aus vielen kleinen Holzfasern, die wie ein Filz zusammenhängen. Die Farbe setzt sich zwischen die Fasern. In der Lupe sieht man, dass ein Blatt dünner ist als die Kugel. Ein weicher Block ist besser als eine harte Tischplatte, dann hat die Kugel mehr Halt."
+    },
+    "strich": {
+      "name": "Strich",
+      "kid": "Hier war die Kugel schon! Sie hat eine dünne Schicht Farbe liegen gelassen.",
+      "adult": "Der Strich ist schmaler als die Kugel, weil sie das Papier nur mit ihrem untersten Stück berührt. Drückt man fester, sinkt sie tiefer ein und der Strich wird breiter. Hier bleibt er immer gleich breit."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "In der Mine",
+      "text": "Wir sind ein Tropfen Farbe. Langsam rutschen wir nach unten.",
+      "view": [
+        -1.1,
+        0.7,
+        -3.4
+      ]
+    },
+    {
+      "at": 0.3,
+      "title": "An der Spitze",
+      "text": "Hier ist die Kugel. Sie ist winzig! Wir nehmen die Lupe.",
+      "view": [
+        -0.6,
+        0.5,
+        -2.2
+      ]
+    },
+    {
+      "at": 0.42,
+      "title": "In der Lupe",
+      "text": "Jetzt ist alles riesig. Unter uns wartet die Kugel.",
+      "view": [
+        -0.9,
+        0.6,
+        -3.4
+      ]
+    },
+    {
+      "at": 0.62,
+      "title": "Auf der Kugel",
+      "text": "Wir kleben an der Kugel fest. Sie dreht sich und nimmt uns mit.",
+      "view": [
+        -1.2,
+        0.5,
+        -3
+      ]
+    },
+    {
+      "at": 0.82,
+      "title": "Auf dem Papier",
+      "text": "Platsch! Das Papier hält uns fest, und die Kugel rollt weiter.",
+      "view": [
+        -1,
+        0.9,
+        -3
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Der Strich",
+      "text": "Viele Tropfen nebeneinander sind ein Strich. Jetzt trocknen wir.",
+      "view": [
+        -0.8,
+        1.3,
+        -3.2
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "die Kugel klemmt",
+    "kid": "Die Kugel dreht sich nicht mehr. Schau: Es gibt nur einen Kratzer, keine Farbe!",
+    "adult": "Die Farbe steht direkt über der Kugel, aber sie kommt nicht daran vorbei. Nur eine Kugel, die sich dreht, trägt sie auf die andere Seite. Die kleine Menge, die beim Klemmen gerade unten war, reicht nur für einen Punkt. Das kennt jeder von alten Stiften: Trockene Farbe hält die Kugel fest. Ein paar Kringel auf Papier bringen sie meistens wieder ins Rollen, dann schreibt der Stift weiter."
+  }
+}

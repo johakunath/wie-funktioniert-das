@@ -113,7 +113,7 @@ export function create(kit: Kit): ThingModel {
     mesh.position.set(0, 0, MIDDLE);
   }
   const rimProfile: P2[] = [[-13, 214], [-13.5, 206], [-10, 201], [-6, 197], [6, 197], [10, 201], [13.5, 206], [13, 214], [10.5, 214], [10, 207], [-10, 207], [-10.5, 214], [-13, 214]];
-  lathe(wheel, rimProfile, rim, 0, 1, 90);
+  lathe(wheel, [...rimProfile].reverse(), rim, 0, 1, 90);
   for (let i = 0; i < 28; i++) {
     const side = i % 2 ? 1 : -1;
     const lean = Math.floor(i / 2) % 2 ? 1 : -1;

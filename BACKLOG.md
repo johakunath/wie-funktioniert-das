@@ -9,14 +9,15 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Flugzeugturbine | Wie schiebt die das Flugzeug? | Suck in, squeeze, burn, blow out. The big fan does most of the pushing | Full thrust | High |
-| Kaffeemaschine | Wie klettert das Wasser hoch? | Steam bubbles push the water up a thin pipe | The filter bubbles and drips | Low |
-| Kran | Warum kippt der nicht um? | A heavy weight on the other side | Lift too much and see it lean | Medium |
-| Kugelschreiber | Wie kommt die Farbe aufs Papier? | A tiny ball rolls and takes the ink along | Click it, and look at the ball up close | Low |
-| Fotoapparat | Wie kommt das Bild da rein? | A lens draws the world upside down | See the picture upside down on the back wall | Medium |
-| Hubschrauber | Wie bleibt der in der Luft stehen? | Turning wings push air down, tilting them steers | Fly it by hand | High |
+| Zapfsäule | Woher weiß der Zapfhahn, dass der Tank voll ist? | A tiny hole at the tip breathes, and when petrol closes it, it snaps shut | Dip the tip into the petrol | medium |
+| Mähdrescher | Wie kommt das Korn aus dem Halm? | Cut, rub, shake, blow: heavy grains fall, light chaff flies | Switch the wind off, and the tank fills with chaff | big |
+| Luftpumpe | Warum wird der Reifen hart? | Air can be squeezed together, and then it pushes back | Hold the hole shut and push | small |
+| Drucker | Wie malt der das Bild? | Very many tiny dots in four colours look like a picture | Step close, and the picture falls apart into dots | medium |
+| Waage | Woher weiß die, wie schwer ich bin? | Levers and a spring turn weight into a way for the needle | Teddy, two teddies, an elephant | small |
+| Drehwürfel | Warum fällt der nicht auseinander? | The corners hold each other, and only the middle is screwed on | Take one corner out, and all the others can go | medium |
+| Mikrowelle | Warum wird der Teller nicht heiß? | Waves turn the tiny water parts to and fro, and that is warmth | Hot and cold spots, and why the plate has to turn | medium, hard to show truthfully |
 
-The first one is the owner's idea (25 Dec 2026), the rest are suggestions. In the order of building.
+All of them are suggestions. In the order of building.
 
 Points from section 2 come in between only where it makes sense. New things have priority.
 
@@ -184,11 +185,104 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] Hum of the motor that rises with the speed
 - [ ] A second tram that uses the current the first one gives back
 
+**Kaffeemaschine**
+- [ ] A cup that is filled from the jug
+- [ ] Lime in the pipe: the machine gets slow and loud, vinegar makes it quick again
+- [ ] Bubbling that can be heard with every burst
+
+**Triebwerk**
+- [ ] A bird in front of it, and why the big wheel can stand that
+- [ ] The holes in the fire chamber and the cool air along its walls
+- [ ] The whole plane rolls when both engines push
+
+**Kugelschreiber**
+- [ ] Write with the finger or the pen of the tablet on the paper itself
+- [ ] A second ball point that rolls over greasy paper and skips
+- [ ] Press harder: the ball sinks in and the line gets wider
+
+**Kran**
+- [ ] Wind: the jib turns like a weathercock when the brake is open
+- [ ] A house that grows by the bricks the child sets down
+- [ ] The crane makes itself taller: it lifts its top and pushes in a piece of mast
+- [ ] A small seesaw beside it, to feel weight times distance
+
+**Fotoapparat**
+- [ ] Move the duck with the finger and see its picture wander the other way
+- [ ] The photos taken stay beside the camera as small prints
+- [ ] The eye beside it: the same picture on the retina
+
+**Hubschrauber**
+- [ ] The sound: every blade that comes past is one beat
+- [ ] Autorotation: the engine stops, and the air turns the rotor while it sinks
+- [ ] A small flag on the ground that shows how strong the wind below is
+
+**Regenschirm**
+- [ ] Pull the cloth with the finger instead of using the slide
+- [ ] A folding umbrella beside it: the same ribs, folded twice
+- [ ] The sound of rain on the cloth, only while it rains and only after a tap
+
+**Wasserhahn**
+- [ ] Take the lever itself with the finger: up, down and to the sides
+- [ ] The sound of running water, only after a tap
+- [ ] Hands under the stream instead of the glass, that say whether it is too hot
+
+**Spülmaschine**
+- [ ] A whole programme in fast motion: fill, wash, empty, rinse, dry with steam on the walls
+- [ ] Turn the arm with the finger when the door is open
+- [ ] The swish of the jets, only after a tap
+- [ ] A lid or a big pot that keeps the water from the plate behind it
+
+**Ampel**
+- [ ] A second light and button on the other side of the road
+- [ ] The ticking for blind people, louder at green, only after a tap
+- [ ] Move the raised parts: longer green for the figure, and see how the cars queue
+- [ ] The small computer of today beside the drum
+
+**Feuerlöscher**
+- [ ] Aim the gun by hand: too high and the fire burns on
+- [ ] A second one beside it that is always under pressure, with its gauge
+- [ ] Foam or water instead of powder
+
+**Rasenmäher**
+- [ ] Its hum after a tap: the tone goes down when the grass is thick
+- [ ] Mulching: close the way to the bag, and the grass is cut again and again until it is tiny
+- [ ] Wet grass that clogs the way out
+
+**Achterbahn**
+- [ ] A second train, and brakes on the way that keep the two apart
+- [ ] Sit in the first car and look ahead
+- [ ] A round loop beside the real one: how hard it would press at the bottom
+
+**Fahrradklingel**
+- [ ] The other kind: one hammer on a spring that goes ping
+- [ ] Change the bell: big and deep, small and high
+- [ ] Take off the loose rings and use a hammer that is fixed: it gets stuck at the stud
+
+**Scannerkasse**
+- [ ] The net of many lines, so that the stripes may lie any way round (fixed mirrors around the wheel)
+- [ ] A sales slip that grows, with the sum at the end
+- [ ] A torn or dirty stripe: the check digit finds the mistake
+
+**Rauchmelder**
+- [ ] Take the wall out: the eye always sees the lamp, and it never stops beeping
+- [ ] The net against insects, and a spider that wants to get in
+- [ ] The short chirp of a weak battery
+
+**Bahnschranke**
+- [ ] A car that waits in front of the barrier and drives on
+- [ ] The other way to notice a train: count the wheels in and out again
+- [ ] A broken rail, and the barrier closes to be on the safe side
+
+**Seifenspender**
+- [ ] Take the upper ball away instead: the pump breathes air through the spout
+- [ ] The foam pump: a second, bigger chamber for air, and a fine net
+- [ ] Close the air hole, and after some pushes nothing comes
+
 ## 3. The app
 
 - [ ] Home screen as one big cutaway house with a street: toilet in the bathroom, lock in the front door, digger outside.
       Worth it from about six things on. The shelf stays as a second way in.
-- [ ] The shelf has over 30 things now. It needs a way to find one without reading. Show the owner a picture first.
+- [ ] The shelf has over 40 things now. It needs a way to find one without reading. Show the owner a picture first.
 - [ ] English as a second language. Texts are already in one place per thing.
 - [ ] three.js is loaded together with the shelf (190 kB). Load it with the first thing instead.
 - [ ] Better voice: recorded sentences instead of the tablet's voice.

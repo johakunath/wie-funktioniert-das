@@ -2,12 +2,12 @@
 
 For the owner and for the next AI session. Plain language, newest state only.
 
-## Where we are (24 December 2026)
+## Where we are (25 December 2026)
 
-Thirty-one things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
+Forty-nine things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
 Reißverschluss, Aufzug, Automotor, Waschmaschine, Rakete,
 Martinshorn, Staubsauger, Kühlschrank, Pendeluhr, Klavier, Dampflok, Betonmischer, Müllauto, Feuerwehrauto, U-Boot, Rolltreppe, Spieluhr, Schleuse, Windrad, Toaster, Nähmaschine,
-Kaugummiautomat, Geldautomat, Heizung, Wärmepumpe, Straßenbahn**.
+Kaugummiautomat, Geldautomat, Heizung, Wärmepumpe, Straßenbahn, Kaffeemaschine, Triebwerk, Kugelschreiber, Kran, Fotoapparat, Hubschrauber, Regenschirm, Wasserhahn, Spülmaschine, Ampel, Feuerlöscher, Rasenmäher, Achterbahn, Fahrradklingel, Scannerkasse, Rauchmelder, Bahnschranke, Seifenspender**.
 The app runs in the browser, can be installed on the tablet and then works without internet.
 
 The look was chosen from three proposals: a museum model (A), which turns to glass in the middle of the slider (B).
@@ -81,6 +81,39 @@ The look was chosen from three proposals: a museum model (A), which turns to gla
     the two spirals and use "Langsam". Make it colder outside, and the yellow part grows. Then the experiment: without the fan ice closes the ribs.
 35. **Straßenbahn**: switch it on, cut it open and follow the yellow grains: wire, pantograph, motor, wheel, rail. Pull the lever up to drive, down to
     brake: the grains run backwards. All the way down drops the magnetic brake. Lower the pantograph while it rolls. Then the experiment with wheels of rubber.
+36. **Kaffeemaschine**: switch it on, cut it open and wait a few seconds until the pipe is hot. Every bubble pushes water up, and the orange ball shuts.
+    Pull the jug away: the filter fills up. Brew twice with the same powder and the coffee gets thin. Without the ball it only bubbles in the tank.
+37. **Triebwerk**: switch it on, cut it open and wait until the fire burns. Push "Schub" to the right and look at the dial. Then "Umkehr": the cowl slides
+    back and the wind blows forwards. Pull it apart: everything amber belongs together, everything copper too. Then the experiment without fire.
+38. **Kugelschreiber**: switch it on, cut it open and push "Schreiben" to the right. Watch the big ball in the magnifier: blue on the way down, pale on the
+    way up. Tap "Klick" with "Langsam" on and watch the yellow star turn. "Neues Blatt" pulls the sheet away. Then the experiment with the stuck ball.
+39. **Kran**: switch it on, lift, turn, and send the trolley out. With two packs of bricks the lamp lights up and the trolley stops halfway: weight times
+    distance is the limit. Cut it open for the ring with its balls and the winch. Then the experiment: without the counterweight the crane tips over its foot
+    until the load stands on the ground. Pull the trolley back and it stands up again.
+40. **Fotoapparat**: switch it on and cut it open. On the wall inside the duck stands on its head, on the display it is the right way up. Tap the house or the tree:
+    the ring turns and they get sharp. Take a photo. Then the experiment: without the lens there is only fog, until the hole is tiny.
+41. **Hubschrauber**: switch it on, it takes off and stands in the air. Fly it with the three levers and watch the yellow plate below the rotor: it goes up, and all
+    blades get steeper. It leans, and the helicopter leans too. Then the experiment: without the small rotor the whole cabin spins. Land it.
+42. **Regenschirm**: close it with the slide, let it rain, and watch the teddy get wet. Then press the button. Cut it open: the hook lets go, the spring pulls the
+    slider up, and the ribs bend at the end. Then the experiment: the wind from below turns it inside out, rib after rib.
+43. **Wasserhahn**: switch it on, lift the lever and swing it from cold to warm. Cut it open and look at the two discs from above: the hollow slides over the blue
+    and the orange opening. Then the experiment: a grain of sand between them, and it drips until the glass is full.
+44. **Spülmaschine**: with the door shut there is nothing to see. Cut it open and switch it on: the orange arms turn, and the spots get smaller where the water hits.
+    Open the door while it runs, and it stops. Then the spoon: the lower arm hangs, and most plates stay dirty.
+45. **Ampel**: switch it on, press the button and wait. Cut it open and press again: the drum turns, each raised part lifts a lever, and that lamp shines.
+    Turn the drum by hand as well. Then the experiment: one disc has slipped, the guard pulls its bar down, and yellow flashes.
+46. **Feuerlöscher**: switch it on, cut it open, pull the pin, hit the button, wait for the blue dots, then press the lever. Hit the button first once: it is blocked.
+    Then the experiment: upside down only gas comes out. "Neues Feuer" fills the bottle and lights the wood again.
+47. **Rasenmäher**: switch it on, cut it open and push it slowly into the tall grass. Watch the leaves stand up, get cut and fly into the bag. Let the lawn grow and mow again.
+    Then the experiment: with a flat blade the lawn stays ragged and the bag stays empty.
+48. **Achterbahn**: switch it on and watch the two columns: what one loses, the other gains. Then cut it open, the camera rides along, and the arrow shows how strongly the seat is pressed.
+    Then the experiment: the loose teddy stays in the loop and flies off at the small bump. Make the hill lower and try again.
+49. **Fahrradklingel**: switch it on, cut it open, press "Klingeln", then again with "Langsam". The two loose rings fly outwards and hit the studs, going and coming back.
+    Push the lever slowly by hand: hardly a sound. Then the experiment: under the woolly hat it only clacks.
+50. **Scannerkasse**: switch it on, cut it open, push the packet over the glass. The screen shows hills for white and valleys for black, then the number, the price and a beep. Turn the mirror wheel by hand. Then the experiment with orange stripes.
+51. **Rauchmelder**: switch it on, cut it open, press "Rauch". After a few seconds smoke is in the dark chamber, light jumps to the eye, and it beeps. Wave it away with the cardboard. Then the experiment: only water boils, and it beeps all the same.
+52. **Bahnschranke**: switch it on, cut it open, push the train to the middle. The current takes the short way through the axle, the arm falls off the magnet, light, bell, barrier. Pull the plug: it closes too. Then the experiment with tin foil on the rails.
+53. **Seifenspender**: switch it on, cut it open, press "Pumpen", then slowly by hand with "Von Hand". The two balls open in turn. Set the soap to empty: it sucks air. Then the experiment without the lower ball: nothing comes out.
 
 To install it: in Chrome open the menu, then "Zum Startbildschirm hinzufügen".
 
@@ -88,7 +121,7 @@ A playtest with the child comes later. The questions for it wait in section 5 of
 
 ## What is certain and what is not
 
-Checked: 621 tests for the mechanics and the rules, 37 tests in a real browser, and pictures of every state.
+Checked: 969 tests for the mechanics and the rules, 57 tests in a real browser, and pictures of every state.
 
 Not checked: **speed, touch, the voice and the horn's sound on the Tab S9**. They are open points for the later playtest.
 The machines are light enough on paper (Bagger: 212,000 triangles, about 300 draw calls).

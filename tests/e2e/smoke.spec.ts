@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 
-const THINGS = ['Bagger', 'Klospülung', 'Türschloss', 'Taschenlampe', 'Fahrradgang', 'Reißverschluss', 'Aufzug', 'Automotor', 'Waschmaschine', 'Rakete', 'Martinshorn', 'Staubsauger', 'Kühlschrank', 'Pendeluhr', 'Klavier', 'Dampflok', 'Betonmischer', 'Müllauto', 'Feuerwehrauto', 'U-Boot', 'Rolltreppe', 'Spieluhr', 'Schleuse', 'Windrad', 'Toaster', 'Nähmaschine', 'Kaugummiautomat', 'Geldautomat', 'Heizung', 'Wärmepumpe', 'Straßenbahn'];
+const THINGS = ['Bagger', 'Klospülung', 'Türschloss', 'Taschenlampe', 'Fahrradgang', 'Reißverschluss', 'Aufzug', 'Automotor', 'Waschmaschine', 'Rakete', 'Martinshorn', 'Staubsauger', 'Kühlschrank', 'Pendeluhr', 'Klavier', 'Dampflok', 'Betonmischer', 'Müllauto', 'Feuerwehrauto', 'U-Boot', 'Rolltreppe', 'Spieluhr', 'Schleuse', 'Windrad', 'Toaster', 'Nähmaschine', 'Kaugummiautomat', 'Geldautomat', 'Heizung', 'Wärmepumpe', 'Straßenbahn', 'Kaffeemaschine', 'Triebwerk', 'Kugelschreiber', 'Kran', 'Fotoapparat', 'Hubschrauber', 'Regenschirm', 'Wasserhahn', 'Spülmaschine', 'Ampel', 'Feuerlöscher', 'Rasenmäher', 'Achterbahn', 'Fahrradklingel', 'Scannerkasse', 'Rauchmelder', 'Bahnschranke', 'Seifenspender'];
 
 function listen(page: Page): string[] {
   const errors: string[] = [];
@@ -111,4 +111,32 @@ test('a slide follows the hand even while the machine is at rest', async ({ page
   await expect(slide).toHaveAttribute('aria-valuenow', String(before + 10));
   await slide.press('ArrowRight');
   await expect(slide).toHaveAttribute('aria-valuenow', String(before + 20));
+});
+
+test('the drum of the Ampel runs on by itself after it was turned with the arrow keys', async ({ page }) => {
+  await open(page, 'Ampel');
+  await page.getByRole('button', { name: 'Anmachen' }).click();
+  type Light = { machine: { model: { value(control: string): number } } };
+  const turned = (): Promise<number> => page.evaluate(() => (window as unknown as Light).machine.model.value('walze'));
+  const before = await turned();
+  await page.getByRole('slider', { name: 'Walze drehen' }).focus();
+  await page.keyboard.press('ArrowRight');
+  await expect.poll(turned, { timeout: 60_000 }).toBeGreaterThan(before + 0.02);
+  await page.getByRole('button', { name: 'Drücken' }).click();
+  // The hand moves it by a twentieth of a turn at most, the motor goes on.
+  await expect.poll(turned, { timeout: 90_000 }).toBeGreaterThan(before + 0.12);
+});
+
+test('on a phone the cut machine stands in the part of the screen that no control covers', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await open(page, 'Kran');
+  type Camera = { machine: { open(slider: number): void; stage: { goHome(fly?: boolean): void; camera: { position: { toArray(): number[] } } } } };
+  const [after, home] = await page.evaluate(() => {
+    const { machine } = window as unknown as Camera;
+    machine.open(0.29);
+    const after = machine.stage.camera.position.toArray();
+    machine.stage.goHome(false);
+    return [after, machine.stage.camera.position.toArray()];
+  });
+  after.forEach((v, i) => expect(v).toBeCloseTo(home[i], 1));
 });

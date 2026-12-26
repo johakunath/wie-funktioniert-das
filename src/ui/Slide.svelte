@@ -60,7 +60,7 @@
   }
   .rail {
     position: relative;
-    width: 232px;
+    width: var(--rail, 232px);
     height: 76px;
     border-radius: 38px;
     touch-action: none;
