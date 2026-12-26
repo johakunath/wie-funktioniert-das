@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 
-const THINGS = ['Bagger', 'Klospülung', 'Türschloss', 'Taschenlampe', 'Fahrradgang', 'Reißverschluss', 'Aufzug', 'Automotor', 'Waschmaschine', 'Rakete', 'Martinshorn', 'Staubsauger', 'Kühlschrank', 'Pendeluhr', 'Klavier', 'Dampflok', 'Betonmischer', 'Müllauto', 'Feuerwehrauto', 'U-Boot', 'Rolltreppe', 'Spieluhr', 'Schleuse', 'Windrad', 'Toaster', 'Nähmaschine', 'Kaugummiautomat', 'Geldautomat', 'Heizung', 'Wärmepumpe', 'Straßenbahn', 'Kaffeemaschine', 'Triebwerk', 'Kugelschreiber', 'Kran', 'Fotoapparat', 'Hubschrauber', 'Regenschirm', 'Wasserhahn', 'Spülmaschine', 'Ampel', 'Feuerlöscher', 'Rasenmäher', 'Achterbahn', 'Fahrradklingel', 'Scannerkasse', 'Rauchmelder', 'Bahnschranke'];
+const THINGS = ['Bagger', 'Klospülung', 'Türschloss', 'Taschenlampe', 'Fahrradgang', 'Reißverschluss', 'Aufzug', 'Automotor', 'Waschmaschine', 'Rakete', 'Martinshorn', 'Staubsauger', 'Kühlschrank', 'Pendeluhr', 'Klavier', 'Dampflok', 'Betonmischer', 'Müllauto', 'Feuerwehrauto', 'U-Boot', 'Rolltreppe', 'Spieluhr', 'Schleuse', 'Windrad', 'Toaster', 'Nähmaschine', 'Kaugummiautomat', 'Geldautomat', 'Heizung', 'Wärmepumpe', 'Straßenbahn', 'Kaffeemaschine', 'Triebwerk', 'Kugelschreiber', 'Kran', 'Fotoapparat', 'Hubschrauber', 'Regenschirm', 'Wasserhahn', 'Spülmaschine', 'Ampel', 'Feuerlöscher', 'Rasenmäher', 'Achterbahn', 'Fahrradklingel', 'Scannerkasse', 'Rauchmelder', 'Bahnschranke', 'Seifenspender'];
 
 function listen(page: Page): string[] {
   const errors: string[] = [];

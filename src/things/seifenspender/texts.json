@@ -1,0 +1,151 @@
+{
+  "parts": {
+    "flasche": {
+      "name": "Flasche",
+      "kid": "Hier drin wartet die Seife.",
+      "adult": "Sie steht unter keinem Druck. Alles, was die Seife bewegt, steckt in der Pumpe. Die Pumpe ist hier ungefähr doppelt so groß gezeichnet wie in echt."
+    },
+    "deckel": {
+      "name": "Deckel",
+      "kid": "Er hält die Pumpe fest. Du kannst ihn abschrauben und Seife nachfüllen.",
+      "adult": "Die Rillen geben nassen Fingern Halt. Neben der Pumpe ist ein winziger Spalt, durch den Luft in die Flasche kommt."
+    },
+    "kopf": {
+      "name": "Kopf",
+      "kid": "Hier drückst du. Vorne kommt die Seife heraus.",
+      "adult": "Der Kopf, die Stange und der Kolben sind fest miteinander verbunden und fahren gemeinsam auf und ab. Im Kopf biegt der Kanal nach vorne ab."
+    },
+    "stange": {
+      "name": "Hohle Stange",
+      "kid": "Sie ist innen hohl. Durch sie steigt die Seife nach oben.",
+      "adult": "In ihr bleibt nach dem Pumpen immer etwas Seife stehen. Darum kommt beim nächsten Drücken sofort wieder welche heraus."
+    },
+    "kolben": {
+      "name": "Kolben",
+      "kid": "Er passt genau in die Röhre. Drückst du, schiebt er die Seife vor sich her.",
+      "adult": "Seine dünnen Ränder liegen rundherum an der Wand an und dichten ab. In der Mitte hat er ein Loch, und darauf sitzt die obere Kugel."
+    },
+    "kammer": {
+      "name": "Kammer",
+      "kid": "Hier hinein passt genau eine Portion Seife.",
+      "adult": "Fährt der Kolben hoch, wird die Kammer größer und füllt sich. Fährt er herunter, wird sie kleiner und leert sich. Echte Spender geben je Druck meistens 0,5 bis 4 Milliliter ab."
+    },
+    "kugelUnten": {
+      "name": "Untere Kugel",
+      "kid": "Sie ist eine kleine Tür. Seife darf hoch, aber nicht zurück.",
+      "adult": "Beim Hochfahren hebt der Sog sie an, und Seife strömt an ihr vorbei. Beim Drücken presst die Seife sie auf ihren Sitz, dann ist das Loch dicht. So eine Tür, die nur in eine Richtung aufgeht, heißt Rückschlagventil. Auch im Herzen gibt es solche Türen."
+    },
+    "kugelOben": {
+      "name": "Obere Kugel",
+      "kid": "Noch eine kleine Tür. Drückst du, hebt sie sich und lässt die Seife durch.",
+      "adult": "Beim Hochfahren fällt sie zu. Sonst würde die Pumpe Luft durch den Schnabel ansaugen statt Seife aus der Flasche."
+    },
+    "feder": {
+      "name": "Feder",
+      "kid": "Sie drückt den Kopf wieder hoch, ganz von allein.",
+      "adult": "Beim Drücken spannt man die Feder. Mit dieser Kraft hebt sie danach den Kolben und saugt die nächste Portion an. Je zäher die Seife, desto langsamer kommt der Kopf zurück."
+    },
+    "rohr": {
+      "name": "Langes Rohr",
+      "kid": "Es reicht fast bis zum Boden. Wie ein Strohhalm!",
+      "adult": "Beim Trinken mit dem Strohhalm macht der Mund den Sog, hier macht ihn der Kolben. Genau genommen schiebt die Luft in der Flasche die Seife hinauf, weil in der Kammer weniger Druck herrscht."
+    },
+    "seife": {
+      "name": "Seife",
+      "kid": "Sie ist dick und klebrig und fließt langsam.",
+      "adult": "Die kleinen hellen Blasen schwimmen mit, damit man sieht, wohin die Seife läuft."
+    },
+    "luft": {
+      "name": "Luft",
+      "kid": "Geht Seife hinaus, schlüpft Luft hinein. Sonst würde es stocken.",
+      "adult": "Ohne das winzige Luftloch entstünde in der Flasche ein Unterdruck, und nach ein paar Portionen käme nichts mehr."
+    },
+    "schale": {
+      "name": "Seifenschale",
+      "kid": "Hier landet die Seife. Durch die Schlitze läuft sie ab.",
+      "adult": "Sonst wäre hier eine Hand. Die Schlitze sind da, damit ihr so oft pumpen könnt, wie ihr wollt."
+    },
+    "klotz": {
+      "name": "Holzklotz",
+      "kid": "Er hebt die Schale hoch, bis unter den Schnabel.",
+      "adult": "Nur zum Zeigen, zu Hause braucht man ihn nicht."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "In der Flasche",
+      "text": "Der Kopf geht hoch. Unten beginnt das Rohr zu saugen.",
+      "view": [
+        0.1,
+        0.25,
+        -1.9
+      ]
+    },
+    {
+      "at": 0.2,
+      "title": "Im Rohr",
+      "text": "Die Seife steigt hoch wie im Strohhalm.",
+      "view": [
+        -0.2,
+        0.15,
+        -1.8
+      ]
+    },
+    {
+      "at": 0.34,
+      "title": "Die untere Kugel",
+      "text": "Die Kugel hebt sich. Die Tür ist offen!",
+      "view": [
+        -0.15,
+        0.2,
+        -1.3
+      ]
+    },
+    {
+      "at": 0.5,
+      "title": "In der Kammer",
+      "text": "Die Kammer ist voll. Unten ist die Tür wieder zu.",
+      "view": [
+        -0.2,
+        0.15,
+        -1.7
+      ]
+    },
+    {
+      "at": 0.66,
+      "title": "Die obere Kugel",
+      "text": "Jetzt drückst du. Zurück kann sie nicht, also geht es nach oben.",
+      "view": [
+        -0.15,
+        0.25,
+        -1.4
+      ]
+    },
+    {
+      "at": 0.88,
+      "title": "Der Schnabel",
+      "text": "Um die Ecke und nach vorne.",
+      "view": [
+        -0.3,
+        0.3,
+        -1.9
+      ]
+    },
+    {
+      "at": 1,
+      "title": "In der Schale",
+      "text": "Platsch! Eine Portion Seife.",
+      "view": [
+        -0.3,
+        0.5,
+        -1.9
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "die untere Kugel fehlt",
+    "kid": "Dann kommt nichts heraus! Die Seife rutscht einfach wieder in die Flasche zurück.",
+    "adult": "Ohne die untere Tür nimmt die Seife beim Drücken den leichteren Weg: zurück durch das Rohr. Der Kolben schiebt dieselbe Seife nur hinunter und hinauf. Erst zwei Türen, die nacheinander aufgehen, machen aus dem Hin und Her eine Bewegung in eine Richtung. So arbeiten viele Pumpen, auch das Herz und die Luftpumpe."
+  }
+}

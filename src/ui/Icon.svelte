@@ -63,6 +63,8 @@
     squirt: '<path d="M6 14h17v6H6z"/><path class="fill" d="M8 20h7l-2 14H6z"/><path d="M18 20c0 4-2 6-5 6"/><path d="M27 17h3M27 12l4-2M27 22l4 2M34 17h3M35 9l2-1M35 25l2 1"/>',
     pin: '<circle cx="11" cy="21" r="7"/><path d="M18 21h9" stroke-width="3"/><path d="M31 21h7m-4-4l4 4-4 4"/>',
     knock: '<path class="fill" d="M10 24h22v5H10z"/><path d="M15 29v8h12v-8"/><path d="M21 5v13m-5-5l5 5 5-5"/>',
+    soappump: '<path class="fill" d="M15 20h16v14a3 3 0 0 1-3 3H18a3 3 0 0 1-3-3z"/><path d="M19 20v-4h8v4M23 16V8M29 8H12v4M10 17v3"/>',
+    soaplevel: '<path class="fill" d="M12 25h18v9a3 3 0 0 1-3 3H15a3 3 0 0 1-3-3z"/><path d="M12 25V14l4-4V5h10v5l4 4v11"/>',
     railbus: '<path class="fill" d="M8 11h26a3 3 0 0 1 3 3v14H5V14a3 3 0 0 1 3-3z"/><circle cx="13" cy="30" r="3.5"/><circle cx="29" cy="30" r="3.5"/><path d="M3 35h36"/>',
     plugout: '<path class="fill" d="M14 5h14v8l-4 5h-6l-4-5z"/><path d="M21 18v4M10 37v-7h22v7M17 30v-4M25 30v-4"/>',
     smokepan: '<path class="fill" d="M12 28h20l-3 6H15z"/><path d="M12 29H4M16 24c-3-4 3-6 0-11M22 24c-3-4 3-6 0-14M28 24c-3-4 3-6 0-11"/>',
