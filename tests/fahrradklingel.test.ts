@@ -106,6 +106,15 @@ describe('Fahrradklingel', () => {
     expect(b.calm).toBe(true);
   });
 
+  it('stops under the hat too', () => {
+    const b = new M.Bell();
+    b.hat = true;
+    b.ring();
+    run(b, 12);
+    expect(b.hits).toBeLessThan(18);
+    expect(b.calm).toBe(true);
+  });
+
   it('is silent on the ride, and there the ring meets the stud', () => {
     const model = create(new Kit());
     model.setRunning(true);

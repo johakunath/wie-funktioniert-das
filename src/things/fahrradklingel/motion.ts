@@ -125,8 +125,10 @@ export class Bell {
       // Under the hat it waits until the hat is on.
       if (!this.hat || this.covered === 1) this.pushed += dt;
       goal = Math.max(goal, PUSH * smooth(0, 0.36, this.pushed) * (this.pushed < 0.4 ? 1 : 0));
-      if (this.pushed > 1.05) this.pushed = this.waiting ? 0 : null;
-      if (this.pushed === 0) this.waiting--;
+      if (this.pushed > 1.05) {
+        this.pushed = this.waiting ? 0 : null;
+        if (this.waiting) this.waiting--;
+      }
     }
     const before = this.lever;
     if (goal > this.lever) {
