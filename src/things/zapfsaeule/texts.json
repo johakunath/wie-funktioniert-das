@@ -1,0 +1,211 @@
+{
+  "parts": {
+    "boden": {
+      "name": "Straße",
+      "kid": "Ganz tief unter der Tankstelle liegt ein riesiger Tank voller Benzin.",
+      "adult": "Von dort führt ein Rohr herauf zur Zapfsäule. Säule und Auto sind hier viel kleiner gezeichnet als die Zapfpistole, sonst sähe man von ihrer Mechanik fast nichts."
+    },
+    "saeule": {
+      "name": "Zapfsäule",
+      "kid": "In diesem Kasten stecken eine Pumpe und ein Zähler.",
+      "adult": "Sie holt das Benzin herauf, misst es und schickt es in den Schlauch."
+    },
+    "anzeige": {
+      "name": "Anzeige",
+      "kid": "Hier steht, wie viele Liter schon im Auto sind.",
+      "adult": "Der Zähler meldet jeden hundertstel Liter. Eine echte Säule zeigt auch den Preis."
+    },
+    "pumpe": {
+      "name": "Pumpe",
+      "kid": "Sie dreht sich und schiebt das Benzin immer weiter.",
+      "adult": "In der runden Kammer sitzt ein Rad etwas zu tief. Sechs Schieber gleiten heraus und hinein und bleiben immer an der Wand. Oben ist viel Platz zwischen ihnen, unten keiner, darum wandert das Benzin nur in eine Richtung. So eine Pumpe heißt Flügelzellenpumpe."
+    },
+    "zaehler": {
+      "name": "Zähler",
+      "kid": "Das Benzin schiebt den Kolben hin und her. So wird gemessen.",
+      "adult": "Bei jedem Hin und Her passt genau gleich viel hinein. Man muss also nur die Umdrehungen zählen, um die Liter zu kennen. Welches Loch gerade offen ist, steuern Schieber, die hier nicht zu sehen sind."
+    },
+    "scheibe": {
+      "name": "Zählscheibe",
+      "kid": "Sie dreht sich mit. In ihr sind fünfzig Schlitze.",
+      "adult": "Eine Umdrehung ist hier ein halber Liter, ein Schlitz also ein hundertstel Liter."
+    },
+    "lichtauge": {
+      "name": "Lichtauge",
+      "kid": "Es zählt die Schlitze: hell, dunkel, hell, dunkel.",
+      "adult": "Auf einer Seite der Scheibe ist ein Licht, auf der anderen ein Fühler. Jeder Schlitz gibt ein Signal, und ein kleiner Rechner zählt mit."
+    },
+    "rohr": {
+      "name": "Rohr",
+      "kid": "Durch dieses Rohr steigt das Benzin nach oben.",
+      "adult": "In Wirklichkeit ist es aus Metall. Hier wird es beim Aufschneiden zu Glas, damit man hineinsehen kann."
+    },
+    "schlauch": {
+      "name": "Schlauch",
+      "kid": "Er ist dick und biegsam. Innen steht immer Benzin.",
+      "adult": "Bei vielen Säulen läuft im Schlauch noch ein zweiter Kanal zurück. Er saugt die Benzindämpfe aus dem Auto ab, damit man sie nicht einatmet."
+    },
+    "pistole": {
+      "name": "Zapfhahn",
+      "kid": "Den steckst du ins Auto. Er weiß, wann Schluss ist!",
+      "adult": "Er heißt auch Zapfpistole. Das Abschalten geht ganz ohne Strom, nur mit Luft, einer Haut aus Gummi und zwei Federn."
+    },
+    "hebel": {
+      "name": "Hebel",
+      "kid": "Ziehst du ihn hoch, läuft das Benzin.",
+      "adult": "Er drückt in der Mitte das Ventil auf. Vorne hängt er an einem Stift. Rutscht dieser Stift weg, geht der Hebel ins Leere, auch wenn man ihn noch festhält. Erst nach dem Loslassen rastet er wieder ein."
+    },
+    "ventil": {
+      "name": "Ventil",
+      "kid": "Das ist die Tür für das Benzin. Der Hebel hebt sie hoch.",
+      "adult": "Eine starke Feder drückt sie immer zu. Je höher der Hebel sie hebt, desto mehr läuft durch."
+    },
+    "enge": {
+      "name": "Enge Stelle",
+      "kid": "Hier muss das Benzin sich beeilen. Dabei saugt es Luft an.",
+      "adult": "Wo eine Flüssigkeit schneller fließt, sinkt ihr Druck. Das heißt Venturi-Effekt. Durch einen kleinen Kanal zieht die enge Stelle Luft aus dem Raum über der Gummihaut."
+    },
+    "membran": {
+      "name": "Gummihaut",
+      "kid": "Bekommt sie keine Luft mehr, wölbt sie sich hoch und zieht den Bolzen mit.",
+      "adult": "Solange durch das kleine Loch Luft nachkommt, bleibt sie flach. Ist das Loch zu, wächst der Sog in ihrer Kammer, bis er stärker ist als die Feder. Fachleute sagen Membran."
+    },
+    "stift": {
+      "name": "Haltestift",
+      "kid": "Zwei Kugeln halten ihn fest. Ohne den Bolzen rutscht er nach unten.",
+      "adult": "Der Bolzen drückt die Kugeln nach außen auf eine Stufe. Zieht die Gummihaut ihn heraus, rollen sie nach innen und der Stift ist frei. So löst eine winzige Kraft eine große aus. Echte Zapfhähne haben oft drei Kugeln."
+    },
+    "luftrohr": {
+      "name": "Dünnes Röhrchen",
+      "kid": "Durch dieses Röhrchen atmet der Zapfhahn Luft ein.",
+      "adult": "Es läuft durch den Auslauf bis kurz vor die Spitze. Die weißen Punkte zeigen die Luft."
+    },
+    "loch": {
+      "name": "Kleines Loch",
+      "kid": "Das ist das Geheimnis! Kommt Benzin an das Loch, ist Schluss.",
+      "adult": "Man findet es an jeder Zapfpistole kurz vor der Spitze. Steigt das Benzin bis hierher, kommt keine Luft mehr durch."
+    },
+    "auslauf": {
+      "name": "Auslauf",
+      "kid": "Hier kommt das Benzin heraus.",
+      "adult": "Er steckt tief im Einfüllrohr. Beim Herausziehen tropft manchmal noch etwas nach."
+    },
+    "auto": {
+      "name": "Auto",
+      "kid": "Das Auto ist aufgeschnitten. So siehst du, wo das Benzin hinläuft.",
+      "adult": "Man sieht nur ein Stück der Seitenwand und den Tank."
+    },
+    "stutzen": {
+      "name": "Einfüllrohr",
+      "kid": "Hier hinein kommt der Zapfhahn. Unten geht es zum Tank.",
+      "adult": "Ist der Tank voll, steigt das Benzin in diesem engen Rohr sehr schnell. Darum muss der Zapfhahn so flink sein."
+    },
+    "tank": {
+      "name": "Tank",
+      "kid": "Hier wohnt das Benzin, bis der Motor es braucht.",
+      "adult": "In viele Autos passen etwa 50 Liter."
+    },
+    "benzin": {
+      "name": "Benzin",
+      "kid": "Davon fährt das Auto. Es stinkt und brennt leicht, also nie anfassen!",
+      "adult": "Beim Tanken gilt: Motor aus und kein Feuer. Echtes Benzin ist fast farblos, gelb ist es hier nur zum Zeigen."
+    },
+    "luft": {
+      "name": "Luft",
+      "kid": "Die weißen Punkte sind Luft. Sie wird durch das kleine Loch eingesaugt.",
+      "adult": "Solange sie nachkommt, bleibt der Zapfhahn offen."
+    },
+    "knete": {
+      "name": "Knete",
+      "kid": "Sie sitzt genau auf dem kleinen Loch und verstopft es.",
+      "adult": "Das ist nur ein Gedankenspiel. An einem echten Zapfhahn soll man nichts verkleben."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Unter der Straße",
+      "text": "Aus der Tiefe steigt das Benzin nach oben.",
+      "view": [
+        0.1,
+        0.25,
+        -1.5
+      ]
+    },
+    {
+      "at": 0.135,
+      "title": "Die Pumpe",
+      "text": "Die Schieber nehmen das Benzin mit, einmal oben herum.",
+      "view": [
+        -0.15,
+        0.2,
+        -1.2
+      ]
+    },
+    {
+      "at": 0.295,
+      "title": "Der Zähler",
+      "text": "Hin und her! Jeder Schub wird gezählt.",
+      "view": [
+        -0.1,
+        0.2,
+        -1.4
+      ]
+    },
+    {
+      "at": 0.46,
+      "title": "Im Schlauch",
+      "text": "Jetzt geht es durch den dicken Schlauch.",
+      "view": [
+        0.2,
+        0.2,
+        -1.7
+      ]
+    },
+    {
+      "at": 0.6,
+      "title": "Das Ventil",
+      "text": "Der Hebel hält die Tür auf. Schnell durch!",
+      "view": [
+        -0.1,
+        0.2,
+        -1.3
+      ]
+    },
+    {
+      "at": 0.73,
+      "title": "Die enge Stelle",
+      "text": "Hier wird es eng. Das Benzin rast und saugt Luft an.",
+      "view": [
+        -0.15,
+        0.2,
+        -1.2
+      ]
+    },
+    {
+      "at": 0.85,
+      "title": "Das kleine Loch",
+      "text": "Neben dem Loch strömt Luft hinein. Alles gut, weiter!",
+      "view": [
+        -0.2,
+        0.2,
+        -1.2
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Im Tank",
+      "text": "Platsch! Jetzt kann das Auto wieder fahren.",
+      "view": [
+        -0.2,
+        0.35,
+        -1.8
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "im kleinen Loch Knete steckt",
+    "kid": "Klack! Der Zapfhahn denkt, der Tank ist voll. Er geht sofort zu.",
+    "adult": "Der Zapfhahn misst gar nicht, wie voll der Tank ist. Er merkt nur, ob durch das Loch noch Luft kommt. Benzin oder Knete, das ist ihm gleich. Darum klackt es manchmal auch zu früh, wenn Benzin aus dem Einfüllrohr zurückspritzt und das Loch bedeckt."
+  }
+}
