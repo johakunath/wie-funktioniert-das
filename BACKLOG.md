@@ -9,7 +9,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Bahnschranke | Woher weiß die Schranke, dass der Zug kommt? | The train itself closes the circuit with its wheels | A leaf of tin foil on the rails, and the gate believes it | medium |
 | Seifenspender | Warum kommt da Seife raus? | Two little balls let the soap go in one direction only | Take one ball away, and it only sucks air | small |
 | Zapfsäule | Woher weiß der Zapfhahn, dass der Tank voll ist? | A tiny hole at the tip breathes, and when petrol closes it, it snaps shut | Dip the tip into the petrol | medium |
 | Mähdrescher | Wie kommt das Korn aus dem Halm? | Cut, rub, shake, blow: heavy grains fall, light chaff flies | Switch the wind off, and the tank fills with chaff | big |
@@ -269,6 +268,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] Take the wall out: the eye always sees the lamp, and it never stops beeping
 - [ ] The net against insects, and a spider that wants to get in
 - [ ] The short chirp of a weak battery
+
+**Bahnschranke**
+- [ ] A car that waits in front of the barrier and drives on
+- [ ] The other way to notice a train: count the wheels in and out again
+- [ ] A broken rail, and the barrier closes to be on the safe side
 
 ## 3. The app
 
