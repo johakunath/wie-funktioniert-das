@@ -1,0 +1,186 @@
+{
+  "parts": {
+    "boden": {
+      "name": "Boden",
+      "kid": "Auf dem Boden steht alles fest.",
+      "adult": "Der Reifen drückt sich hier platt, solange zu wenig Luft in ihm ist."
+    },
+    "griff": {
+      "name": "Griff",
+      "kid": "Zieh ihn hoch und drück ihn wieder herunter.",
+      "adult": "Beim Hochziehen kommt Luft in die Pumpe, beim Drücken geht sie in den Reifen. Ein Erwachsener stemmt sich hier mit rund 30 Kilogramm darauf."
+    },
+    "stange": {
+      "name": "Stange",
+      "kid": "Sie verbindet den Griff mit dem Kolben.",
+      "adult": "Sie läuft oben durch den Deckel. Neben ihr ist etwas Platz, dort kommt neue Luft herein."
+    },
+    "kolben": {
+      "name": "Kolben",
+      "kid": "Er schiebt die Luft vor sich her nach unten.",
+      "adult": "Wo der Kolben ankommt, muss die Luft weg. Sie kann nur zusammenrücken oder unten hinaus."
+    },
+    "manschette": {
+      "name": "Ledermanschette",
+      "kid": "Beim Drücken macht sie sich breit. Dann kommt keine Luft vorbei.",
+      "adult": "Sie sieht aus wie eine Schüssel, die auf dem Kopf steht. Der Druck von unten presst ihren Rand an die Wand. Beim Hochziehen wird sie weich, und neue Luft schlüpft am Rand vorbei. Viele neue Pumpen haben dafür einen Gummiring."
+    },
+    "zylinder": {
+      "name": "Rohr",
+      "kid": "Hier drin wird die Luft zusammengedrückt.",
+      "adult": "Das Rohr ist hier viel dicker und kürzer gezeichnet als in echt. Gerechnet wird mit einem echten Rohr, 3,4 Zentimeter weit und 42 Zentimeter Hub. Beim schnellen Pumpen wird es unten warm, weil gepresste Luft sich erhitzt."
+    },
+    "deckel": {
+      "name": "Deckel",
+      "kid": "Er führt die Stange, damit sie gerade läuft.",
+      "adult": "Er ist nicht dicht, und das soll so sein. Durch den Spalt neben der Stange kommt frische Luft."
+    },
+    "fuss": {
+      "name": "Fuß",
+      "kid": "Hier stellst du dich drauf, damit nichts wackelt.",
+      "adult": "Im Fuß sitzt das Ventil, und von hier geht die Luft in den Schlauch."
+    },
+    "ventil": {
+      "name": "Klappe",
+      "kid": "Sie lässt die Luft hinaus, aber nicht wieder herein.",
+      "adult": "Eine Feder drückt sie nach oben auf das Loch. Erst wenn die Luft in der Pumpe stärker drückt als die im Reifen, geht sie auf. So etwas heißt Rückschlagventil. Sonst käme beim Hochziehen die ganze Luft zurück."
+    },
+    "anzeige": {
+      "name": "Druckanzeige",
+      "kid": "Der Zeiger zeigt, wie hart der Reifen ist. Grün ist gut.",
+      "adult": "Jeder lange Strich ist ein Bar. Grün reicht hier von 1,6 bis 3 Bar. Welcher Druck richtig ist, steht auf der Seite des Reifens."
+    },
+    "schlauch": {
+      "name": "Schlauch",
+      "kid": "Durch ihn läuft die Luft zum Rad.",
+      "adult": "Er ist hier zu Glas geworden, damit man die Luft sieht."
+    },
+    "kopf": {
+      "name": "Pumpenkopf",
+      "kid": "Er hält sich am Ventil fest.",
+      "adult": "Innen drückt ein Stift das Ventil des Reifens auf. Der kleine Hebel klemmt alles dicht."
+    },
+    "reifenventil": {
+      "name": "Ventil am Reifen",
+      "kid": "Hier geht die Luft in den Reifen hinein.",
+      "adult": "Innen sitzt ein kleiner Stift mit einer Feder. Ohne Pumpe hält er die Luft im Reifen fest. Es gibt mehrere Arten, darum passt nicht jede Pumpe auf jedes Rad."
+    },
+    "reifen": {
+      "name": "Reifen",
+      "kid": "Mit wenig Luft ist er platt. Mit viel Luft wird er hart und rund.",
+      "adult": "Ein weicher Reifen drückt sich platt, bis seine Auflage groß genug ist, um das Rad zu tragen. Mehr Druck braucht weniger Fläche. In echt steckt im Mantel noch ein dünner Schlauch aus Gummi."
+    },
+    "luft": {
+      "name": "Luft",
+      "kid": "Jeder Punkt ist gleich viel Luft. Eng zusammen drücken sie nach außen!",
+      "adult": "Luft besteht aus winzigen Teilchen, die ständig gegen die Wände stoßen. Sind doppelt so viele im gleichen Raum, stoßen sie doppelt so oft an. Das ist der Druck."
+    },
+    "felge": {
+      "name": "Felge",
+      "kid": "Der Metallring hält den Reifen fest.",
+      "adult": "Ist der Reifen platt, liegt das Rad fast auf der Felge. Darum soll man so nicht fahren."
+    },
+    "speichen": {
+      "name": "Speichen",
+      "kid": "Diese dünnen Stäbe halten das Rad zusammen.",
+      "adult": "Sie sind gespannt wie Saiten. Das Rad hängt an ihnen, mehr als es auf ihnen steht."
+    },
+    "rad": {
+      "name": "Laufrad",
+      "kid": "Das ist das Vorderrad von einem kleinen Laufrad.",
+      "adult": "Auf ihm lasten hier zwölf Kilogramm, ungefähr so viel wie von einem Kind auf dem Vorderrad."
+    },
+    "klammer": {
+      "name": "Klammer",
+      "kid": "Sie klemmt den Schlauch zu. Da geht keine Luft mehr durch.",
+      "adult": "Eine Wäscheklammer wäre in echt zu schwach dafür. Hier zeigt sie nur, dass der Weg versperrt ist."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Über dem Kolben",
+      "text": "Hier oben ist ganz normale Luft.",
+      "view": [
+        0.1,
+        0.3,
+        -1.6
+      ]
+    },
+    {
+      "at": 0.2,
+      "title": "Am Rand vorbei",
+      "text": "Der Kolben geht hoch. Schwupp, an seinem Rand vorbei!",
+      "view": [
+        -0.15,
+        0.2,
+        -1.4
+      ]
+    },
+    {
+      "at": 0.36,
+      "title": "In der Pumpe",
+      "text": "Unter dem Kolben ist viel Platz.",
+      "view": [
+        0.15,
+        0.2,
+        -1.7
+      ]
+    },
+    {
+      "at": 0.49,
+      "title": "Zusammengedrückt",
+      "text": "Jetzt kommt der Kolben herunter. Es wird eng!",
+      "view": [
+        -0.1,
+        0.2,
+        -1.4
+      ]
+    },
+    {
+      "at": 0.6,
+      "title": "Die Klappe",
+      "text": "Die Klappe geht auf. Hinaus!",
+      "view": [
+        -0.15,
+        0.25,
+        -1.4
+      ]
+    },
+    {
+      "at": 0.75,
+      "title": "Im Schlauch",
+      "text": "Durch den Schlauch hinüber zum Rad.",
+      "view": [
+        -0.2,
+        0.25,
+        -1.7
+      ]
+    },
+    {
+      "at": 0.91,
+      "title": "Am Ventil",
+      "text": "Hier geht es in den Reifen.",
+      "view": [
+        -0.2,
+        0.25,
+        -1.4
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Im Reifen",
+      "text": "Hier drängeln sich alle. Darum ist der Reifen hart.",
+      "view": [
+        -0.1,
+        0.2,
+        -1.7
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "der Schlauch zugeklemmt ist",
+    "kid": "Dann kann die Luft nicht weg. Sie wird zur Feder und schiebt den Griff wieder hoch!",
+    "adult": "Man kann die Luft zusammendrücken, aber je kleiner ihr Raum wird, desto stärker drückt sie zurück. Halber Raum, doppelter Druck. Irgendwann hält sie dem Gewicht eines Erwachsenen stand. Lässt man los, dehnt sie sich wieder aus. Genau darum federt auch ein Fahrradreifen."
+  }
+}

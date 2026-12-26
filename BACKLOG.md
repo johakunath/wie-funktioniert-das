@@ -10,7 +10,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
 | Mähdrescher | Wie kommt das Korn aus dem Halm? | Cut, rub, shake, blow: heavy grains fall, light chaff flies | Switch the wind off, and the tank fills with chaff | big |
-| Luftpumpe | Warum wird der Reifen hart? | Air can be squeezed together, and then it pushes back | Hold the hole shut and push | small |
 | Drucker | Wie malt der das Bild? | Very many tiny dots in four colours look like a picture | Step close, and the picture falls apart into dots | medium |
 | Waage | Woher weiß die, wie schwer ich bin? | Levers and a spring turn weight into a way for the needle | Teddy, two teddies, an elephant | small |
 | Drehwürfel | Warum fällt der nicht auseinander? | The corners hold each other, and only the middle is screwed on | Take one corner out, and all the others can go | medium |
@@ -281,6 +280,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] The second channel in the hose that draws the vapours back
 - [ ] The nozzle hangs in its place, taking it out starts the pump
 - [ ] An electric car next to it: what is different
+
+**Luftpumpe**
+- [ ] The foot of the pump gets warm: squeezed air heats up
+- [ ] A hole in the tyre, and a patch
+- [ ] A ball next to the wheel: how high does it bounce, soft and hard
 
 ## 3. The app
 
