@@ -1,0 +1,201 @@
+{
+  "parts": {
+    "boden": {
+      "name": "Erde",
+      "kid": "Unter der Erde laufen die Kabel. Hier ist sie aufgeschnitten.",
+      "adult": "In echt stehen Batterien und Elektronik nicht in einer Höhle, sondern in einem Häuschen oder Schrank neben dem Gleis. Die Teile sind hier viel größer gezeichnet, damit man sie sieht."
+    },
+    "strasse": {
+      "name": "Straße",
+      "kid": "Hier wollen Autos und Fahrräder hinüber. Der Zug hat aber immer Vorfahrt.",
+      "adult": "Ein Zug kann nicht ausweichen und braucht zum Bremsen oft mehrere hundert Meter. Darum müssen an einem Bahnübergang immer die anderen warten."
+    },
+    "schwelle": {
+      "name": "Schwellen",
+      "kid": "Sie halten die Schienen immer gleich weit auseinander.",
+      "adult": "Sie sind aus Holz oder Beton. Beides leitet Strom schlecht, sonst würde der Strom schon hier von einer Schiene zur anderen laufen."
+    },
+    "schiene": {
+      "name": "Schienen",
+      "kid": "Auf ihnen rollt der Zug. Und durch sie fließt ein kleines bisschen Strom!",
+      "adult": "Eine Schiene bringt den Strom hin, die andere bringt ihn zurück. Die Spannung ist so klein, dass sie niemandem etwas tut. Gefährlich sind Gleise trotzdem, denn Züge kommen schnell und leise. Darum spielt man dort nie."
+    },
+    "stoss": {
+      "name": "Trennstück",
+      "kid": "Hier ist die Schiene unterbrochen. Der Strom kommt nicht weiter.",
+      "adult": "Ein Stück Kunststoff trennt die Schienen elektrisch. So weiß die Anlage genau, in welchem Stück Gleis der Zug gerade ist."
+    },
+    "batterie": {
+      "name": "Batterie",
+      "kid": "Von hier kommt der Strom. Eine für die Schienen, eine für den Motor.",
+      "adult": "Eine eigene Batterie sorgt dafür, dass die Schranke auch bei Stromausfall noch schließt."
+    },
+    "stecker": {
+      "name": "Stecker",
+      "kid": "Zieh ihn heraus und schau, was die Schranke macht!",
+      "adult": "Ohne Strom fällt der Arm am Magneten herunter, und die Schranke schließt. Das ist Absicht: Geht etwas kaputt, soll die Schranke zu sein und nicht offen."
+    },
+    "kabel": {
+      "name": "Kabel",
+      "kid": "Durch sie läuft der Strom unter der Erde.",
+      "adult": "Orange und Schwarz gehören zum Stromkreis der Schienen. Durch das grüne Kabel läuft der Strom, der die Schranke schließt, durch das weiße der, der sie öffnet."
+    },
+    "strom": {
+      "name": "Strom",
+      "kid": "Die gelben Perlen zeigen, wo der Strom läuft.",
+      "adult": "In echt sieht man ihn nicht. Laufen kann er nur, wenn der Weg ein geschlossener Kreis ist, von einem Pol der Batterie bis zum anderen."
+    },
+    "magnet": {
+      "name": "Elektromagnet",
+      "kid": "Fließt Strom durch den Draht, zieht er den Arm nach oben.",
+      "adult": "Um den Eisenkern ist viel dünner Kupferdraht gewickelt. Nur solange Strom fließt, ist er ein Magnet. So ein Schalter mit Magnet heißt Relais."
+    },
+    "arm": {
+      "name": "Arm am Magneten",
+      "kid": "Lässt der Magnet los, fällt er herunter. Klack!",
+      "adult": "Er fällt durch sein eigenes Gewicht, dazu braucht es weder Strom noch eine Feder. Darum kann man sich darauf verlassen."
+    },
+    "kontakt": {
+      "name": "Kontakte",
+      "kid": "Oben heißt: Schranke auf. Unten heißt: Schranke zu.",
+      "adult": "Berührt der Arm einen der beiden Kontakte, ist der Stromkreis des Motors geschlossen."
+    },
+    "antrieb": {
+      "name": "Antrieb",
+      "kid": "In dem Kasten steckt die Kraft, die die Schranke bewegt.",
+      "adult": "Der Antrieb auf der anderen Seite bekommt denselben Befehl. Sein Kabel ist hier weggelassen."
+    },
+    "motor": {
+      "name": "Motor",
+      "kid": "Er dreht sich schnell und macht die Schranke langsam auf und zu.",
+      "adult": "Weil das Gegengewicht die Stange fast im Gleichgewicht hält, reicht ein kleiner Motor."
+    },
+    "zahnrad": {
+      "name": "Zahnräder",
+      "kid": "Das kleine dreht schnell, das große langsam und stark.",
+      "adult": "Das große Rad hat viermal so viele Zähne wie das kleine. Es dreht sich viermal langsamer, dafür mit vierfacher Kraft. In echt ist die Übersetzung noch viel größer."
+    },
+    "schranke": {
+      "name": "Schranke",
+      "kid": "Ist sie unten, müssen alle warten. Man geht nie darunter durch.",
+      "adult": "Schranken müssen rot und weiß sein, damit man sie gut sieht. Hier ist das Rot etwas heller, weil kräftiges Rot in dieser App „aufgeschnitten“ bedeutet."
+    },
+    "gewicht": {
+      "name": "Gegengewicht",
+      "kid": "Wie auf der Wippe: Es hilft, die lange Stange zu heben.",
+      "adult": "Es ist kurz, aber schwer. So wiegen beide Seiten fast gleich viel."
+    },
+    "lichter": {
+      "name": "Lichtzeichen",
+      "kid": "Erst Gelb, dann Rot: Stehen bleiben!",
+      "adult": "Gelb heißt schon warten, wenn man noch vor dem Andreaskreuz steht. Rot leuchtet, bis die Schranke wieder ganz offen ist. Ist das Licht aus, ist der Weg frei. Hinschauen soll man trotzdem."
+    },
+    "kreuz": {
+      "name": "Andreaskreuz",
+      "kid": "Dieses Kreuz sagt: Hier fährt ein Zug, und der hat Vorfahrt.",
+      "adult": "Vor diesem Schild muss man warten, wenn ein Zug kommt, das Licht leuchtet oder die Schranke sich bewegt."
+    },
+    "glocke": {
+      "name": "Glocke",
+      "kid": "Bimm bimm! Pass auf, gleich geht die Schranke zu.",
+      "adult": "Sie warnt alle, die gerade nicht hinschauen oder nicht gut sehen."
+    },
+    "zug": {
+      "name": "Schienenbus",
+      "kid": "Er macht die Schranke selbst zu. Der Fahrer muss gar nichts drücken.",
+      "adult": "Damit genug Zeit bleibt, beginnt das Gleisstück weit vor der Straße. Bei schnellen Zügen sind das viele hundert Meter. Hier ist es stark verkürzt."
+    },
+    "achse": {
+      "name": "Räder und Achse",
+      "kid": "Sie sind aus Eisen. Der Strom flitzt hindurch, von Schiene zu Schiene!",
+      "adult": "Räder und Achse verbinden beide Schienen. Dieser Weg ist viel leichter als der lange dünne Draht im Magneten, darum nimmt fast der ganze Strom die Abkürzung."
+    },
+    "folie": {
+      "name": "Alufolie",
+      "kid": "Sie ist aus Metall. Für den Strom ist sie dasselbe wie ein Zug.",
+      "adult": "Wer so etwas wirklich täte, bekäme großen Ärger: Es ist verboten und lebensgefährlich, auf Gleise zu gehen."
+    },
+    "bank": {
+      "name": "Bank",
+      "kid": "Von hier kann man die Züge gut sehen.",
+      "adult": "Weit genug weg vom Gleis, so wie es sein soll."
+    },
+    "teddy": {
+      "name": "Teddy",
+      "kid": "Er schaut gern Zügen zu und bleibt schön weit weg.",
+      "adult": "Schon der Wind eines schnellen Zuges kann gefährlich sein, darum hält man Abstand."
+    },
+    "baum": {
+      "name": "Baum",
+      "kid": "Er steht hinten, damit alle den Zug kommen sehen.",
+      "adult": "An Bahnübergängen wird die Sicht auf die Strecke frei gehalten."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Die Batterie",
+      "text": "Hier läuft der Strom los.",
+      "view": [
+        0.3,
+        0.3,
+        -1.6
+      ]
+    },
+    {
+      "at": 0.2,
+      "title": "In der Schiene",
+      "text": "Er fließt durch die Schiene, weit am Gleis entlang.",
+      "view": [
+        0.5,
+        0.7,
+        -1.6
+      ]
+    },
+    {
+      "at": 0.42,
+      "title": "Der Magnet",
+      "text": "Der Strom macht den Magneten stark. Er hält den Arm fest.",
+      "view": [
+        0.25,
+        0.2,
+        -1.5
+      ]
+    },
+    {
+      "at": 0.65,
+      "title": "Der Zug kommt!",
+      "text": "Der Strom nimmt die Abkürzung durch Räder und Achse.",
+      "view": [
+        0.35,
+        0.5,
+        -1.8
+      ]
+    },
+    {
+      "at": 0.82,
+      "title": "Der Arm fällt",
+      "text": "Beim Magneten kommt kein Strom mehr an. Klack!",
+      "view": [
+        0.25,
+        0.15,
+        -1.5
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Schranke zu",
+      "text": "Der Motor dreht die Schranke herunter. Alle warten.",
+      "view": [
+        0.3,
+        0.35,
+        -3
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "Alufolie auf den Schienen liegt",
+    "kid": "Die Schranke geht zu, obwohl kein Zug da ist! Der Strom läuft durch die Folie.",
+    "adult": "Die Anlage sieht den Zug nicht. Sie merkt nur, dass Metall beide Schienen verbindet. Moderne Strecken zählen oft lieber Räder: Ein Sensor vor dem Übergang zählt die Achsen hinein, einer dahinter zählt sie wieder hinaus. Stimmen beide Zahlen, geht die Schranke auf. Bitte nie ausprobieren, auf Gleisen besteht Lebensgefahr."
+  }
+}
