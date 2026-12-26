@@ -4,10 +4,10 @@ For the owner and for the next AI session. Plain language, newest state only.
 
 ## Where we are (25 December 2026)
 
-Forty-four things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
+Forty-five things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
 Reißverschluss, Aufzug, Automotor, Waschmaschine, Rakete,
 Martinshorn, Staubsauger, Kühlschrank, Pendeluhr, Klavier, Dampflok, Betonmischer, Müllauto, Feuerwehrauto, U-Boot, Rolltreppe, Spieluhr, Schleuse, Windrad, Toaster, Nähmaschine,
-Kaugummiautomat, Geldautomat, Heizung, Wärmepumpe, Straßenbahn, Kaffeemaschine, Triebwerk, Kugelschreiber, Kran, Fotoapparat, Hubschrauber, Regenschirm, Wasserhahn, Spülmaschine, Ampel, Feuerlöscher, Rasenmäher, Achterbahn**.
+Kaugummiautomat, Geldautomat, Heizung, Wärmepumpe, Straßenbahn, Kaffeemaschine, Triebwerk, Kugelschreiber, Kran, Fotoapparat, Hubschrauber, Regenschirm, Wasserhahn, Spülmaschine, Ampel, Feuerlöscher, Rasenmäher, Achterbahn, Fahrradklingel**.
 The app runs in the browser, can be installed on the tablet and then works without internet.
 
 The look was chosen from three proposals: a museum model (A), which turns to glass in the middle of the slider (B).
@@ -108,6 +108,8 @@ The look was chosen from three proposals: a museum model (A), which turns to gla
     Then the experiment: with a flat blade the lawn stays ragged and the bag stays empty.
 48. **Achterbahn**: switch it on and watch the two columns: what one loses, the other gains. Then cut it open, the camera rides along, and the arrow shows how strongly the seat is pressed.
     Then the experiment: the loose teddy stays in the loop and flies off at the small bump. Make the hill lower and try again.
+49. **Fahrradklingel**: switch it on, cut it open, press "Klingeln", then again with "Langsam". The two loose rings fly outwards and hit the studs, going and coming back.
+    Push the lever slowly by hand: hardly a sound. Then the experiment: under the woolly hat it only clacks.
 
 To install it: in Chrome open the menu, then "Zum Startbildschirm hinzufügen".
 
@@ -115,7 +117,7 @@ A playtest with the child comes later. The questions for it wait in section 5 of
 
 ## What is certain and what is not
 
-Checked: 835 tests for the mechanics and the rules, 52 tests in a real browser, and pictures of every state.
+Checked: 852 tests for the mechanics and the rules, 53 tests in a real browser, and pictures of every state.
 
 Not checked: **speed, touch, the voice and the horn's sound on the Tab S9**. They are open points for the later playtest.
 The machines are light enough on paper (Bagger: 212,000 triangles, about 300 draw calls).

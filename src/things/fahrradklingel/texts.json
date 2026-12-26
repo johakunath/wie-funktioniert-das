@@ -1,0 +1,171 @@
+{
+  "parts": {
+    "glocke": {
+      "name": "Glocke",
+      "kid": "Sie zittert ganz schnell, wenn etwas dagegen schlägt. Das hörst du als Rrring!",
+      "adult": "Die Glocke ist eine Schale aus dünnem Metall. Nach jedem Schlag wird sie abwechselnd ein wenig breit und ein wenig schmal, mehr als tausend Mal in der Sekunde. Hier siehst du das viel langsamer und viel stärker. Sie ist nur oben in der Mitte festgeschraubt, damit der Rand frei zittern kann."
+    },
+    "nocke": {
+      "name": "Knubbel",
+      "kid": "Er steht innen in der Glocke. Die Ringe schlagen dagegen: ping!",
+      "adult": "Die losen Ringe kommen an die Glocke selbst nicht heran, nur an diese Knubbel. So klemmt nichts, und jeder Schlag ist kurz und kräftig. Hier gibt es zwei davon. Wie viele es sind, ist von Klingel zu Klingel verschieden."
+    },
+    "scheibe": {
+      "name": "Loser Ring",
+      "kid": "Er hängt ganz locker. Dreht sich der Arm schnell, fliegt der Ring nach außen.",
+      "adult": "Das Loch im Ring ist viel größer als der Stift. Beim Drehen zieht es den Ring nach außen, wie im Karussell. Trifft er den Knubbel, weicht er aus und ist gleich wieder draußen. Ein fester Hammer würde dort einfach hängen bleiben."
+    },
+    "arm": {
+      "name": "Dreharm",
+      "kid": "Er dreht sich wie ein Karussell und nimmt die zwei Ringe mit.",
+      "adult": "Einmal drücken, und der Arm dreht sich etwa zweimal herum. Lässt der Daumen los, dreht er sich zweimal zurück. Deshalb klingelt es beim Loslassen gleich noch einmal."
+    },
+    "rad": {
+      "name": "Großes Zahnrad",
+      "kid": "Ein kleines Stück am Hebel, und dieses Rad dreht sich schon weit.",
+      "adult": "Es hat 34 Zähne und treibt ein kleines Rad mit 9 Zähnen an. Das dreht sich dadurch fast viermal so schnell. Zusammen mit dem Zahnbogen davor wird aus einer Bewegung am Hebel fast das Dreißigfache."
+    },
+    "ritzel": {
+      "name": "Kleines Zahnrad",
+      "kid": "Kleine Räder müssen sich schneller drehen als große. So wird es flott!",
+      "adult": "Eines der beiden sitzt unter dem großen Zahnrad und greift in den Zahnbogen. Das andere sitzt in der Mitte unter dem Dreharm. Jedes hat nur 9 Zähne."
+    },
+    "hebel": {
+      "name": "Daumenhebel",
+      "kid": "Hier drückt der Daumen. Ein kleiner Schubs genügt.",
+      "adult": "Drück ihn auch einmal ganz langsam, mit dem Regler Von Hand. Die Räder drehen sich genauso weit, aber es klingelt kaum. Erst das Tempo schleudert die Ringe nach außen und macht den Schlag kräftig."
+    },
+    "zahnbogen": {
+      "name": "Zahnbogen",
+      "kid": "Ein Stück von einem Zahnrad. Er gehört zum Hebel und dreht die Räder.",
+      "adult": "Ein ganzes Rad dieser Größe hätte 68 Zähne und würde nicht in die Klingel passen. Weil der Hebel nur ein kurzes Stück geht, reicht ein Bogen davon."
+    },
+    "feder": {
+      "name": "Feder",
+      "kid": "Sie schiebt den Hebel wieder zurück.",
+      "adult": "Beim Drücken wird die Feder gespannt. Beim Loslassen gibt sie die Kraft zurück und dreht dabei alle Räder rückwärts. Ist sie gebrochen, bleibt der Hebel hängen."
+    },
+    "achse": {
+      "name": "Achse",
+      "kid": "Sie steht in der Mitte ganz still. Der Dreharm dreht sich um sie herum.",
+      "adult": "Unten ist sie fest mit der Platte verbunden, oben wird die Glocke daraufgeschraubt."
+    },
+    "schraube": {
+      "name": "Hutmutter",
+      "kid": "Sie hält die Glocke oben fest.",
+      "adult": "Klingt eine Fahrradklingel plötzlich dumpf, ist oft die Glocke locker oder sie berührt etwas. Dann hilft es, sie gerade auszurichten und wieder festzuschrauben."
+    },
+    "platte": {
+      "name": "Bodenplatte",
+      "kid": "Auf ihr sitzen alle Räder.",
+      "adult": "Unten ist sie mit der Schelle verschraubt. Regenwasser, das hineinläuft, lässt die Räder rosten. Ein Tropfen Öl auf die Achsen hilft."
+    },
+    "schelle": {
+      "name": "Schelle",
+      "kid": "Sie hält die Klingel am Lenker fest.",
+      "adult": "Ein Ring um den Lenker, der mit einer Schraube zusammengezogen wird."
+    },
+    "lenker": {
+      "name": "Lenker",
+      "kid": "Hier ist die Klingel festgemacht. So ist sie nah am Daumen.",
+      "adult": "Ein Rohr mit etwa zwei Zentimetern Durchmesser. In Deutschland muss jedes Fahrrad eine helltönende Glocke haben."
+    },
+    "griff": {
+      "name": "Griff",
+      "kid": "Hier hältst du dich fest. Der Daumen kommt trotzdem an den Hebel.",
+      "adult": "Er ist aus Gummi, damit die Hand nicht rutscht. Der dicke Rand schützt die Hand, wenn das Rad umfällt."
+    },
+    "staender": {
+      "name": "Holzständer",
+      "kid": "Er hält den Lenker, damit man alles gut sehen kann.",
+      "adult": "Er gehört nicht zum Fahrrad."
+    },
+    "klang": {
+      "name": "Klang",
+      "kid": "So fliegt das Rrring durch die Luft bis zu deinem Ohr.",
+      "adult": "Die zitternde Glocke schubst die Luft an. Das Zittern läuft in alle Richtungen weiter, etwa 340 Meter in jeder Sekunde. Sehen kann man es in Wirklichkeit nicht."
+    },
+    "muetze": {
+      "name": "Wollmütze",
+      "kid": "Sie ist weich und hält die Glocke fest. Darum klingelt nichts mehr.",
+      "adult": "Wolle ist weich und reibt. Sie schluckt das Zittern sofort. Eine Hand auf der Glocke macht dasselbe, probiert es an eurem Fahrrad aus."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Der Daumen",
+      "text": "Hier drückt der Daumen. Folge seinem Schubs!",
+      "view": [
+        0.5,
+        1.1,
+        -1.3
+      ]
+    },
+    {
+      "at": 0.24,
+      "title": "Der Zahnbogen",
+      "text": "Seine Zähne schieben das kleine Rad an.",
+      "view": [
+        0.2,
+        1.3,
+        -1.0
+      ]
+    },
+    {
+      "at": 0.42,
+      "title": "Immer schneller",
+      "text": "Das große Rad dreht ein ganz kleines. Das saust!",
+      "view": [
+        -0.1,
+        1.3,
+        -1.0
+      ]
+    },
+    {
+      "at": 0.6,
+      "title": "Wie im Karussell",
+      "text": "Der Arm dreht sich, und der lose Ring fliegt nach außen.",
+      "view": [
+        0.1,
+        1.4,
+        -1.1
+      ]
+    },
+    {
+      "at": 0.73,
+      "title": "Ping!",
+      "text": "Der Ring haut gegen den Knubbel in der Glocke.",
+      "view": [
+        -0.3,
+        1.1,
+        -1.3
+      ]
+    },
+    {
+      "at": 0.86,
+      "title": "Die Glocke zittert",
+      "text": "Breit, schmal, breit, schmal. So schnell, dass man es hört.",
+      "view": [
+        0.2,
+        1.0,
+        -1.7
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Rrring!",
+      "text": "Das Zittern fliegt durch die Luft bis in dein Ohr.",
+      "view": [
+        0.2,
+        0.8,
+        -2.2
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "die Klingel eine Mütze aufhat",
+    "kid": "Dann macht sie nur noch klack. Die Mütze hält die Glocke fest, und sie kann nicht zittern.",
+    "adult": "Innen läuft alles wie vorher: Die Räder drehen sich, die Ringe schlagen zu. Aber die weiche Wolle nimmt der Glocke das Zittern sofort weg. Übrig bleibt nur das Klacken vom Schlag selbst. Aus demselben Grund hängt eine Glocke immer nur an einem einzigen Punkt."
+  }
+}

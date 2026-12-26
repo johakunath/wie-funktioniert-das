@@ -42,7 +42,7 @@ export class Speaker {
     void this.context.resume();
   }
 
-  play({ tones, hiss, knock, strings, tongues }: Sound): void {
+  play({ tones, hiss, knock, strings, tongues, bells }: Sound): void {
     if (!this.context || !this.out) return;
     const quiet = isMuted();
     for (const { hz, power } of tones) {
@@ -57,15 +57,15 @@ export class Speaker {
       this.set(voice.level.gain, quiet ? 0 : power * power);
     }
     if (this.wind) this.set(this.wind.gain, quiet ? 0 : hiss * 0.5);
-    for (const [list, steel] of [[strings, false], [tongues, true]] as const) list?.forEach(({ hz, count, power, level }, i) => {
+    for (const [list, kind] of [[strings, 'string'], [tongues, 'tongue'], [bells, 'bell']] as const) list?.forEach(({ hz, count, power, level }, i) => {
       // A piano only names the strings that were played, so there the place in the list changes. A comb has two tongues with the same pitch.
-      const name = steel ? `tongue ${i}` : `string ${hz}`;
+      const name = kind === 'string' ? `string ${hz}` : `${kind} ${i}`;
       const string = this.struck.get(name) ?? { count: 0, level: null };
       this.struck.set(name, string);
       if (count !== string.count) {
         string.count = count;
         string.level?.gain.setTargetAtTime(0, this.context!.currentTime, 0.01);
-        string.level = quiet || level < 0.02 ? null : steel ? this.pluck(hz, power) : this.strike(hz, power);
+        string.level = quiet || level < 0.02 ? null : { string: this.strike, tongue: this.pluck, bell: this.ring }[kind].call(this, hz, power);
       } else if (string.level) this.set(string.level.gain, quiet ? 0 : level);
     });
     if (knock) {
@@ -111,6 +111,25 @@ export class Speaker {
       tone.connect(gain).connect(level);
       tone.start(now);
       tone.stop(now + fades * 6 + 0.05);
+    }
+    return level;
+  }
+
+  /** A bell of thin metal: high overtones that do not fit each other. Each tone is there twice, a little apart, and that makes it quaver. */
+  private ring(hz: number, power: number): GainNode {
+    const context = this.context!;
+    const now = context.currentTime;
+    const level = new GainNode(context, { gain: 1 });
+    level.connect(this.chord!);
+    for (const [ratio, loud, fades] of [[1, 0.11, 1.1], [1.004, 0.07, 1.1], [2.62, 0.07, 0.45], [2.635, 0.04, 0.45], [4.75, 0.03, 0.16]]) {
+      if (hz * ratio > 14000) continue;
+      const tone = new OscillatorNode(context, { type: 'sine', frequency: hz * ratio });
+      const gain = new GainNode(context, { gain: 0 });
+      gain.gain.setTargetAtTime(loud * power, now, 0.001);
+      gain.gain.setTargetAtTime(0, now + 0.006, fades);
+      tone.connect(gain).connect(level);
+      tone.start(now);
+      tone.stop(now + fades * 6);
     }
     return level;
   }

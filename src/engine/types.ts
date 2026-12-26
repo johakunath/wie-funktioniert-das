@@ -85,6 +85,8 @@ export interface Sound {
   strings?: { hz: number; count: number; power: number; level: number }[];
   /** Steel tongues of a music box, plucked in the same way. Known by their place in the list, two may have the same pitch. */
   tongues?: { hz: number; count: number; power: number; level: number }[];
+  /** Bells of thin metal: a blow adds to what still sounds, `power` is how loud it is after it. `level` 0: somebody holds it. */
+  bells?: { hz: number; count: number; power: number; level: number }[];
 }
 
 /** The 3D machine behind one thing. The engine knows nothing else about it. */
