@@ -1,0 +1,171 @@
+{
+  "parts": {
+    "ware": {
+      "name": "Packung",
+      "kid": "Schieb sie über das Glas. Dann weiß die Kasse, was du kaufst.",
+      "adult": "An der echten Kasse zieht jemand sie mit der Hand über das Glas. Hier hält sie ein kleiner Schlitten, schräg, damit man die Streifen sehen kann. Die Packungen und ihre Preise sind erfunden."
+    },
+    "streifen": {
+      "name": "Streifen",
+      "kid": "Schwarz und weiß, dick und dünn. Das ist eine Nummer für die Kasse!",
+      "adult": "Jede Ziffer besteht aus zwei Strichen und zwei Lücken, die zusammen immer gleich breit sind. So ergeben 95 schmale Felder 13 Ziffern. Die letzte ist eine Prüfziffer: Sie wird aus den anderen ausgerechnet, damit ein Lesefehler auffällt. Schaut zu Hause auf eine Packung, die Nummer steht meistens darunter."
+    },
+    "laser": {
+      "name": "Laser",
+      "kid": "Eine besondere Lampe. Ihr Licht bleibt dünn wie ein Faden.",
+      "adult": "Das Licht kommt aus einem Chip, der kleiner ist als ein Reiskorn. Eine Linse bündelt es zu einem dünnen Strahl. In einen Laserstrahl soll man nie absichtlich hineinschauen, auch nicht an der Kasse. Viele neue Kassen haben statt des Lasers eine Kamera."
+    },
+    "strahl": {
+      "name": "Lichtstrahl",
+      "kid": "Rotes Licht. Es flitzt über die Streifen, hin und wieder hin.",
+      "adult": "In Wirklichkeit huscht der Strahl einige hundert Mal in der Sekunde vorbei. Das Auge sieht dann nur noch ruhige rote Linien auf der Packung. Hier läuft er viel langsamer. Von der Seite sieht man so einen Strahl sonst nur in Staub oder Nebel."
+    },
+    "spiegelrad": {
+      "name": "Spiegelrad",
+      "kid": "Ein Rad mit acht Spiegeln. Dreht es sich, wandert das Licht.",
+      "adult": "Jeder Spiegel wirft den Strahl einmal über das ganze Glas, dann kommt der nächste dran. Dreht sich das Rad ein kleines Stück, dreht sich der Strahl doppelt so weit. Mit dem Regler könnt ihr es selbst drehen und den Strahl langsam über die Streifen führen."
+    },
+    "motor": {
+      "name": "Motor",
+      "kid": "Er dreht das Spiegelrad, immer rundherum.",
+      "adult": "Er läuft, solange die Kasse an ist. An manchen Kassen hört man ihn leise surren."
+    },
+    "glas": {
+      "name": "Glas",
+      "kid": "Das Licht geht durch. Krümel und Milch bleiben draußen.",
+      "adult": "Über dieses Fenster werden am Tag Tausende Packungen gezogen. Darum ist es besonders hart, damit es nicht zerkratzt. In echten Kassen lenken noch mehrere feste Spiegel den Strahl um, sodass viele Linien kreuz und quer entstehen. Dann ist es egal, wie herum die Streifen liegen. Hier ist es nur eine Linie."
+    },
+    "linse": {
+      "name": "Linse",
+      "kid": "Sie sammelt das Licht, das zurückkommt.",
+      "adult": "Das weiße Papier wirft das Licht in alle Richtungen. Die Linse fängt einen kleinen Teil davon ein und lenkt ihn auf das Lichtauge. In vielen echten Kassen kommt das Licht dafür über das Spiegelrad zurück."
+    },
+    "auge": {
+      "name": "Lichtauge",
+      "kid": "Es merkt nur: hell oder dunkel. Mehr braucht es nicht!",
+      "adult": "Ein Plättchen aus Silizium, das bei Licht ein wenig Strom fließen lässt. Viel Licht gibt viel Strom, wenig Licht gibt wenig. Aus hell und dunkel wird so ein Auf und Ab im Kabel."
+    },
+    "rechner": {
+      "name": "Rechner",
+      "kid": "Er macht aus dick und dünn eine Nummer. Dann schaut er nach dem Preis.",
+      "adult": "In den Streifen steckt nur die Nummer, nicht der Preis. Den holt die Kasse aus einer Liste. So kann der Laden einen Preis ändern, ohne jede Packung neu zu bekleben."
+    },
+    "kabel": {
+      "name": "Kabel",
+      "kid": "Hier läuft der Strom vom Lichtauge zum Rechner und zum Bildschirm.",
+      "adult": "Ein Kabel führt auch zum Laser und eines hinauf zum Bildschirm. Die Kabel sind hier zur Übersicht dicker und weniger als in einer echten Kasse."
+    },
+    "lautsprecher": {
+      "name": "Lautsprecher",
+      "kid": "Piep! Das heißt: Ich habe die Nummer gelesen.",
+      "adult": "Der Ton ist für den Menschen an der Kasse. Er muss nicht hinschauen und merkt trotzdem, ob es geklappt hat. Piept es nicht, zieht er die Packung noch einmal über das Glas."
+    },
+    "lampe": {
+      "name": "Lämpchen",
+      "kid": "Wird es grün, hat die Kasse die Nummer erkannt.",
+      "adult": "Ein zweites Zeichen neben dem Piepton, zum Beispiel wenn es im Laden laut ist."
+    },
+    "schlitten": {
+      "name": "Schlitten",
+      "kid": "Er hält die Packung und fährt mit ihr hin und her.",
+      "adult": "Den gibt es an der echten Kasse nicht, dort macht das die Hand."
+    },
+    "bildschirm": {
+      "name": "Bildschirm",
+      "kid": "Oben steht, was es kostet.",
+      "adult": "Der Preis steht erst da, wenn die Nummer gelesen ist. Die Kurve in der Mitte zeigt eine echte Kasse nicht. Hier könnt ihr daran sehen, was das Lichtauge sieht."
+    },
+    "kurve": {
+      "name": "Berge und Täler",
+      "kid": "Weiß macht einen Berg, Schwarz macht ein Tal.",
+      "adult": "Die Höhe zeigt, wie viel Licht gerade zurückkommt. Breite Täler sind dicke Striche, schmale sind dünne. Genau daraus rechnet dieses Modell die Nummer wirklich aus."
+    },
+    "nummer": {
+      "name": "Nummer",
+      "kid": "Diese Nummer steckt in den Streifen. Jede Sorte hat ihre eigene.",
+      "adult": "Alle Packungen einer Sorte tragen dieselbe Nummer. Hier beginnt sie mit einer 2. Solche Nummern darf ein Laden selbst vergeben, sie gehören zu keiner echten Ware."
+    },
+    "tisch": {
+      "name": "Kassentisch",
+      "kid": "Unter dem Glas ist er hohl. Da steckt die ganze Technik drin.",
+      "adult": "Bei einer echten Kasse steckt das alles in einem flachen Kasten, kaum höher als eine Hand. Hier ist es größer gebaut, damit man den Weg des Lichts gut sieht."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Der Laser",
+      "text": "Hier fängt das Licht an, dünn wie ein Faden.",
+      "view": [
+        0.35,
+        0.5,
+        -1.5
+      ]
+    },
+    {
+      "at": 0.2,
+      "title": "Das Spiegelrad",
+      "text": "Der Spiegel wirft das Licht nach oben.",
+      "view": [
+        0.35,
+        0.6,
+        -1.6
+      ]
+    },
+    {
+      "at": 0.36,
+      "title": "Durch das Glas",
+      "text": "Das Licht geht durch das Glas hindurch.",
+      "view": [
+        0.3,
+        0.1,
+        -1.7
+      ]
+    },
+    {
+      "at": 0.5,
+      "title": "Weiß oder schwarz?",
+      "text": "Weiß wirft das Licht zurück. Schwarz verschluckt es.",
+      "view": [
+        0.12,
+        -0.12,
+        -1.1
+      ]
+    },
+    {
+      "at": 0.72,
+      "title": "Das Lichtauge",
+      "text": "Die Linse fängt das Licht. Das Auge merkt: hell!",
+      "view": [
+        0.2,
+        0.5,
+        -1.7
+      ]
+    },
+    {
+      "at": 0.88,
+      "title": "Der Rechner",
+      "text": "Hell und dunkel, dick und dünn: Das ist eine Nummer!",
+      "view": [
+        -0.2,
+        0.4,
+        -1.4
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Der Preis",
+      "text": "Die Kasse kennt die Nummer und zeigt, was es kostet.",
+      "view": [
+        0.2,
+        0.1,
+        -3.4
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "die Streifen orange sind",
+    "kid": "Dann piept nichts. Für das rote Licht sieht Orange genauso hell aus wie Weiß.",
+    "adult": "Der Laser leuchtet rot. Orange Farbe wirft rotes Licht fast so gut zurück wie weißes Papier. Das Lichtauge sieht deshalb keine Täler, nur einen flachen Berg. Darum sind Strichcodes meistens schwarz, manchmal dunkelblau oder dunkelgrün. Rote Striche würden genauso verschwinden."
+  }
+}

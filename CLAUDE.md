@@ -30,6 +30,7 @@ A tap on any part names it and speaks one sentence. "Mehr wissen" is the text fo
 - **Red (`CUT_RED`) means "cut open" and nothing else.** Blue marks the tapped part. Both are taken.
   One exception: the red Feuerwehrauto and the red Feuerlöscher have yellow cut edges (`palette.cut.color.set(...)` in their `model.ts`).
   The red light of the Ampel is red because it has to be; the discs that belong to it wear a softer red.
+  The laser of the Scannerkasse is a pale orange red.
 - Look: a cutaway model from a technology museum. Real materials, soft light, crisp small parts.
   No cartoon look, no emoji, no gradients for decoration, no brand names or logos.
 - No quiz, points, stars, timers, streaks, "next" prompts. No sound that nobody tapped for.
