@@ -1,6 +1,6 @@
 # Wie funktioniert das?
 
-Open up real things and see how they work. A tablet app for a curious small child and a parent: a digger, a toilet, a door lock, a torch, a bicycle drive, a zip, a lift, a car engine, a washing machine, a rocket, an emergency horn, a vacuum cleaner, a fridge, a pendulum clock, a piano, a steam engine, a concrete mixer, a dustcart, a fire engine, a submarine, an escalator, a music box, a canal lock, a wind turbine, a toaster, a sewing machine, a gumball machine, a cash machine, a gas heating, a heat pump, a tram, a coffee machine, a jet engine, a ballpoint pen, a tower crane, a camera, a helicopter, an umbrella, a tap, a dishwasher, a traffic light, a fire extinguisher, a lawnmower, a roller coaster, a bicycle bell, a shop till, a smoke alarm, a level crossing and a soap dispenser that can be turned, cut open, turned to glass, pulled apart and worked by hand. It runs in the browser, installs like an app and works offline.
+Open up real things and see how they work. A tablet app for a curious small child and a parent: a digger, a toilet, a door lock, a torch, a bicycle drive, a zip, a lift, a car engine, a washing machine, a rocket, an emergency horn, a vacuum cleaner, a fridge, a pendulum clock, a piano, a steam engine, a concrete mixer, a dustcart, a fire engine, a submarine, an escalator, a music box, a canal lock, a wind turbine, a toaster, a sewing machine, a gumball machine, a cash machine, a gas heating, a heat pump, a tram, a coffee machine, a jet engine, a ballpoint pen, a tower crane, a camera, a helicopter, an umbrella, a tap, a dishwasher, a traffic light, a fire extinguisher, a lawnmower, a roller coaster, a bicycle bell, a shop till, a smoke alarm, a level crossing, a soap dispenser and a petrol pump that can be turned, cut open, turned to glass, pulled apart and worked by hand. It runs in the browser, installs like an app and works offline.
 
 **[Open the app](https://johakunath.github.io/wie-funktioniert-das/)** (in German)
 
@@ -28,6 +28,7 @@ Tapping a part speaks its name and one sentence. "Mehr wissen" opens a longer te
 
 - **Digger.** The length of the three hydraulic cylinders decides where the arm is. Oil volume and piston area decide how fast.
 - **Toilet.** Litres in, litres out: the float really closes the valve, and the trap keeps its 50 mm of water.
+- **Petrol pump.** The suction in the nozzle follows from the flow. When petrol covers the little hole, the membrane lifts, the pin slips and the lever loses its hold.
 - **Soap dispenser.** Every bit of soap and air is counted on its way through pipe, chamber and spout. Two balls open in turn, so back and forth becomes one direction.
 - **Level crossing.** The currents follow the law of Ohm. An axle joins the two rails, the magnet gets next to nothing and drops its arm. The barrier is down before the train is at the road.
 - **Smoke alarm.** Every grain of smoke has a place. Those in the dark chamber throw light to the eye, and the alarm counts what the eye sees. No straight line leads from the lamp to the eye.

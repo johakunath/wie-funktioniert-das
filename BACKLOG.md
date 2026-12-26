@@ -9,7 +9,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Zapfsäule | Woher weiß der Zapfhahn, dass der Tank voll ist? | A tiny hole at the tip breathes, and when petrol closes it, it snaps shut | Dip the tip into the petrol | medium |
 | Mähdrescher | Wie kommt das Korn aus dem Halm? | Cut, rub, shake, blow: heavy grains fall, light chaff flies | Switch the wind off, and the tank fills with chaff | big |
 | Luftpumpe | Warum wird der Reifen hart? | Air can be squeezed together, and then it pushes back | Hold the hole shut and push | small |
 | Drucker | Wie malt der das Bild? | Very many tiny dots in four colours look like a picture | Step close, and the picture falls apart into dots | medium |
@@ -277,6 +276,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] Take the upper ball away instead: the pump breathes air through the spout
 - [ ] The foam pump: a second, bigger chamber for air, and a fine net
 - [ ] Close the air hole, and after some pushes nothing comes
+
+**Zapfsäule**
+- [ ] The second channel in the hose that draws the vapours back
+- [ ] The nozzle hangs in its place, taking it out starts the pump
+- [ ] An electric car next to it: what is different
 
 ## 3. The app
 
