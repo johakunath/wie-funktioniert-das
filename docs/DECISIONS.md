@@ -4,6 +4,7 @@ Short, newest first. Add a line when something is decided that a later session m
 
 | Date | Decision | Why |
 | --- | --- | --- |
+| 2026-12-25 | App and browser icon: a cut gear on dark blue instead of the cylinder | The cylinder could not be recognised at the size of a browser tab. Shown to the owner next to two others, who chose this one (26 Dec). One drawing, `public/icons/icon.svg`, changes all sizes |
 | 2026-12-25 | Two heatings: Heizung with gas and a radiator, Wärmepumpe with a warm floor | The owner's wish. Hot and small against lukewarm and big can be compared, and each floor or radiator belongs to the heater it fits best |
 | 2026-12-24 | Music box: "Anmachen" alone lets it be heard (`musical: true`), every other thing waits for a tap on a control | A music box that plays in silence would make no sense, and switching it on is the tap |
 | 2026-12-24 | Fire engine: red lorry, yellow cut edges, only in this thing | Red edges cannot be seen on red. A white and yellow lorry would keep the rule, but nobody would call it a fire engine. Chosen without the owner, who left such choices open; one line in its `model.ts` changes it |

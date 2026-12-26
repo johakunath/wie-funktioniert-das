@@ -9,7 +9,7 @@ export default defineConfig({
     svelte(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['icons/icon.svg'],
+      includeAssets: ['icons/icon.svg', 'favicon.ico'],
       manifest: {
         name: 'Wie funktioniert das?',
         short_name: 'Wie geht das?',
