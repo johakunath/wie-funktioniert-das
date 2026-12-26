@@ -28,7 +28,7 @@
     { "at": 0.24, "title": "Pumpe", "text": "Die Pumpe schnappt sich den Tropfen und drückt ihn ganz fest weiter.", "view": [-0.35, 0.45, -1.7] },
     { "at": 0.43, "title": "Steuerblock", "text": "Hier ist die Weiche. Der Hebel sagt: Ab zum Arm!", "view": [0.7, 0.55, -1.75] },
     { "at": 0.6, "title": "Hubzylinder", "text": "Viele Tropfen schieben zusammen den Kolben hoch. Schau, der Arm geht nach oben!", "view": [1.4, 0.5, -2.5] },
-    { "at": 0.76, "title": "Auf dem Rückweg", "text": "Oben wird altes Öl herausgedrückt. Es fließt durch den anderen Schlauch zurück.", "view": [0.9, 0.6, -2.0] },
+    { "at": 0.76, "title": "Auf dem Rückweg", "text": "Unser Tropfen bleibt unten. Oben drückt der Kolben anderes Öl hinaus. Mit dem fahren wir zurück.", "view": [0.9, 0.6, -2.0] },
     { "at": 0.97, "title": "Wieder im Tank", "text": "Und schon ist der Tropfen wieder zu Hause. Gleich geht es von vorne los.", "view": [1.5, 1.0, -3.0] }
   ],
   "experiment": {

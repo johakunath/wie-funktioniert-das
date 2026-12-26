@@ -236,6 +236,7 @@ export function create(kit: Kit): ThingModel {
 
   arrange();
 
+  let kept: [number, number, number, number] | null = null;
   const atCam = (turn: number, out3: Vector3): Vector3 => out3.set(-5, -Math.cos(turn * 2 * Math.PI) * 13.5, Math.sin(turn * 2 * Math.PI) * 13.5);
   const track = new Track()
     .run(0.3, (_, v) => v.set(TIP + 3 + out, -0.5, -1.4))
@@ -276,10 +277,13 @@ export function create(kit: Kit): ThingModel {
     ride(s) {
       riding = s !== null;
       if (s === null) {
-        turnGoal = turns = Math.round(turns);
-        outGoal = out;
+        // The door is as it was before: locked stays locked.
+        if (kept) [turns, turnGoal, out, outGoal] = kept;
+        kept = null;
+        arrange();
         return;
       }
+      kept ??= [turns, Math.round(turns), out, outGoal];
       key = wanted = 'right';
       out = LOCK.pull * (1 - smooth(0.04, 0.3, s));
       if (out < 0.02) out = 0;

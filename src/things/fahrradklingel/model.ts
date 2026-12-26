@@ -189,6 +189,8 @@ export function create(kit: Kit): ThingModel {
   let riding: number | null = null;
   let phases: Phases = { cut: 0, glass: 0, apart: 0 };
   let on = false;
+  /** Back from a ride: it goes on as before and does not ring again. */
+  let returned = false;
   let rested = false;
 
   function arrange(): void {
@@ -297,7 +299,8 @@ export function create(kit: Kit): ThingModel {
       arrange();
     },
     setRunning(value) {
-      if (value && !on) state.ring();
+      if (value && !on && !returned) state.ring();
+      returned = false;
       on = value;
       if (!on) state.quiet();
       rested = false;
@@ -330,6 +333,7 @@ export function create(kit: Kit): ThingModel {
     },
     pathAt: (s, target) => pathAt(clamp(s), target),
     ride(s) {
+      returned = s === null;
       if (s === null) state = start;
       else {
         rider ??= new Bell();

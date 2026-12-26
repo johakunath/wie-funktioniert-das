@@ -203,6 +203,8 @@ export function create(kit: Kit): ThingModel {
 
   // --- state ---------------------------------------------------------------------------
   let zip: Zip = { slider: START, joined: START };
+  /** How far it was closed before the ride. */
+  let kept: Zip | null = null;
   let goal = START;
   let missing = false;
   let wantMissing = false;
@@ -296,10 +298,13 @@ export function create(kit: Kit): ThingModel {
       tug = -1;
       pull = flip = 0;
       if (s === null) {
+        if (kept) zip = kept;
+        kept = null;
         goal = zip.slider;
         arrange();
         return;
       }
+      kept ??= zip;
       missing = wantMissing = false;
       const slider = sliderAt(s);
       zip = { slider, joined: slider };

@@ -19,7 +19,7 @@ import {
 } from 'three';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { Hose, Track, line, shape, still, type Corner, type Kit, type P2, type P3 } from '../../engine/kit';
-import { clamp, mix, smooth } from '../../engine/opening';
+import { mix, smooth } from '../../engine/opening';
 import type { Phases, ThingModel } from '../../engine/types';
 import { ARM, AXES, START, STROKE, place, push, sink, solve, type Axis, type Lengths, type P } from './motion';
 
@@ -310,6 +310,8 @@ export function create(kit: Kit): ThingModel {
 
   // --- state ------------------------------------------------------------------------------------
   let lengths: Lengths = { ...START };
+  /** How the arm stood before the ride. */
+  let kept: Lengths | null = null;
   let pose = solve(lengths);
   const levers: Record<Axis, number> = { boom: 0, arm: 0, bucket: 0 };
   const eased: Record<Axis, number> = { boom: 0, arm: 0, bucket: 0 };
@@ -421,9 +423,10 @@ export function create(kit: Kit): ThingModel {
     }
     if (!leaking) moved = spray(dt, 0) || moved;
     pressure.press.value = mix(pressure.press.value, AXES.some((a) => eased[a]) ? 1 : 0.15, 1 - Math.exp(-dt * 9));
-    leftStick.rotation.z = -eased.arm * 0.3;
+    // Pulled back the dipper comes in, tipped to the left the bucket curls in.
+    leftStick.rotation.z = eased.arm * 0.3;
     rightStick.rotation.z = eased.boom * 0.3;
-    rightStick.rotation.x = eased.bucket * 0.3;
+    rightStick.rotation.x = -eased.bucket * 0.3;
     // The puddle grows with every drop and is wiped up when the hose is whole again.
     if (!leaking && puddleSize > 0) {
       puddleSize = Math.max(0, puddleSize - dt * 0.8);
@@ -490,11 +493,16 @@ export function create(kit: Kit): ThingModel {
     ride(s) {
       const before = riding;
       riding = s;
-      if (s === null) return;
+      if (s === null) {
+        if (kept) lengths = kept;
+        kept = null;
+        arrange();
+        return;
+      }
+      kept ??= lengths;
       // The drop pushes the piston: the arm rises while the drop is inside the cylinder.
       const target = mix(STROKE.boom[0] + 0.1, STROKE.boom[1] - 0.06, smooth(0.56, 0.72, s));
-      const old = lengths.boom;
-      lengths = { ...lengths, boom: before === null ? mix(old, target, 0.08) : clamp(target, old - 0.03, old + 0.03) };
+      lengths = { ...START, boom: target };
       if (before !== null && before !== s) {
         const volume = (s - before) * 0.006;
         for (const h of [suction, pressure, drain]) h.flow(volume);

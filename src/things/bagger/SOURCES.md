@@ -27,5 +27,6 @@ faster than it goes out. `tests/bagger.test.ts` proves both.
 - Pump, valve block and tank sit where they can be seen. In a real digger they are packed differently.
 - One pump instead of two, no filter, cooler or pressure relief valve.
 - The bucket cannot dig, and the machine cannot be lifted by its own arm: the arm just stops at the ground.
+- On the ride the light changes over from the oil under the piston to the oil above it. No oil passes a piston. The sentence says so.
 - Slewing and driving are missing.
 - In the experiment the arm sinks at a steady, slow speed. A real burst hose is faster.

@@ -1,9 +1,10 @@
 <script lang="ts">
   import Icon from './Icon.svelte';
   let { label, icon, oninput }: { label: string; icon: string; oninput: (value: number) => void } = $props();
+  // At once, and also while another finger holds a lever: a second finger never makes a click. The click is for the keyboard.
 </script>
 
-<button class="push" onclick={() => oninput(1)}>
+<button class="push" onpointerdown={(e) => e.button === 0 && oninput(1)} onclick={(e) => e.detail === 0 && oninput(1)}>
   <span class="cap"><Icon name={icon} size={64} /></span>
   <span>{label}</span>
 </button>

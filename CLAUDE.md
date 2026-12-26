@@ -128,5 +128,8 @@ The engine must never import from `src/things/`, and things never import from ea
 - A window (opacity below 1) stays see-through in a lid. Other lid materials are opaque until the thing is cut open.
 - Transparent water needs `depthWrite = false` and a `renderOrder`, and its mesh must not be baked.
 - Time-lapse belongs only to waiting. Speeding up the refill during the flush put 12 litres through a 9 litre tank.
+- `ride(null)` must bring back what the child had set. Keep the state at the first `ride(s)` and put it back; `tests/robust.test.ts` does it as the screen does.
+- The camera (OrbitControls) listens on the whole page. Pointer moves over controls are stopped in `Machine.svelte`, or a second finger throws it round.
+- After an update the old page asks for files that are gone. `main.ts` loads the page anew once (`vite:preloadError`).
 - Headless pictures are drawn by the processor. Camera flights need a second or two before the screenshot.
 - Browser tests never wait a fixed time for motion. GitHub's machines draw a few frames a second: use `expect.poll`.

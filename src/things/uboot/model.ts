@@ -579,7 +579,7 @@ export function create(kit: Kit): ThingModel {
 
   const ride = (t: number): void => {
     const y = depthAt(t);
-    now = { ...afloat(), y, air: ROOM * (1 - filledAt(t)) * pressure(y), bottles: BOTTLES - 13 * smooth(T.press - 0.06, T.dry, t), vent: smooth(T.open - 0.03, T.open, t), valve: smooth(T.bottle - 0.02, T.bottle + 0.02, t) * (1 - smooth(T.dry, T.dry + 0.03, t)), way: 6 * t, screw: 60 * t };
+    now = { ...afloat(), y, air: ROOM * (1 - filledAt(t)) * pressure(y), bottles: BOTTLES - 13 * smooth(T.press - 0.06, T.dry, t), vent: smooth(T.open - 0.03, T.open, t), valve: smooth(T.bottle - 0.02, T.bottle + 0.02, t) * (1 - smooth(T.dry, T.dry + 0.03, t)), way: 6 * Math.max(0, t - T.lift), screw: 60 * t };
     arrange();
   };
 
