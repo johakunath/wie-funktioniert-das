@@ -32,7 +32,7 @@ A tap on any part names it and speaks one sentence. "Mehr wissen" is the text fo
   The red light of the Ampel is red because it has to be; the discs that belong to it wear a softer red.
   The laser of the Scannerkasse is a pale orange red. The barriers of the Bahnschranke wear the softer red of the Ampel.
 - Look: a cutaway model from a technology museum. Real materials, soft light, crisp small parts.
-  No cartoon look, no emoji, no gradients for decoration, no brand names or logos.
+  No cartoon look, no emoji, no gradients for decoration (one exception, chosen by the owner: the sunlight on the wall of the home screen), no brand names or logos.
 - No quiz, points, stars, timers, streaks, "next" prompts. No sound that nobody tapped for.
 - German with real umlauts, short main clauses for the child, no em dashes. Texts live only in `texts.json`.
 - Public repository: no names, addresses, photos or other personal details in code, texts, docs or commits.
