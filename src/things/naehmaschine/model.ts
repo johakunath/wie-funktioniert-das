@@ -423,7 +423,7 @@ export function create(kit: Kit): ThingModel {
     const at = (r: number, z: number): P3 => [r * Math.sin(a), r * Math.cos(a), z];
     return [at(r1, z0), at(r1, z1), at(r0, z1), at(r0, z0)];
   });
-  for (let k = 0; k < 4; k++) kit.loft([k, (k + 1) % 4].map((c) => cross.map((row) => row[c])), chrome, hookPiece, true);
+  for (let k = 0; k < 4; k++) kit.loft([k, (k + 1) % 4].map((c) => cross.map((row) => row[c])), chrome, hookPiece);
   const last = cross[cross.length - 1];
   kit.loft([[last[0], last[1]], [last[3], last[2]]], chrome, hookPiece);
   kit.loft([[last[0], last[1]], [last[3], last[2]]], chrome, hookPiece, true);

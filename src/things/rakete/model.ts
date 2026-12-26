@@ -214,7 +214,7 @@ export function create(kit: Kit): ThingModel {
   const satellite = upper('satellit', C);
   kit.box([1.9, 2.2, 1.7], gold, satellite, [0, 1.15, 0], 0.08);
   for (const y of [0.45, 1.15, 1.85]) kit.box([1.94, 0.04, 1.74], steelDark, satellite, [0, y, 0], 0);
-  kit.turned('y', [[2.75, 0.75], [2.55, 0.5], [2.42, 0.12], [2.25, 0.1]], pale, satellite, [0, 0, 0], 32);
+  kit.turned('y', [[2.75, 0.75], [2.55, 0.5], [2.42, 0.12], [2.36, 0.16], [2.5, 0.54], [2.72, 0.78], [2.75, 0.75]], pale, satellite, [0, 0, 0], 32);
   kit.rod([0, 2.4, 0], [0, 3.1, 0], 0.035, steel, satellite, 8);
   kit.ball(0.09, yellow, satellite, [0, 3.1, 0]);
   kit.bar('z', 0.24, 0.2, black, satellite, [0.4, 1.45, -0.9], 22);

@@ -86,7 +86,7 @@ export function create(kit: Kit): ThingModel {
     skin.castShadow = false;
     skin.renderOrder = side ? 1 : 4;
   }
-  kit.turned('y', [[11.75, 5.2], [12.05, 5.1], [12.15, 4.75], [11.95, 4.42], [11.7, 4.3], [11.62, 4.5], [11.62, 5.2]].reverse() as P2[], chrome, kit.piece('glas', [0, 3.2, 0]), [0, 0, 0], 64);
+  kit.turned('y', [[11.75, 5.2], [12.05, 5.1], [12.15, 4.75], [11.95, 4.42], [11.7, 4.3], [11.62, 4.5], [11.62, 5.2], [11.75, 5.2]].reverse() as P2[], chrome, kit.piece('glas', [0, 3.2, 0]), [0, 0, 0], 64);
   const cap = kit.piece('deckel', [0, 9, 0]);
   kit.turned('y', [[19.75, 0], [19.75, 2.2], [20.05, 2.35], [20.35, 2.2], [20.75, 1.2], [20.85, 0.6], [21.3, 0.6], [21.45, 0.4], [21.45, 0]].reverse() as P2[], paint, cap, [0, 0, 0], 48);
 

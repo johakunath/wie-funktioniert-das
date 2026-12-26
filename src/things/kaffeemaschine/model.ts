@@ -273,7 +273,7 @@ export function create(kit: Kit): ThingModel {
   // --- shower, filter, drip stop ----------------------------------------------------------------------------------------------------
   const shower = kit.piece('brause', [0, 4, -7]);
   const holes: P2[] = [[0, 0], ...Array.from({ length: 6 }, (_, i): P2 => [1.7 * Math.cos((i * Math.PI) / 3 + 0.3), 1.7 * Math.sin((i * Math.PI) / 3 + 0.3)])];
-  kit.turned('y', [[28.5, 0.62], [28.35, 1.2], [28.1, 2.5], [27.95, 2.5], [27.95, 0]], dark, shower, [JUG_X, 0, 0], 36);
+  kit.turned('y', [[28.5, 0], [28.5, 0.62], [28.35, 1.2], [28.1, 2.5], [27.95, 2.5], [27.95, 0]], dark, shower, [JUG_X, 0, 0], 36);
   for (const [x, z] of holes) kit.bar('y', 0.16, 0.22, steel, shower, [JUG_X + x, 27.9, z], 10);
 
   const [cup, cupNear] = [kit.piece('filterhalter', [0, 2, 0]), kit.piece('filterhalter', [16, 2, -8])];

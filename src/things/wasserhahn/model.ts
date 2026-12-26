@@ -253,7 +253,7 @@ export function create(kit: Kit): ThingModel {
   wet(tumbler, 8);
   kit.add(new TorusGeometry(2.37, 0.075, 10, 56), palette.solid('#F4FAFA', 0.1, 0, { transparent: true, opacity: 0.75, clearcoat: 1 }), cup, [0, g0 + GLASS.high + 0.03, 0], [Math.PI / 2, 0, 0]);
   const inCup = wet(kit.add(new CylinderGeometry(GLASS.r - 0.05, GLASS.r - 0.05, 1, 40), glassWater, cup), 5);
-  const over = wet(kit.add(new LatheGeometry([[2.5, 0], [2.42, -0.5], [2.4, -GLASS.high]].map(([r, y]) => new Vector2(r, y)), 40), film, cup, [0, g0 + GLASS.high + 0.1, 0]), 9);
+  const over = wet(kit.add(new LatheGeometry([[2.4, -GLASS.high], [2.42, -0.5], [2.5, 0]].map(([r, y]) => new Vector2(r, y)), 40), film, cup, [0, g0 + GLASS.high + 0.1, 0]), 9);
   const puddle = piece('abfluss', [6, -4.5, 0]);
   // In two halves: the near one goes when the basin is cut open.
   const pond = [-Math.PI / 2, Math.PI / 2].map((from) => wet(kit.add(new CylinderGeometry(1, 1, 0.05, 28, 1, false, from, Math.PI), film, puddle), 4));
