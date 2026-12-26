@@ -106,7 +106,7 @@ export class Stage {
   private following: { offset: Vector3; fresh: boolean } | null = null;
   /** What the camera and the light have already followed of a thing that flies or drives. */
   private rise = 0;
-  private along = 0;
+  private readonly along = new Vector3();
   private margins: Margins = { top: 0, right: 0, bottom: 0, left: 0 };
   private dirty = true;
   private frame = 0;
@@ -265,19 +265,19 @@ export class Stage {
 
   /** Go along with a thing that leaves the floor or drives away. */
   private travel(): void {
-    const { rise = 0, along = 0 } = this.model?.around?.() ?? {};
+    const { rise = 0, along = [0, 0, 0] } = this.model?.around?.() ?? {};
     const by = rise - this.rise;
-    const aside = along - this.along;
+    const aside = new Vector3(...along).sub(this.along);
     this.rise = rise;
-    this.along = along;
-    if (!by && !aside) return;
+    this.along.set(...along);
+    if (!by && !aside.lengthSq()) return;
     // Driving, a thing stays on its ground, and the light over it stays too.
     this.key.position.y += by;
     this.key.target.position.y += by;
     if (this.following) return;
     for (const v of [this.camera.position, this.controls.target, this.flight?.from, this.flight?.to, this.flight?.fromTarget, this.flight?.toTarget])
       if (v) {
-        v.x += aside;
+        v.add(aside);
         v.y += by;
       }
   }
@@ -303,7 +303,7 @@ export class Stage {
 
   /** Where the machine is, once it has risen or driven off. */
   private middle(home: HomeView): Vector3 {
-    return new Vector3(home.target[0] + this.along, home.target[1] + this.rise, home.target[2]);
+    return new Vector3(...home.target).add(this.along).setY(home.target[1] + this.along.y + this.rise);
   }
 
   private homeView(home: HomeView): { position: Vector3; target: Vector3 } {
@@ -312,9 +312,10 @@ export class Stage {
     // The part of the screen that no control covers.
     const free = { w: Math.max(120, w - m.left - m.right), h: Math.max(120, h - m.top - m.bottom) };
     const half = Math.tan((FOV * Math.PI) / 360);
-    const distance = Math.max((home.size[1] * h) / free.h / 2 / half, (home.size[0] * h) / free.w / 2 / half) * framing(home, this.phases).zoom;
+    const whole = Math.max((home.size[1] * h) / free.h / 2 / half, (home.size[0] * h) / free.w / 2 / half);
+    const distance = whole * framing(home, this.phases).zoom;
     // On a narrow phone a wide thing needs more room than usual, pulled apart even more.
-    this.controls.maxDistance = Math.min(80, Math.max(30, distance * (1 + home.apartZoom)));
+    this.controls.maxDistance = Math.min(80, Math.max(30, whole * (1 + Math.max(0, home.apartZoom))));
     const direction = new Vector3(...home.direction).normalize();
     const target = this.middle(home).add(framing(home, this.phases).shift);
     const position = target.clone().addScaledVector(direction, distance);

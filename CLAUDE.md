@@ -72,6 +72,7 @@ finished work, not every step, to save Actions minutes.
 | Things that shine or float: glow, beam of light, flame (`plume`), smoke, clouds and stars (`Specks`) | `src/engine/light.ts` |
 | Materials, glass effect, wedge cut, liquids | `src/engine/materials.ts` |
 | Wheels with teeth that fit into each other | `src/engine/teeth.ts` |
+| The teddy, who sits in more than one thing | `src/engine/teddy.ts` |
 | Water that carries warmth round in a pipe, and a heated floor, for all heatings | `src/engine/warmfloor.ts` |
 | The room of a heating: floor in layers, thermometer, knob, pump, slippers | `src/engine/warmroom.ts` |
 | What the slider positions mean | `src/engine/opening.ts` |
@@ -102,7 +103,7 @@ The engine must never import from `src/things/`, and things never import from ea
 - **Ride.** `ride(s)` puts the machine into the state that belongs to that point of the path. It must work
   forwards and backwards, because the drop can be dragged.
 - **Leaving the floor.** A thing that flies returns `around()`: how far it has risen (camera and light come along) and how dark
-  the sky is. The Rakete is the only one so far. A thing that drives off sideways returns `along` (Rasenmäher).
+  the sky is. The Rakete is the only one so far. A thing that drives off returns `along` (Rasenmäher, and the Achterbahn while it is cut open).
 - **Big thing, small inside.** `home.cutZoom` and `cutShift` let the camera step closer when the thing is cut open (Windrad).
 - **Sound.** A thing that can be heard returns `sound()`: tones with their pitch and strength. It must be silent until somebody
   taps a control, stop by itself, and stay silent on the ride. The mute button on the shelf covers it. So far: Martinshorn, Pendeluhr (`knock`: something hard that is hit),

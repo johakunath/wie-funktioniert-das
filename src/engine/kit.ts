@@ -209,8 +209,8 @@ export class Kit {
     return this.add(g, material, parent, at);
   }
 
-  ball(r: number, material: MeshPhysicalMaterial, parent: Object3D, at: P3 = [0, 0, 0], squash: P3 = [1, 1, 1]): Mesh {
-    return this.add(new SphereGeometry(r, 32, 20).scale(...squash), material, parent, at);
+  ball(r: number, material: MeshPhysicalMaterial, parent: Object3D, at: P3 = [0, 0, 0], squash: P3 = [1, 1, 1], segments = 32): Mesh {
+    return this.add(new SphereGeometry(r, segments, Math.round(segments * 0.625)).scale(...squash), material, parent, at);
   }
 
   /** Plate cut from an outline in the x-y plane, centred on z. */

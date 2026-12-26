@@ -1,6 +1,7 @@
-import { BackSide, BufferAttribute, BufferGeometry, CatmullRomCurve3, Color, CylinderGeometry, DoubleSide, InstancedMesh, Matrix4, Mesh, Quaternion, SphereGeometry, TorusGeometry, TubeGeometry, Vector3, type MeshPhysicalMaterial } from 'three';
-import { shape, type Kit, type P2, type P3 } from '../../engine/kit';
+import { BackSide, BufferAttribute, BufferGeometry, CatmullRomCurve3, Color, CylinderGeometry, DoubleSide, InstancedMesh, Matrix4, Mesh, Quaternion, SphereGeometry, TubeGeometry, Vector3, type MeshPhysicalMaterial } from 'three';
+import { shape, type Kit, type P2 } from '../../engine/kit';
 import { clamp, mix, smooth } from '../../engine/opening';
+import { teddy as bear } from '../../engine/teddy';
 import type { Phases, ThingModel } from '../../engine/types';
 import { BEAR, CROWN, FALL, GUIDE, HINGE, JOINT, OPEN, POINTS, RIB, RIBS, RIDE, Rain, SHUT, Umbrella, WIDE, fold, ray, ribs, rideSlider, share } from './motion';
 
@@ -30,9 +31,6 @@ export function create(kit: Kit): ThingModel {
   const brass = palette.solid('#DDB053', 0.34, 0.55);
   const copper = palette.solid('#D98A3C', 0.32, 0.55);
   const stone = palette.solid('#7F8784', 0.85);
-  const fur = palette.solid('#B27A45', 0.95, 0, { sheen: 0.6 });
-  const pale = palette.solid('#E3C79C', 0.9);
-  const scarf = palette.solid('#4E8F62', 0.85);
   const piece = kit.piece.bind(kit);
   const moving = (mesh: Mesh): Mesh => {
     mesh.userData.moves = true;
@@ -161,22 +159,7 @@ export function create(kit: Kit): ThingModel {
   // --- teddy ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
   const teddy = piece('teddy', [-16, 0, -6]);
   const [bx, bz] = [BEAR.x, BEAR.z];
-  const b = (x: number, y: number, z: number): P3 => [bx + x, y, bz + z];
-  kit.ball(5.2, fur, teddy, b(0, 5.6, 0), [1, 1.08, 0.92]);
-  kit.ball(3.7, pale, teddy, b(0.1, 5.5, -1.7), [0.95, 1.05, 0.9]);
-  kit.ball(4.2, fur, teddy, b(0, 14, -0.3), [1.04, 0.96, 0.98]);
-  kit.ball(1.9, pale, teddy, b(0.1, 13.1, -3.6), [1.1, 0.85, 0.9]);
-  kit.ball(0.55, black, teddy, b(0.1, 13.7, -5.2), [1.3, 0.9, 0.8]);
-  for (const s of [-1, 1]) {
-    kit.ball(1.6, fur, teddy, b(s * 3.3, 17.3, 0), [1, 1, 0.6]);
-    kit.ball(1.0, pale, teddy, b(s * 3.3, 17.3, -0.65), [1, 1, 0.5]);
-    kit.ball(0.48, black, teddy, b(s * 1.55, 15.1, -3.95));
-    kit.ball(2.0, fur, teddy, b(s * 4.7, 7.4, -2.0), [0.85, 1.6, 0.9]).rotation.set(0.5, 0, s * 0.45);
-    kit.ball(2.1, fur, teddy, b(s * 3.1, 2.2, -5.2), [0.95, 0.95, 1.7]);
-    kit.ball(1.5, pale, teddy, b(s * 3.2, 2.3, -8.3), [0.95, 1, 0.4]);
-  }
-  kit.add(new TorusGeometry(2.75, 0.75, 12, 36), scarf, teddy, b(0, 10.5, -0.2), [Math.PI / 2, 0, 0]);
-  kit.box([1.7, 4.2, 0.7], scarf, teddy, b(1.5, 8.7, -4.3), 0.3, [0.12, 0, 0.12]);
+  const { fur, pale } = bear(kit, teddy, (x, y, z) => [bx + x, y, bz + z]);
 
   for (const g of [gripNear, stickNear, sliderNear]) kit.lid(g, [0, 0, -9]);
   kit.lid(roofNear, [0, 7, -16]);

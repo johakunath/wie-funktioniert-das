@@ -63,6 +63,8 @@
     squirt: '<path d="M6 14h17v6H6z"/><path class="fill" d="M8 20h7l-2 14H6z"/><path d="M18 20c0 4-2 6-5 6"/><path d="M27 17h3M27 12l4-2M27 22l4 2M34 17h3M35 9l2-1M35 25l2 1"/>',
     pin: '<circle cx="11" cy="21" r="7"/><path d="M18 21h9" stroke-width="3"/><path d="M31 21h7m-4-4l4 4-4 4"/>',
     knock: '<path class="fill" d="M10 24h22v5H10z"/><path d="M15 29v8h12v-8"/><path d="M21 5v13m-5-5l5 5 5-5"/>',
+    coaster: '<path d="M3 38c9 0 9-17 17-17s9 17 19 17"/><path class="fill" d="M9 6h4l1 5h9l4-3v8H9z"/><circle cx="13" cy="17.500" r="2.500"/><circle cx="23" cy="17.500" r="2.500"/><path d="M31 11h8m-3.500-4l4 4-4 4"/>',
+    peak: '<path class="fill" d="M4 36L16 13l5 9 3-5 10 19z"/><path d="M36 6v20m-4-16l4-4 4 4m-8 12l4 4 4-4"/>',
     mower: '<path class="fill" d="M22 22h14l2 8H20z"/><path d="M22 24L6 8"/><path d="M4 10l5-5"/><circle cx="24" cy="33" r="3.500"/><circle cx="35" cy="33" r="3.500"/>',
     grass: '<path d="M6 36h30"/><path d="M13 36C13 26 11 20 7 16M21 36V8M29 36c0-10 2-16 6-20"/><path d="M17 12l4-5 4 5"/>',
     height: '<path d="M6 36h30"/><path class="fill" d="M8 20h18v5H8z"/><path d="M33 9v22m-4-18l4-4 4 4m-8 14l4 4 4-4"/>',
