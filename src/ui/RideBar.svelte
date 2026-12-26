@@ -113,4 +113,37 @@
     stroke-width: 2.5;
     pointer-events: none;
   }
+  @media (max-height: 640px), (max-width: 760px) {
+    .bar {
+      gap: 14px;
+      height: 48px;
+      padding: 0 4px;
+    }
+    .round {
+      width: 44px;
+      height: 44px;
+    }
+    .round :global(svg) {
+      width: 26px;
+      height: 26px;
+    }
+    .rail {
+      height: 48px;
+    }
+    .way {
+      top: 23px;
+    }
+    i {
+      top: 17px;
+      width: 14px;
+      height: 14px;
+      margin-left: -7px;
+    }
+    .drop {
+      top: 3px;
+      width: 32px;
+      height: 40px;
+      margin-left: -16px;
+    }
+  }
 </style>

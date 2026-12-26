@@ -283,9 +283,16 @@ export class Stage {
       }
   }
 
+  /** The thing glides into the room that is left now, unless the child has turned or zoomed it. */
   setMargins(margins: Margins): void {
+    if ((['top', 'right', 'bottom', 'left'] as const).every((side) => margins[side] === this.margins[side])) return;
+    const { model } = this;
+    const usual = model && this.homeView(model.home);
     this.margins = margins;
-    this.resize();
+    if (!usual || this.following) return;
+    const near = usual.position.distanceTo(usual.target) * 0.03;
+    const [position, target] = this.flight ? [this.flight.to, this.flight.toTarget] : [this.camera.position, this.controls.target];
+    if (position.distanceTo(usual.position) < near && target.distanceTo(usual.target) < near) this.goHome();
   }
 
   // --- camera ---------------------------------------------------------------

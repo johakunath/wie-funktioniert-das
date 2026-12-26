@@ -124,15 +124,19 @@ A playtest with the child comes later. The questions for it wait in section 5 of
 
 ## What is certain and what is not
 
-Checked: 1076 tests for the mechanics and the rules, 63 tests in a real browser, and pictures of every state.
+Checked: 1076 tests for the mechanics and the rules, 67 tests in a real browser, and pictures of every state.
 
 **Second review (26 December 2026).** The engine, the screens and the ten most complex things were read a second time, and all things
 were shaken by random hands (`tests/robust.test.ts`). Repaired: after an update an old page could not open anything, two fingers
 (one on the picture, one on a control) threw the camera round, the shelf jumped to the top, a ride changed what the child had set,
 the drop hopped where two pieces of its path did not meet, the blades of the Triebwerk were curved the wrong way, and smaller ones.
 
-Known and left as it is: on a phone the card of the experiment covers the thing until it is closed; on a phone held flat the snail
-button overlaps the slider. Never tried: the real tablet, and all sounds by ear.
+**Phones (26 December 2026).** Small controls without words under the round buttons, and the thing glides into the room that is left,
+also beside the text of the experiment. The button with two arrows leaves only the picture and the controls of a running thing, and
+takes the bars of the browser away (an iPhone cannot do that). The tablet looks as before.
+
+Known and left as it is: on a small phone held sideways the text of the experiment covers one or two of four controls until it is
+closed (Kran). Never tried: a real phone, the real tablet, and all sounds by ear.
 
 Not checked: **speed, touch, the voice and the horn's sound on the Tab S9**. They are open points for the later playtest.
 The machines are light enough on paper (Bagger: 212,000 triangles, about 300 draw calls).

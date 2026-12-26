@@ -36,6 +36,13 @@
   /** Where the kept controls (slide, turn) stand. */
   let standing = $state<Record<string, number>>({});
   let pointer = $state('');
+  /** Phones only: the picture alone, with nothing but what is needed to play. */
+  let full = $state(false);
+  /** What covers the picture on a phone, in CSS pixels. */
+  let dockWide = $state(0);
+  let dockHigh = $state(0);
+  let cardWide = $state(0);
+  let cardHigh = $state(0);
 
   let stage: Stage | undefined;
   let model: ThingModel | undefined;
@@ -204,10 +211,31 @@
 
   function layout(): void {
     if (!stage || !canvas) return;
-    const narrow = canvas.clientWidth <= 760;
-    const flat = canvas.clientHeight <= 640;
-    // Three controls stand higher than two on a phone.
-    stage.setMargins(narrow ? { top: 90, right: 14, bottom: thing.controls.length > 2 ? 470 : 330, left: 14 } : flat ? { top: 14, right: 100, bottom: 84, left: 96 } : { top: 30, right: 190, bottom: 118, left: 128 });
+    const [w, h] = [canvas.clientWidth, canvas.clientHeight];
+    const phone = w <= 760 || h <= 640;
+    const narrow = phone && h >= w;
+    // On a phone the thing gets all the room that is left, also beside the text of the experiment.
+    const dock = running && !riding;
+    const text = asked && !full;
+    stage.setMargins(
+      narrow
+        ? { top: (full ? 14 : 64) + (text ? cardHigh : 0), right: 12, bottom: (full ? 14 : 122) + (dock ? dockHigh + 8 : 0), left: 12 }
+        : phone
+          ? { top: 12, right: Math.max(14, dock ? dockWide + 18 : 0, text ? cardWide + 18 : 0), bottom: full ? 12 : 64, left: full ? 14 : 68 }
+          : { top: 30, right: 190, bottom: 118, left: 128 },
+    );
+  }
+
+  $effect(() => {
+    void [running, riding, asked, full, dockWide, dockHigh, cardWide, cardHigh];
+    layout();
+  });
+
+  function setFull(on: boolean): void {
+    full = on;
+    // The bars of the browser go as well, where it can do that. An iPhone cannot.
+    if (on) void document.documentElement.requestFullscreen?.({ navigationUI: 'hide' }).catch(() => {});
+    else if (document.fullscreenElement) void document.exitFullscreen().catch(() => {});
   }
 
   onMount(() => {
@@ -250,6 +278,7 @@
     })();
     return () => {
       gone = true;
+      if (full) setFull(false);
       cancelAnimationFrame(glide);
       observer.disconnect();
       hush();
@@ -259,9 +288,12 @@
   });
 </script>
 
+<!-- The back button of the phone ends it too. -->
+<svelte:document onfullscreenchange={() => { if (!document.fullscreenElement) full = false; }} />
+
 <!-- The camera listens on the whole page. A finger on a control must not be taken for the one that turns the thing. -->
 <!-- svelte-ignore a11y_no_static_element_interactions -->
-<div class={['machine', night && 'night', riding && 'riding']} data-ready={ready} onpointermove={(e) => e.target !== canvas && e.stopPropagation()}>
+<div class={['machine', night && 'night', riding && 'riding', full && 'full']} data-ready={ready} onpointermove={(e) => e.target !== canvas && e.stopPropagation()}>
   <canvas bind:this={canvas} aria-label="{thing.name} in 3D. Mit einem Finger drehen, mit zwei Fingern größer machen."></canvas>
   {#if pointer}
     <svg class="pointer" aria-hidden="true"><path d={pointer} /></svg>
@@ -274,10 +306,11 @@
   <nav class="corner">
     <RoundButton icon="shelf" label="Regal" onclick={onback} />
     {#if !riding}<RoundButton icon="home" label="Ganz sehen" onclick={() => stage?.goHome()} />{/if}
+    <div class="whole"><RoundButton icon={full ? 'shrink' : 'grow'} label={full ? 'Knöpfe zeigen' : 'Nur das Bild'} onclick={() => setFull(!full)} /></div>
   </nav>
 
   {#if card}
-    <div class="card-place">
+    <div class="card-place" bind:clientWidth={cardWide} bind:clientHeight={cardHigh}>
       <PartCard {...card} {more} onmore={(on) => (more = on)} onspeak={() => speak(`${card.title}. ${card.kid}`)} onclose={closeCard} />
     </div>
   {/if}
@@ -310,11 +343,11 @@
       <RoundButton icon="follow" label="Verfolgen" onclick={startRide} />
       <RoundButton icon="what" label="Was passiert, wenn?" toggle on={experiment} onclick={() => setExperiment(!experiment)} />
     </div>
-    <div class="slider">
+    <div class="slider" style:--dock="{running ? dockWide : 0}px">
       <OpenSlider value={slider} onchange={drag} onglide={glideTo} />
     </div>
     {#if running}
-      <div class="dock"><div class="slow"><RoundButton icon="snail" label="Langsam" toggle on={slow} onclick={() => (slow = !slow)} /></div>
+      <div class="dock" bind:clientWidth={dockWide} bind:clientHeight={dockHigh}><div class="slow"><RoundButton icon="snail" label="Langsam" toggle on={slow} onclick={() => (slow = !slow)} /></div>
       <div class={['controls', { wide: thing.controls.length > 2 && thing.controls.some((c) => c.kind === 'turn'), many: thing.controls.length > 3 }]}>
         {#each thing.controls as control (control.id)}
           {#if control.kind === 'lever'}
@@ -446,83 +479,135 @@
     border-radius: 20px;
   }
 
-  /* Phones held sideways */
-  @media (max-height: 640px) {
-    .actions {
-      gap: 6px;
-      bottom: 8px;
+  .whole {
+    display: none;
+  }
+
+  /* Phones: small controls, so the thing is what one sees. */
+  @media (max-height: 640px), (max-width: 760px) {
+    .whole {
+      display: block;
     }
-    .slider {
-      left: 104px;
-      right: 232px;
-      bottom: 10px;
-    }
-    .dock {
-      right: 12px;
-      bottom: 8px;
+    .corner {
+      left: max(8px, env(safe-area-inset-left));
+      top: max(8px, env(safe-area-inset-top));
       flex-direction: row;
-      gap: 4px;
+      gap: 8px;
     }
     .controls {
       gap: 8px;
+      max-width: none;
+    }
+    .controls.wide {
+      max-width: none;
     }
     .controls.many {
       --rail: 150px;
-      max-width: 290px;
+      max-width: 310px;
     }
-    .corner {
-      top: 8px;
+    .caption {
+      padding: 6px 14px 8px;
+      border-radius: 14px;
+    }
+    .caption h1 {
+      font-size: 17px;
+    }
+    .caption p {
+      font-size: 15px;
+      line-height: 1.3;
+    }
+    /* The picture alone. The button that brings everything back stays in its place, and so do the controls of a running thing. */
+    .full .pointer,
+    .full .actions,
+    .full .slider,
+    .full .slow,
+    .full .card-place,
+    .full .caption {
+      display: none;
+    }
+    .full .corner > :global(:not(.whole)) {
+      visibility: hidden;
+    }
+    .full .whole {
+      opacity: 0.6;
+    }
+  }
+
+  /* Phones held sideways */
+  @media (max-height: 640px) and (orientation: landscape), (max-width: 760px) and (orientation: landscape) {
+    .actions {
+      left: max(8px, env(safe-area-inset-left));
+      bottom: 8px;
+      gap: 6px;
+    }
+    .slider {
+      left: calc(max(8px, env(safe-area-inset-left)) + 60px);
+      right: calc(max(8px, env(safe-area-inset-right)) + var(--dock, 0px) + 12px);
+      bottom: 8px;
+    }
+    .riding .slider {
+      bottom: 8px;
+    }
+    .dock {
+      right: max(8px, env(safe-area-inset-right));
+      bottom: 6px;
       flex-direction: row;
-      gap: 2px;
+      gap: 8px;
+    }
+    .card-place {
+      right: max(8px, env(safe-area-inset-right));
+      top: 8px;
+      /* Four controls may reach up to it. Then one reads first and closes it. */
+      z-index: 1;
+    }
+    .caption {
+      top: 8px;
+      width: min(460px, calc(100% - 240px));
     }
   }
 
   /* Phones held upright: everything stacks along the lower edge. */
-  @media (max-width: 760px) {
-    .corner {
-      flex-direction: row;
-      gap: 0;
-    }
+  @media (max-height: 640px) and (orientation: portrait), (max-width: 760px) and (orientation: portrait) {
     .actions {
       left: 0;
       right: 0;
       bottom: max(8px, env(safe-area-inset-bottom));
       flex-direction: row;
       justify-content: center;
-      gap: 8px;
+      gap: 20px;
     }
     .slider,
     .riding .slider {
-      left: 12px;
-      right: 12px;
-      bottom: calc(max(8px, env(safe-area-inset-bottom)) + 102px);
+      left: 10px;
+      right: 10px;
+      bottom: calc(max(8px, env(safe-area-inset-bottom)) + 56px);
     }
     .riding .slider {
-      bottom: max(20px, env(safe-area-inset-bottom));
+      bottom: max(10px, env(safe-area-inset-bottom));
     }
     .dock {
-      left: 4px;
-      right: 12px;
-      bottom: calc(max(8px, env(safe-area-inset-bottom)) + 176px);
+      left: 8px;
+      right: 8px;
+      bottom: calc(max(8px, env(safe-area-inset-bottom)) + 112px);
       flex-direction: row;
       justify-content: space-between;
+      gap: 6px;
     }
-    .controls.many {
-      --rail: 150px;
-      gap: 12px 8px;
-      max-width: 290px;
+    .full .dock {
+      bottom: max(10px, env(safe-area-inset-bottom));
+      justify-content: center;
     }
     .card-place {
-      left: 12px;
-      right: 12px;
-      top: max(100px, calc(env(safe-area-inset-top) + 96px));
+      left: 8px;
+      right: 8px;
+      top: calc(max(8px, env(safe-area-inset-top)) + 54px);
       max-width: none;
       display: flex;
       justify-content: flex-end;
     }
     .caption {
-      top: 104px;
-      width: calc(100% - 24px);
+      top: calc(max(8px, env(safe-area-inset-top)) + 54px);
+      width: calc(100% - 20px);
     }
   }
 </style>
