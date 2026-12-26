@@ -4,10 +4,10 @@ For the owner and for the next AI session. Plain language, newest state only.
 
 ## Where we are (25 December 2026)
 
-Forty-six things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
+Forty-seven things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
 Reißverschluss, Aufzug, Automotor, Waschmaschine, Rakete,
 Martinshorn, Staubsauger, Kühlschrank, Pendeluhr, Klavier, Dampflok, Betonmischer, Müllauto, Feuerwehrauto, U-Boot, Rolltreppe, Spieluhr, Schleuse, Windrad, Toaster, Nähmaschine,
-Kaugummiautomat, Geldautomat, Heizung, Wärmepumpe, Straßenbahn, Kaffeemaschine, Triebwerk, Kugelschreiber, Kran, Fotoapparat, Hubschrauber, Regenschirm, Wasserhahn, Spülmaschine, Ampel, Feuerlöscher, Rasenmäher, Achterbahn, Fahrradklingel, Scannerkasse**.
+Kaugummiautomat, Geldautomat, Heizung, Wärmepumpe, Straßenbahn, Kaffeemaschine, Triebwerk, Kugelschreiber, Kran, Fotoapparat, Hubschrauber, Regenschirm, Wasserhahn, Spülmaschine, Ampel, Feuerlöscher, Rasenmäher, Achterbahn, Fahrradklingel, Scannerkasse, Rauchmelder**.
 The app runs in the browser, can be installed on the tablet and then works without internet.
 
 The look was chosen from three proposals: a museum model (A), which turns to glass in the middle of the slider (B).
@@ -111,6 +111,7 @@ The look was chosen from three proposals: a museum model (A), which turns to gla
 49. **Fahrradklingel**: switch it on, cut it open, press "Klingeln", then again with "Langsam". The two loose rings fly outwards and hit the studs, going and coming back.
     Push the lever slowly by hand: hardly a sound. Then the experiment: under the woolly hat it only clacks.
 50. **Scannerkasse**: switch it on, cut it open, push the packet over the glass. The screen shows hills for white and valleys for black, then the number, the price and a beep. Turn the mirror wheel by hand. Then the experiment with orange stripes.
+51. **Rauchmelder**: switch it on, cut it open, press "Rauch". After a few seconds smoke is in the dark chamber, light jumps to the eye, and it beeps. Wave it away with the cardboard. Then the experiment: only water boils, and it beeps all the same.
 
 To install it: in Chrome open the menu, then "Zum Startbildschirm hinzufügen".
 
@@ -118,7 +119,7 @@ A playtest with the child comes later. The questions for it wait in section 5 of
 
 ## What is certain and what is not
 
-Checked: 916 tests for the mechanics and the rules, 54 tests in a real browser, and pictures of every state.
+Checked: 936 tests for the mechanics and the rules, 55 tests in a real browser, and pictures of every state.
 
 Not checked: **speed, touch, the voice and the horn's sound on the Tab S9**. They are open points for the later playtest.
 The machines are light enough on paper (Bagger: 212,000 triangles, about 300 draw calls).
