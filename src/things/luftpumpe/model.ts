@@ -2,7 +2,7 @@ import { CatmullRomCurve3, DoubleSide, InstancedMesh, Matrix4, Mesh, SphereGeome
 import { shape, type Kit, type P2, type P3 } from '../../engine/kit';
 import { clamp, mix, smooth } from '../../engine/opening';
 import type { Phases, ThingModel } from '../../engine/types';
-import { Pump, WHEEL, sinkAt, volume } from './motion';
+import { Pump, TYRE, WHEEL, sinkAt, stroke } from './motion';
 
 const SCALE = 0.066;
 /** Places are written the way they look on the screen: right is plus. The scene has it the other way round. */
@@ -219,7 +219,25 @@ export function create(kit: Kit): ThingModel {
   const HOSE: P3[] = [at(CYL.u + 8.8, DUCT.y), at(CYL.u + 11.5, DUCT.y, -0.6), at(-0.5, 6, -4), at(1, 11, -7), at(4.5, 14.5, -8), at(9, 14.8, -8), at(14, 14.6, -7), at(16.6, 16, -4), at(16.4, HUB.y, -1.4), at(HUB.u - stemAt + 6.9, HUB.y, 0)];
   const hoseLine = new CatmullRomCurve3(HOSE.map((p) => new Vector3(...p)));
   const hose = fixed('schlauch');
-  kit.add(new TubeGeometry(hoseLine, 120, 0.85, 16), hoseSkin, hose);
+  const tube = (): TubeGeometry => new TubeGeometry(hoseLine, 120, 0.85, 16);
+  const hoseMesh = kit.add(tube(), hoseSkin, hose);
+  hoseMesh.userData.moves = true;
+  let hoseSink = 0;
+  /** The end of the hose hangs on the valve, and that goes down with a flat tyre. */
+  const hang = (sink: number): void => {
+    if (sink === hoseSink) return;
+    hoseSink = sink;
+    for (const [back, share] of [[1, 1], [2, 1], [3, 0.6]]) hoseLine.points[HOSE.length - back].y = HOSE[HOSE.length - back][1] - sink * share;
+    hoseLine.updateArcLengths();
+    const next = tube();
+    for (const name of ['position', 'normal']) {
+      const to = hoseMesh.geometry.getAttribute(name);
+      (to.array as Float32Array).set(next.getAttribute(name).array);
+      to.needsUpdate = true;
+    }
+    hoseMesh.geometry.computeBoundingSphere();
+    next.dispose();
+  };
   // Clothes peg that shuts the hose.
   const peg = piece('klammer', [0, 0, -3]);
   for (const s of [-1, 1]) {
@@ -292,6 +310,7 @@ export function create(kit: Kit): ThingModel {
     kit.put(needle, D[0], D[1], D[2] - 1.05, swing(shown - 1));
     const sink = sinkAt(p.inTyre - 1);
     press(sink);
+    hang(sink);
     for (const g of rolling) kit.put(g, -HUB.u, HUB.y - sink);
     peg.visible = p.clamped;
     hoseLine.getPointAt(0.14, v3);
@@ -372,7 +391,8 @@ export function create(kit: Kit): ThingModel {
 
   // --- the ride: with the air, from above the piston into the tyre --------------------------------------------------------------------------------------------
   /** Where the piston is: goes up past the air, then pushes it out. */
-  const pistonOn = (s: number): number => (s < 0.3 ? mix(0.35, 1, smooth(0.05, 0.28, s)) : 1 - smooth(0.36, 0.56, s));
+  const pistonOn = (s: number): number => (s < 0.3 ? mix(0.35, 1, smooth(0.05, 0.28, s)) : 1 - 0.72 * smooth(0.36, 0.5, s) - 0.28 * smooth(0.5, 0.92, s));
+  const BEFORE = TYRE * 1.5;
   function pathAt(s: number, out: Vector3): Vector3 {
     const line = (points: [number, P3][]): Vector3 => {
       let i = 0;
@@ -440,13 +460,11 @@ export function create(kit: Kit): ThingModel {
       else {
         state = rider ??= new Pump();
         state.s = pistonOn(s);
-        state.tyre = 1.2 * (1.5 + 0.3 * smooth(0.5, 0.6, s));
-        const v = volume(state.s);
-        state.air = v * (s < 0.36 ? 1 : Math.min(1.7, volume(1) / v));
-        state.through = 0.5 * smooth(0.46, 0.95, s);
+        Object.assign(state, stroke(state.s, s > 0.3, BEFORE));
+        state.through = state.tyre - BEFORE;
         state.drawn = 0.6 * smooth(0.05, 0.28, s);
         slack = s > 0.05 && s < 0.29;
-        open = smooth(0.44, 0.48, s) * (1 - smooth(0.64, 0.7, s));
+        open = smooth(0.93, 1, state.pressure / state.behind) * (1 - smooth(0.92, 0.96, s));
         shown = state.behind;
       }
       riding = s;
