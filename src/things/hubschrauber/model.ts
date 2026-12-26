@@ -277,10 +277,10 @@ export function create(kit: Kit): ThingModel {
       });
     const middle = (y: number): P3[] => row(1, 0).map(([x, , z]) => [(x / r) * inside, y, (z / r) * inside]);
     const [y0, y1] = [far * 0.72 * Math.cos(cone), far * Math.cos(cone)];
-    kit.loft([row(1, 0), row(0.72, 0)], material, parent);
-    kit.loft([row(0.72, 0), middle(y0)], material, parent);
-    kit.loft([row(1, thick), row(1, 0)], material, parent);
-    kit.loft([middle(y1 + thick), row(1, thick)], material, parent);
+    kit.loft([row(1, 0), row(0.72, 0)], material, parent, true);
+    kit.loft([row(0.72, 0), middle(y0)], material, parent, true);
+    kit.loft([row(1, thick), row(1, 0)], material, parent, true);
+    kit.loft([middle(y1 + thick), row(1, thick)], material, parent, true);
   };
   const mast = piece('getriebe', [0, 0.85, -1.1]);
   bevel(TEETH.crown, TEETH.pinion, CROWN, 0.045, steel, mast);

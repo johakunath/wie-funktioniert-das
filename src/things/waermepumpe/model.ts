@@ -34,7 +34,7 @@ export function create(kit: Kit): ThingModel {
   const shellPaint = palette.shell('#2E3437', 0.35, 0.3, { clearcoat: 0.5 });
   const white = palette.solid('#F2F1EC', 0.5);
   const wood = palette.solid('#A57A4B', 0.7);
-  const orange = palette.solid('#E9862F', 0.5, 0, { clearcoat: 0.4 });
+  const orange = palette.solid('#E9862F', 0.5, 0, { side: 2, clearcoat: 0.4 });
   const pane = palette.solid('#E3EEF0', 0.08, 0, { transparent: true, opacity: 0.22, depthWrite: false });
   const board = palette.solid('#2F6E4E', 0.55);
   const slab = (corners: Corner[], z0: number, z1: number, material: MeshPhysicalMaterial, parent: Object3D, ...holes: Corner[][]): Mesh => plate(kit, corners, z0, z1, material, parent, ...holes);
@@ -155,7 +155,7 @@ export function create(kit: Kit): ThingModel {
   kit.box([20, 3, 14], steelDark, potFar, [CX, UNIT.y0 + 3, 28], 0.4);
   kit.box([12, 9, 5], steelDark, potFar, [CX, UNIT.y0 + 7.2, 31], 0.6);
   slab(pot, SHELL.z0 + 4, SHELL.cut, shellPaint, potNear, potIn);
-  kit.turned('z', [[4.1, SHELL.r], [2, SHELL.r - 0.8], [0.4, SHELL.r - 3.4], [0, 0]], shellPaint, potNear, [CX, CY, SHELL.z0], 48);
+  kit.turned('z', [[0, 0], [0.4, SHELL.r - 3.4], [2, SHELL.r - 0.8], [4.1, SHELL.r], [4.1, SHELL.r - 1.2], [2.6, SHELL.r - 2], [1.4, SHELL.r - 4], [1.2, 0]], shellPaint, potNear, [CX, CY, SHELL.z0], 48);
   kit.lid(potNear, [0, 0, -34]);
   const wall = (turned: boolean): Corner[] => {
     const n = 110;

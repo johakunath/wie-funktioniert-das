@@ -134,7 +134,7 @@ export class Dial {
       kit.box([0.9, 0.9, 0.4], i > 5 ? orange : kit.palette.steelDark, plate, [x - 7 * Math.cos(a), y + 7 * Math.sin(a), z - 2.8], 0.1);
     }
     this.knob = kit.piece('regler');
-    kit.turned('z', [[0, 4.8], [-2.4, 4.6], [-3, 4], [-3, 0]], white, this.knob, [0, 0, 0], 32);
+    kit.turned('z', [[0, 0], [0, 4.8], [-2.4, 4.6], [-3, 4], [-3, 0]], white, this.knob, [0, 0, 0], 32);
     kit.box([0.9, 3.4, 0.5], orange, this.knob, [0, 2.4, -3.1], 0.15);
     this.arrow = kit.piece('regler');
     slab(kit, [[arrowX, 0], [arrowX + 5, -2.6], [arrowX + 5, 2.6]], z - 3, z - 2.3, orange, this.arrow);

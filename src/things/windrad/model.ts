@@ -121,7 +121,7 @@ export function create(kit: Kit): ThingModel {
         return [x, (t + b) / 2 + c * ((t - b) / 2 - by), side * s * (w - by)];
       });
     });
-    kit.loft(rows, material, parent, side > 0 === by > 0);
+    kit.loft(rows, material, parent, side > 0 !== by > 0);
     // Rear wall and front wall with a round opening for the shaft.
     for (const [i, hole, looks] of [[0, 0.5, 1], [xs.length - 1, 0, -1]] as const) {
       const rim = rows[i].map(([, y, z]): Corner => [z, y]);

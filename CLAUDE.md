@@ -120,6 +120,7 @@ The engine must never import from `src/things/`, and things never import from ea
 ## Traps that already cost time
 
 - A surface wound inside out does not vanish, it turns grey: the clear coat swallows the colour. Flip the winding.
+  `tests/surfaces.test.ts` finds it in every thing. `kit.turned()` turns closed outlines the right way by itself.
 - `lid()` copies materials. To change one later (let it shine), collect the copies from the lid group.
 - A piece that moves and has a lid: call `kit.setPhases()` after `kit.put()`, or the lid loses its offset.
 - `bake()` forgets `castShadow = false` and `receiveShadow = false`. Set `userData.moves = true` on such a mesh to keep it out.

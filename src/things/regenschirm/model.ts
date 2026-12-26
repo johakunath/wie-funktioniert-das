@@ -116,7 +116,7 @@ export function create(kit: Kit): ThingModel {
     for (let i = 0; i < POINTS - 1; i++)
       for (let j = 0; j < SIDES; j++) {
         const [a, b, c, e] = [i * (SIDES + 1) + j, i * (SIDES + 1) + j + 1, (i + 1) * (SIDES + 1) + j, (i + 1) * (SIDES + 1) + j + 1];
-        index.push(a, c, b, b, c, e);
+        index.push(a, b, c, b, e, c);
       }
     g.setIndex(index);
     return g;

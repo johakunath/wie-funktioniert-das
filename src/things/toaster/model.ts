@@ -497,7 +497,7 @@ class Coil {
     for (let i = 0; i < this.steps; i++) {
       for (let j = 0; j < round; j++) {
         const [a, b] = [i * round + j, i * round + ((j + 1) % round)];
-        index.push(a, a + round, b, b, a + round, b + round);
+        index.push(a, b, a + round, b, b + round, a + round);
       }
     }
     this.geometry.setAttribute('position', this.at);

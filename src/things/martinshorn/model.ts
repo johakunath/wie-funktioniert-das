@@ -157,7 +157,7 @@ export function create(kit: Kit): ThingModel {
   for (const x of [-0.3, 0, 0.3]) for (const z of [-0.24, 0.22]) kit.bar('y', 0.035, 0.04, steelDark, z < 0 ? headNear : head, [x, h3 + 0.02, z], 6);
   kit.lid(headNear, [0, 0, -0.7]);
   // Air comes in on the right through a sieve.
-  kit.turned('x', [[-0.38, 0.05], [-0.38, 0.13], [-0.5, 0.13], [-0.52, 0.1], [-0.52, 0]], black, head, [0, (h1 + h2) / 2, 0], 24);
+  kit.turned('x', [[-0.38, 0], [-0.38, 0.13], [-0.5, 0.13], [-0.52, 0.1], [-0.52, 0]], black, head, [0, (h1 + h2) / 2, 0], 24);
   const flapIn = kit.piece('klappen', [-0.55, down + 0.65, 0]);
   kit.box([0.15, 0.014, 0.3], teal, flapIn, [-0.07, 0, 0], 0.003);
   const flapOut = kit.piece('klappen', [-0.55, down + 1.35, 0]);
