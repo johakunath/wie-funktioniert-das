@@ -4,10 +4,10 @@ For the owner and for the next AI session. Plain language, newest state only.
 
 ## Where we are (25 December 2026)
 
-Fifty things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
+Fifty-one things are finished with all five actions: **Bagger, Klospülung, Türschloss, Taschenlampe, Fahrradgang,
 Reißverschluss, Aufzug, Automotor, Waschmaschine, Rakete,
 Martinshorn, Staubsauger, Kühlschrank, Pendeluhr, Klavier, Dampflok, Betonmischer, Müllauto, Feuerwehrauto, U-Boot, Rolltreppe, Spieluhr, Schleuse, Windrad, Toaster, Nähmaschine,
-Kaugummiautomat, Geldautomat, Heizung, Wärmepumpe, Straßenbahn, Kaffeemaschine, Triebwerk, Kugelschreiber, Kran, Fotoapparat, Hubschrauber, Regenschirm, Wasserhahn, Spülmaschine, Ampel, Feuerlöscher, Rasenmäher, Achterbahn, Fahrradklingel, Scannerkasse, Rauchmelder, Bahnschranke, Seifenspender, Zapfsäule**.
+Kaugummiautomat, Geldautomat, Heizung, Wärmepumpe, Straßenbahn, Kaffeemaschine, Triebwerk, Kugelschreiber, Kran, Fotoapparat, Hubschrauber, Regenschirm, Wasserhahn, Spülmaschine, Ampel, Feuerlöscher, Rasenmäher, Achterbahn, Fahrradklingel, Scannerkasse, Rauchmelder, Bahnschranke, Seifenspender, Zapfsäule, Luftpumpe**.
 The app runs in the browser, can be installed on the tablet and then works without internet.
 
 The look was chosen from three proposals: a museum model (A), which turns to glass in the middle of the slider (B).
@@ -115,6 +115,7 @@ The look was chosen from three proposals: a museum model (A), which turns to gla
 52. **Bahnschranke**: switch it on, cut it open, push the train to the middle. The current takes the short way through the axle, the arm falls off the magnet, light, bell, barrier. Pull the plug: it closes too. Then the experiment with tin foil on the rails.
 53. **Seifenspender**: switch it on, cut it open, press "Pumpen", then slowly by hand with "Von Hand". The two balls open in turn. Set the soap to empty: it sucks air. Then the experiment without the lower ball: nothing comes out.
 54. **Zapfsäule**: switch it on, cut it open, pull the lever and wait until it clicks. Watch the green membrane, the two balls and the pin. Push the lever back before pulling again. Empty the tank with "Tank". Then the experiment with clay in the little hole: it shuts at once.
+55. **Luftpumpe**: switch it on, cut it open, press "Pumpen" five or six times: the wheel rises, the dots crowd together, the needle climbs. "Luft raus" hisses. Then the experiment with the peg on the hose: the handle springs back by itself.
 
 To install it: in Chrome open the menu, then "Zum Startbildschirm hinzufügen".
 
@@ -122,7 +123,7 @@ A playtest with the child comes later. The questions for it wait in section 5 of
 
 ## What is certain and what is not
 
-Checked: 983 tests for the mechanics and the rules, 58 tests in a real browser, and pictures of every state.
+Checked: 1000 tests for the mechanics and the rules, 59 tests in a real browser, and pictures of every state.
 
 Not checked: **speed, touch, the voice and the horn's sound on the Tab S9**. They are open points for the later playtest.
 The machines are light enough on paper (Bagger: 212,000 triangles, about 300 draw calls).
