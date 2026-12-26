@@ -63,6 +63,8 @@
     squirt: '<path d="M6 14h17v6H6z"/><path class="fill" d="M8 20h7l-2 14H6z"/><path d="M18 20c0 4-2 6-5 6"/><path d="M27 17h3M27 12l4-2M27 22l4 2M34 17h3M35 9l2-1M35 25l2 1"/>',
     pin: '<circle cx="11" cy="21" r="7"/><path d="M18 21h9" stroke-width="3"/><path d="M31 21h7m-4-4l4 4-4 4"/>',
     knock: '<path class="fill" d="M10 24h22v5H10z"/><path d="M15 29v8h12v-8"/><path d="M21 5v13m-5-5l5 5 5-5"/>',
+    smokepan: '<path class="fill" d="M12 28h20l-3 6H15z"/><path d="M12 29H4M16 24c-3-4 3-6 0-11M22 24c-3-4 3-6 0-14M28 24c-3-4 3-6 0-11"/>',
+    handfan: '<path class="fill" d="M21 27c-8-1-12-6-11-12S16 6 21 6s10 3 11 9-3 11-11 12z"/><path d="M21 27v10M5 22l-2 5M37 22l2 5"/>',
     stripes: '<path d="M7 10v22M12 10v22M16 10v22M23 10v22M27 10v22M35 10v22"/><path d="M20 10v22M31 10v22" stroke-width="4"/>',
     mirrors: '<path class="fill" d="M16 10h10l7 7v10l-7 7H16l-7-7V17z"/><path d="M21 4a18 18 0 0 1 14 7m0-5v5h-5"/>',
     packet: '<path class="fill" d="M12 10h18v24H12z"/><path d="M12 10l4-5h18l-4 5M34 5v23l-4 6"/>',
