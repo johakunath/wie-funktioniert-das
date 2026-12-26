@@ -9,7 +9,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 
 | Thing | The question | The one idea | Wow moment | Effort |
 | --- | --- | --- | --- | --- |
-| Scannerkasse | Warum piept die Kasse? | White gives the light back, black swallows it: stripes become a number | Shine on the stripes yourself, and the beam draws hills and valleys | medium |
 | Rauchmelder | Woher weiß der, dass es brennt? | Smoke throws light into a corner that is otherwise dark | Blow smoke in, and the eye round the corner sees it | small |
 | Bahnschranke | Woher weiß die Schranke, dass der Zug kommt? | The train itself closes the circuit with its wheels | A leaf of tin foil on the rails, and the gate believes it | medium |
 | Seifenspender | Warum kommt da Seife raus? | Two little balls let the soap go in one direction only | Take one ball away, and it only sucks air | small |
@@ -261,6 +260,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] The other kind: one hammer on a spring that goes ping
 - [ ] Change the bell: big and deep, small and high
 - [ ] Take off the loose rings and use a hammer that is fixed: it gets stuck at the stud
+
+**Scannerkasse**
+- [ ] The net of many lines, so that the stripes may lie any way round (fixed mirrors around the wheel)
+- [ ] A sales slip that grows, with the sum at the end
+- [ ] A torn or dirty stripe: the check digit finds the mistake
 
 ## 3. The app
 
