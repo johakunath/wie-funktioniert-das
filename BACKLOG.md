@@ -11,7 +11,6 @@ waiting for a playtest. Questions the child asks go to the top of section 1, in 
 | --- | --- | --- | --- | --- |
 | Mähdrescher | Wie kommt das Korn aus dem Halm? | Cut, rub, shake, blow: heavy grains fall, light chaff flies | Switch the wind off, and the tank fills with chaff | big |
 | Drucker | Wie malt der das Bild? | Very many tiny dots in four colours look like a picture | Step close, and the picture falls apart into dots | medium |
-| Waage | Woher weiß die, wie schwer ich bin? | Levers and a spring turn weight into a way for the needle | Teddy, two teddies, an elephant | small |
 | Drehwürfel | Warum fällt der nicht auseinander? | The corners hold each other, and only the middle is screwed on | Take one corner out, and all the others can go | medium |
 | Mikrowelle | Warum wird der Teller nicht heiß? | Waves turn the tiny water parts to and fro, and that is warmth | Hot and cold spots, and why the plate has to turn | medium, hard to show truthfully |
 
@@ -285,6 +284,11 @@ Dropped: Lichtschalter (makes wall wiring interesting), Klemmbaustein, Dino-Foss
 - [ ] The foot of the pump gets warm: squeezed air heats up
 - [ ] A hole in the tyre, and a patch
 - [ ] A ball next to the wheel: how high does it bounce, soft and hard
+
+**Waage**
+- [ ] The teddy next to the discs: how many discs does he weigh?
+- [ ] Turn the wheel under the spring, and the pointer is wrong
+- [ ] Two scales, one foot on each
 
 ## 3. The app
 

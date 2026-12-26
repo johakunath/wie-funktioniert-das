@@ -1,0 +1,171 @@
+{
+  "parts": {
+    "boden": {
+      "name": "Boden der Waage",
+      "kid": "Auf ihm stehen alle Teile. Unten hat er vier Gummifüße.",
+      "adult": "Auf einem dicken Teppich zeigt so eine Waage oft falsch an, weil sich der Boden dann verbiegen oder aufsitzen kann."
+    },
+    "gehaeuse": {
+      "name": "Gehäuse",
+      "kid": "Es hält Staub und Finger draußen.",
+      "adult": "Das Gehäuse trägt kein Gewicht. Die Trittplatte berührt es nicht, sonst würde die Waage zu wenig anzeigen. Es ist hier höher gezeichnet als in echt, damit man hineinsehen kann."
+    },
+    "trittplatte": {
+      "name": "Trittplatte",
+      "kid": "Hier stellst du dich drauf.",
+      "adult": "Sie steht nur auf vier kurzen Stelzen. Bei 80 Kilogramm sinkt sie hier nur gut einen Millimeter ein."
+    },
+    "fenster": {
+      "name": "Fenster",
+      "kid": "Durch dieses Fenster siehst du den Zeiger.",
+      "adult": "In echt liegt darin eine Scheibe aus Glas oder Kunststoff."
+    },
+    "stelze": {
+      "name": "Stelze",
+      "kid": "Sie drückt auf den Hebel, ganz nah an seinem Pfosten.",
+      "adult": "Der Abstand zum Pfosten entscheidet alles. Er ist genau so gewählt, dass an der Feder nur ein Zwölftel der Kraft ankommt."
+    },
+    "pfosten": {
+      "name": "Pfosten",
+      "kid": "Auf ihm wippt der Hebel.",
+      "adult": "Das ist der Drehpunkt. Den größten Teil deines Gewichts trägt der Pfosten, nicht die Feder."
+    },
+    "hebelLang": {
+      "name": "Langer Hebel",
+      "kid": "Hinten drückst du. Vorne kommt nur noch ganz wenig Kraft an.",
+      "adult": "Der Hebel ist zwölfmal so lang wie das Stück zwischen Pfosten und Stelze. Darum kommt vorne ein Zwölftel der Kraft an, aber der Weg wird zwölfmal so groß. Aus einem Millimeter wird mehr als ein Zentimeter."
+    },
+    "hebelKurz": {
+      "name": "Querhebel",
+      "kid": "Er hilft dem langen Hebel und drückt auf seine Mitte.",
+      "adult": "Er macht ein Sechstel aus der Kraft, und die Mitte des langen Hebels halbiert sie noch einmal. Zusammen ist das wieder ein Zwölftel. Weil alle vier Ecken gleich übersetzt sind, ist es egal, wo man steht."
+    },
+    "platte": {
+      "name": "Federplatte",
+      "kid": "Hier treffen sich alle Hebel. Sie drückt auf die Feder.",
+      "adult": "Auf ihr kommt die Kraft aus allen vier Ecken zusammen."
+    },
+    "feder": {
+      "name": "Feder",
+      "kid": "Je schwerer du bist, desto mehr wird sie zusammengedrückt.",
+      "adult": "Doppelte Kraft, doppelter Weg: Das ist das Gesetz von Robert Hooke. Darum sind die Striche auf der Skala alle gleich weit auseinander. In vielen Waagen wird die Feder gezogen statt gedrückt."
+    },
+    "stellrad": {
+      "name": "Stellrad",
+      "kid": "Wenn du es drehst, steht der Zeiger wieder genau auf null.",
+      "adult": "Es hebt oder senkt die Feder ein wenig. An echten Waagen schaut es am Rand heraus."
+    },
+    "winkel": {
+      "name": "Winkelhebel",
+      "kid": "Oben geht es hinunter. Unten geht es nach vorne!",
+      "adult": "Er macht aus dem Weg nach unten einen Weg zur Seite. Das untere Stück ist länger als das obere, darum wird der Weg dabei noch etwas größer."
+    },
+    "zahnstange": {
+      "name": "Zahnstange",
+      "kid": "Sie rutscht nach vorne und dreht dabei das kleine Zahnrad.",
+      "adult": "Eine gerade Stange mit Zähnen und ein Zahnrad machen aus Schieben Drehen."
+    },
+    "ritzel": {
+      "name": "Kleines Zahnrad",
+      "kid": "Es ist winzig. Darum dreht es sich weit herum.",
+      "adult": "Bei hundert Kilogramm dreht es sich genau einmal. Fachleute nennen so ein kleines Zahnrad Ritzel."
+    },
+    "achse": {
+      "name": "Achse",
+      "kid": "Sie dreht sich mit dem Zahnrad. Oben sitzt der Zeiger.",
+      "adult": "Bei vielen Waagen dreht sich hier die ganze Skala, und der Zeiger steht still."
+    },
+    "zeiger": {
+      "name": "Zeiger",
+      "kid": "Er zeigt, wie schwer etwas ist.",
+      "adult": "Er wackelt kurz, weil die Feder nachschwingt. Erst wenn er stillsteht, stimmt die Anzeige."
+    },
+    "skala": {
+      "name": "Skala",
+      "kid": "Jeder dicke Strich ist eine Scheibe mehr.",
+      "adult": "Ein dicker Strich bedeutet zehn Kilogramm, ein dünner zwei. Einmal herum sind hundert."
+    },
+    "scheibe": {
+      "name": "Gewicht",
+      "kid": "So eine Scheibe wiegt zehn Kilogramm. Wie viele Scheiben wiegst du?",
+      "adult": "Kinder mit vier Jahren wiegen meist zwischen 14 und 20 Kilogramm, also ungefähr anderthalb bis zwei Scheiben. Eine echte Scheibe aus Eisen wäre bei diesem Gewicht größer."
+    }
+  },
+  "stations": [
+    {
+      "at": 0,
+      "title": "Auf der Waage",
+      "text": "Vier Scheiben drücken nach unten.",
+      "view": [
+        -0.2,
+        0.6,
+        -2
+      ]
+    },
+    {
+      "at": 0.19,
+      "title": "Die Stelze",
+      "text": "Unter der Trittplatte steht eine Stelze auf dem Hebel.",
+      "view": [
+        -0.3,
+        0.55,
+        -1.8
+      ]
+    },
+    {
+      "at": 0.41,
+      "title": "Hebel auf Hebel",
+      "text": "Der grüne Hebel drückt auf den gelben.",
+      "view": [
+        0.2,
+        0.9,
+        -1.7
+      ]
+    },
+    {
+      "at": 0.6,
+      "title": "Die Feder",
+      "text": "Alle Hebel drücken hier zusammen. Die Feder hält dagegen.",
+      "view": [
+        -0.7,
+        0.6,
+        -1.5
+      ]
+    },
+    {
+      "at": 0.72,
+      "title": "Um die Ecke",
+      "text": "Hinunter wird zu nach vorne.",
+      "view": [
+        -1.1,
+        0.35,
+        -1
+      ]
+    },
+    {
+      "at": 0.85,
+      "title": "Das kleine Zahnrad",
+      "text": "Die Stange schiebt, das Rad dreht sich.",
+      "view": [
+        -0.7,
+        0.5,
+        -1
+      ]
+    },
+    {
+      "at": 1,
+      "title": "Der Zeiger",
+      "text": "Vier dicke Striche. Vier Scheiben!",
+      "view": [
+        -0.2,
+        1.7,
+        -1.1
+      ]
+    }
+  ],
+  "experiment": {
+    "question": "die Feder fehlt",
+    "kid": "Dann fällt alles bis ganz nach unten. Der Zeiger dreht durch, egal wie viel draufliegt.",
+    "adult": "Ohne Feder hält nichts dagegen. Eine Scheibe oder acht, die Platte sinkt immer bis auf den Anschlag, und der Zeiger läuft über hundert hinaus. Die Waage misst also gar nicht das Gewicht selbst, sondern wie weit die Feder nachgibt. Erst weil sie bei jeder Scheibe gleich viel nachgibt, kann man daraus eine Zahl machen."
+  }
+}
