@@ -125,6 +125,7 @@ export class Stage {
     this.renderer.shadowMap.autoUpdate = false;
 
     this.scene.environment = this.studio();
+    canvas.addEventListener('webglcontextrestored', this.onRestored);
     this.scene.environmentIntensity = 0.75;
 
     this.key.position.set(-1.2, 9, -4.4);
@@ -421,8 +422,11 @@ export class Stage {
       return !inWedge(wedge, p.y, p.z);
     });
     // Through glass, a finger means the part behind it.
-    const isShell = (o: Object3D): boolean => Boolean(((o as Mesh).material as MeshPhysicalMaterial).userData?.shell);
-    const hit = (this.phases.glass > 0.5 && hits.find((h) => !isShell(h.object))) || hits[0];
+    const isGlass = (o: Object3D): boolean => {
+      const { shell, early } = ((o as Mesh).material as MeshPhysicalMaterial).userData ?? {};
+      return Boolean(shell && (this.phases.glass > 0.5 || (early && this.phases.cut > 0.5 && this.phases.apart < 0.15)));
+    };
+    const hit = hits.find((h) => !isGlass(h.object)) ?? hits[0];
     this.anchor = hit ? { mesh: hit.object, point: hit.object.worldToLocal(hit.point.clone()) } : null;
     this.onPick(hit ? partOf(hit.object) : null, hit?.object, hit?.instanceId);
   }
@@ -523,10 +527,17 @@ export class Stage {
     this.canvas.removeEventListener('pointerdown', this.onPointerDown);
     this.canvas.removeEventListener('pointerup', this.onPointerUp);
     this.canvas.removeEventListener('pointercancel', this.onPointerCancel);
+    this.canvas.removeEventListener('webglcontextrestored', this.onRestored);
     this.controls.dispose();
     this.scene.environment?.dispose();
     this.renderer.dispose();
   }
+
+  /** The tablet took the graphics away while another app was open: what was drawn once has to be drawn again. */
+  private onRestored = (): void => {
+    this.scene.environment = this.studio();
+    this.touchModel();
+  };
 
   private onPointerDown = (event: PointerEvent): void => {
     this.pointers.set(event.pointerId, { x: event.clientX, y: event.clientY, time: performance.now() });

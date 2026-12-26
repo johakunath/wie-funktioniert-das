@@ -101,6 +101,7 @@ export class Palette {
   /** Let this shell turn to glass as soon as the thing is cut open, for parts that would hide the inside. */
   early(material: MeshPhysicalMaterial): MeshPhysicalMaterial {
     this.shells.get(material)!.early = true;
+    material.userData.early = true;
     return material;
   }
 

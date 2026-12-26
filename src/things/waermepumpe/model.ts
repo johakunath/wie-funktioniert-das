@@ -389,6 +389,8 @@ export function create(kit: Kit): ThingModel {
     kit.setPhases(phases);
   };
 
+  /** Where the knob goes when it is switched on again, also after a ride. */
+  let wish = 0.7;
   arrange();
 
   return {
@@ -404,11 +406,12 @@ export function create(kit: Kit): ThingModel {
     },
     setRunning(on) {
       lent = false;
-      now.knob = on ? now.knob || 0.7 : 0;
+      now.knob = on ? now.knob || wish : 0;
     },
     input(control, value) {
       if (control === 'waerme') {
         now.knob = clamp(value);
+        wish = now.knob || 0.7;
         lent = false;
       }
       if (control === 'winter') now.winter = clamp(value);

@@ -16,7 +16,7 @@ import {
 import { Hose, Track, line, shape, still, type Corner, type Kit, type P2, type P3 } from '../../engine/kit';
 import { clamp, mix, smooth } from '../../engine/opening';
 import type { Phases, ThingModel } from '../../engine/types';
-import { BOWL, FLOAT, TANK, calm, floatAngle, step, type Water } from './motion';
+import { BOWL, FLOAT, TANK, calm, floatAngle, opening, step, type Water } from './motion';
 
 /** Built in metres, shown five times as large so that it fills the hall like the other things. */
 const SCALE = 5;
@@ -412,11 +412,13 @@ export function create(kit: Kit): ThingModel {
       const forward = riding === null ? 0 : Math.max(0, s - riding);
       riding = s;
       const open = s > 0.42 && s < 0.66;
+      // It fills up while the drop comes in, and the float shuts the tap. After the flush it begins again.
+      const tank = s < 0.42 ? mix(0.55 * TANK.full, TANK.full, smooth(0, 0.4, s)) : mix(TANK.full, TANK.shut + 0.004, smooth(0.43, 0.64, s)) + 0.05 * smooth(0.66, 1, s);
       state = {
-        tank: mix(TANK.full, TANK.shut + 0.004, smooth(0.43, 0.64, s)),
+        tank,
         bowl: BOWL.weir + 0.05 * smooth(0.55, 0.66, s) * (1 - smooth(0.8, 0.96, s)),
         flushing: open,
-        filling: s < 0.36 ? TANK.supply : 0,
+        filling: TANK.supply * opening(floatAngle(tank)),
         falling: open ? 0.0016 : 0,
         leaving: 0.0016 * smooth(0.6, 0.72, s) * (1 - smooth(0.85, 1, s)),
       };

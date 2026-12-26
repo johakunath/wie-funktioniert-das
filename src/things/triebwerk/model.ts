@@ -266,7 +266,7 @@ export function create(kit: Kit): ThingModel {
   const fan = part('fan', [1.55, 0, 0], slowTurn);
   const FAN = WHEELS[0].x;
   kit.turned('x', [[0.62, 0], [0.62, along(HUB, 0.62)], [0.7, along(HUB, 0.7)], [0.95, along(HUB, 0.95)], [0.95, 0]], slowMetal, fan, [0, 0, 0], 48);
-  blades(FAN, WHEELS[0].count, along(HUB, FAN) - 0.02, along(DUCT, FAN) - 0.008, [0.26, 0.27], [0.35, 1.08], 0.07, fanBlade, fan);
+  blades(FAN, WHEELS[0].count, along(HUB, FAN) - 0.02, along(DUCT, FAN) - 0.008, [0.26, 0.27], [0.35, 1.08], -0.07, fanBlade, fan);
   const nose = part('nase', [2.0, 0, 0], slowTurn);
   const noseLine = round(slice(HUB, 1.28, 0.951));
   kit.turned('x', [...noseLine].reverse(), black, nose, [0, 0, 0], 48);
@@ -306,17 +306,17 @@ export function create(kit: Kit): ThingModel {
   const wheelBlades = (w: Wheel, chord: number, lean: [number, number], bow: number, material: MeshPhysicalMaterial, parent: Object3D): void =>
     blades(w.x, w.count, along(INNER, w.x) - 0.004, along(OUTER, w.x) - 0.006, [chord, chord * 1.05], lean, bow, material, parent);
   const boost = drum('verdichter', [1.05, 0, 0], [...fine(slice(INNER, 0.45, 0.09), 2), [0.09, 0.27], [0.22, 0.285], [0.27, 0.09], [0.3, 0.09], [0.29, 0.3], [0.43, 0.312]], slowDrum, slowTurn);
-  for (const w of wheels('press', true)) wheelBlades(w, 0.055, [0.75, 0.95], 0.08, slowBlade, boost);
+  for (const w of wheels('press', true)) wheelBlades(w, 0.055, [0.75, 0.95], -0.08, slowBlade, boost);
   const REAR = -0.61;
   const press = drum('verdichter', [0.42, 0, 0], [...fine(slice(INNER, -0.085, REAR), 2), [REAR, 0.19], [-0.45, 0.19], [-0.42, 0.105], [-0.39, 0.105], [-0.4, 0.19], [-0.12, 0.17]], fastDrum, fastTurn);
-  for (const w of wheels('press', false)) wheelBlades(w, 0.036, [0.75, 0.95], 0.08, fastBlade, press);
+  for (const w of wheels('press', false)) wheelBlades(w, 0.036, [0.75, 0.95], -0.08, fastBlade, press);
   const HP = wheels('turbine', false)[0].x;
   const hot = drum('turbine', [-0.62, 0, 0], [[HP + 0.03, 0.25], [HP - 0.03, 0.25], [HP - 0.022, 0.2], [HP - 0.045, 0.105], [HP + 0.045, 0.105], [HP + 0.022, 0.2]], fastDrum, fastTurn);
-  wheelBlades(wheels('turbine', false)[0], 0.055, [0.55, 0.65], -0.2, hotBlade, hot);
+  wheelBlades(wheels('turbine', false)[0], 0.055, [0.55, 0.65], 0.2, hotBlade, hot);
   const LP = wheels('turbine', true);
   const last = LP[LP.length - 1].x;
   const low = drum('niederdruck', [-1.15, 0, 0], [...slice(INNER, LP[0].x + 0.035, last - 0.035), [last - 0.035, 0.24], [-1.325, 0.235], [-1.335, 0.062], [-1.265, 0.062], [-1.275, 0.232], [LP[0].x + 0.035, 0.228]], slowDrum, slowTurn);
-  for (const w of LP) wheelBlades(w, 0.06, [0.5, 0.6], -0.2, warmBlade, low);
+  for (const w of LP) wheelBlades(w, 0.06, [0.5, 0.6], 0.2, warmBlade, low);
   // Shafts, one inside the other. Marks show how fast they turn.
   const tube = drum('welle_aussen', [-0.05, -0.78, -0.3], [[-0.1, 0.104], [HP - 0.04, 0.104], [HP - 0.04, 0.084], [-0.1, 0.084]], fastDrum, fastTurn);
   const shaft = part('welle_innen', [0.1, -1.08, -0.45], slowTurn);
@@ -514,6 +514,8 @@ export function create(kit: Kit): ThingModel {
   const clear = (): void => void (shown = clamp(jet.fan / 0.12));
   arrange();
 
+  /** The engine as it was before the ride. */
+  let kept: Jet | null = null;
   const ridePoint = (s: number, out: Vector3): Vector3 => out.set(...rideAt(s).at).add(inner.set(jet.shove, AXIS, 0)).multiplyScalar(SCALE);
   return {
     root,
@@ -555,10 +557,12 @@ export function create(kit: Kit): ThingModel {
     ride(s) {
       if (s === null) {
         riding = null;
-        jet = new Jet();
+        jet = kept ?? jet;
+        kept = null;
         clear();
       } else {
         riding = s;
+        kept ??= jet;
         jet = Object.assign(new Jet(), { core: 0.85, fan: 0.65, flame: 1, fuel: 0.7, shove: 0.035, turnFan: s * 5, turnCore: s * 14, cold: s * 2.2, hot: s * 1.3, time: s * 20 });
         shown = 1;
       }

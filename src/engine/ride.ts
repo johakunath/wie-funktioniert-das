@@ -1,9 +1,43 @@
+import { Vector3 } from 'three';
 import { isSpeaking } from './speech';
 import type { Station } from './types';
 
 const PACE = 0.05; // of the whole path per second
 const MIN_STOP = 1.6;
 const MAX_STOP = 11;
+/** Scene units in one picture. */
+const GAP = 0.025;
+
+/**
+ * Where two pieces of a path do not quite meet, the drop would hop. It slides over instead: what is missing fades away in a moment.
+ * A drop that is simply fast (in the drum of a washing machine) is left alone, because it was just as fast a moment ago.
+ */
+export class Smooth {
+  private readonly rest = new Vector3();
+  private readonly last = new Vector3();
+  private pace = 0;
+  private known = false;
+
+  reset(): void {
+    this.known = false;
+    this.rest.set(0, 0, 0);
+    this.pace = 0;
+  }
+  get settled(): boolean {
+    return this.rest.lengthSq() === 0;
+  }
+  /** Changes `at` to the place where the drop is shown. */
+  apply(at: Vector3, dt: number): Vector3 {
+    const way = this.known ? at.distanceTo(this.last) : 0;
+    if (way > GAP && way > this.pace * 4) this.rest.add(this.last).sub(at);
+    this.pace = way;
+    this.known = true;
+    this.last.copy(at);
+    this.rest.multiplyScalar(Math.exp(-dt / 0.12));
+    if (this.rest.length() < 1e-3) this.rest.set(0, 0, 0);
+    return at.add(this.rest);
+  }
+}
 
 /** Moves the drop along the path and stops at every station until its sentence is over. */
 export class Ride {

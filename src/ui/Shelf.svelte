@@ -1,3 +1,8 @@
+<script module lang="ts">
+  /** Where the shelf stood when a thing was opened. */
+  let stood = 0;
+</script>
+
 <script lang="ts">
   import { speak } from '../engine/speech';
   import type { Thing } from '../engine/types';
@@ -11,6 +16,7 @@
   }
   let { things, muted, onmute, onopen }: Props = $props();
   let about = $state(false);
+  let shelf: HTMLElement;
 
   /** The gear of the app icon stands for the o in the title. */
   const GEAR = 'M-7.64 -37.22L-5.68 -47.66L5.68 -47.66L7.64 -37.22L18.07 -33.43L26.28 -40.16L34.99 -32.86L29.78 -23.6L35.33 -13.99L45.95 -13.87L47.93 -2.68L37.99 1.06L36.06 11.99L44.12 18.91L38.44 28.75L28.42 25.23L19.91 32.37L21.64 42.84L10.96 46.73L5.55 37.59L-5.55 37.59L-10.96 46.73L-21.64 42.84L-19.91 32.37L-28.42 25.23L-38.44 28.75L-44.12 18.91L-36.06 11.99L-37.99 1.06L-47.93 -2.68L-45.95 -13.87L-35.33 -13.99L-29.78 -23.6L-34.99 -32.86L-26.28 -40.16L-18.07 -33.43ZM15 0A15 15 0 1 0 -15 0A15 15 0 1 0 15 0Z';
@@ -21,7 +27,7 @@
   });
 </script>
 
-<main class="shelf">
+<main class="shelf" bind:this={shelf} {@attach (shelf) => void (shelf.scrollTop = stood)}>
   <header>
     <h1 aria-label="Wie funktioniert das?">
       <span aria-hidden="true">Wie funkti<svg class="gear" viewBox="-48 -48 96 96"><clipPath id="gear"><path clip-rule="evenodd" d={GEAR} /></clipPath><g clip-path="url(#gear)"><path fill="#E5A62B" d="M-60-60H60V60H-60z" /><path fill="#FBE3AE" d="M0 0 19.35-77.62 64.72-47.02 79.81 5.58z" /><path fill="#D2261C" d="M0 0 19.35-77.62 32-74 12.8 2.8zM0 0 79.81 5.58 80.5-8 .9-13z" /></g></svg>niert das?</span>
@@ -46,7 +52,7 @@
         {#each board as thing, i (i)}
           <div class="place">
             {#if thing}
-              <button class="thing" onclick={() => { speak(thing.question); onopen(thing.id); }}>
+              <button class="thing" onclick={() => { stood = shelf.scrollTop; speak(thing.question); onopen(thing.id); }}>
                 <img src="./things/{thing.id}.webp" alt="" draggable="false" />
                 <span class="name">{thing.name}</span>
               </button>
@@ -171,6 +177,8 @@
     color: #3b2a16;
   }
   .thing img {
+    /* A long touch would open the browser's menu for pictures. */
+    pointer-events: none;
     display: block;
     width: 100%;
     height: min(33vh, 25vw);

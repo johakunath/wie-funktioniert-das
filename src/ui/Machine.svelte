@@ -3,7 +3,7 @@
   import { Vector3, type Object3D } from 'three';
   import { Kit } from '../engine/kit';
   import { MARKS, phasesAt } from '../engine/opening';
-  import { Ride } from '../engine/ride';
+  import { Ride, Smooth } from '../engine/ride';
   import { Speaker } from '../engine/sound';
   import { hush, speak } from '../engine/speech';
   import { Stage } from '../engine/stage';
@@ -45,6 +45,7 @@
   let sliderBefore = 0;
   let runningBefore = false;
   const at = new Vector3();
+  const smooth = new Smooth();
 
   const phases = $derived(phasesAt(slider));
   /** High above the ground the sky is dark. */
@@ -84,7 +85,11 @@
   function select(next: string | null, object?: Object3D, index?: number): void {
     if (model?.sound) speaker.wake();
     // Playing it is enough: nobody wants to hear the name of a key with every tone.
-    if (next && model?.tap?.(next, object, index)) return void stage?.touchModel();
+    if (next && model?.tap?.(next, object, index)) {
+      // An open card goes on pointing at its own part.
+      if (part) stage?.select(part);
+      return void stage?.touchModel();
+    }
     part = next && texts.parts[next] ? next : null;
     if (part) {
       asked = false;
@@ -102,6 +107,8 @@
 
   function setRunning(on: boolean): void {
     running = on;
+    // The controls go away, perhaps under a finger that still holds one.
+    if (!on) for (const control of thing.controls) if (control.kind === 'lever' || control.kind === 'turn') model?.input(control.id, control.kind === 'lever' ? 0 : Number.NaN);
     if (on && model?.musical) speaker.wake();
     model?.setRunning(on);
     stage?.touchModel();
@@ -139,7 +146,8 @@
     showRide();
   }
 
-  function showRide(): void {
+  /** `dt`: the drop moved by itself. Without it somebody has put it there. */
+  function showRide(dt?: number): void {
     if (!ride || !stage || !model) return;
     rideAt = ride.s;
     ridePlaying = ride.playing;
@@ -147,7 +155,10 @@
     dark = false;
     const narrow = canvas.clientWidth < canvas.clientHeight ? 1.5 : 1;
     const [x, y, z] = ride.view();
-    stage.follow(model.pathAt(ride.s, at), [x * narrow, y * narrow, z * narrow], Math.min(model.home.size[1] * 0.012, Math.hypot(x, y, z) * 0.035));
+    model.pathAt(ride.s, at);
+    if (dt === undefined) smooth.reset();
+    smooth.apply(at, dt ?? 0);
+    stage.follow(at, [x * narrow, y * narrow, z * narrow], Math.min(model.home.size[1] * 0.012, Math.hypot(x, y, z) * 0.035));
     stage.touchModel();
   }
 
@@ -214,7 +225,7 @@
         stage.onFrame = drawPointer;
         stage.onTick = (dt) => {
           if (ride) {
-            if (ride.step(slow ? dt * 0.4 : dt)) showRide();
+            if (ride.step(slow ? dt * 0.4 : dt) || !smooth.settled) showRide(dt);
             else if (ridePlaying !== ride.playing) ridePlaying = ride.playing;
             // The drop waits while its sentence is read; the thing around it may go on.
             return model!.step(slow ? dt * 0.4 : dt);
@@ -248,7 +259,9 @@
   });
 </script>
 
-<div class={['machine', night && 'night', riding && 'riding']} data-ready={ready}>
+<!-- The camera listens on the whole page. A finger on a control must not be taken for the one that turns the thing. -->
+<!-- svelte-ignore a11y_no_static_element_interactions -->
+<div class={['machine', night && 'night', riding && 'riding']} data-ready={ready} onpointermove={(e) => e.target !== canvas && e.stopPropagation()}>
   <canvas bind:this={canvas} aria-label="{thing.name} in 3D. Mit einem Finger drehen, mit zwei Fingern größer machen."></canvas>
   {#if pointer}
     <svg class="pointer" aria-hidden="true"><path d={pointer} /></svg>

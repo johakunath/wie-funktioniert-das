@@ -140,3 +140,52 @@ test('on a phone the cut machine stands in the part of the screen that no contro
   });
   after.forEach((v, i) => expect(v).toBeCloseTo(home[i], 1));
 });
+
+test('the shelf stands where it was left', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Kran', exact: true }).click();
+  await expect(page.locator('[data-ready=true]')).toBeVisible({ timeout: 60_000 });
+  await page.getByRole('button', { name: 'Regal' }).click();
+  await expect(page.getByRole('button', { name: 'Kran', exact: true })).toBeInViewport();
+});
+
+test('a second finger on a lever does not turn the picture', async ({ page }) => {
+  await open(page, 'Kran');
+  await page.getByRole('button', { name: 'Anmachen' }).click();
+  await expect(page.getByRole('button', { name: 'Langsam' })).toBeVisible();
+  type View = { machine: { stage: { camera: { position: { x: number; z: number } }; controls: { target: { x: number; z: number } } } } };
+  const angle = (): Promise<number> => page.evaluate(() => {
+    const { camera, controls } = (window as unknown as View).machine.stage;
+    return Math.atan2(camera.position.x - controls.target.x, controls.target.z - camera.position.z);
+  });
+  const box = (await page.locator('.controls [role=slider]').first().boundingBox())!;
+  const lever = { x: box.x + box.width / 2, y: box.y + box.height / 2 };
+  const touch = await page.context().newCDPSession(page);
+  const send = (type: string, dy: number, dx: number): Promise<unknown> => touch.send('Input.dispatchTouchEvent', { type: type as 'touchMove', touchPoints: [{ x: 560 + dx, y: 330, id: 1 }, { x: lever.x, y: lever.y + dy, id: 2 }] });
+  await touch.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: 560, y: 330, id: 1 }] });
+  const before = await angle();
+  await send('touchStart', 0, 0);
+  for (let i = 1; i <= 12; i++) await send('touchMove', -i * 3, i % 2);
+  await touch.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+  await expect.poll(async () => Math.abs((await angle()) - before)).toBeLessThan(0.1);
+});
+
+test.describe('an old page after an update', () => {
+  test.use({ serviceWorkers: 'block' });
+
+  test('loads itself anew, once', async ({ page }) => {
+    await page.goto('/');
+    // The file of the thing is gone, as it is after a new version was published.
+    let old = true;
+    let loads = 0;
+    page.on('request', (request) => {
+      if (!request.isNavigationRequest()) return;
+      old = false;
+      loads++;
+    });
+    await page.route(/assets\/model-.*\.js/, (route) => (old ? route.fulfill({ status: 404 }) : route.continue()));
+    await page.getByRole('button', { name: 'Waage', exact: true }).click();
+    await expect(page.locator('[data-ready=true]')).toBeVisible({ timeout: 60_000 });
+    expect(loads).toBe(1);
+  });
+});

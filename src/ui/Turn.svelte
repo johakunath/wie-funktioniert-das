@@ -11,6 +11,8 @@
   let { label, icon, value, oninput }: Props = $props();
   let disc: HTMLDivElement;
   let last = 0;
+  /** Only the first finger turns. With two, every move would look like half a turn. */
+  let finger: number | null = null;
   let wanted = 0;
 
   const angle = (event: PointerEvent): number => {
@@ -18,6 +20,8 @@
     return Math.atan2(event.clientY - box.top - box.height / 2, event.clientX - box.left - box.width / 2) / (2 * Math.PI);
   };
   function down(event: PointerEvent): void {
+    if (finger !== null) return;
+    finger = event.pointerId;
     disc.setPointerCapture(event.pointerId);
     keyed = null;
     released = false;
@@ -25,7 +29,7 @@
     wanted = value;
   }
   function move(event: PointerEvent): void {
-    if (!disc.hasPointerCapture(event.pointerId)) return;
+    if (event.pointerId !== finger) return;
     const now = angle(event);
     let delta = now - last;
     if (delta > 0.5) delta -= 1;
@@ -35,6 +39,11 @@
     oninput(wanted);
     // Do not wind up a long way behind a locked key.
     wanted = Math.min(value + 0.12, Math.max(value - 0.12, wanted));
+  }
+  function lift(event: PointerEvent): void {
+    if (event.pointerId !== finger) return;
+    finger = null;
+    up();
   }
   function up(): void {
     oninput(Number.NaN);
@@ -82,8 +91,8 @@
     aria-valuenow={Math.round(value * 100)}
     onpointerdown={down}
     onpointermove={move}
-    onpointerup={up}
-    onpointercancel={up}
+    onpointerup={lift}
+    onpointercancel={lift}
     onkeydown={key}
     onkeyup={keyUp}
   >

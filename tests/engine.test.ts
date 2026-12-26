@@ -1,6 +1,7 @@
+import { Vector3 } from 'three';
 import { describe, expect, it } from 'vitest';
 import { MARKS, phasesAt } from '../src/engine/opening';
-import { Ride } from '../src/engine/ride';
+import { Ride, Smooth } from '../src/engine/ride';
 import type { Station } from '../src/engine/types';
 
 describe('the "Aufmachen" slider', () => {
@@ -29,5 +30,34 @@ describe('the ride', () => {
     ride.scrub(0.2);
     expect(ride.index).toBe(0);
     expect(ride.playing).toBe(false);
+  });
+});
+
+describe('the drop where two pieces of a path do not meet', () => {
+  const shown = (places: number[]): number[] => {
+    const smooth = new Smooth();
+    return places.map((x) => smooth.apply(new Vector3(x, 0, 0), 1 / 60).x);
+  };
+  const steps = (xs: number[]): number[] => xs.slice(1).map((x, i) => Math.abs(x - xs[i]));
+
+  it('slides over a gap, and is where it belongs soon after', () => {
+    const places = Array.from({ length: 120 }, (_, i) => i * 0.005 + (i > 40 ? 0.3 : 0));
+    const seen = shown(places);
+    expect(Math.max(...steps(places))).toBeGreaterThan(0.3);
+    expect(Math.max(...steps(seen))).toBeLessThan(0.06);
+    expect(seen[110]).toBeCloseTo(places[110], 9);
+  });
+  it('leaves a drop alone that is simply fast', () => {
+    const places = Array.from({ length: 60 }, (_, i) => i * 0.2);
+    shown(places)
+      .slice(45)
+      .forEach((x, i) => expect(x).toBeCloseTo(places[45 + i], 2));
+  });
+  it('stays where it is put by hand', () => {
+    const smooth = new Smooth();
+    smooth.apply(new Vector3(0, 0, 0), 1 / 60);
+    smooth.reset();
+    expect(smooth.apply(new Vector3(3, 0, 0), 0).x).toBe(3);
+    expect(smooth.settled).toBe(true);
   });
 });

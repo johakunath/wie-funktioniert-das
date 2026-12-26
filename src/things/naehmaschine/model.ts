@@ -744,6 +744,8 @@ export function create(kit: Kit): ThingModel {
       if (s === null) {
         riding = null;
         now = sewn(BASE + 60 / 360, want.stitch);
+        // The seam is whole again, nothing is left to mend.
+        owed = 0;
       } else {
         riding = s;
         now = sewn(rideTurn(s));
