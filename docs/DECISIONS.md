@@ -4,6 +4,7 @@ Short, newest first. Add a line when something is decided that a later session m
 
 | Date | Decision | Why |
 | --- | --- | --- |
+| 2026-12-30 | Browser tests in CI only for pull requests that are ready, not for drafts and not again on `main` | They were 78 % of all minutes, and a merge repeated what the pull request had just passed. The price: a push straight to `main` is published without them |
 | 2026-12-26 | Home screen: a wooden shelf on a wall in the morning sun, the gear of the icon in the title | The grey shelf looked like an empty office. The owner chose it out of four drafts (shelf, pegboard, evening light, a house cut open). The sunlight is the one gradient that is allowed there. The house stays an idea for later, it needs a place for every new thing |
 | 2026-12-25 | App and browser icon: a cut gear on dark blue instead of the cylinder | The cylinder could not be recognised at the size of a browser tab. Shown to the owner next to two others, who chose this one (26 Dec). One drawing, `public/icons/icon.svg`, changes all sizes |
 | 2026-12-25 | Two heatings: Heizung with gas and a radiator, Wärmepumpe with a warm floor | The owner's wish. Hot and small against lukewarm and big can be compared, and each floor or radiator belongs to the heater it fits best |

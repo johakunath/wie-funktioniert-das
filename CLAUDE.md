@@ -57,8 +57,9 @@ Run heavy jobs one at a time. **Look at the pictures after every visual change**
 (inside-out surfaces, parts in the wrong place) pass every test. If Playwright's own browser is missing,
 point the environment variable `CHROMIUM` at an installed Chrome.
 
-CI (`.github/workflows/ci.yml`) runs all checks and deploys `main` to GitHub Pages. Test locally and push
-finished work, not every step, to save Actions minutes.
+CI (`.github/workflows/ci.yml`): every push to a pull request runs types, `npm test` and the build. The browser tests run
+only when the pull request is not a draft. `main` is checked without them and goes to GitHub Pages. So: open pull requests
+as drafts, run `npm run test:e2e` locally, push finished work and not every step, and mark the pull request ready once, at the end.
 
 ## Where things are
 
