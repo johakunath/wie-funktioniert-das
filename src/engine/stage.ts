@@ -538,6 +538,8 @@ export class Stage {
     this.controls.dispose();
     this.scene.environment?.dispose();
     this.renderer.dispose();
+    // Browsers keep the last 16 pictures in memory, with everything drawn in them, unless each one is given back.
+    this.renderer.forceContextLoss();
   }
 
   /** The tablet took the graphics away while another app was open: what was drawn once has to be drawn again. */

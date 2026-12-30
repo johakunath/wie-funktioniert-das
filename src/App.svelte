@@ -5,7 +5,7 @@
   import Shelf from './ui/Shelf.svelte';
 
   const fromAddress = (): string | null => {
-    const id = decodeURIComponent(location.hash.slice(1));
+    const id = location.hash.slice(1);
     return THINGS.some((thing) => thing.id === id) ? id : null;
   };
   const remembered = (): boolean => {

@@ -134,5 +134,6 @@ The engine must never import from `src/things/`, and things never import from ea
 - `ride(null)` must bring back what the child had set. Keep the state at the first `ride(s)` and put it back; `tests/robust.test.ts` does it as the screen does.
 - The camera (OrbitControls) listens on the whole page. Pointer moves over controls are stopped in `Machine.svelte`, or a second finger throws it round.
 - After an update the old page asks for files that are gone. `main.ts` loads the page anew once (`vite:preloadError`).
+- Every thing has its own canvas. `renderer.dispose()` alone keeps its graphics memory; `Stage.dispose()` therefore ends with `forceContextLoss()`.
 - Headless pictures are drawn by the processor. Camera flights need a second or two before the screenshot.
 - Browser tests never wait a fixed time for motion. GitHub's machines draw a few frames a second: use `expect.poll`.

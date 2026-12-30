@@ -70,6 +70,27 @@ test('a link opens straight on a thing', async ({ page }) => {
   await expect(page.getByRole('button', { name: 'Anmachen' })).toBeVisible();
 });
 
+test('a broken link opens the shelf', async ({ page }) => {
+  const errors = listen(page);
+  await page.goto('/#%');
+  await expect(page.getByRole('heading', { name: 'Wie funktioniert das?' })).toBeVisible();
+  expect(errors).toEqual([]);
+});
+
+test('a thing that is closed gives its graphics memory back', async ({ page }) => {
+  await open(page, 'Waage');
+  type Kept = { kept: WebGL2RenderingContext };
+  await page.evaluate(() => void ((window as unknown as Kept).kept = document.querySelector('canvas')!.getContext('webgl2')!));
+  const lost = (): Promise<boolean> => page.evaluate(() => (window as unknown as Kept).kept.isContextLost());
+  expect(await lost()).toBe(false);
+  await page.getByRole('button', { name: 'Regal' }).click();
+  await expect.poll(lost).toBe(true);
+  // The next one gets a fresh picture.
+  await page.getByRole('button', { name: 'Kran', exact: true }).click();
+  await expect(page.locator('[data-ready=true]')).toBeVisible({ timeout: 60_000 });
+  expect(await page.evaluate(() => document.querySelector('canvas')!.getContext('webgl2')!.isContextLost())).toBe(false);
+});
+
 test('the Martinshorn is silent until somebody taps, and falls silent again', async ({ page }) => {
   await open(page, 'Martinshorn');
   type Horn = { machine: { speaker: { ear: AnalyserNode | null }; model: { sound(): { tones: { power: number }[] } } } };
