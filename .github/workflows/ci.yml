@@ -1,9 +1,15 @@
 name: CI
 
+# Cheap checks run on every push. The browser tests need by far the most minutes: they run once a pull request is
+# marked ready (not while it is a draft), and not again on main. Texts for people alone (*.md, docs/) start nothing.
 on:
   pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths-ignore: ['**.md', 'docs/**']
   push:
     branches: [main]
+    paths-ignore: ['**.md', 'docs/**']
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -33,6 +39,7 @@ jobs:
 
   # One test per thing, and drawing without a graphics card is slow: shared out over three machines.
   browser:
+    if: github.event_name == 'workflow_dispatch' || (github.event_name == 'pull_request' && !github.event.pull_request.draft)
     runs-on: ubuntu-latest
     timeout-minutes: 25
     strategy:
@@ -51,7 +58,7 @@ jobs:
 
   deploy:
     if: github.ref == 'refs/heads/main'
-    needs: [build, browser]
+    needs: build
     runs-on: ubuntu-latest
     permissions:
       pages: write

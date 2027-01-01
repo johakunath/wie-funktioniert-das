@@ -56,4 +56,4 @@ A new control or icon? Add it to `types.ts` and `src/ui/`. Prefer the four that 
 - `npm run shots -- <id>` and look at **every** picture: closed (no red lines?), cut, glass, apart (nothing cut off,
   nothing hidden?), running, experiment, from behind, phone, every stop of the ride.
 - Add the name to `THINGS` in `tests/e2e/smoke.spec.ts` and run `npm run test:e2e`.
-- Update `HANDOVER.md` and tick it off in `BACKLOG.md`.
+- Add the name and the numbers to `HANDOVER.md`, one point at the end of `docs/TOUR.md`, and tick it off in `BACKLOG.md`.
